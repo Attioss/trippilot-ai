@@ -1,0 +1,11 @@
+model = "qwen3:8b"
+endpoint = "http://ollama:11434"
+temperature = 0.0
+context_size = 16384
+output_tokens = 768
+timeout_seconds = 60.0
+thinking = false
+top_k = 12
+max_retries = 1
+evidence_context_bytes = 7800
+max_evidence_chunks = 10

@@ -1,0 +1,11 @@
+destinations = ["Budapest"]
+data_dir = "data"
+index_dir = "data/index"
+model_cache_dir = "data/models"
+model_name = "sentence-transformers/all-MiniLM-L6-v2"
+model_revision = "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+max_chunk_tokens = 224
+batch_size = 32
+cpu_threads = 4
+
+search_mode = "hybrid"

@@ -1,0 +1,1238 @@
+{
+  "method": "Streamlit AppTest with real agent, model and index; not browser validation",
+  "health_status": 200,
+  "health_body": "ok",
+  "rerender_result_unchanged": true,
+  "total_smoke_seconds": 75.24773008000193,
+  "agent_output": {
+    "deferred_subtasks": [],
+    "request": {
+      "question": "What can I learn about Hungarian twentieth-century history at the House of Terror museum?"
+    },
+    "analysis": {
+      "itinerary": false,
+      "destination": "Budapest",
+      "days": null,
+      "dates": null,
+      "travelers": null,
+      "budget": null,
+      "currency": null,
+      "preferences": [],
+      "constraints": [],
+      "needs_knowledge": true,
+      "needs_budget": false,
+      "clarification": null,
+      "clarification_field": null,
+      "costs": []
+    },
+    "original_request": "What can I learn about Hungarian twentieth-century history at the House of Terror museum?",
+    "destination": "Budapest",
+    "details": {
+      "days": null,
+      "travelers": null,
+      "budget": null,
+      "currency": null,
+      "dates": null,
+      "preferences": [],
+      "itinerary": false,
+      "allow_drop_optional": false
+    },
+    "constraints": [],
+    "assumptions": [
+      "Destination defaults to the indexed Budapest corpus."
+    ],
+    "plan": {
+      "tasks": [
+        {
+          "id": "a1",
+          "tool": "travel_knowledge",
+          "query": "What can I learn about Hungarian twentieth-century history at the House of Terror museum in Budapest?",
+          "cost_ids": [],
+          "depends_on": []
+        }
+      ],
+      "omitted_optional_ids": []
+    },
+    "plans": [
+      {
+        "tasks": [
+          {
+            "id": "a1",
+            "tool": "travel_knowledge",
+            "query": "What can I learn about Hungarian twentieth-century history at the House of Terror museum in Budapest?",
+            "cost_ids": [],
+            "depends_on": []
+          }
+        ],
+        "omitted_optional_ids": []
+      }
+    ],
+    "pending": [],
+    "completed": [
+      {
+        "task_id": "a1",
+        "tool": "travel_knowledge",
+        "success": true,
+        "replan_count": 0
+      }
+    ],
+    "tool_results": [
+      {
+        "task": {
+          "id": "a1",
+          "tool": "travel_knowledge",
+          "query": "What can I learn about Hungarian twentieth-century history at the House of Terror museum in Budapest?",
+          "cost_ids": [],
+          "depends_on": []
+        },
+        "replan_count": 0,
+        "success": true,
+        "input": {
+          "question": "What can I learn about Hungarian twentieth-century history at the House of Terror museum in Budapest?",
+          "destination": "Budapest",
+          "constraints": []
+        },
+        "output": {
+          "original_question": "What can I learn about Hungarian twentieth-century history at the House of Terror museum in Budapest?",
+          "destination": "Budapest",
+          "constraints": [],
+          "status": "sufficient",
+          "evidence": [
+            {
+              "chunk_id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+              "text": "Budapest | Budapest/Terézváros\nSee\nListing: Museum of Terror's House or House of Terror\n\nType: see\nAlt: Terror Háza\nPrice: Adult Ft4000, Reduced 2000 HUF\nAddress: VI. Andrássy út 60\nHours: Tue-Sun 10:00-18:00\nContent: The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\nDirections: : Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+              "kind": "listing",
+              "token_count": 211,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396099&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Terézváros — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/178732.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FTer%C3%A9zv%C3%A1ros&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "VI. Andrássy út 60",
+                      "alt": "Terror Háza",
+                      "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                      "directions": ": Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                      "email": "muzeum@terrorhaza.hu",
+                      "hours": "Tue-Sun 10:00-18:00",
+                      "image": "Terrorhazacivertanlegi.jpg",
+                      "lastedit": "2025-11-06",
+                      "lat": "47.50677",
+                      "long": "19.06507",
+                      "name": "Museum of Terror's House or House of Terror",
+                      "phone": "+36 (1) 374 26 00",
+                      "price": "Adult Ft4000, Reduced 2000 HUF",
+                      "tollfree": "",
+                      "url": "https://www.terrorhaza.hu/en/visitor-information"
+                    },
+                    "kind": "see",
+                    "price": "Adult Ft4000, Reduced 2000 HUF",
+                    "raw_fields": {
+                      "address": "VI. Andrássy út 60",
+                      "alt": "Terror Háza",
+                      "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                      "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                      "email": "muzeum@terrorhaza.hu",
+                      "hours": "Tue-Sun 10:00-18:00",
+                      "image": "Terrorhazacivertanlegi.jpg",
+                      "lastedit": "2025-11-06",
+                      "lat": "47.50677",
+                      "long": "19.06507",
+                      "name": "Museum of Terror's House or House of Terror",
+                      "phone": "+36 (1) 374 26 00",
+                      "price": "Adult Ft4000, Reduced 2000 HUF",
+                      "tollfree": "",
+                      "url": "https://www.terrorhaza.hu/en/visitor-information"
+                    },
+                    "section_path": [
+                      "See"
+                    ],
+                    "source_wikitext": "{{see\n| name=Museum of Terror's House or House of Terror | alt=Terror Háza | url=https://www.terrorhaza.hu/en/visitor-information | email=muzeum@terrorhaza.hu\n| address=VI. Andrássy út 60 | lat=47.50677 | long=19.06507 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon\n| phone=+36 (1) 374 26 00 | tollfree=\n| hours=Tue-Sun 10:00-18:00 | price=Adult Ft4000, Reduced 2000 HUF\n| image=Terrorhazacivertanlegi.jpg\n| lastedit=2025-11-06\n| content=The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\n}}"
+                  },
+                  "listing_index": 14,
+                  "page_id": 178732,
+                  "page_title": "Budapest/Terézváros",
+                  "raw_path": "raw/api/46d29b664c1ba90e-902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52.json",
+                  "raw_sha256": "902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52",
+                  "retrieved_at": "2026-11-28T23:03:14.568706+00:00",
+                  "revision_id": 5396099,
+                  "revision_timestamp": "2026-10-20T00:33:38Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+                  "section_path": [
+                    "See"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "score": 0.7605615854263306
+            }
+          ],
+          "candidates": [
+            {
+              "chunk_id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+              "text": "Budapest | Budapest/Terézváros\nSee\nListing: Museum of Terror's House or House of Terror\n\nType: see\nAlt: Terror Háza\nPrice: Adult Ft4000, Reduced 2000 HUF\nAddress: VI. Andrássy út 60\nHours: Tue-Sun 10:00-18:00\nContent: The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\nDirections: : Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+              "kind": "listing",
+              "token_count": 211,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396099&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Terézváros — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/178732.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FTer%C3%A9zv%C3%A1ros&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "VI. Andrássy út 60",
+                      "alt": "Terror Háza",
+                      "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                      "directions": ": Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                      "email": "muzeum@terrorhaza.hu",
+                      "hours": "Tue-Sun 10:00-18:00",
+                      "image": "Terrorhazacivertanlegi.jpg",
+                      "lastedit": "2025-11-06",
+                      "lat": "47.50677",
+                      "long": "19.06507",
+                      "name": "Museum of Terror's House or House of Terror",
+                      "phone": "+36 (1) 374 26 00",
+                      "price": "Adult Ft4000, Reduced 2000 HUF",
+                      "tollfree": "",
+                      "url": "https://www.terrorhaza.hu/en/visitor-information"
+                    },
+                    "kind": "see",
+                    "price": "Adult Ft4000, Reduced 2000 HUF",
+                    "raw_fields": {
+                      "address": "VI. Andrássy út 60",
+                      "alt": "Terror Háza",
+                      "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                      "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                      "email": "muzeum@terrorhaza.hu",
+                      "hours": "Tue-Sun 10:00-18:00",
+                      "image": "Terrorhazacivertanlegi.jpg",
+                      "lastedit": "2025-11-06",
+                      "lat": "47.50677",
+                      "long": "19.06507",
+                      "name": "Museum of Terror's House or House of Terror",
+                      "phone": "+36 (1) 374 26 00",
+                      "price": "Adult Ft4000, Reduced 2000 HUF",
+                      "tollfree": "",
+                      "url": "https://www.terrorhaza.hu/en/visitor-information"
+                    },
+                    "section_path": [
+                      "See"
+                    ],
+                    "source_wikitext": "{{see\n| name=Museum of Terror's House or House of Terror | alt=Terror Háza | url=https://www.terrorhaza.hu/en/visitor-information | email=muzeum@terrorhaza.hu\n| address=VI. Andrássy út 60 | lat=47.50677 | long=19.06507 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon\n| phone=+36 (1) 374 26 00 | tollfree=\n| hours=Tue-Sun 10:00-18:00 | price=Adult Ft4000, Reduced 2000 HUF\n| image=Terrorhazacivertanlegi.jpg\n| lastedit=2025-11-06\n| content=The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\n}}"
+                  },
+                  "listing_index": 14,
+                  "page_id": 178732,
+                  "page_title": "Budapest/Terézváros",
+                  "raw_path": "raw/api/46d29b664c1ba90e-902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52.json",
+                  "raw_sha256": "902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52",
+                  "retrieved_at": "2026-11-28T23:03:14.568706+00:00",
+                  "revision_id": 5396099,
+                  "revision_timestamp": "2026-10-20T00:33:38Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+                  "section_path": [
+                    "See"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "score": 0.7605615854263306
+            },
+            {
+              "chunk_id": "d66d2207b0d0faba40f9e51e1ca61672ee3a4f31a708b03453a4d04027360413",
+              "text": "Budapest | Budapest/Kőbánya\nSee > Exhibitions\nListing: Polish Museum\n\nType: see\nAlt: Lengyel Múzeum\nAddress: X, Állomás utca 10\nHours: Tue–Thu 10:00–16:00, Fri 10:00–14:00, Sat 09:00–14.00\nContent: There is an exhibition on the history of Hungarian-Polish relations in the past centuries.\nDirections: Szent László tér 28",
+              "kind": "listing",
+              "token_count": 97,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396093&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Kőbánya — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/178471.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FK%C5%91b%C3%A1nya&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "X, Állomás utca 10",
+                      "alt": "Lengyel Múzeum",
+                      "content": "There is an exhibition on the history of Hungarian-Polish relations in the past centuries.",
+                      "directions": "Szent László tér 28",
+                      "email": "muzeum@polonia.hu",
+                      "hours": "Tue–Thu 10:00–16:00, Fri 10:00–14:00, Sat 09:00–14.00",
+                      "lastedit": "2020-05-14",
+                      "lat": "47.48525",
+                      "long": "19.12847",
+                      "name": "Polish Museum",
+                      "phone": "+36 1 260-8023",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "http://lengyelmuzeum.hu/",
+                      "wikidata": "Q1129013",
+                      "wikipedia": ""
+                    },
+                    "kind": "see",
+                    "price": null,
+                    "raw_fields": {
+                      "address": "X, Állomás utca 10",
+                      "alt": "Lengyel Múzeum",
+                      "content": "There is an exhibition on the history of Hungarian-Polish relations in the past centuries.",
+                      "directions": "{{station|Szent László tér|28}}",
+                      "email": "muzeum@polonia.hu",
+                      "hours": "Tue–Thu 10:00–16:00, Fri 10:00–14:00, Sat 09:00–14.00",
+                      "lastedit": "2020-05-14",
+                      "lat": "47.48525",
+                      "long": "19.12847",
+                      "name": "Polish Museum",
+                      "phone": "+36 1 260-8023",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "http://lengyelmuzeum.hu/",
+                      "wikidata": "Q1129013",
+                      "wikipedia": ""
+                    },
+                    "section_path": [
+                      "See",
+                      "Exhibitions"
+                    ],
+                    "source_wikitext": "{{see\n| name=Polish Museum | alt=Lengyel Múzeum | url=http://lengyelmuzeum.hu/ | email=muzeum@polonia.hu\n| address=X, Állomás utca 10 | lat=47.48525 | long=19.12847 | directions={{station|Szent László tér|28}}\n| phone=+36 1 260-8023 | tollfree=\n| hours=Tue–Thu 10:00–16:00, Fri 10:00–14:00, Sat 09:00–14.00 | price=\n| wikipedia= | wikidata=Q1129013\n| lastedit=2020-05-14\n| content=There is an exhibition on the history of Hungarian-Polish relations in the past centuries.\n}}"
+                  },
+                  "listing_index": 6,
+                  "page_id": 178471,
+                  "page_title": "Budapest/Kőbánya",
+                  "raw_path": "raw/api/c87354501a47c698-d107fab7fe6bbd7c2b640198321747cd666cf90660b8f8abdc536d865e5bcd1f.json",
+                  "raw_sha256": "d107fab7fe6bbd7c2b640198321747cd666cf90660b8f8abdc536d865e5bcd1f",
+                  "retrieved_at": "2026-11-28T23:03:06.742117+00:00",
+                  "revision_id": 5396093,
+                  "revision_timestamp": "2026-10-20T00:17:29Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396093",
+                  "section_path": [
+                    "See",
+                    "Exhibitions"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/K%C5%91b%C3%A1nya",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "score": 0.7379779815673828
+            },
+            {
+              "chunk_id": "f80f4911e1f9ee1a88ebbb5f592547318a070be0ec48aae723fdbc1ab7f417cf",
+              "text": "Budapest | Budapest/Óbuda\nSee > Exhibitions\nListing: Hungarian Museum of Trade and Tourism\n\nType: see\nAlt: Magyar Kereskedelmi és Vendéglátóipari Múzeum\nPrice: Adult: 1000 HUF; senior, student: 500 HUF\nAddress: III, Korona tér 1\nHours: Tue–Sun 10:00–18:00\nContent: Commercial posters, trade history photos, approximately 9,000 pieces a large amount of Hungarian coins and bills, menus, menu cards, price lists and program guides, certificates archive materials, a fine art collection related to both the trade and the catering industry. Around Korona tér, neoclassical, eclectic, and baroque residential buildings built in 19th and 20th centuries.\nDirections: Szentlélek tér H5",
+              "kind": "listing",
+              "token_count": 160,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434276&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Óbuda — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/134301.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2F%C3%93buda&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "III, Korona tér 1",
+                      "alt": "Magyar Kereskedelmi és Vendéglátóipari Múzeum",
+                      "content": "Commercial posters, trade history photos, approximately 9,000 pieces a large amount of Hungarian coins and bills, menus, menu cards, price lists and program guides, certificates archive materials, a fine art collection related to both the trade and the catering industry. Around Korona tér, neoclassical, eclectic, and baroque residential buildings built in 19th and 20th centuries.",
+                      "directions": "Szentlélek tér H5",
+                      "email": "mkvm@iif.hu",
+                      "hours": "Tue–Sun 10:00–18:00",
+                      "lastedit": "2019-03-26",
+                      "lat": "47.53860",
+                      "long": "19.04315",
+                      "name": "Hungarian Museum of Trade and Tourism",
+                      "phone": "+36 1 375-6249",
+                      "price": "Adult: 1000 HUF; senior, student: 500 HUF",
+                      "tollfree": "",
+                      "url": "http://mkvm.hu/en/",
+                      "wikidata": "Q16521652",
+                      "wikipedia": ""
+                    },
+                    "kind": "see",
+                    "price": "Adult: 1000 HUF; senior, student: 500 HUF",
+                    "raw_fields": {
+                      "address": "III, Korona tér 1",
+                      "alt": "Magyar Kereskedelmi és Vendéglátóipari Múzeum",
+                      "content": "Commercial posters, trade history photos, approximately 9,000 pieces a large amount of Hungarian coins and bills, menus, menu cards, price lists and program guides, certificates archive materials, a fine art collection related to both the trade and the catering industry. Around Korona tér, neoclassical, eclectic, and baroque residential buildings built in 19th and 20th centuries.",
+                      "directions": "{{station|Szentlélek tér|H5}}",
+                      "email": "mkvm@iif.hu",
+                      "hours": "Tue–Sun 10:00–18:00",
+                      "lastedit": "2019-03-26",
+                      "lat": "47.53860",
+                      "long": "19.04315",
+                      "name": "Hungarian Museum of Trade and Tourism",
+                      "phone": "+36 1 375-6249",
+                      "price": "Adult: {{HUF|1000}}; senior, student: {{HUF|500}}",
+                      "tollfree": "",
+                      "url": "http://mkvm.hu/en/",
+                      "wikidata": "Q16521652",
+                      "wikipedia": ""
+                    },
+                    "section_path": [
+                      "See",
+                      "Exhibitions"
+                    ],
+                    "source_wikitext": "{{see\n| name=Hungarian Museum of Trade and Tourism | alt=Magyar Kereskedelmi és Vendéglátóipari Múzeum | url=http://mkvm.hu/en/ | email=mkvm@iif.hu\n| address=III, Korona tér 1 | lat=47.53860 | long=19.04315 | directions={{station|Szentlélek tér|H5}}\n| phone=+36 1 375-6249 | tollfree=\n| hours=Tue–Sun 10:00–18:00 | price=Adult: {{HUF|1000}}; senior, student: {{HUF|500}}\n| wikipedia= | wikidata=Q16521652\n| lastedit=2019-03-26\n| content=Commercial posters, trade history photos, approximately 9,000 pieces a large amount of Hungarian coins and bills, menus, menu cards, price lists and program guides, certificates archive materials, a fine art collection related to both the trade and the catering industry. Around Korona tér, neoclassical, eclectic, and baroque residential buildings built in 19th and 20th centuries.\n}}"
+                  },
+                  "listing_index": 14,
+                  "page_id": 134301,
+                  "page_title": "Budapest/Óbuda",
+                  "raw_path": "raw/api/ea087818dea40400-634f1bbc1d27834ec56aa9ea27ca7ba11b54d20d53d3e1b6fd943590937cd509.json",
+                  "raw_sha256": "634f1bbc1d27834ec56aa9ea27ca7ba11b54d20d53d3e1b6fd943590937cd509",
+                  "retrieved_at": "2026-11-28T23:05:13.514690+00:00",
+                  "revision_id": 5434276,
+                  "revision_timestamp": "2026-11-18T20:32:15Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434276",
+                  "section_path": [
+                    "See",
+                    "Exhibitions"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/%C3%93buda",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "score": 0.6918715238571167
+            },
+            {
+              "chunk_id": "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+              "text": "Budapest | Budapest/Józsefváros\nSee > Museums\nListing: National Museum\n\nToday the museum's five major divisions (archaeology, Middle Ages, modern era, numismatics, historical paintings), two permanent exhibitions, and archaeological library (with over 100,000 volumes!) make it one of the richest museums in Central Europe.\nDirections: 'Astoria' or 'Kálvin tér'",
+              "kind": "listing",
+              "token_count": 82,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434267&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Józsefváros — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/172296.json",
+                  "fragment_index": 3,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FJ%C3%B3zsefv%C3%A1ros&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "VIII. Múzeum körút 14/16.",
+                      "alt": "Nemzeti Múzeum",
+                      "content": "Not to be confused with the Hungarian National Gallery (Nemzeti Galéria), located in Buda Castle. Founded in 1802 by Count Ferenc Széchenyi, whose manuscript, map, numismatic and print collections formed its initial core holdings, the Hungarian National Museum was designed and built by the popular architect Mihály Polláck between 1837-1847. When it opened, it was the fourth largest museum in Europe and the first public museum in the Hungarian capital. The building became the symbol of the 1848-1849 Revolution so every year on the National Day (March 15) usually commemoration held here. However, it was far enough from the city proper that sometimes loose cattle from the weekly Kálvin tér market wandered into the museum. Before entering, take note of the museum's exterior, a fine example of neoclassical architecture, with an exceptional portico. Eight Corinthian columns support a frieze with an ornamental cornice and a large pediment. The pediment features the allegorical figure of Pannonia (Pannonia was the Roman name for the Hungarian lands) sitting with the Hungarian coat of arms on her shield, surrounded on either side by Science and Art. The exterior of the museum is also significant for what has taken place there. According to a popular urban legend during the 1848 revolutions that swept through Central Europe, on 15 March, Sándor Petőfi (perhaps Hungary's most famous patriotic poet) recited his emotionally gripping poem called \"National Song\" to a large crowd from the left pillar of the National Museum's exterior staircase. This poem pleaded with the nation to liberate Hungary from the Habsburg oppression. Not everyone was impressed. The director of the museum recorded in his diary that a noisy mob had gathered outside the building that day, disturbing his work so much that he left for home. Major acquisitions and collections donated by the Kubinyi, Pyrker, Marczibányi and Jankovich families rapidly expanded the museum's holdings. Late in the 19th century some collections were separated from the general holdings to form new specialized museums such as the Museums of Fine Arts, Applied Arts, Natural Science and Ethnography. Today the museum's five major divisions (archaeology, Middle Ages, modern era, numismatics, historical paintings), two permanent exhibitions, and archaeological library (with over 100,000 volumes!) make it one of the richest museums in Central Europe.",
+                      "directions": "'Astoria' or 'Kálvin tér'",
+                      "email": "info@hnm.hu",
+                      "fax": "",
+                      "hours": "Mar-Oct: Tue-Sun 10:00-18:00; Nov-Mar: Tue-Sun 10:00-17:00",
+                      "image": "Magyar Nemzeti Múzeum épülete.JPG",
+                      "lat": "47.49127",
+                      "long": "19.06291",
+                      "name": "National Museum",
+                      "phone": "+36 1 338-2122",
+                      "price": "€5.5, €3, photo €2, concert €5, Budapest-card discount",
+                      "url": "http://www.hnm.hu/"
+                    },
+                    "kind": "see",
+                    "price": "€5.5, €3, photo €2, concert €5, Budapest-card discount",
+                    "raw_fields": {
+                      "address": "VIII. Múzeum körút 14/16.",
+                      "alt": "Nemzeti Múzeum",
+                      "content": "Not to be confused with the Hungarian National Gallery (''Nemzeti Galéria''), located in Buda Castle. Founded in 1802 by Count Ferenc Széchenyi, whose manuscript, map, numismatic and print collections formed its initial core holdings, the Hungarian National Museum was designed and built by the popular architect Mihály Polláck between 1837-1847. When it opened, it was the fourth largest museum in Europe and '''the first public museum''' in the Hungarian capital. The building became the symbol of the 1848-1849 Revolution so every year on the National Day (March 15) usually commemoration held here. However, it was far enough from the city proper that sometimes loose cattle from the weekly Kálvin tér market wandered into the museum.<br>Before entering, take note of the museum's exterior, a fine example of neoclassical architecture, with an exceptional portico. Eight Corinthian columns support a frieze with an ornamental cornice and a large pediment. The pediment features the allegorical figure of Pannonia (''Pannonia'' was the Roman name for the Hungarian lands) sitting with the Hungarian coat of arms on her shield, surrounded on either side by Science and Art.<br>The exterior of the museum is also significant for what has taken place there. According to a popular urban legend during the 1848 revolutions that swept through Central Europe, on 15 March, Sándor Petőfi (perhaps Hungary's most famous patriotic poet) recited his emotionally gripping poem called \"National Song\" to a large crowd from the left pillar of the National Museum's exterior staircase. This poem pleaded with the nation to liberate Hungary from the Habsburg oppression. Not everyone was impressed. The director of the museum recorded in his diary that a noisy mob had gathered outside the building that day, disturbing his work so much that he left for home.<br>Major acquisitions and collections donated by the Kubinyi, Pyrker, Marczibányi and Jankovich families rapidly expanded the museum's holdings. Late in the 19th century some collections were separated from the general holdings to form new specialized museums such as the Museums of Fine Arts, Applied Arts, Natural Science and Ethnography. Today the museum's five major divisions (archaeology, Middle Ages, modern era, numismatics, historical paintings), two permanent exhibitions, and archaeological library (with over 100,000 volumes!) make it one of the richest museums in Central Europe.",
+                      "directions": "[[File:Budapest M2 Metro.svg|30px]] 'Astoria' or [[File:Budapest M3 Metro.svg|30px]] 'Kálvin tér'",
+                      "email": "info@hnm.hu",
+                      "fax": "",
+                      "hours": "Mar-Oct: Tue-Sun 10:00-18:00; Nov-Mar: Tue-Sun 10:00-17:00",
+                      "image": "Magyar Nemzeti Múzeum épülete.JPG",
+                      "lat": "47.49127",
+                      "long": "19.06291",
+                      "name": "National Museum",
+                      "phone": "+36 1 338-2122",
+                      "price": "€5.5, €3, photo €2, concert €5, Budapest-card discount",
+                      "url": "http://www.hnm.hu/"
+                    },
+                    "section_path": [
+                      "See",
+                      "Museums"
+                    ],
+                    "source_wikitext": "{{see | image=Magyar Nemzeti Múzeum épülete.JPG\n| name=National Museum | alt=Nemzeti Múzeum | url=http://www.hnm.hu/ | email= info@hnm.hu\n| address=VIII. Múzeum körút 14/16. | lat=47.49127 | long=19.06291\n| directions=[[File:Budapest M2 Metro.svg|30px]] 'Astoria' or [[File:Budapest M3 Metro.svg|30px]] 'Kálvin tér'\n| phone=+36 1 338-2122 | fax=| hours= Mar-Oct: Tue-Sun 10:00-18:00; Nov-Mar: Tue-Sun 10:00-17:00 \n| price=€5.5, €3, photo €2, concert €5, Budapest-card discount\n| content=Not to be confused with the Hungarian National Gallery (''Nemzeti Galéria''), located in Buda Castle. Founded in 1802 by Count Ferenc Széchenyi, whose manuscript, map, numismatic and print collections formed its initial core holdings, the Hungarian National Museum was designed and built by the popular architect Mihály Polláck between 1837-1847. When it opened, it was the fourth largest museum in Europe and '''the first public museum''' in the Hungarian capital. The building became the symbol of the 1848-1849 Revolution so every year on the National Day (March 15) usually commemoration held here. However, it was far enough from the city proper that sometimes loose cattle from the weekly Kálvin tér market wandered into the museum.<br>Before entering, take note of the museum's exterior, a fine example of neoclassical architecture, with an exceptional portico. Eight Corinthian columns support a frieze with an ornamental cornice and a large pediment. The pediment features the allegorical figure of Pannonia (''Pannonia'' was the Roman name for the Hungarian lands) sitting with the Hungarian coat of arms on her shield, surrounded on either side by Science and Art.<br>The exterior of the museum is also significant for what has taken place there. According to a popular urban legend during the 1848 revolutions that swept through Central Europe, on 15 March, Sándor Petőfi (perhaps Hungary's most famous patriotic poet) recited his emotionally gripping poem called \"National Song\" to a large crowd from the left pillar of the National Museum's exterior staircase. This poem pleaded with the nation to liberate Hungary from the Habsburg oppression. Not everyone was impressed. The director of the museum recorded in his diary that a noisy mob had gathered outside the building that day, disturbing his work so much that he left for home.<br>Major acquisitions and collections donated by the Kubinyi, Pyrker, Marczibányi and Jankovich families rapidly expanded the museum's holdings. Late in the 19th century some collections were separated from the general holdings to form new specialized museums such as the Museums of Fine Arts, Applied Arts, Natural Science and Ethnography. Today the museum's five major divisions (archaeology, Middle Ages, modern era, numismatics, historical paintings), two permanent exhibitions, and archaeological library (with over 100,000 volumes!) make it one of the richest museums in Central Europe.\n}}"
+                  },
+                  "listing_index": 8,
+                  "page_id": 172296,
+                  "page_title": "Budapest/Józsefváros",
+                  "raw_path": "raw/api/fb060c5abd9a6ebf-6ee67a4e480ee7e85eeeb911419c25df2b116d115b86f6f81a5307a0872b977c.json",
+                  "raw_sha256": "6ee67a4e480ee7e85eeeb911419c25df2b116d115b86f6f81a5307a0872b977c",
+                  "retrieved_at": "2026-11-28T23:03:05.189465+00:00",
+                  "revision_id": 5434267,
+                  "revision_timestamp": "2026-11-18T20:15:29Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434267",
+                  "section_path": [
+                    "See",
+                    "Museums"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/J%C3%B3zsefv%C3%A1ros",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "score": 0.6805878281593323
+            }
+          ],
+          "summary": "1 evidence chunks support the original question under the recorded constraints.",
+          "queries": [
+            "What can I learn about Hungarian twentieth-century history at the House of Terror museum in Budapest?"
+          ],
+          "retry_count": 0,
+          "retrieval_attempts": 1,
+          "llm_calls": 1,
+          "evidence_context_bytes": 4040,
+          "grades": [
+            {
+              "relevant_chunk_ids": [
+                "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6"
+              ],
+              "sufficient": true,
+              "needs_clarification": false,
+              "unmet_constraints": [],
+              "summary": "The House of Terror museum in Budapest provides information about Nazi and communist terror during Hungary's 20th century.",
+              "model_grade": {
+                "relevant_chunk_ids": [
+                  "c1"
+                ],
+                "sufficient": true,
+                "needs_clarification": false,
+                "unmet_constraints": [],
+                "summary": "The House of Terror museum in Budapest provides information about Nazi and communist terror during Hungary's 20th century."
+              },
+              "id_aliases": {
+                "c1": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+                "c2": "d66d2207b0d0faba40f9e51e1ca61672ee3a4f31a708b03453a4d04027360413",
+                "c3": "f80f4911e1f9ee1a88ebbb5f592547318a070be0ec48aae723fdbc1ab7f417cf",
+                "c4": "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3"
+              },
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": []
+            }
+          ],
+          "trace": [
+            {
+              "order": 1,
+              "node": "prepare_query",
+              "duration_seconds": 0.009873523998976452,
+              "retry_count": 0,
+              "route": "retrieve_evidence",
+              "query": "What can I learn about Hungarian twentieth-century history at the House of Terror museum in Budapest?",
+              "chunk_ids": [],
+              "details": {}
+            },
+            {
+              "order": 2,
+              "node": "retrieve_evidence",
+              "duration_seconds": 0.0384200359985698,
+              "retry_count": 0,
+              "route": "grade_evidence",
+              "query": "What can I learn about Hungarian twentieth-century history at the House of Terror museum in Budapest?",
+              "chunk_ids": [
+                "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+                "d66d2207b0d0faba40f9e51e1ca61672ee3a4f31a708b03453a4d04027360413",
+                "f80f4911e1f9ee1a88ebbb5f592547318a070be0ec48aae723fdbc1ab7f417cf",
+                "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+                "c0011c81d001d5d3ae1a1855921aa9c713762f9a5c64d672c59df711e41bb752",
+                "f84c02a327bacbe6e7b88fc66fd359de50d3848dfd814c2b741335e2f8dea25d"
+              ],
+              "details": {
+                "retrieval_timings": {
+                  "query_embedding_seconds": 0.033037139000953175,
+                  "faiss_search_seconds": 0.004803285002708435
+                },
+                "unique_pool_chunks": 6,
+                "context_chunk_ids": [
+                  "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+                  "d66d2207b0d0faba40f9e51e1ca61672ee3a4f31a708b03453a4d04027360413",
+                  "f80f4911e1f9ee1a88ebbb5f592547318a070be0ec48aae723fdbc1ab7f417cf",
+                  "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3"
+                ],
+                "context_bytes": 4040,
+                "early_termination": false
+              }
+            },
+            {
+              "order": 3,
+              "node": "grade_evidence",
+              "duration_seconds": 1.090426970000408,
+              "retry_count": 0,
+              "route": "return_evidence",
+              "query": "What can I learn about Hungarian twentieth-century history at the House of Terror museum in Budapest?",
+              "chunk_ids": [
+                "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6"
+              ],
+              "details": {
+                "model_metrics": {
+                  "model": "qwen3:8b",
+                  "total_duration": 1084339961,
+                  "load_duration": 649068,
+                  "prompt_eval_count": 1715,
+                  "eval_count": 64,
+                  "prompt_eval_duration": 400069000,
+                  "eval_duration": 621750000,
+                  "done_reason": "stop"
+                },
+                "status": "sufficient",
+                "prompt_version": "1.3.0"
+              }
+            },
+            {
+              "order": 4,
+              "node": "return_evidence",
+              "duration_seconds": 3.2586998713668436e-05,
+              "retry_count": 0,
+              "route": "end",
+              "query": "What can I learn about Hungarian twentieth-century history at the House of Terror museum in Budapest?",
+              "chunk_ids": [
+                "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6"
+              ],
+              "details": {
+                "status": "sufficient"
+              }
+            }
+          ],
+          "errors": [],
+          "duration_seconds": 1.140881397001067
+        },
+        "cached": false,
+        "llm_calls": 1,
+        "duration_seconds": 1.140932636000798
+      }
+    ],
+    "evidence": [
+      {
+        "chunk_id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+        "text": "Budapest | Budapest/Terézváros\nSee\nListing: Museum of Terror's House or House of Terror\n\nType: see\nAlt: Terror Háza\nPrice: Adult Ft4000, Reduced 2000 HUF\nAddress: VI. Andrássy út 60\nHours: Tue-Sun 10:00-18:00\nContent: The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\nDirections: : Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+        "kind": "listing",
+        "token_count": 211,
+        "sources": [
+          {
+            "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396099&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+            "attribution": "Budapest/Terézváros — Wikivoyage contributors; see source history for authors.",
+            "destination": "Budapest",
+            "document_path": "processed/en/178732.json",
+            "fragment_index": 0,
+            "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FTer%C3%A9zv%C3%A1ros&action=history",
+            "language": "en",
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+            },
+            "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+            "listing": {
+              "fields": {
+                "address": "VI. Andrássy út 60",
+                "alt": "Terror Háza",
+                "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                "directions": ": Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                "email": "muzeum@terrorhaza.hu",
+                "hours": "Tue-Sun 10:00-18:00",
+                "image": "Terrorhazacivertanlegi.jpg",
+                "lastedit": "2025-11-06",
+                "lat": "47.50677",
+                "long": "19.06507",
+                "name": "Museum of Terror's House or House of Terror",
+                "phone": "+36 (1) 374 26 00",
+                "price": "Adult Ft4000, Reduced 2000 HUF",
+                "tollfree": "",
+                "url": "https://www.terrorhaza.hu/en/visitor-information"
+              },
+              "kind": "see",
+              "price": "Adult Ft4000, Reduced 2000 HUF",
+              "raw_fields": {
+                "address": "VI. Andrássy út 60",
+                "alt": "Terror Háza",
+                "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                "email": "muzeum@terrorhaza.hu",
+                "hours": "Tue-Sun 10:00-18:00",
+                "image": "Terrorhazacivertanlegi.jpg",
+                "lastedit": "2025-11-06",
+                "lat": "47.50677",
+                "long": "19.06507",
+                "name": "Museum of Terror's House or House of Terror",
+                "phone": "+36 (1) 374 26 00",
+                "price": "Adult Ft4000, Reduced 2000 HUF",
+                "tollfree": "",
+                "url": "https://www.terrorhaza.hu/en/visitor-information"
+              },
+              "section_path": [
+                "See"
+              ],
+              "source_wikitext": "{{see\n| name=Museum of Terror's House or House of Terror | alt=Terror Háza | url=https://www.terrorhaza.hu/en/visitor-information | email=muzeum@terrorhaza.hu\n| address=VI. Andrássy út 60 | lat=47.50677 | long=19.06507 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon\n| phone=+36 (1) 374 26 00 | tollfree=\n| hours=Tue-Sun 10:00-18:00 | price=Adult Ft4000, Reduced 2000 HUF\n| image=Terrorhazacivertanlegi.jpg\n| lastedit=2025-11-06\n| content=The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\n}}"
+            },
+            "listing_index": 14,
+            "page_id": 178732,
+            "page_title": "Budapest/Terézváros",
+            "raw_path": "raw/api/46d29b664c1ba90e-902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52.json",
+            "raw_sha256": "902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52",
+            "retrieved_at": "2026-11-28T23:03:14.568706+00:00",
+            "revision_id": 5396099,
+            "revision_timestamp": "2026-10-20T00:33:38Z",
+            "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+            "section_path": [
+              "See"
+            ],
+            "source": "Wikivoyage",
+            "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros",
+            "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+          }
+        ],
+        "score": 0.7605615854263306
+      }
+    ],
+    "validation": [
+      {
+        "replan_count": 0,
+        "issues": [],
+        "budget_status": "not_requested",
+        "evidence_ids": [
+          "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6"
+        ],
+        "decision": "respond",
+        "retry_exhausted": false,
+        "termination_reason": null
+      }
+    ],
+    "replan_count": 0,
+    "llm_calls": 4,
+    "llm_events": [
+      {
+        "node": "analyze_request",
+        "prompt_version": "1.4.0",
+        "prompt_sha256": "817514d926e229eab031a45fc8f68c6e2dcfc1abf80f42f90c2a5f12fe77c74b",
+        "metrics": {
+          "model": "qwen3:8b",
+          "total_duration": 57448283680,
+          "load_duration": 25260787879,
+          "prompt_eval_count": 1213,
+          "eval_count": 88,
+          "prompt_eval_duration": 23384720000,
+          "eval_duration": 8792877000,
+          "done_reason": "stop"
+        },
+        "decision": {
+          "itinerary": false,
+          "destination": "Budapest",
+          "days": null,
+          "dates": null,
+          "travelers": null,
+          "budget": null,
+          "currency": null,
+          "preferences": [],
+          "constraints": [],
+          "needs_knowledge": true,
+          "needs_budget": false,
+          "clarification": null,
+          "clarification_field": null,
+          "costs": []
+        },
+        "duration_seconds": 57.4641856140006
+      },
+      {
+        "node": "plan_subtasks",
+        "prompt_version": "1.4.0",
+        "prompt_sha256": "5119a33e0410edfd85e0d78725bb8c588c8e55ef063d545ebd8b51512f43850c",
+        "metrics": {
+          "model": "qwen3:8b",
+          "total_duration": 978625744,
+          "load_duration": 735734,
+          "prompt_eval_count": 844,
+          "eval_count": 74,
+          "prompt_eval_duration": 201748000,
+          "eval_duration": 704616000,
+          "done_reason": "stop"
+        },
+        "decision": {
+          "tasks": [
+            {
+              "id": "a1",
+              "tool": "travel_knowledge",
+              "query": "What can I learn about Hungarian twentieth-century history at the House of Terror museum in Budapest?",
+              "cost_ids": [],
+              "depends_on": []
+            }
+          ],
+          "omitted_optional_ids": []
+        },
+        "duration_seconds": 0.9843326519985567
+      },
+      {
+        "node": "generate_response",
+        "prompt_version": "1.4.0",
+        "prompt_sha256": "73c62dd4bd905566173cc73e84ccc6418f7a9362c2ffc6a1ff57382645f9e820",
+        "metrics": {
+          "model": "qwen3:8b",
+          "total_duration": 4815570094,
+          "load_duration": 669495,
+          "prompt_eval_count": 807,
+          "eval_count": 467,
+          "prompt_eval_duration": 193610000,
+          "eval_duration": 4518030000,
+          "done_reason": "stop"
+        },
+        "decision": {
+          "excerpts": [
+            {
+              "evidence_id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+              "quote": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters.",
+              "day": null
+            },
+            {
+              "evidence_id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+              "quote": "In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here.",
+              "day": null
+            },
+            {
+              "evidence_id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+              "quote": "2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century.",
+              "day": null
+            },
+            {
+              "evidence_id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+              "quote": "You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+              "day": null
+            }
+          ],
+          "unverified_constraints": []
+        },
+        "duration_seconds": 4.820153196000319
+      }
+    ],
+    "trace": [
+      {
+        "order": 1,
+        "node": "analyze_request",
+        "route": "plan_subtasks",
+        "duration_seconds": 57.46438733800096,
+        "replan_count": 0,
+        "details": {}
+      },
+      {
+        "order": 2,
+        "node": "plan_subtasks",
+        "route": "execute_tools",
+        "duration_seconds": 0.9843601360007597,
+        "replan_count": 0,
+        "details": {
+          "task_ids": [
+            "a1"
+          ]
+        }
+      },
+      {
+        "order": 3,
+        "node": "execute_tools",
+        "route": "validate_results",
+        "duration_seconds": 1.140939917000651,
+        "replan_count": 0,
+        "details": {
+          "task_id": "a1",
+          "tool": "travel_knowledge",
+          "success": true,
+          "cached": false,
+          "early_termination": false,
+          "deferred_task_ids": []
+        }
+      },
+      {
+        "order": 4,
+        "node": "validate_results",
+        "route": "generate_response",
+        "duration_seconds": 9.488001524005085e-06,
+        "replan_count": 0,
+        "details": {
+          "replan_count": 0,
+          "issues": [],
+          "budget_status": "not_requested",
+          "evidence_ids": [
+            "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6"
+          ],
+          "decision": "respond",
+          "retry_exhausted": false,
+          "termination_reason": null
+        }
+      },
+      {
+        "order": 5,
+        "node": "generate_response",
+        "route": "end",
+        "duration_seconds": 4.820225544997811,
+        "replan_count": 0,
+        "details": {
+          "evidence_ids": [
+            "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+            "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+            "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+            "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6"
+          ]
+        }
+      }
+    ],
+    "errors": [],
+    "status": "completed",
+    "final_answer": "Museum of Terror's House or House of Terror: “The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters.” [6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6] [Budapest/Terézváros](https://en.wikivoyage.org/w/index.php?oldid=5396099)\n\nMuseum of Terror's House or House of Terror: “In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here.” [6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6] [Budapest/Terézváros](https://en.wikivoyage.org/w/index.php?oldid=5396099)\n\nMuseum of Terror's House or House of Terror: “2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century.” [6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6] [Budapest/Terézváros](https://en.wikivoyage.org/w/index.php?oldid=5396099)\n\nMuseum of Terror's House or House of Terror: “You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.” [6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6] [Budapest/Terézváros](https://en.wikivoyage.org/w/index.php?oldid=5396099)\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.\n\nDestination defaults to the indexed Budapest corpus.",
+    "response": {
+      "rejected_selections": [],
+      "unverified_constraints": [],
+      "citations": [
+        {
+          "evidence_id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+          "quote": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters.",
+          "day": null,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396099&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Terézváros — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/178732.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FTer%C3%A9zv%C3%A1ros&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "VI. Andrássy út 60",
+                  "alt": "Terror Háza",
+                  "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                  "directions": ": Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                  "email": "muzeum@terrorhaza.hu",
+                  "hours": "Tue-Sun 10:00-18:00",
+                  "image": "Terrorhazacivertanlegi.jpg",
+                  "lastedit": "2025-11-06",
+                  "lat": "47.50677",
+                  "long": "19.06507",
+                  "name": "Museum of Terror's House or House of Terror",
+                  "phone": "+36 (1) 374 26 00",
+                  "price": "Adult Ft4000, Reduced 2000 HUF",
+                  "tollfree": "",
+                  "url": "https://www.terrorhaza.hu/en/visitor-information"
+                },
+                "kind": "see",
+                "price": "Adult Ft4000, Reduced 2000 HUF",
+                "raw_fields": {
+                  "address": "VI. Andrássy út 60",
+                  "alt": "Terror Háza",
+                  "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                  "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                  "email": "muzeum@terrorhaza.hu",
+                  "hours": "Tue-Sun 10:00-18:00",
+                  "image": "Terrorhazacivertanlegi.jpg",
+                  "lastedit": "2025-11-06",
+                  "lat": "47.50677",
+                  "long": "19.06507",
+                  "name": "Museum of Terror's House or House of Terror",
+                  "phone": "+36 (1) 374 26 00",
+                  "price": "Adult Ft4000, Reduced 2000 HUF",
+                  "tollfree": "",
+                  "url": "https://www.terrorhaza.hu/en/visitor-information"
+                },
+                "section_path": [
+                  "See"
+                ],
+                "source_wikitext": "{{see\n| name=Museum of Terror's House or House of Terror | alt=Terror Háza | url=https://www.terrorhaza.hu/en/visitor-information | email=muzeum@terrorhaza.hu\n| address=VI. Andrássy út 60 | lat=47.50677 | long=19.06507 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon\n| phone=+36 (1) 374 26 00 | tollfree=\n| hours=Tue-Sun 10:00-18:00 | price=Adult Ft4000, Reduced 2000 HUF\n| image=Terrorhazacivertanlegi.jpg\n| lastedit=2025-11-06\n| content=The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\n}}"
+              },
+              "listing_index": 14,
+              "page_id": 178732,
+              "page_title": "Budapest/Terézváros",
+              "raw_path": "raw/api/46d29b664c1ba90e-902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52.json",
+              "raw_sha256": "902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52",
+              "retrieved_at": "2026-11-28T23:03:14.568706+00:00",
+              "revision_id": 5396099,
+              "revision_timestamp": "2026-10-20T00:33:38Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+              "section_path": [
+                "See"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ]
+        },
+        {
+          "evidence_id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+          "quote": "In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here.",
+          "day": null,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396099&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Terézváros — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/178732.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FTer%C3%A9zv%C3%A1ros&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "VI. Andrássy út 60",
+                  "alt": "Terror Háza",
+                  "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                  "directions": ": Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                  "email": "muzeum@terrorhaza.hu",
+                  "hours": "Tue-Sun 10:00-18:00",
+                  "image": "Terrorhazacivertanlegi.jpg",
+                  "lastedit": "2025-11-06",
+                  "lat": "47.50677",
+                  "long": "19.06507",
+                  "name": "Museum of Terror's House or House of Terror",
+                  "phone": "+36 (1) 374 26 00",
+                  "price": "Adult Ft4000, Reduced 2000 HUF",
+                  "tollfree": "",
+                  "url": "https://www.terrorhaza.hu/en/visitor-information"
+                },
+                "kind": "see",
+                "price": "Adult Ft4000, Reduced 2000 HUF",
+                "raw_fields": {
+                  "address": "VI. Andrássy út 60",
+                  "alt": "Terror Háza",
+                  "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                  "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                  "email": "muzeum@terrorhaza.hu",
+                  "hours": "Tue-Sun 10:00-18:00",
+                  "image": "Terrorhazacivertanlegi.jpg",
+                  "lastedit": "2025-11-06",
+                  "lat": "47.50677",
+                  "long": "19.06507",
+                  "name": "Museum of Terror's House or House of Terror",
+                  "phone": "+36 (1) 374 26 00",
+                  "price": "Adult Ft4000, Reduced 2000 HUF",
+                  "tollfree": "",
+                  "url": "https://www.terrorhaza.hu/en/visitor-information"
+                },
+                "section_path": [
+                  "See"
+                ],
+                "source_wikitext": "{{see\n| name=Museum of Terror's House or House of Terror | alt=Terror Háza | url=https://www.terrorhaza.hu/en/visitor-information | email=muzeum@terrorhaza.hu\n| address=VI. Andrássy út 60 | lat=47.50677 | long=19.06507 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon\n| phone=+36 (1) 374 26 00 | tollfree=\n| hours=Tue-Sun 10:00-18:00 | price=Adult Ft4000, Reduced 2000 HUF\n| image=Terrorhazacivertanlegi.jpg\n| lastedit=2025-11-06\n| content=The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\n}}"
+              },
+              "listing_index": 14,
+              "page_id": 178732,
+              "page_title": "Budapest/Terézváros",
+              "raw_path": "raw/api/46d29b664c1ba90e-902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52.json",
+              "raw_sha256": "902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52",
+              "retrieved_at": "2026-11-28T23:03:14.568706+00:00",
+              "revision_id": 5396099,
+              "revision_timestamp": "2026-10-20T00:33:38Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+              "section_path": [
+                "See"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ]
+        },
+        {
+          "evidence_id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+          "quote": "2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century.",
+          "day": null,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396099&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Terézváros — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/178732.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FTer%C3%A9zv%C3%A1ros&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "VI. Andrássy út 60",
+                  "alt": "Terror Háza",
+                  "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                  "directions": ": Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                  "email": "muzeum@terrorhaza.hu",
+                  "hours": "Tue-Sun 10:00-18:00",
+                  "image": "Terrorhazacivertanlegi.jpg",
+                  "lastedit": "2025-11-06",
+                  "lat": "47.50677",
+                  "long": "19.06507",
+                  "name": "Museum of Terror's House or House of Terror",
+                  "phone": "+36 (1) 374 26 00",
+                  "price": "Adult Ft4000, Reduced 2000 HUF",
+                  "tollfree": "",
+                  "url": "https://www.terrorhaza.hu/en/visitor-information"
+                },
+                "kind": "see",
+                "price": "Adult Ft4000, Reduced 2000 HUF",
+                "raw_fields": {
+                  "address": "VI. Andrássy út 60",
+                  "alt": "Terror Háza",
+                  "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                  "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                  "email": "muzeum@terrorhaza.hu",
+                  "hours": "Tue-Sun 10:00-18:00",
+                  "image": "Terrorhazacivertanlegi.jpg",
+                  "lastedit": "2025-11-06",
+                  "lat": "47.50677",
+                  "long": "19.06507",
+                  "name": "Museum of Terror's House or House of Terror",
+                  "phone": "+36 (1) 374 26 00",
+                  "price": "Adult Ft4000, Reduced 2000 HUF",
+                  "tollfree": "",
+                  "url": "https://www.terrorhaza.hu/en/visitor-information"
+                },
+                "section_path": [
+                  "See"
+                ],
+                "source_wikitext": "{{see\n| name=Museum of Terror's House or House of Terror | alt=Terror Háza | url=https://www.terrorhaza.hu/en/visitor-information | email=muzeum@terrorhaza.hu\n| address=VI. Andrássy út 60 | lat=47.50677 | long=19.06507 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon\n| phone=+36 (1) 374 26 00 | tollfree=\n| hours=Tue-Sun 10:00-18:00 | price=Adult Ft4000, Reduced 2000 HUF\n| image=Terrorhazacivertanlegi.jpg\n| lastedit=2025-11-06\n| content=The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\n}}"
+              },
+              "listing_index": 14,
+              "page_id": 178732,
+              "page_title": "Budapest/Terézváros",
+              "raw_path": "raw/api/46d29b664c1ba90e-902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52.json",
+              "raw_sha256": "902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52",
+              "retrieved_at": "2026-11-28T23:03:14.568706+00:00",
+              "revision_id": 5396099,
+              "revision_timestamp": "2026-10-20T00:33:38Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+              "section_path": [
+                "See"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ]
+        },
+        {
+          "evidence_id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+          "quote": "You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+          "day": null,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396099&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Terézváros — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/178732.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FTer%C3%A9zv%C3%A1ros&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "VI. Andrássy út 60",
+                  "alt": "Terror Háza",
+                  "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                  "directions": ": Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                  "email": "muzeum@terrorhaza.hu",
+                  "hours": "Tue-Sun 10:00-18:00",
+                  "image": "Terrorhazacivertanlegi.jpg",
+                  "lastedit": "2025-11-06",
+                  "lat": "47.50677",
+                  "long": "19.06507",
+                  "name": "Museum of Terror's House or House of Terror",
+                  "phone": "+36 (1) 374 26 00",
+                  "price": "Adult Ft4000, Reduced 2000 HUF",
+                  "tollfree": "",
+                  "url": "https://www.terrorhaza.hu/en/visitor-information"
+                },
+                "kind": "see",
+                "price": "Adult Ft4000, Reduced 2000 HUF",
+                "raw_fields": {
+                  "address": "VI. Andrássy út 60",
+                  "alt": "Terror Háza",
+                  "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                  "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                  "email": "muzeum@terrorhaza.hu",
+                  "hours": "Tue-Sun 10:00-18:00",
+                  "image": "Terrorhazacivertanlegi.jpg",
+                  "lastedit": "2025-11-06",
+                  "lat": "47.50677",
+                  "long": "19.06507",
+                  "name": "Museum of Terror's House or House of Terror",
+                  "phone": "+36 (1) 374 26 00",
+                  "price": "Adult Ft4000, Reduced 2000 HUF",
+                  "tollfree": "",
+                  "url": "https://www.terrorhaza.hu/en/visitor-information"
+                },
+                "section_path": [
+                  "See"
+                ],
+                "source_wikitext": "{{see\n| name=Museum of Terror's House or House of Terror | alt=Terror Háza | url=https://www.terrorhaza.hu/en/visitor-information | email=muzeum@terrorhaza.hu\n| address=VI. Andrássy út 60 | lat=47.50677 | long=19.06507 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon\n| phone=+36 (1) 374 26 00 | tollfree=\n| hours=Tue-Sun 10:00-18:00 | price=Adult Ft4000, Reduced 2000 HUF\n| image=Terrorhazacivertanlegi.jpg\n| lastedit=2025-11-06\n| content=The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\n}}"
+              },
+              "listing_index": 14,
+              "page_id": 178732,
+              "page_title": "Budapest/Terézváros",
+              "raw_path": "raw/api/46d29b664c1ba90e-902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52.json",
+              "raw_sha256": "902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52",
+              "retrieved_at": "2026-11-28T23:03:14.568706+00:00",
+              "revision_id": 5396099,
+              "revision_timestamp": "2026-10-20T00:33:38Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+              "section_path": [
+                "See"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ]
+        }
+      ],
+      "budget": null
+    },
+    "duration_seconds": 64.41563280700211,
+    "execution_limits": {
+      "max_llm_calls": 8,
+      "used": 4,
+      "blocked_decisions": [],
+      "response_reservation": 1
+    }
+  }
+}

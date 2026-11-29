@@ -1,0 +1,72 @@
+{
+  "checked_at": "2026-11-29T06:55:45.802624+00:00",
+  "execution": "Existing development app container, vscode, all commands use uv",
+  "results": [
+    {
+      "command": [
+        "uv",
+        "run",
+        "pytest",
+        "-q"
+      ],
+      "returncode": 0,
+      "seconds": 9.185041843997169,
+      "stderr": "",
+      "stdout": "........................................................................ [ 20%]\n........................................................................ [ 41%]\n........................................................................ [ 62%]\n........................................................................ [ 83%]\n........................................................                 [100%]\n344 passed in 7.74s\n"
+    },
+    {
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "check",
+        "."
+      ],
+      "returncode": 0,
+      "seconds": 0.10619145400050911,
+      "stderr": "",
+      "stdout": "All checks passed!\n"
+    },
+    {
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "format",
+        "--check",
+        "src",
+        "tests",
+        "scripts",
+        "streamlit_app.py"
+      ],
+      "returncode": 0,
+      "seconds": 0.07139270700281486,
+      "stderr": "",
+      "stdout": "77 files already formatted\n"
+    },
+    {
+      "command": [
+        "uv",
+        "run",
+        "mypy",
+        "src",
+        "streamlit_app.py"
+      ],
+      "returncode": 0,
+      "seconds": 2.907526153001527,
+      "stderr": "",
+      "stdout": "Success: no issues found in 58 source files\n"
+    },
+    {
+      "command": [
+        "uv",
+        "sync",
+        "--locked"
+      ],
+      "returncode": 0,
+      "seconds": 0.024094594999041874,
+      "stderr": "Resolved 111 packages in 2ms\nChecked 108 packages in 2ms\n",
+      "stdout": ""
+    }
+  ]
+}

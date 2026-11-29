@@ -1,0 +1,3372 @@
+{
+  "destination": "Budapest",
+  "language": "en",
+  "listings": [
+    {
+      "fields": {
+        "address": "Balzsam utca",
+        "alt": "Budapest, Újpest-Városkapu autóbusz-állomás",
+        "content": "Suburban buses terminated here:#300-303 to Vác via Budakeszi, #308-311 to Fót, #312 Nézsa via Penc #313 Püspökszilágy via Vácrátot, #316 Galgamácsa via Fót and Veresegyház, 317 Gödöllő via Fót and Mogyorod, 320 Fót and Mogyorod, #872 Szentendre Bus Station connection to lines #880-889 to Esztergom (from Szentendre) via Leányfalu, Visegrád, #890 Tahitótfalu (31 km, hourly, one hour) via Szentendre, #893 Surány (daily, 1 hr 15 min) via Szentendre (from Szentendre 6-8 per day). Long distance buses: #1010-1012 Salgótarján via Vác, Rétság, Balassagyarmat, Szécsény, #1013 twice a day only to Balassagyarmat via Rétság. - Northern Pest -Vác Area bus lines network map (PDF).",
+        "directions": "northernmost stop of 'Újpest-városkapu' metro station; also here is the 'Újpest' train stop",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Passenger information display at Újpest-Városkapu bus station.JPG",
+        "lat": "47.559015",
+        "long": "19.078537",
+        "name": "Újpest-Városkapu Bus Station",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "listing",
+      "price": null,
+      "raw_fields": {
+        "address": "Balzsam utca",
+        "alt": "Budapest, Újpest-Városkapu autóbusz-állomás",
+        "content": "Suburban buses terminated here:#300-303 to [[Vác]] via Budakeszi, #308-311 to '''Fót''', #312 Nézsa via Penc #313 Püspökszilágy via '''Vácrátot''', #316 '''Galgamácsa''' via Fót and Veresegyház, 317 [[Gödöllő]] via Fót and Mogyorod, 320 Fót and Mogyorod, #872 [[Szentendre]] Bus Station connection to lines #880-889 to [[Esztergom]] (from Szentendre) via Leányfalu, [[Visegrád]], #890 '''Tahitótfalu''' (31 km, hourly, one hour) via Szentendre, #893 '''Surány''' (daily, 1 hr 15 min) via Szentendre (from Szentendre 6-8 per day). Long distance buses: #1010-1012 [[Salgótarján]] via Vác, [[Rétság]], [[Balassagyarmat]], '''Szécsény''', #1013 twice a day only to [[Balassagyarmat]] via [[Rétság]]. - ''[http://www.volanbusz.hu/files/public/terkepek/vonalak/300.pdf Northern Pest -Vác Area bus lines network map]'' (PDF).",
+        "directions": "northernmost stop of [[File:Budapest M3 Metro.svg|30px]] 'Újpest-városkapu' metro station; also here is the 'Újpest' train stop",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Passenger information display at Újpest-Városkapu bus station.JPG",
+        "lat": "47.559015",
+        "long": "19.078537",
+        "name": "Újpest-Városkapu Bus Station",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "Get in",
+        "By bus"
+      ],
+      "source_wikitext": "{{listing | image=Passenger information display at Újpest-Városkapu bus station.JPG\n| name=Újpest-Városkapu Bus Station | alt=Budapest, Újpest-Városkapu autóbusz-állomás\n| url= | email= | address=Balzsam utca | lat=47.559015 | long=19.078537\n| directions=northernmost stop of [[File:Budapest M3 Metro.svg|30px]] 'Újpest-városkapu' metro station; also here is the 'Újpest' train stop\n| phone= | fax=| hours= | price=\n| content=Suburban buses terminated here:#300-303 to [[Vác]] via Budakeszi, #308-311 to '''Fót''', #312 Nézsa via Penc #313 Püspökszilágy via '''Vácrátot''', #316 '''Galgamácsa''' via Fót and Veresegyház, 317 [[Gödöllő]] via Fót and Mogyorod, 320 Fót and Mogyorod, #872 [[Szentendre]] Bus Station connection to lines #880-889 to [[Esztergom]] (from Szentendre) via Leányfalu, [[Visegrád]], #890 '''Tahitótfalu''' (31 km, hourly, one hour) via Szentendre, #893 '''Surány''' (daily, 1 hr 15 min) via Szentendre (from Szentendre 6-8 per day). Long distance buses: #1010-1012 [[Salgótarján]] via Vác, [[Rétság]], [[Balassagyarmat]], '''Szécsény''', #1013 twice a day only to [[Balassagyarmat]] via [[Rétság]]. - ''[http://www.volanbusz.hu/files/public/terkepek/vonalak/300.pdf Northern Pest -Vác Area bus lines network map]'' (PDF).\n}}"
+    },
+    {
+      "fields": {
+        "address": "",
+        "alt": "Újpest, Árpád út hajóállomás",
+        "content": "",
+        "directions": "'Újpest-városkapu', bus 104, 104A, 196, 204",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lat": "47.56194",
+        "long": "19.07762",
+        "name": "'Újpest, Árpád út' Boat Station",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "listing",
+      "price": null,
+      "raw_fields": {
+        "address": "",
+        "alt": "Újpest, Árpád út hajóállomás",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-városkapu', bus 104, 104A, 196, 204",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lat": "47.56194",
+        "long": "19.07762",
+        "name": "'Újpest, Árpád út' Boat Station",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "Get in",
+        "By rail"
+      ],
+      "source_wikitext": "{{listing\n| name='Újpest, Árpád út' Boat Station | alt=Újpest, Árpád út hajóállomás | url= | email=| address=\n| lat=47.56194 | long=19.07762\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-városkapu', bus 104, 104A, 196, 204\n| phone= | fax= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Tavasz utca 4.",
+        "alt": "Ady Endre Művelődési Ház, Újpest Színház",
+        "content": "",
+        "directions": "Újpest-központ",
+        "email": "ady@ujkk.hu",
+        "fax": "",
+        "hours": "",
+        "image": "Újpest Cultural Center.JPG",
+        "lat": "47.55875",
+        "long": "19.08851",
+        "name": "Ady Endre Cultural Center and Theatre",
+        "phone": "+36 1 231-6000",
+        "price": "",
+        "url": "http://www.ujkk.hu"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Tavasz utca 4.",
+        "alt": "Ady Endre Művelődési Ház, Újpest Színház",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] Újpest-központ",
+        "email": "ady@ujkk.hu",
+        "fax": "",
+        "hours": "",
+        "image": "Újpest Cultural Center.JPG",
+        "lat": "47.55875",
+        "long": "19.08851",
+        "name": "Ady Endre Cultural Center and Theatre",
+        "phone": "+36 1 231-6000",
+        "price": "",
+        "url": "http://www.ujkk.hu"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=Újpest Cultural Center.JPG\n| name=Ady Endre Cultural Center and Theatre|alt=Ady Endre Művelődési Ház, Újpest Színház\n| url=http://www.ujkk.hu |email=ady@ujkk.hu| address=IV. Tavasz utca 4.| lat=47.55875| long=19.08851\n| directions=[[File:Budapest M3 Metro.svg|30px]] Újpest-központ| phone=+36 1 231-6000 | fax= | hours=\n| price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Lóverseny tér 6.",
+        "alt": "Lóverseny tér Közösségi ház",
+        "content": "",
+        "directions": "tram: 14 to stop 'Óceán árok'",
+        "email": "kozossegi@ujkk.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.58009",
+        "long": "19.11456",
+        "name": "Loverseny Square Community House",
+        "phone": "+36 1 380-6760",
+        "price": "",
+        "url": "http://ujkk.hu/1/index.php/kozossegi-haz.html December 2020"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Lóverseny tér 6.",
+        "alt": "Lóverseny tér Közösségi ház",
+        "content": "",
+        "directions": "tram: 14 to stop 'Óceán árok'",
+        "email": "kozossegi@ujkk.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.58009",
+        "long": "19.11456",
+        "name": "Loverseny Square Community House",
+        "phone": "+36 1 380-6760",
+        "price": "",
+        "url": "http://ujkk.hu/1/index.php/kozossegi-haz.html {{dead link|December 2020}}"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image= | name=Loverseny Square Community House | alt=Lóverseny tér Közösségi ház | url=http://ujkk.hu/1/index.php/kozossegi-haz.html {{dead link|December 2020}} | email=kozossegi@ujkk.hu | address=IV. Lóverseny tér 6. | lat=47.58009 | long=19.11456 | directions=tram: 14 to stop 'Óceán árok' | phone=+36 1 380-6760 | fax= | hours= | price= | content= }}"
+    },
+    {
+      "fields": {
+        "address": "IV. Berda József utca 48.",
+        "alt": "Újpesti Helytörténeti Gyűjtemény",
+        "content": "The local history collection shows the history of Újpest. The exhibition can be viewed from the town's articles of association, Lajos Kossuth (former governor) honorary citizen charter, historical maps, 1906, military-style saddle and the Guild flag of carpenters.",
+        "directions": "'Újpest-központ' further tram: 12, 14 to 'Tél utca'",
+        "email": "helytorteneti@ujkk.hu",
+        "fax": "+36 1 3695351",
+        "hours": "Tue-Fri 10:00-17:00, Sat 10:00-14:00",
+        "image": "",
+        "lat": "47.55537",
+        "long": "19.08784",
+        "name": "Local History Collection of Újpest",
+        "phone": "+36 1 370-0652",
+        "price": "Admission: Free",
+        "url": ""
+      },
+      "kind": "see",
+      "price": "Admission: Free",
+      "raw_fields": {
+        "address": "IV. Berda József utca 48.",
+        "alt": "Újpesti Helytörténeti Gyűjtemény",
+        "content": "The local history collection shows the history of Újpest. The exhibition can be viewed from the town's articles of association, Lajos Kossuth (former governor) honorary citizen charter, historical maps, 1906, military-style saddle and the Guild flag of carpenters.",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further tram: 12, 14 to 'Tél utca'",
+        "email": "helytorteneti@ujkk.hu",
+        "fax": "+36 1 3695351",
+        "hours": "Tue-Fri 10:00-17:00, Sat 10:00-14:00",
+        "image": "",
+        "lat": "47.55537",
+        "long": "19.08784",
+        "name": "Local History Collection of Újpest",
+        "phone": "+36 1 370-0652",
+        "price": "Admission: Free",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=\n| name=Local History Collection of Újpest| alt=Újpesti Helytörténeti Gyűjtemény\n| url= | email=helytorteneti@ujkk.hu\n| address=IV. Berda József utca 48. | lat=47.55537 | long=19.08784\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further tram: 12, 14 to 'Tél utca'\n| phone=+36 1 370-0652 | fax=+36 1 3695351\n| hours= Tue-Fri 10:00-17:00, Sat 10:00-14:00 | price=Admission: Free\n| content=The local history collection shows the history of Újpest. The exhibition can be viewed from the town's articles of association, Lajos Kossuth (former governor) honorary citizen charter, historical maps, 1906, military-style saddle and the Guild flag of carpenters.\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. József Attila utca 4-6.",
+        "alt": "WAX KULTÚRGYÁR",
+        "content": "",
+        "directions": "'Újpest-városkapu'",
+        "email": "info@waxbudapest.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.56184",
+        "long": "19.08117",
+        "name": "Wax Cultural factory",
+        "phone": "+36 1 786 6041",
+        "price": "",
+        "url": "http://www.waxbudapest.com December 2020"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. József Attila utca 4-6.",
+        "alt": "WAX KULTÚRGYÁR",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-városkapu'",
+        "email": "info@waxbudapest.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.56184",
+        "long": "19.08117",
+        "name": "Wax Cultural factory",
+        "phone": "+36 1 786 6041",
+        "price": "",
+        "url": "http://www.waxbudapest.com {{dead link|December 2020}}"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image= | name=Wax Cultural factory | alt=WAX KULTÚRGYÁR | url=http://www.waxbudapest.com {{dead link|December 2020}} | email=info@waxbudapest.hu | address=IV. József Attila utca 4-6. | lat=47.56184 | long=19.08117 | directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-városkapu' | phone=+36 1 786 6041 | fax= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Hajló utca 2-8.",
+        "alt": "Karinthy Frigyes Művelődési Ház",
+        "content": "",
+        "directions": "'Újpest-központ' further tram: 14 to stop 'Óceán árok'",
+        "email": "karinthy@ujkk.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.58117",
+        "long": "19.10913",
+        "name": "Karinthy Frigyes Cultural Center",
+        "phone": "+36 1 380-6163",
+        "price": "",
+        "url": "http://ujkk.hu/1/index.php/karinthy.html December 2020"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Hajló utca 2-8.",
+        "alt": "Karinthy Frigyes Művelődési Ház",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further tram: 14 to stop 'Óceán árok'",
+        "email": "karinthy@ujkk.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.58117",
+        "long": "19.10913",
+        "name": "Karinthy Frigyes Cultural Center",
+        "phone": "+36 1 380-6163",
+        "price": "",
+        "url": "http://ujkk.hu/1/index.php/karinthy.html {{dead link|December 2020}}"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image= | name=Karinthy Frigyes Cultural Center | alt=Karinthy Frigyes Művelődési Ház | url=http://ujkk.hu/1/index.php/karinthy.html {{dead link|December 2020}} | email=karinthy@ujkk.hu | address=IV. Hajló utca 2-8. | lat=47.58117 | long=19.10913 | directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further tram: 14 to stop 'Óceán árok' | phone=+36 1 380-6163 | fax= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Árpád út 66.",
+        "alt": "http://ujkk.hu/1/index.php/polgar-centrum.html December 2020",
+        "content": "The Újpest gallery is a branch of the Ady Endre Cultural Centre. Hungarian and international contemporary art exhibitions are shown here. Periodic,architecture, photography and applied art exhibitions.",
+        "directions": "'Újpest-központ'",
+        "email": "polgar@ujkk.hu",
+        "fax": "",
+        "hours": "Opening hours of exhibition halls: Tue-Fri 11:00-18:00, Sat 09:00-18:00, Sun Mon closed",
+        "image": "",
+        "lat": "47.56084",
+        "long": "19.08721",
+        "name": "New Pest Galerie",
+        "phone": "+36 1 379-3114",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Árpád út 66.",
+        "alt": "http://ujkk.hu/1/index.php/polgar-centrum.html {{dead link|December 2020}}",
+        "content": "The Újpest gallery is a branch of the Ady Endre Cultural Centre. Hungarian and international contemporary art exhibitions are shown here. Periodic,architecture, photography and applied art exhibitions.",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ'",
+        "email": "polgar@ujkk.hu",
+        "fax": "",
+        "hours": "Opening hours of exhibition halls: Tue-Fri 11:00-18:00, Sat 09:00-18:00, Sun Mon closed",
+        "image": "",
+        "lat": "47.56084",
+        "long": "19.08721",
+        "name": "New Pest Galerie",
+        "phone": "+36 1 379-3114",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=\n| name=New Pest Galerie | alt=http://ujkk.hu/1/index.php/polgar-centrum.html {{dead link|December 2020}}\n| url= | email=polgar@ujkk.hu| address=IV. Árpád út 66. | lat=47.56084 | long=19.08721\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ'\n| phone=+36 1 379-3114 | fax=\n| hours=Opening hours of exhibition halls: Tue-Fri 11:00-18:00, Sat 09:00-18:00, Sun Mon closed | price=\n| content=The Újpest gallery is a branch of the Ady Endre Cultural Centre. Hungarian and international contemporary art exhibitions are shown here. Periodic,architecture, photography and applied art exhibitions.\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Árpád út 199.",
+        "alt": "Clarisseum (Szent István király) Plébánia",
+        "content": "",
+        "directions": "'Újpest-központ' further bus 104, 121, 170 to 'Viztorony'",
+        "email": "clarisseum@freemail.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.56216",
+        "long": "19.11039",
+        "name": "Clarisseum (Saint Stephen) Parish",
+        "phone": "+36 1 369-1904",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Árpád út 199.",
+        "alt": "Clarisseum (Szent István király) Plébánia",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further bus 104, 121, 170 to 'Viztorony'",
+        "email": "clarisseum@freemail.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.56216",
+        "long": "19.11039",
+        "name": "Clarisseum (Saint Stephen) Parish",
+        "phone": "+36 1 369-1904",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=\n| name=Clarisseum (Saint Stephen) Parish | alt=Clarisseum (Szent István király) Plébánia\n| url= | email=clarisseum@freemail.hu | address=IV. Árpád út 199. | lat=47.56216 | long=19.11039\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further bus 104, 121, 170 to 'Viztorony'\n| phone=+36 1 369-1904 | fax= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Tóth Aladár utca 2-4. entry from Nádasdy Kálmán utca 2-4.",
+        "alt": "Káposztásmegyeri Szentháromság Plébánia",
+        "content": "",
+        "directions": "'Újpest-központ' further tram 14 to 'Járműtelep utca'",
+        "email": "tomkaf@t-online.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.58297",
+        "long": "19.11072",
+        "name": "Holy Trinity Parish of Káposztásmegyer",
+        "phone": "+36 1 230-2687",
+        "price": "",
+        "url": "http://www.kapmegyer.hu"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Tóth Aladár utca 2-4. entry from Nádasdy Kálmán utca 2-4.",
+        "alt": "Káposztásmegyeri Szentháromság Plébánia",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further tram 14 to 'Járműtelep utca'",
+        "email": "tomkaf@t-online.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.58297",
+        "long": "19.11072",
+        "name": "Holy Trinity Parish of Káposztásmegyer",
+        "phone": "+36 1 230-2687",
+        "price": "",
+        "url": "http://www.kapmegyer.hu"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=\n| name=Holy Trinity Parish of Káposztásmegyer| alt=Káposztásmegyeri Szentháromság Plébánia\n| url=http://www.kapmegyer.hu | email=tomkaf@t-online.hu\n| address=IV. Tóth Aladár utca 2-4. entry from Nádasdy Kálmán utca 2-4. | lat=47.58297 | long=19.11072\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further tram 14 to 'Járműtelep utca'\n| phone=+36 1 230-2687 | fax= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Rákóczi tér 4-8.",
+        "alt": "Újpest- Kertvárosi Szent István Plébánia",
+        "content": "built in neo-Romanesque style between 1942 and 1946.",
+        "directions": "From 'Újpest-központ' take bus 220 to 'Szent László tér'",
+        "email": "palyi.lasz@gmail.com",
+        "fax": "",
+        "hours": "",
+        "image": "Ujpest Szent Istvan templom 04.jpg",
+        "lat": "47.56913",
+        "long": "19.09829",
+        "name": "Saint Stephen Parish of Újpest-Kertváros",
+        "phone": "+36 1 369-0393",
+        "price": "",
+        "url": "http://www.ujpestkertvaros.hu"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Rákóczi tér 4-8.",
+        "alt": "Újpest- Kertvárosi Szent István Plébánia",
+        "content": "built in neo-Romanesque style between 1942 and 1946.",
+        "directions": "From [[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' take bus 220 to 'Szent László tér'",
+        "email": "palyi.lasz@gmail.com",
+        "fax": "",
+        "hours": "",
+        "image": "Ujpest Szent Istvan templom 04.jpg",
+        "lat": "47.56913",
+        "long": "19.09829",
+        "name": "Saint Stephen Parish of Újpest-Kertváros",
+        "phone": "+36 1 369-0393",
+        "price": "",
+        "url": "http://www.ujpestkertvaros.hu"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=Ujpest Szent Istvan templom 04.jpg\n| name=Saint Stephen Parish of Újpest-Kertváros | alt=Újpest- Kertvárosi Szent István Plébánia\n| url=http://www.ujpestkertvaros.hu | email=palyi.lasz@gmail.com\n| address=IV. Rákóczi tér 4-8. | lat=47.56913 | long=19.09829\n| directions=From [[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' take bus 220 to 'Szent László tér'\n| phone=+36 1 369-0393 | fax= | hours= | price= | content=built in neo-Romanesque style between 1942 and 1946.\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Aschner Lipót tér 10.",
+        "alt": "Megyeri Plebania",
+        "content": "",
+        "directions": "Bus 30, 30A, 96, 122E, 147, 196, 230 to stop 'Megyeri út / Fóti út'",
+        "email": "szikisa@gmail.com",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.57959",
+        "long": "19.08626",
+        "name": "Megyer Parish",
+        "phone": "+36 1 231-0603",
+        "price": "",
+        "url": "http://www.megyeriplebania.hu May 2020 December 2020"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Aschner Lipót tér 10.",
+        "alt": "Megyeri Plebania",
+        "content": "",
+        "directions": "Bus 30, 30A, 96, 122E, 147, 196, 230 to stop 'Megyeri út / Fóti út'",
+        "email": "szikisa@gmail.com",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.57959",
+        "long": "19.08626",
+        "name": "Megyer Parish",
+        "phone": "+36 1 231-0603",
+        "price": "",
+        "url": "http://www.megyeriplebania.hu {{dead link|May 2020|December 2020}}"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image= | name=Megyer Parish | alt=Megyeri Plebania | url=http://www.megyeriplebania.hu {{dead link|May 2020|December 2020}} | email=szikisa@gmail.com | address=IV. Aschner Lipót tér 10. | lat=47.57959 | long=19.08626 | directions=Bus 30, 30A, 96, 122E, 147, 196, 230 to stop 'Megyeri út / Fóti út' | phone=+36 1 231-0603 | fax= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Nap utca 15.",
+        "alt": "Szent József plébánia és Egyházközség",
+        "content": "",
+        "directions": "From 'Újpest-központ' take tram 12, 14 to 'Angyalföld kocsiszín'",
+        "email": "piczy@mailbox.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.55460",
+        "long": "19.09556",
+        "name": "St. Joseph Parish and Church",
+        "phone": "+36 1 389-0381",
+        "price": "",
+        "url": "http://www.szentjozsef.hu"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Nap utca 15.",
+        "alt": "Szent József plébánia és Egyházközség",
+        "content": "",
+        "directions": "From [[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' take tram 12, 14 to 'Angyalföld kocsiszín'",
+        "email": "piczy@mailbox.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.55460",
+        "long": "19.09556",
+        "name": "St. Joseph Parish and Church",
+        "phone": "+36 1 389-0381",
+        "price": "",
+        "url": "http://www.szentjozsef.hu"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=\n| name=St. Joseph Parish and Church | alt=Szent József plébánia és Egyházközség\n| url=http://www.szentjozsef.hu | email=piczy@mailbox.hu | address=IV. Nap utca 15.\n| lat=47.55460 | long=19.09556\n| directions=From [[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' take tram 12, 14 to 'Angyalföld kocsiszín'\n| phone=+36 1 389-0381 | fax= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Szent István tér 13.",
+        "alt": "Újpesti Egek Kiralynéja Főplébánia",
+        "content": "It was the first Catholic church in the township. In historic Újpest neighborhoods of District 4th. The parish building was built in 1873, and with it, a school building as well. The parish church was built up between 1875 and 1881. The tower and the two side nave built before the World War I.",
+        "directions": "behind City Hall. - 'Újpest-központ'",
+        "email": "iroda@egekkiralyneja.hu",
+        "hours": "Masses: Sun 9:00, 11:00, 18:00; Mon Tue Wed 18:00; Thu 07:30; Fri 07:30, 17:30, 18:00; Sat 07:30, 08:00-12:00, 18:00,",
+        "image": "Újpestplebaniacivertanlegi.jpg",
+        "lat": "47.56235",
+        "long": "19.08857",
+        "name": "Queen of Heavens Parish",
+        "phone": "+36 1 369-28-95",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.egekkiralyneja.hu"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Szent István tér 13.",
+        "alt": "Újpesti Egek Kiralynéja Főplébánia",
+        "content": "It was the first Catholic church in the township. In historic Újpest neighborhoods of District 4th. The parish building was built in 1873, and with it, a school building as well. The parish church was built up between 1875 and 1881. The tower and the two side nave built before the World War I.",
+        "directions": "behind City Hall. - [[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ'",
+        "email": "iroda@egekkiralyneja.hu",
+        "hours": "Masses: Sun 9:00, 11:00, 18:00; Mon Tue Wed 18:00; Thu 07:30; Fri 07:30, 17:30, 18:00; Sat 07:30, 08:00-12:00, 18:00,",
+        "image": "Újpestplebaniacivertanlegi.jpg",
+        "lat": "47.56235",
+        "long": "19.08857",
+        "name": "Queen of Heavens Parish",
+        "phone": "+36 1 369-28-95",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.egekkiralyneja.hu"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see\n| name=Queen of Heavens Parish | alt=Újpesti Egek Kiralynéja Főplébánia | url=http://www.egekkiralyneja.hu | email=iroda@egekkiralyneja.hu\n| address=IV. Szent István tér 13. | lat=47.56235 | long=19.08857 | directions=behind City Hall. - [[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ'\n| phone=+36 1 369-28-95 | tollfree=\n| hours=Masses: Sun 9:00, 11:00, 18:00; Mon Tue Wed 18:00; Thu 07:30; Fri 07:30, 17:30, 18:00; Sat 07:30, 08:00-12:00, 18:00, | price=\n| image=Újpestplebaniacivertanlegi.jpg\n| content=It was the first Catholic church in the township. In historic Újpest neighborhoods of District 4th. The parish building was built in 1873, and with it, a school building as well. The parish church was built up between 1875 and 1881. The tower and the two side nave built before the World War I.\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Árpád út 67. 1st.fl. Apt.7",
+        "alt": "Újpesti GöRÖG Katolikus Templom",
+        "content": "",
+        "directions": "- 'Újpest-központ'",
+        "email": "legezajozsef@freemail.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.56030",
+        "long": "19.08926",
+        "name": "Greek Catholic Church of Újpest",
+        "phone": "+36 20 370-8030",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Árpád út 67. 1st.fl. Apt.7",
+        "alt": "Újpesti GöRÖG Katolikus Templom",
+        "content": "",
+        "directions": "-[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ'",
+        "email": "legezajozsef@freemail.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.56030",
+        "long": "19.08926",
+        "name": "Greek Catholic Church of Újpest",
+        "phone": "+36 20 370-8030",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=\n| name=Greek Catholic Church of Újpest | alt=Újpesti GöRÖG Katolikus Templom\n| url= | email=legezajozsef@freemail.hu | address=IV. Árpád út 67. 1st.fl. Apt.7\n| lat=47.56030 | long=19.08926| directions=-[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ'\n| phone=+36 20 370-8030 | fax= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Szent István tér 24.",
+        "alt": "Újpesti-Belsővárosi Református Templom",
+        "content": "The Community of Budapest-Újpest Inner City Reformed Church or the 'Congregation' is date back to year 1873. The church was built in 1878; then turn completed the vicarage, the church house and other buildings. Simple, airy, light inside room.",
+        "directions": "'Újpest-központ' 300m",
+        "email": "lorant.ubre@gmail.com",
+        "fax": "",
+        "hours": "Ministry open: Mon 10:30-13:00, Tue 09:00-13:00, Thu 14:00-18:00, Fri 9:00-13:00; summer: Mon 09:00-13:00, Tue Fri closed, Thu 14:00-18:00",
+        "image": "Reformed church in Újpest 02.JPG",
+        "lat": "47.56294",
+        "long": "19.08988",
+        "name": "Újpest Reformed Church",
+        "phone": "+36 1 369-6222, +36 30 218 9569 (Mobil)",
+        "price": "",
+        "url": "http://www.ubre.hu"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Szent István tér 24.",
+        "alt": "Újpesti-Belsővárosi Református Templom",
+        "content": "The Community of Budapest-Újpest Inner City Reformed Church or the 'Congregation' is date back to year 1873. The church was built in 1878; then turn completed the vicarage, the church house and other buildings. Simple, airy, light inside room.",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 300m",
+        "email": "lorant.ubre@gmail.com",
+        "fax": "",
+        "hours": "Ministry open: Mon 10:30-13:00, Tue 09:00-13:00, Thu 14:00-18:00, Fri 9:00-13:00; summer: Mon 09:00-13:00, Tue Fri closed, Thu 14:00-18:00",
+        "image": "Reformed church in Újpest 02.JPG",
+        "lat": "47.56294",
+        "long": "19.08988",
+        "name": "Újpest Reformed Church",
+        "phone": "+36 1 369-6222, +36 30 218 9569 (Mobil)",
+        "price": "",
+        "url": "http://www.ubre.hu"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=Reformed church in Újpest 02.JPG\n| name=Újpest Reformed Church | alt=Újpesti-Belsővárosi Református Templom | url=http://www.ubre.hu\n| email=lorant.ubre@gmail.com | address=IV. Szent István tér 24. | lat=47.56294 | long=19.08988\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 300m\n| phone=+36 1 369-6222, +36 30 218 9569 (Mobil) | fax= | hours=Ministry open: Mon 10:30-13:00, Tue 09:00-13:00, Thu 14:00-18:00, Fri 9:00-13:00; summer: Mon 09:00-13:00, Tue Fri closed, Thu 14:00-18:00 | price= | content= The Community of Budapest-Újpest Inner City Reformed Church or the 'Congregation' is date back to year 1873. The church was built in 1878; then turn completed the vicarage, the church house and other buildings. Simple, airy, light inside room.\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Bőröndös utca 17.",
+        "alt": "Káposztásmegyeri Református Templom",
+        "content": "",
+        "directions": "'Újpest-központ' further tram: 14 to 'Bőröndös utca'",
+        "email": "refkap@freemail.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.58612",
+        "long": "19.11428",
+        "name": "Reformed Church of Káposztásmegyer",
+        "phone": "+36 1 230-4530",
+        "price": "",
+        "url": "http://www.refkap.hu"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Bőröndös utca 17.",
+        "alt": "Káposztásmegyeri Református Templom",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further tram: 14 to 'Bőröndös utca'",
+        "email": "refkap@freemail.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.58612",
+        "long": "19.11428",
+        "name": "Reformed Church of Káposztásmegyer",
+        "phone": "+36 1 230-4530",
+        "price": "",
+        "url": "http://www.refkap.hu"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=\n| name=Reformed Church of Káposztásmegyer | alt=Káposztásmegyeri Református Templom\n| url=http://www.refkap.hu | email=refkap@freemail.hu | address=IV. Bőröndös utca 17.\n| lat=47.58612 | long=19.11428\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further tram: 14 to 'Bőröndös utca'\n| phone=+36 1 230-4530| fax= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Attila utca 118.",
+        "alt": "Újpest-Újvárosi Református Templom",
+        "content": "",
+        "directions": "'Újpest-központ' further 30, 30A, 230 to 'Türr István utca / Nádor utca'",
+        "email": "ujpujvref@gmail.com",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.57016",
+        "long": "19.09132",
+        "name": "Presbyterian Church of Újpest-Újváros",
+        "phone": "+36 1 369-8446",
+        "price": "",
+        "url": "http://www.ujpestujvaros.blogspot.com"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Attila utca 118.",
+        "alt": "Újpest-Újvárosi Református Templom",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further 30, 30A, 230 to 'Türr István utca / Nádor utca'",
+        "email": "ujpujvref@gmail.com",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.57016",
+        "long": "19.09132",
+        "name": "Presbyterian Church of Újpest-Újváros",
+        "phone": "+36 1 369-8446",
+        "price": "",
+        "url": "http://www.ujpestujvaros.blogspot.com"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=\n| name=Presbyterian Church of Újpest-Újváros | alt=Újpest-Újvárosi Református Templom\n| url=http://www.ujpestujvaros.blogspot.com | email=ujpujvref@gmail.com | address=IV. Attila utca 118.\n| lat=47.57016 | long=19.09132\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further 30, 30A, 230 to 'Türr István utca / Nádor utca'\n| phone=+36 1 369-8446 | fax= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Lebstück Mária utca 36-38.",
+        "alt": "Újpesti Evangélikus Templom",
+        "content": "A modern renaissance, single nave, mid-tower church. Built in 1874, to height of the neighboring houses used bricks. The bell tower is made of iron. Enlarged in 1902. Its present form won in 1911. Entrance faced to the Lebstück Maria St. Inside one of the main sight is the Mauracher organ in 1928.",
+        "directions": "'Újpest-központ' 500m",
+        "email": "ujpestipap@gmail.com",
+        "hours": "",
+        "image": "Lutheran church in Újpest 01.JPG",
+        "lastedit": "2024-03-18",
+        "lat": "47.559369",
+        "long": "19.092341",
+        "name": "Lutheran Church of Újpest",
+        "phone": "+36 20-824-4138",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.ujpest.lutheran.hu"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Lebstück Mária utca 36-38.",
+        "alt": "Újpesti Evangélikus Templom",
+        "content": "A modern renaissance, single nave, mid-tower church. Built in 1874, to height of the neighboring houses used bricks. The bell tower is made of iron. Enlarged in 1902. Its present form won in 1911. Entrance faced to the Lebstück Maria St. Inside one of the main sight is the Mauracher organ in 1928.",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 500m",
+        "email": "ujpestipap@gmail.com",
+        "hours": "",
+        "image": "Lutheran church in Újpest 01.JPG",
+        "lastedit": "2024-03-18",
+        "lat": "47.559369",
+        "long": "19.092341",
+        "name": "Lutheran Church of Újpest",
+        "phone": "+36 20-824-4138",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.ujpest.lutheran.hu"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see\n| name=Lutheran Church of Újpest | alt=Újpesti Evangélikus Templom | url=http://www.ujpest.lutheran.hu | email=ujpestipap@gmail.com\n| address=IV. Lebstück Mária utca 36-38. | lat=47.559369 | long=19.092341 | directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 500m\n| phone=+36 20-824-4138 | tollfree=\n| hours= | price=\n| image=Lutheran church in Újpest 01.JPG\n| lastedit=2024-03-18\n| content=A modern renaissance, single nave, mid-tower church. Built in 1874, to height of the neighboring houses used bricks. The bell tower is made of iron. Enlarged in 1902. Its present form won in 1911. Entrance faced to the Lebstück Maria St. Inside one of the main sight is the Mauracher organ in 1928.\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Kassai utca 26.",
+        "alt": "Újpesti Baptista Gyülekezet",
+        "content": "",
+        "directions": "'Újpest-központ' 300m",
+        "email": "meko@baptist.hu",
+        "fax": "",
+        "hours": "",
+        "image": "Baptist chapel in Újpest 01.JPG",
+        "lat": "47.55934",
+        "long": "19.09074",
+        "name": "Baptist Church of Ujpest",
+        "phone": "+36 1 272-0433",
+        "price": "",
+        "url": "http://www.ujpest.baptist.hu"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Kassai utca 26.",
+        "alt": "Újpesti Baptista Gyülekezet",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 300m",
+        "email": "meko@baptist.hu",
+        "fax": "",
+        "hours": "",
+        "image": "Baptist chapel in Újpest 01.JPG",
+        "lat": "47.55934",
+        "long": "19.09074",
+        "name": "Baptist Church of Ujpest",
+        "phone": "+36 1 272-0433",
+        "price": "",
+        "url": "http://www.ujpest.baptist.hu"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=Baptist chapel in Újpest 01.JPG\n| name=Baptist Church of Ujpest| alt=Újpesti Baptista Gyülekezet | url=http://www.ujpest.baptist.hu\n| email=meko@baptist.hu | address=IV. Kassai utca 26. | lat=47.55934 | long=19.09074\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 300m\n| phone=+36 1 272-0433| fax= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Berzeviczy Gergely utca 8.",
+        "alt": "Újpest-Rákospalota zsinagóga",
+        "content": "A Neolog Judaism synagogue. The Romantic-style edifice was built in 1866 and holds 1,000 seats. The memorial, which was unveiled by Hungarian President Zoltán Tildy, is a wall with names of the 17,000 Jewish Ujpest residents that were victims of the Holocaust.",
+        "directions": "'Újpest-központ' 500m",
+        "email": "ujpestizsidok@gmail.com",
+        "fax": "",
+        "hours": "",
+        "image": "Újpesti-zsinagóga.jpg",
+        "lat": "47.56222",
+        "long": "19.08296",
+        "name": "Újpest-Rákospalota synagogue",
+        "phone": "+36 1 369-0827",
+        "price": "",
+        "url": "http://www.ujpestizsinagoga.hu"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Berzeviczy Gergely utca 8.",
+        "alt": "Újpest-Rákospalota zsinagóga",
+        "content": "A Neolog Judaism synagogue. The Romantic-style edifice was built in 1866 and holds 1,000 seats. The memorial, which was unveiled by Hungarian President Zoltán Tildy, is a wall with names of the 17,000 Jewish Ujpest residents that were victims of the Holocaust.",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 500m",
+        "email": "ujpestizsidok@gmail.com",
+        "fax": "",
+        "hours": "",
+        "image": "Újpesti-zsinagóga.jpg",
+        "lat": "47.56222",
+        "long": "19.08296",
+        "name": "Újpest-Rákospalota synagogue",
+        "phone": "+36 1 369-0827",
+        "price": "",
+        "url": "http://www.ujpestizsinagoga.hu"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=Újpesti-zsinagóga.jpg\n| name=Újpest-Rákospalota synagogue | alt=Újpest-Rákospalota zsinagóga\n| url=http://www.ujpestizsinagoga.hu | email=ujpestizsidok@gmail.com\n| address=IV. Berzeviczy Gergely utca 8. | lat=47.56222 | long=19.08296\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 500m\n| phone=+36 1 369-0827 | fax= | hours= | price=\n| content= A Neolog Judaism synagogue. The Romantic-style edifice was built in 1866 and holds 1,000 seats. The memorial, which was unveiled by Hungarian President Zoltán Tildy, is a wall with names of the 17,000 Jewish Ujpest residents that were victims of the Holocaust. }}"
+    },
+    {
+      "fields": {
+        "address": "IV. Kordován tér 10.",
+        "alt": "Hetednapi Adventista Egyház Újpesti Gyülekezete",
+        "content": "",
+        "directions": "'Újpest-központ' further Tram 14 to 'Bőröndös utca'",
+        "email": "simonlaszlo@adventista.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.58588",
+        "long": "19.11209",
+        "name": "Seventh-day Adventist Church of Ujpest",
+        "phone": "+36 30-664-3282",
+        "price": "",
+        "url": "http://www.evangelium.hu"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Kordován tér 10.",
+        "alt": "Hetednapi Adventista Egyház Újpesti Gyülekezete",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further Tram 14 to 'Bőröndös utca'",
+        "email": "simonlaszlo@adventista.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.58588",
+        "long": "19.11209",
+        "name": "Seventh-day Adventist Church of Ujpest",
+        "phone": "+36 30-664-3282",
+        "price": "",
+        "url": "http://www.evangelium.hu"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=\n| name=Seventh-day Adventist Church of Ujpest | alt=Hetednapi Adventista Egyház Újpesti Gyülekezete\n| url=http://www.evangelium.hu | email=simonlaszlo@adventista.hu | address=IV. Kordován tér 10.\n| lat=47.58588 | long=19.11209\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further Tram 14 to 'Bőröndös utca'\n| phone=+36 30-664-3282 | fax= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Szent László tér 7.",
+        "alt": "Mantra buddhista Egyházközség",
+        "content": "",
+        "directions": "Bus 96 to 'Szent László tér'",
+        "email": "buddhistaegyhaz@gmail.com",
+        "fax": "",
+        "hours": "",
+        "lat": "47.56904",
+        "long": "19.09563",
+        "name": "Mantra Buddhist Community",
+        "phone": "+36 1 780-3269, +36 20 437-1564",
+        "price": "",
+        "url": "http://www.buddhistaegyhaz.hu"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Szent László tér 7.",
+        "alt": "Mantra buddhista Egyházközség",
+        "content": "",
+        "directions": "Bus 96 to 'Szent László tér'",
+        "email": "buddhistaegyhaz@gmail.com",
+        "fax": "",
+        "hours": "",
+        "lat": "47.56904",
+        "long": "19.09563",
+        "name": "Mantra Buddhist Community",
+        "phone": "+36 1 780-3269, +36 20 437-1564",
+        "price": "",
+        "url": "http://www.buddhistaegyhaz.hu"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see\n| name=Mantra Buddhist Community | alt=Mantra buddhista Egyházközség\n| url=http://www.buddhistaegyhaz.hu | email=buddhistaegyhaz@gmail.com | address=IV. Szent László tér 7.\n| lat=47.56904 | long=19.09563 | directions=Bus 96 to 'Szent László tér'\n| phone=+36 1 780-3269, +36 20 437-1564 | fax= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Árpád út, ~187",
+        "alt": "Víztorony",
+        "content": "This is a symbol of Ujpest district. Built in 1911-12, by plans of Mihailich Gyozo and Dummerling Odon. The water tower of Ujpest is a 1,500 m³, built by an 'Intze system iron-based pool', that is 15m in diameter. The water tower foundation is a 19 m diameter and 2.40 m thick concrete slab. Bottom of the tower, the main load-bearing section, partly made of a brick wall, and its sizes internal diameter: 9.50 m, Wall thickness: 1.80 m.",
+        "directions": "'Újpest-központ' further bus 104, 104A, 170, 196, 196A, 204, 270 to 'Víztorony'",
+        "email": "",
+        "hours": "24/7 outside",
+        "image": "Ujpesti viztorony P4270600-1000.jpg",
+        "lat": "47.56242",
+        "long": "19.10645",
+        "name": "Water Tower",
+        "price": "Free",
+        "url": ""
+      },
+      "kind": "see",
+      "price": "Free",
+      "raw_fields": {
+        "address": "IV. Árpád út, ~187",
+        "alt": "Víztorony",
+        "content": "This is a symbol of Ujpest district. Built in 1911-12, by plans of Mihailich Gyozo and Dummerling Odon. The water tower of Ujpest is a 1,500 m³, built by an 'Intze system iron-based pool', that is 15m in diameter. The water tower foundation is a 19 m diameter and 2.40 m thick concrete slab. Bottom of the tower, the main load-bearing section, partly made of a brick wall, and its sizes internal diameter: 9.50 m, Wall thickness: 1.80 m.",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further bus 104, 104A, 170, 196, 196A, 204, 270 to 'Víztorony'",
+        "email": "",
+        "hours": "24/7 outside",
+        "image": "Ujpesti viztorony P4270600-1000.jpg",
+        "lat": "47.56242",
+        "long": "19.10645",
+        "name": "Water Tower",
+        "price": "Free",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=Ujpesti viztorony P4270600-1000.jpg\n| name=Water Tower | alt=Víztorony | url= | email= | address=IV. Árpád út, ~187\n| lat=47.56242 | long=19.10645\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further bus 104, 104A, 170, 196, 196A, 204, 270 to 'Víztorony'\n| hours=24/7 outside | price= Free\n| content=This is a symbol of Ujpest district. Built in 1911-12, by plans of Mihailich Gyozo and Dummerling Odon. The water tower of Ujpest is a 1,500 m³, built by an 'Intze system iron-based pool', that is 15m in diameter. The water tower foundation is a 19 m diameter and 2.40 m thick concrete slab. Bottom of the tower, the main load-bearing section, partly made of a brick wall, and its sizes internal diameter: 9.50 m, Wall thickness: 1.80 m.\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Megyeri út 49.",
+        "alt": "Megyeri úti (Újpest) temető",
+        "content": "Opened in 1921. The territory former was part of Foti Rd's estate of count Laszlo Karolyi. The traffic is served on the nearby tram line. Today's funeral home was built in the early 1940s. From 1922 worked a horticulture in cemetery. The extra plant materials, above the local needs, used in urban public parks.The horticulture discontinued at the end of the 1980s, but instead was created two parcels traditional burial and cremation. The Central Cross, also known as the Cross of Everyone, is located on the road which lead from the main entrance to the funeral home. Here visitors can make their piety, commemorating their away resting relatives. Tomb of some famous person: Lebstück Mary Hussar lieutenant, a hero of the War of 1848-49: (#26 Parcel), Dr. Gyula Ugró, the first mayor of Újpest (#20 Parcel), Dr. Aladar Semsey Mayor (#22 Parcel), Olivér Halassy, Olympic champion (#22 Parcel), Lajos Mády, pastor of the Reformed Church (Megyeri Rd's crypt row), Celestin Pally, painter (#16 Parcel), Sebestyén Pécsi, organist: (#16 Parcel). The Megyeri cemetery is the fourth largest cemetery in Budapest by size.",
+        "directions": "'Újpest-központ' further bus 30, 30A, 230 to 'Megyeri temető'",
+        "email": "megyeritemeto@btirt.hu",
+        "fax": "",
+        "hours": "Jan, Feb Oct: 07:30-17:00; Mar: 07:00-17:30; Apr Aug: 07:00-19:00; May-Jul: 07:00-20:00; Sep: 07:00-18:00; Nov-Dec 07:30-17:00",
+        "image": "Lebstuck Maria sirja.jpg",
+        "lat": "47.58182",
+        "long": "19.09351",
+        "name": "Megyeri Cemetery",
+        "phone": "+36 1 435 6060",
+        "price": "",
+        "url": "http://btirt.hu"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Megyeri út 49.",
+        "alt": "Megyeri úti (Újpest) temető",
+        "content": "Opened in 1921. The territory former was part of Foti Rd's estate of count Laszlo Karolyi. The traffic is served on the nearby tram line. Today's funeral home was built in the early 1940s. From 1922 worked a horticulture in cemetery. The extra plant materials, above the local needs, used in urban public parks.The horticulture discontinued at the end of the 1980s, but instead was created two parcels traditional burial and cremation. The Central Cross, also known as the Cross of Everyone, is located on the road which lead from the main entrance to the funeral home. Here visitors can make their piety, commemorating their away resting relatives. Tomb of some famous person: Lebstück Mary Hussar lieutenant, a hero of the War of 1848-49: (#26 Parcel), Dr. Gyula Ugró, the first mayor of Újpest (#20 Parcel), Dr. Aladar Semsey Mayor (#22 Parcel), Olivér Halassy, Olympic champion (#22 Parcel), Lajos Mády, pastor of the Reformed Church (Megyeri Rd's crypt row), Celestin Pally, painter (#16 Parcel), Sebestyén Pécsi, organist: (#16 Parcel). The Megyeri cemetery is the fourth largest cemetery in Budapest by size.",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further bus 30, 30A, 230 to 'Megyeri temető'",
+        "email": "megyeritemeto@btirt.hu",
+        "fax": "",
+        "hours": "Jan, Feb Oct: 07:30-17:00; Mar: 07:00-17:30; Apr Aug: 07:00-19:00; May-Jul: 07:00-20:00; Sep: 07:00-18:00; Nov-Dec 07:30-17:00",
+        "image": "Lebstuck Maria sirja.jpg",
+        "lat": "47.58182",
+        "long": "19.09351",
+        "name": "Megyeri Cemetery",
+        "phone": "+36 1 435 6060",
+        "price": "",
+        "url": "http://btirt.hu"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=Lebstuck Maria sirja.jpg\n| name=Megyeri Cemetery | alt= Megyeri úti (Újpest) temető| url=http://btirt.hu\n| email=megyeritemeto@btirt.hu | address=IV. Megyeri út 49. | lat=47.58182 | long=19.09351\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further bus 30, 30A, 230 to 'Megyeri temető'\n| phone=+36 1 435 6060 | fax= | hours=Jan, Feb Oct: 07:30-17:00; Mar: 07:00-17:30; Apr Aug: 07:00-19:00; May-Jul: 07:00-20:00; Sep: 07:00-18:00; Nov-Dec 07:30-17:00 | price=\n| content=Opened in 1921. The territory former was part of Foti Rd's estate of count Laszlo Karolyi. The traffic is served on the nearby tram line. Today's funeral home was built in the early 1940s. From 1922 worked a horticulture in cemetery. The extra plant materials, above the local needs, used in urban public parks.The horticulture discontinued at the end of the 1980s, but instead was created two parcels traditional burial and cremation. The Central Cross, also known as the Cross of Everyone, is located on the road which lead from the main entrance to the funeral home. Here visitors can make their piety, commemorating their away resting relatives. Tomb of some famous person: Lebstück Mary Hussar lieutenant, a hero of the War of 1848-49: (#26 Parcel), Dr. Gyula Ugró, the first mayor of Újpest (#20 Parcel), Dr. Aladar Semsey Mayor (#22 Parcel), Olivér Halassy, Olympic champion (#22 Parcel), Lajos Mády, pastor of the Reformed Church (Megyeri Rd's crypt row), Celestin Pally, painter (#16 Parcel), Sebestyén Pécsi, organist: (#16 Parcel). The Megyeri cemetery is the fourth largest cemetery in Budapest by size.\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Tanoda tér",
+        "alt": "I. világháborús emlékmű Újpesten",
+        "content": "",
+        "directions": "'Újpest-központ' 200 m",
+        "hours": "24/7",
+        "image": "World War I memorial in Újpest.JPG",
+        "lat": "47.55852",
+        "long": "19.08932",
+        "name": "World War I memorial in Újpest",
+        "price": "Free",
+        "url": ""
+      },
+      "kind": "see",
+      "price": "Free",
+      "raw_fields": {
+        "address": "IV. Tanoda tér",
+        "alt": "I. világháborús emlékmű Újpesten",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 200 m",
+        "hours": "24/7",
+        "image": "World War I memorial in Újpest.JPG",
+        "lat": "47.55852",
+        "long": "19.08932",
+        "name": "World War I memorial in Újpest",
+        "price": "Free",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see\n| name=World War I memorial in Újpest | alt=I. világháborús emlékmű Újpesten|url=\n| address=IV. Tanoda tér| lat=47.55852 | long=19.08932\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 200 m\n| image=World War I memorial in Újpest.JPG\n| hours=24/7 | price=Free | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Váci út 102-104.",
+        "alt": "Megyeri Csárda",
+        "content": "Protected monument",
+        "directions": "'Újpest-központ' further Bus 104, 104A, 204 to 'Fóti út'",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Megyeri Csárda 02.JPG",
+        "lat": "47.58243",
+        "long": "19.08131",
+        "name": "Tavern of Megyer",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Váci út 102-104.",
+        "alt": "Megyeri Csárda",
+        "content": "Protected monument",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further Bus 104, 104A, 204 to 'Fóti út'",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Megyeri Csárda 02.JPG",
+        "lat": "47.58243",
+        "long": "19.08131",
+        "name": "Tavern of Megyer",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=Megyeri Csárda 02.JPG\n| name=Tavern of Megyer | alt=Megyeri Csárda | url= | email=| address=IV. Váci út 102-104.\n| lat=47.58243 | long=19.08131\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further Bus 104, 104A, 204 to 'Fóti út'\n| phone= | fax= | hours= | price= | content=Protected monument\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. József Attila utca 4-8.",
+        "alt": "Wolfner Bőrgyár",
+        "content": "",
+        "directions": ": 'Újpest-Városkapu' 400 m north",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Wolfner Leather Factory, Újpest 01.JPG",
+        "lat": "47.56253",
+        "long": "19.07913",
+        "name": "Former Wolfner Leather Factory",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. József Attila utca 4-8.",
+        "alt": "Wolfner Bőrgyár",
+        "content": "",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: 'Újpest-Városkapu' 400 m north",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Wolfner Leather Factory, Újpest 01.JPG",
+        "lat": "47.56253",
+        "long": "19.07913",
+        "name": "Former Wolfner Leather Factory",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=Wolfner Leather Factory, Újpest 01.JPG\n| name=Former Wolfner Leather Factory | alt=Wolfner Bőrgyár | url= | email=\n| address=IV. József Attila utca 4-8.| lat=47.56253 | long=19.07913\n| directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: 'Újpest-Városkapu' 400 m north\n| phone= | fax= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Tavasz utca 21.",
+        "alt": "Újpesti Bíróság",
+        "content": "",
+        "directions": "'Újpest-központ'",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Újpest Courthouse 01.JPG",
+        "lat": "47.55791",
+        "long": "19.09388",
+        "name": "Courthouse of Újpest district",
+        "phone": "+36 1 231 6700",
+        "price": "",
+        "url": "http://birosag.hu"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Tavasz utca 21.",
+        "alt": "Újpesti Bíróság",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ'",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Újpest Courthouse 01.JPG",
+        "lat": "47.55791",
+        "long": "19.09388",
+        "name": "Courthouse of Újpest district",
+        "phone": "+36 1 231 6700",
+        "price": "",
+        "url": "http://birosag.hu"
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=Újpest Courthouse 01.JPG\n| name=Courthouse of Újpest district| alt= Újpesti Bíróság | url=http://birosag.hu | email=\n| address=IV. Tavasz utca 21. | lat=47.55791 | long=19.09388\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ'\n| phone=+36 1 231 6700 | fax= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "István út 10.",
+        "alt": "Állami Áruház, Újpesti Áruház",
+        "content": "",
+        "directions": "'Újpest-központ'",
+        "email": "",
+        "hours": "",
+        "image": "Állami Áruház (11671. számú műemlék).jpg",
+        "lat": "47.56072",
+        "long": "19.08927",
+        "name": "Stately (Újpesti) Department Store",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "István út 10.",
+        "alt": "Állami Áruház, Újpesti Áruház",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ'",
+        "email": "",
+        "hours": "",
+        "image": "Állami Áruház (11671. számú műemlék).jpg",
+        "lat": "47.56072",
+        "long": "19.08927",
+        "name": "Stately (Újpesti) Department Store",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "Újpest"
+      ],
+      "source_wikitext": "{{see | image=Állami Áruház (11671. számú műemlék).jpg\n| name=Stately (Újpesti) Department Store | alt=Állami Áruház, Újpesti Áruház | url= | email=\n| address=István út 10. | lat=47.56072 | long=19.08927\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' | phone= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XV.",
+        "alt": "Rákospalotai zsinagóga",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Rákospalotai zsinagóga.JPG",
+        "lat": "47.560278",
+        "long": "19.122222",
+        "name": "Synagogue of Rákospalota",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XV.",
+        "alt": "Rákospalotai zsinagóga",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Rákospalotai zsinagóga.JPG",
+        "lat": "47.560278",
+        "long": "19.122222",
+        "name": "Synagogue of Rákospalota",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "District 15",
+        "Churches in District 15"
+      ],
+      "source_wikitext": "{{see\n| name=Synagogue of Rákospalota | alt=Rákospalotai zsinagóga | url= | email=\n| address=XV. | lat=47.560278 | long=19.122222 | directions=\n| phone= | tollfree= | fax=\n| hours= | price=\n| image=Rákospalotai zsinagóga.JPG\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XV.",
+        "alt": "Rákospalotai evangélikus nagytemplom",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "XV.kupolas templom.jpg",
+        "lat": "47.561528",
+        "long": "19.123472",
+        "name": "Great Lutheran Church in Rákospalota",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XV.",
+        "alt": "Rákospalotai evangélikus nagytemplom",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "XV.kupolas templom.jpg",
+        "lat": "47.561528",
+        "long": "19.123472",
+        "name": "Great Lutheran Church in Rákospalota",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "District 15",
+        "Churches in District 15"
+      ],
+      "source_wikitext": "{{see\n| name=Great Lutheran Church in Rákospalota | alt=Rákospalotai evangélikus nagytemplom | url= | email=\n| address=XV. | lat=47.561528 | long=19.123472 | directions=\n| phone= | tollfree= | fax=\n| hours= | price=\n| image=XV.kupolas templom.jpg\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XV.",
+        "alt": "Rákospalota-óvárosi református templom",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "Rákospalota-óvárosi református templom 01.JPG",
+        "lat": "",
+        "long": "",
+        "name": "Reformed Church in Rákospalota-Óváros",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XV.",
+        "alt": "Rákospalota-óvárosi református templom",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "Rákospalota-óvárosi református templom 01.JPG",
+        "lat": "",
+        "long": "",
+        "name": "Reformed Church in Rákospalota-Óváros",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "District 15",
+        "Churches in District 15"
+      ],
+      "source_wikitext": "{{see | image=Rákospalota-óvárosi református templom 01.JPG\n|name=Reformed Church in Rákospalota-Óváros |alt=Rákospalota-óvárosi református templom |url= |email=|address=XV. |lat= |long= |directions= |phone= |hours=|price= |content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XV.",
+        "alt": "MÁV-telepi Református templom",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Református templom (MÁV-telep) 01.JPG",
+        "lat": "47.541944",
+        "long": "19.121667",
+        "name": "Reformed church in MÁV-telep",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XV.",
+        "alt": "MÁV-telepi Református templom",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Református templom (MÁV-telep) 01.JPG",
+        "lat": "47.541944",
+        "long": "19.121667",
+        "name": "Reformed church in MÁV-telep",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "District 15",
+        "Churches in District 15"
+      ],
+      "source_wikitext": "{{see\n| name=Reformed church in MÁV-telep | alt=MÁV-telepi Református templom | url= | email=\n| address=XV. | lat=47.541944 | long=19.121667 | directions=\n| phone= | tollfree= | fax=\n| hours= | price=\n| image=Református templom (MÁV-telep) 01.JPG\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XV. Templom tér 10.",
+        "alt": "Rakospalota evangelikus templom, Pestújhelyi-Újpalotai evangélikus templom",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "Pestújhelyi evangélikus templom.jpg",
+        "lat": "47.54254",
+        "long": "19.12999",
+        "name": "Pestújhely-Újpalota Lutheran Church",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XV. Templom tér 10.",
+        "alt": "Rakospalota evangelikus templom, Pestújhelyi-Újpalotai evangélikus templom",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "Pestújhelyi evangélikus templom.jpg",
+        "lat": "47.54254",
+        "long": "19.12999",
+        "name": "Pestújhely-Újpalota Lutheran Church",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "District 15",
+        "Churches in District 15"
+      ],
+      "source_wikitext": "{{see | image=Pestújhelyi evangélikus templom.jpg\n|name=Pestújhely-Újpalota Lutheran Church |alt=Rakospalota evangelikus templom, Pestújhelyi-Újpalotai evangélikus templom |url= |email=|address=XV. Templom tér 10. |lat=47.54254|long=19.12999 |directions= |phone= |hours=|price= |content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XV.",
+        "alt": "Szentháromság-templom Rákospalotán",
+        "content": "Roman Catholic church",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "Szentháromság-templom (Rákospalota).JPG",
+        "lat": "",
+        "long": "",
+        "name": "Holy Trinity church in Rákospalota",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XV.",
+        "alt": "Szentháromság-templom Rákospalotán",
+        "content": "Roman Catholic church",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "Szentháromság-templom (Rákospalota).JPG",
+        "lat": "",
+        "long": "",
+        "name": "Holy Trinity church in Rákospalota",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "District 15",
+        "Churches in District 15"
+      ],
+      "source_wikitext": "{{see | image=Szentháromság-templom (Rákospalota).JPG\n|name=Holy Trinity church in Rákospalota |alt=Szentháromság-templom Rákospalotán |url= |email=|address=XV. |lat= |long= |directions= |phone= |hours=|price= |content=Roman Catholic church\n}}"
+    },
+    {
+      "fields": {
+        "address": "XV.",
+        "alt": "Rákospalotai Magyarok Nagyasszonya főplébániatemplom",
+        "content": "Monument #13946. - Roman Catholic church",
+        "directions": "",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "XV.nagytemplom.jpg",
+        "lat": "47.563056",
+        "long": "19.12",
+        "name": "Our Lady of Hungary church in Budapest District XV",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XV.",
+        "alt": "Rákospalotai Magyarok Nagyasszonya főplébániatemplom",
+        "content": "Monument #13946. - Roman Catholic church",
+        "directions": "",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "XV.nagytemplom.jpg",
+        "lat": "47.563056",
+        "long": "19.12",
+        "name": "Our Lady of Hungary church in Budapest District XV",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "District 15",
+        "Churches in District 15"
+      ],
+      "source_wikitext": "{{see\n| name=Our Lady of Hungary church in Budapest District XV | alt=Rákospalotai Magyarok Nagyasszonya főplébániatemplom | url= | email=\n| address=XV. | lat=47.563056 | long=19.12 | directions=\n| phone= | tollfree= | fax=\n| hours= | price=\n| image=XV.nagytemplom.jpg\n| content=Monument #13946. - Roman Catholic church\n}}"
+    },
+    {
+      "fields": {
+        "address": "XV.",
+        "alt": "",
+        "content": "Roman Catholic church",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "Roman Catholic church in Pestújhely 01.JPG",
+        "lat": "",
+        "long": "",
+        "name": "Roman Catholic church in Pestújhely",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XV.",
+        "alt": "",
+        "content": "Roman Catholic church",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "Roman Catholic church in Pestújhely 01.JPG",
+        "lat": "",
+        "long": "",
+        "name": "Roman Catholic church in Pestújhely",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "District 15",
+        "Churches in District 15"
+      ],
+      "source_wikitext": "{{see | image=Roman Catholic church in Pestújhely 01.JPG\n|name=Roman Catholic church in Pestújhely|alt= |url= |email=|address=XV. |lat= |long= |directions= |phone= |hours=|price= |content=Roman Catholic church\n}}"
+    },
+    {
+      "fields": {
+        "address": "XV.",
+        "alt": "Római katolikus templom Újpalotán",
+        "content": "Roman Catholic church",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "Roman Catholic church in Újpalota 01.JPG",
+        "lat": "",
+        "long": "",
+        "name": "Church of the transfiguration of Jesus Christ",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XV.",
+        "alt": "Római katolikus templom Újpalotán",
+        "content": "Roman Catholic church",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "Roman Catholic church in Újpalota 01.JPG",
+        "lat": "",
+        "long": "",
+        "name": "Church of the transfiguration of Jesus Christ",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "District 15",
+        "Churches in District 15"
+      ],
+      "source_wikitext": "{{see | image=Roman Catholic church in Újpalota 01.JPG\n|name=Church of the transfiguration of Jesus Christ |alt=Római katolikus templom Újpalotán |url= |email=|address=XV. |lat= |long= |directions= |phone= |hours=|price= |content=Roman Catholic church\n}}"
+    },
+    {
+      "fields": {
+        "address": "XV. Pestújhelyi út 81.",
+        "alt": "Rákospalotai Helytörténeti Múzeum",
+        "content": "The museum was established in 1960 a protected monument school building. This includes an ethnographic collection and a gallery (include the legacy of the painter, Viktor Madarász). Here held, since 2006, the 'one-day exhibition garden' events, when local fine and applied artists show their works.",
+        "directions": "From M 2 Astoria take bus 107 to stop Apolló utca and walk cca. 800m",
+        "email": "mail@rakospalotaimuzeum.hu",
+        "hours": "",
+        "image": "Rakospalotai Muzeum 0112a.jpg",
+        "lat": "47.54160",
+        "long": "19.13002",
+        "name": "Rákospalotai Museum",
+        "phone": "+36 1 419-8216",
+        "price": "",
+        "url": "http://www.rakospalotaimuzeum.hu/"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XV. Pestújhelyi út 81.",
+        "alt": "Rákospalotai Helytörténeti Múzeum",
+        "content": "The museum was established in 1960 a protected monument school building. This includes an ethnographic collection and a gallery (include the legacy of the painter, Viktor Madarász). Here held, since 2006, the 'one-day exhibition garden' events, when local fine and applied artists show their works.",
+        "directions": "From M 2 Astoria take bus 107 to stop Apolló utca and walk cca. 800m",
+        "email": "mail@rakospalotaimuzeum.hu",
+        "hours": "",
+        "image": "Rakospalotai Muzeum 0112a.jpg",
+        "lat": "47.54160",
+        "long": "19.13002",
+        "name": "Rákospalotai Museum",
+        "phone": "+36 1 419-8216",
+        "price": "",
+        "url": "http://www.rakospalotaimuzeum.hu/"
+      },
+      "section_path": [
+        "See",
+        "District 15",
+        "Other sights in District 15"
+      ],
+      "source_wikitext": "{{see |image=Rakospalotai Muzeum 0112a.jpg |name=Rákospalotai Museum |alt=Rákospalotai Helytörténeti Múzeum |url=http://www.rakospalotaimuzeum.hu/ |email=mail@rakospalotaimuzeum.hu |address=XV. Pestújhelyi út 81. |lat=47.54160 |long=19.13002 |directions=From M 2 Astoria take bus 107 to stop Apolló utca and walk cca. 800m |phone=+36 1 419-8216 |hours= |price= |content=The museum was established in 1960 a protected monument school building. This includes an ethnographic collection and a gallery (include the legacy of the painter, Viktor Madarász). Here held, since 2006, the 'one-day exhibition garden' events, when local fine and applied artists show their works. }}"
+    },
+    {
+      "fields": {
+        "address": "XV. Hubay Jenő tér",
+        "alt": "Városháza",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "",
+        "lat": "",
+        "long": "",
+        "name": "Town Hall",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XV. Hubay Jenő tér",
+        "alt": "Városháza",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "",
+        "lat": "",
+        "long": "",
+        "name": "Town Hall",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "District 15",
+        "Other sights in District 15"
+      ],
+      "source_wikitext": "{{see | image=\n|name=Town Hall |alt=Városháza |url= |email=|address=XV. Hubay Jenő tér |lat= |long= |directions= |phone= |hours=|price= |content=\n }}"
+    },
+    {
+      "fields": {
+        "address": "XV",
+        "alt": "Újpalotai magasház",
+        "content": "An 18 storey building.",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "Budapest-Újpalota 1.JPG",
+        "lat": "",
+        "long": "",
+        "name": "The 'skyscraper' of Újpalota",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XV",
+        "alt": "Újpalotai magasház",
+        "content": "An 18 storey building.",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "Budapest-Újpalota 1.JPG",
+        "lat": "",
+        "long": "",
+        "name": "The 'skyscraper' of Újpalota",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "District 15",
+        "Other sights in District 15"
+      ],
+      "source_wikitext": "{{see\n| name=The 'skyscraper' of Újpalota | alt=Újpalotai magasház | url= | email=\n| address=XV | lat= | long= | directions=\n| phone= | tollfree=\n| hours= | price=\n| image=Budapest-Újpalota 1.JPG\n| content=An 18 storey building.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XV.",
+        "alt": "Első világháborús emlékmű",
+        "content": "",
+        "directions": "Before the Town Hall",
+        "email": "",
+        "hours": "",
+        "image": "",
+        "lat": "",
+        "long": "",
+        "name": "WW I memorial",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XV.",
+        "alt": "Első világháborús emlékmű",
+        "content": "",
+        "directions": "Before the Town Hall",
+        "email": "",
+        "hours": "",
+        "image": "",
+        "lat": "",
+        "long": "",
+        "name": "WW I memorial",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "District 15",
+        "Other sights in District 15"
+      ],
+      "source_wikitext": "{{see | image=\n|name=WW I memorial |alt=Első világháborús emlékmű |url= |email=|address=XV. |lat= |long= |directions=Before the Town Hall |phone= |hours=|price= |content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XV. Őrjárat utca 1-3.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "Bejárati épület (16308. számú műemlék).jpg",
+        "lat": "47.53923",
+        "long": "19.122153",
+        "name": "Monument #16308",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XV. Őrjárat utca 1-3.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "Bejárati épület (16308. számú műemlék).jpg",
+        "lat": "47.53923",
+        "long": "19.122153",
+        "name": "Monument #16308",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "District 15",
+        "Other sights in District 15"
+      ],
+      "source_wikitext": "{{see | image=Bejárati épület (16308. számú műemlék).jpg\n|name=Monument #16308 |alt= |url= |email=|address=XV. Őrjárat utca 1-3. |lat=47.53923 |long= 19.122153|directions= |phone= |hours=|price= |content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XV. Pozsony utca 36.",
+        "alt": "Rákospalotai Leánynevelő Intézet épületegyüttese",
+        "content": "Monument #1243",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "Rákospalotai Leánynevelő Intézet épületegyüttese (1243. számú műemlék).jpg",
+        "lat": "",
+        "long": "",
+        "name": "Building complex of Girls' Educational Institute",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XV. Pozsony utca 36.",
+        "alt": "Rákospalotai Leánynevelő Intézet épületegyüttese",
+        "content": "Monument #1243",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "Rákospalotai Leánynevelő Intézet épületegyüttese (1243. számú műemlék).jpg",
+        "lat": "",
+        "long": "",
+        "name": "Building complex of Girls' Educational Institute",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "District 15",
+        "Other sights in District 15"
+      ],
+      "source_wikitext": "{{see | image=Rákospalotai Leánynevelő Intézet épületegyüttese (1243. számú műemlék).jpg\n|name=Building complex of Girls' Educational Institute|alt=Rákospalotai Leánynevelő Intézet épületegyüttese|url= |email=|address=XV. Pozsony utca 36. |lat= |long= |directions= |phone= |hours=|price= |content=Monument #1243\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Tóth Aladár utca 16-18.",
+        "alt": "Halassy Olivér Uszoda, Újpest",
+        "content": "",
+        "directions": "'Újpest-központ' further tram 14 to 'Járműtelep utca'",
+        "email": "info@haloujpest.hu",
+        "fax": "",
+        "hours": "Mon-Fri 06:00-20:00, Sat 08:00-20:00, Sun 08:00-14:00",
+        "lat": "47.58312",
+        "long": "19.10781",
+        "name": "Halassy Olivér Swimming Pool",
+        "phone": "+36 1 696 1641",
+        "price": "",
+        "url": "http://haloujpest.hu/"
+      },
+      "kind": "do",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Tóth Aladár utca 16-18.",
+        "alt": "Halassy Olivér Uszoda, Újpest",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further tram 14 to 'Járműtelep utca'",
+        "email": "info@haloujpest.hu",
+        "fax": "",
+        "hours": "Mon-Fri 06:00-20:00, Sat 08:00-20:00, Sun 08:00-14:00",
+        "lat": "47.58312",
+        "long": "19.10781",
+        "name": "Halassy Olivér Swimming Pool",
+        "phone": "+36 1 696 1641",
+        "price": "",
+        "url": "http://haloujpest.hu/"
+      },
+      "section_path": [
+        "Do"
+      ],
+      "source_wikitext": "{{do\n| name=Halassy Olivér Swimming Pool | alt=Halassy Olivér Uszoda, Újpest | url=http://haloujpest.hu/\n| email=info@haloujpest.hu | address=IV. Tóth Aladár utca 16-18.| lat=47.58312 | long=19.10781\n| directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further tram 14 to 'Járműtelep utca'\n| phone=+36 1 696 1641| fax= | hours=Mon-Fri 06:00-20:00, Sat 08:00-20:00, Sun 08:00-14:00 | price=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Pozsonyi utca 4/C.",
+        "alt": "",
+        "content": "",
+        "directions": "'Újpest-központ' further tram 12, 14 to 'Tél utca / Pozsonyi utca'",
+        "email": "sporttitkarsag@halassysport.hu",
+        "fax": "",
+        "hours": "Sports Hall: 06.00-23:30, Body room: 06:00-23:00, Bowling: 06:00-23:00, Small rooms (art movement, facing room): 06:00-23:00",
+        "lat": "47.55316",
+        "long": "19.09012",
+        "name": "Halassy Olivér Sport Centrum",
+        "phone": "+36 1 369-2118",
+        "price": "",
+        "tollfree": "",
+        "url": "http://madarfeszekakademia.hu/"
+      },
+      "kind": "do",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Pozsonyi utca 4/C.",
+        "alt": "",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further tram 12, 14 to 'Tél utca / Pozsonyi utca'",
+        "email": "sporttitkarsag@halassysport.hu",
+        "fax": "",
+        "hours": "Sports Hall: 06.00-23:30, Body room: 06:00-23:00, Bowling: 06:00-23:00, Small rooms (art movement, facing room): 06:00-23:00",
+        "lat": "47.55316",
+        "long": "19.09012",
+        "name": "Halassy Olivér Sport Centrum",
+        "phone": "+36 1 369-2118",
+        "price": "",
+        "tollfree": "",
+        "url": "http://madarfeszekakademia.hu/"
+      },
+      "section_path": [
+        "Do"
+      ],
+      "source_wikitext": "{{do\n| name=Halassy Olivér Sport Centrum | alt= | url=http://madarfeszekakademia.hu/ | email=sporttitkarsag@halassysport.hu\n| address=IV. Pozsonyi utca 4/C. | lat=47.55316 | long=19.09012 | directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further tram 12, 14 to 'Tél utca / Pozsonyi utca'\n| phone=+36 1 369-2118 | tollfree= | fax=\n| hours=Sports Hall: 06.00-23:30, Body room: 06:00-23:00, Bowling: 06:00-23:00, Small rooms (art movement, facing room): 06:00-23:00 | price=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "lat": "47.582",
+        "long": "19.251",
+        "name": "Hungaroring",
+        "type": "do"
+      },
+      "kind": "marker",
+      "price": null,
+      "raw_fields": {
+        "lat": "47.582",
+        "long": "19.251",
+        "name": "[https://hungaroring.hu/ Hungaroring]",
+        "type": "do"
+      },
+      "section_path": [
+        "Do"
+      ],
+      "source_wikitext": "{{marker | name=[https://hungaroring.hu/ Hungaroring] | type=do | lat=47.582 | long=19.251 }}"
+    },
+    {
+      "fields": {
+        "address": "IV. Erzsébet utca 50.",
+        "content": "Traded Currencies: USD, EUR. Other units in district 4th and 13th: IV. Árpád út 63-65., # IV. Kordován tér 4., # XIII. Babér utca 9., # XIII. Váci út 23-27., # XIII. Váci út 9-15., # XIII. Tátra utca 10., # XIII. Lehel utca 74-76., # XIII. Pozsonyi út 38., # XIII. Népfürdő utca 22. (Duna Tower).",
+        "directions": "'Újpest-központ' station and walk or further bus 104, 104A, 120, 170, 204, 950, 950A, 996, 996A (one stop) to 'Erzsébet utca'",
+        "email": "",
+        "fax": "+36 1 2312119",
+        "hours": "Mon 7:45-18:00 Tue, Wed, Thu 07:45-17:00, Fri 7:45-16:00",
+        "lastedit": "2023-09-12",
+        "lat": "47.56041",
+        "long": "19.09445",
+        "name": "OTP Bank",
+        "phone": "+36 1 366 6388",
+        "url": "https://www.otpbank.hu/portal/en/Home"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Erzsébet utca 50.",
+        "content": "Traded Currencies: USD, EUR. Other units in district 4th and 13th: IV. Árpád út 63-65., # IV. Kordován tér 4., # XIII. Babér utca 9., # XIII. Váci út 23-27., # XIII. Váci út 9-15., # XIII. Tátra utca 10., # XIII. Lehel utca 74-76., # XIII. Pozsonyi út 38., # XIII. Népfürdő utca 22. (Duna Tower).",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' station and walk or further bus 104, 104A, 120, 170, 204, 950, 950A, 996, 996A (one stop) to 'Erzsébet utca'",
+        "email": "",
+        "fax": "+36 1 2312119",
+        "hours": "Mon 7:45-18:00 Tue, Wed, Thu 07:45-17:00, Fri 7:45-16:00",
+        "lastedit": "2023-09-12",
+        "lat": "47.56041",
+        "long": "19.09445",
+        "name": "OTP Bank",
+        "phone": "+36 1 366 6388",
+        "url": "https://www.otpbank.hu/portal/en/Home"
+      },
+      "section_path": [
+        "Buy",
+        "Banks"
+      ],
+      "source_wikitext": "{{buy\n|name=OTP Bank|url=https://www.otpbank.hu/portal/en/Home |email= |address=IV. Erzsébet utca 50. |lat=47.56041| long=19.09445 |directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' station and walk or further bus 104, 104A, 120, 170, 204, 950, 950A, 996, 996A (one stop) to 'Erzsébet utca'\n|phone=+36 1 366 6388 | fax=+36 1 2312119 |hours=Mon 7:45-18:00 Tue, Wed, Thu 07:45-17:00, Fri 7:45-16:00\n|lastedit=2023-09-12|content=Traded Currencies: USD, EUR. Other units in district 4th and 13th: IV. Árpád út 63-65., # IV. Kordován tér 4., # XIII. Babér utca 9., # XIII. Váci út 23-27., # XIII. Váci út 9-15., # XIII. Tátra utca 10., # XIII. Lehel utca 74-76., # XIII. Pozsonyi út 38., # XIII. Népfürdő utca 22. (Duna Tower).\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Árpád út 183−185.",
+        "alt": "Magyar Külkereskedelmi Bank",
+        "content": "+Other units: XIII. Váci út 178.(Duna Plaza Shopping Centre, first floor 35)., XIII. Dévai utca 23. - General branches M 08:00-17:30, Tu-Th 08:00-16:30, F 08:00-15:00, Central Business branches M-Th 10:00-18:00, F 10:00-17:00.",
+        "directions": "'Újpest-központ' station and walk or further bus 104, 104A, 170, 196, 196A, 204, 270, 950, 950A, 996, 996A to stop 'Víztorony'",
+        "email": "info@mkb.hu",
+        "fax": "",
+        "hours": "Mon-Thu 10:00-18:00, Fri 10:00-17:00",
+        "lat": "47.56179",
+        "long": "19.10626",
+        "name": "MKB Bank",
+        "phone": "+36 40 333666",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.mkb.hu/lakossagi"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Árpád út 183−185.",
+        "alt": "Magyar Külkereskedelmi Bank",
+        "content": "+Other units: XIII. Váci út 178.(Duna Plaza Shopping Centre, first floor 35)., XIII. Dévai utca 23. - General branches M 08:00-17:30, Tu-Th 08:00-16:30, F 08:00-15:00, Central Business branches M-Th 10:00-18:00, F 10:00-17:00.",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' station and walk or further bus 104, 104A, 170, 196, 196A, 204, 270, 950, 950A, 996, 996A to stop 'Víztorony'",
+        "email": "info@mkb.hu",
+        "fax": "",
+        "hours": "Mon-Thu 10:00-18:00, Fri 10:00-17:00",
+        "lat": "47.56179",
+        "long": "19.10626",
+        "name": "MKB Bank",
+        "phone": "+36 40 333666",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.mkb.hu/lakossagi"
+      },
+      "section_path": [
+        "Buy",
+        "Banks"
+      ],
+      "source_wikitext": "{{buy\n| name=MKB Bank | alt=Magyar Külkereskedelmi Bank | url=https://www.mkb.hu/lakossagi | email=info@mkb.hu\n| address=IV. Árpád út 183−185. | lat=47.56179 | long=19.10626 | directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' station and walk or further bus 104, 104A, 170, 196, 196A, 204, 270, 950, 950A, 996, 996A to stop 'Víztorony'\n| phone=+36 40 333666 | tollfree= | fax=\n| hours=Mon-Thu 10:00-18:00, Fri 10:00-17:00 | price=\n| content=+Other units: XIII. Váci út 178.(Duna Plaza Shopping Centre, first floor 35)., XIII. Dévai utca 23. - General branches M 08:00-17:30, Tu-Th 08:00-16:30, F 08:00-15:00, Central Business branches M-Th 10:00-18:00, F 10:00-17:00.\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Szent István tér",
+        "alt": "Újpesti Piac",
+        "content": "",
+        "directions": "'Újpest-központ' 300m",
+        "email": "",
+        "hours": "",
+        "image": "Újpest Market 03.JPG",
+        "lat": "47.56277",
+        "long": "19.08753",
+        "name": "Farmers Market of Ujpest",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Szent István tér",
+        "alt": "Újpesti Piac",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 300m",
+        "email": "",
+        "hours": "",
+        "image": "Újpest Market 03.JPG",
+        "lat": "47.56277",
+        "long": "19.08753",
+        "name": "Farmers Market of Ujpest",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "Buy",
+        "Markets"
+      ],
+      "source_wikitext": "{{buy | image=Újpest Market 03.JPG\n| name=Farmers Market of Ujpest | alt=Újpesti Piac | url= | email= | address=IV. Szent István tér\n| lat=47.56277 | long=19.08753 | directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 300m\n| phone= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV, Árpád út 112.",
+        "alt": "Árpád Üzletház",
+        "content": "CBA supermarket, Árpád PharmacyDecember 2020",
+        "directions": "'Újpest-központ' and walk or further bus 104, 104A, 170, 196, 196A, 204, 270, 950, 950A, 996, 996A to stop 'Árpád üzletház'",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lat": "47.5605",
+        "long": "19.0982",
+        "name": "Árpád Shopping Center",
+        "phone": "+36 1 360 2266",
+        "price": "",
+        "url": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "IV, Árpád út 112.",
+        "alt": "Árpád Üzletház",
+        "content": "CBA supermarket, [http://primapatikak.hu/Prima_Patikak/Budapest_Arpad_Gyogyszertar.html Árpád Pharmacy]{{dead link|December 2020}}",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' and walk or further bus 104, 104A, 170, 196, 196A, 204, 270, 950, 950A, 996, 996A to stop 'Árpád üzletház'",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lat": "47.5605",
+        "long": "19.0982",
+        "name": "Árpád Shopping Center",
+        "phone": "+36 1 360 2266",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "Buy",
+        "Malls and department stores"
+      ],
+      "source_wikitext": "{{buy\n|name=Árpád Shopping Center |alt=Árpád Üzletház |url=|email=|address=IV, Árpád út 112.\n|lat=47.5605 |long=19.0982 |directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' and walk or further bus 104, 104A, 170, 196, 196A, 204, 270, 950, 950A, 996, 996A to stop 'Árpád üzletház'\n|phone=+36 1 360 2266 | fax=|hours=|price= |content=CBA supermarket, [http://primapatikak.hu/Prima_Patikak/Budapest_Arpad_Gyogyszertar.html Árpád Pharmacy]{{dead link|December 2020}}\n}}"
+    },
+    {
+      "fields": {
+        "address": "XV. Szentmihályi út 167-169.",
+        "alt": "",
+        "content": "AsiaCenter operates a representative office in China to support its project of the China Brand Trade Center. General services: Free access for disabled persons and free parking, air-conditioning, security service, information desks, restaurants, cafés, bank, money exchange booths, airline ticket office and car rental services in house.",
+        "directions": "From 'Keleti pályaudvar' take bus 7, 7E, 8E, 108E, 133E to stop 'Újpalota, Nyírpalota út' and walk 10 min",
+        "email": "asiacenter@asiacenter.hu",
+        "fax": "+36 1 688 8889",
+        "hours": "Daily 10:00–19:00",
+        "lat": "47.54921",
+        "long": "19.147876",
+        "name": "Asia Center",
+        "phone": "+36 1 688 8888",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.asiacenter.hu"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XV. Szentmihályi út 167-169.",
+        "alt": "",
+        "content": "AsiaCenter operates a representative office in China to support its project of the China Brand Trade Center. General services: Free access for disabled persons and free parking, air-conditioning, security service, information desks, restaurants, cafés, bank, money exchange booths, airline ticket office and car rental services in house.",
+        "directions": "From [[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar' take bus 7, 7E, 8E, 108E, 133E to stop 'Újpalota, Nyírpalota út' and walk 10 min",
+        "email": "asiacenter@asiacenter.hu",
+        "fax": "+36 1 688 8889",
+        "hours": "Daily 10:00–19:00",
+        "lat": "47.54921",
+        "long": "19.147876",
+        "name": "Asia Center",
+        "phone": "+36 1 688 8888",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.asiacenter.hu"
+      },
+      "section_path": [
+        "Buy",
+        "Malls and department stores"
+      ],
+      "source_wikitext": "{{buy\n| name=Asia Center | alt= | url=http://www.asiacenter.hu | email=asiacenter@asiacenter.hu\n| address=XV. Szentmihályi út 167-169. | lat=47.54921 | long=19.147876 | directions=From [[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar' take bus 7, 7E, 8E, 108E, 133E to stop 'Újpalota, Nyírpalota út' and walk 10 min\n| phone=+36 1 688 8888 | tollfree= | fax=+36 1 688 8889\n| hours=Daily 10:00–19:00 | price=\n| content=AsiaCenter operates a representative office in China to support its project of the China Brand Trade Center. General services: Free access for disabled persons and free parking, air-conditioning, security service, information desks, restaurants, cafés, bank, money exchange booths, airline ticket office and car rental services in house.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XV. Szentmihályi út 131.",
+        "alt": "",
+        "content": "149 stores, 23 restaurants and cafes, 18 service units, five entertainment place (5D movie, playground, sport center).",
+        "directions": "From 'Keleti pályaudvar' take bus 7, 7E, 8E, 108E, 133E to stop 'Újpalota, Nyírpalota út' and walk 10 min",
+        "email": "polus@cbre.com",
+        "fax": "",
+        "hours": "Stores: Daily 10:00 to 20:00; restaurants, movie theater: Sun-Thu 10:00-24:00, Fri Sat 10:00-02:00; ice rink: daily 09:00-23:00, Tesco Hypermarket 24/7",
+        "lat": "47.55153",
+        "long": "19.138815",
+        "name": "Pólus Center",
+        "phone": "+36 1 4152134, +36 1 415 2114 (Information)",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.polus.hu"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XV. Szentmihályi út 131.",
+        "alt": "",
+        "content": "149 stores, 23 restaurants and cafes, 18 service units, five entertainment place (5D movie, playground, sport center).",
+        "directions": "From [[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar' take bus 7, 7E, 8E, 108E, 133E to stop 'Újpalota, Nyírpalota út' and walk 10 min",
+        "email": "polus@cbre.com",
+        "fax": "",
+        "hours": "Stores: Daily 10:00 to 20:00; restaurants, movie theater: Sun-Thu 10:00-24:00, Fri Sat 10:00-02:00; ice rink: daily 09:00-23:00, Tesco Hypermarket 24/7",
+        "lat": "47.55153",
+        "long": "19.138815",
+        "name": "Pólus Center",
+        "phone": "+36 1 4152134, +36 1 415 2114 (Information)",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.polus.hu"
+      },
+      "section_path": [
+        "Buy",
+        "Malls and department stores"
+      ],
+      "source_wikitext": "{{buy\n| name=Pólus Center | alt= | url=http://www.polus.hu | email=polus@cbre.com\n| address=XV. Szentmihályi út 131. | lat=47.55153 | long=19.138815 | directions=From [[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar' take bus 7, 7E, 8E, 108E, 133E to stop 'Újpalota, Nyírpalota út' and walk 10 min\n| phone=+36 1 4152134, +36 1 415 2114 (Information) | tollfree= | fax=\n| hours=Stores: Daily 10:00 to 20:00; restaurants, movie theater: Sun-Thu 10:00-24:00, Fri Sat 10:00-02:00; ice rink: daily 09:00-23:00, Tesco Hypermarket 24/7 | price=\n| content=149 stores, 23 restaurants and cafes, 18 service units, five entertainment place (5D movie, playground, sport center).\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. István utca",
+        "alt": "",
+        "content": "",
+        "directions": "'Újpest-központ' 150 m",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lat": "47.56001",
+        "long": "19.09004",
+        "name": "CBA Supermarket",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.cba.hu/"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. István utca",
+        "alt": "",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 150 m",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lat": "47.56001",
+        "long": "19.09004",
+        "name": "CBA Supermarket",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.cba.hu/"
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name=CBA Supermarket | alt= | url=http://www.cba.hu/ | email= | address=IV. István utca | lat=47.56001 | long=19.09004 | directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 150 m | phone= | tollfree= | fax= | hours= | price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Szilágyi út 1. (T: 37 507020)",
+        "alt": "Reál élelmiszer",
+        "content": "Discount store chain. More unit in district 13th: : XIII. Jászai Mari tér 5. (T: +36 20 9424630), Szent István körút 6. (T: +36 1 4763685, +36 1 4763686), Gömb utca 2/a. (T: +36 1 2370235), Fiastyúk utca 61. (T: +36 70 6328365).",
+        "directions": "Near to Rákospalota-Újpest train station, 'Újpest-központ' further tram 12, 14 to stop 'Rákospalota-Újpest vasútállomás'",
+        "email": "mail@real.hu",
+        "fax": "",
+        "hours": "Daily",
+        "image": "",
+        "lat": "47.56581",
+        "long": "19.11131",
+        "name": "Real",
+        "phone": "",
+        "price": "",
+        "url": "http://real.hu/"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Szilágyi út 1. (T: 37 507020)",
+        "alt": "Reál élelmiszer",
+        "content": "Discount store chain. More unit in district 13th: : XIII. Jászai Mari tér 5. (T: +36 20 9424630), Szent István körút 6. (T: +36 1 4763685, +36 1 4763686), Gömb utca 2/a. (T: +36 1 2370235), Fiastyúk utca 61. (T: +36 70 6328365).",
+        "directions": "Near to Rákospalota-Újpest train station, [[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further tram 12, 14 to stop 'Rákospalota-Újpest vasútállomás'",
+        "email": "mail@real.hu",
+        "fax": "",
+        "hours": "Daily",
+        "image": "",
+        "lat": "47.56581",
+        "long": "19.11131",
+        "name": "Real",
+        "phone": "",
+        "price": "",
+        "url": "http://real.hu/"
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy |image=\n|name=Real |alt=Reál élelmiszer |url=http://real.hu/ |email=mail@real.hu|address=IV. Szilágyi út 1. (T: 37 507020) |lat=47.56581 |long=19.11131 |directions=Near to Rákospalota-Újpest train station, [[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further tram 12, 14 to stop 'Rákospalota-Újpest vasútállomás' |phone= | fax=|hours=Daily |price= |content=Discount store chain. More unit in district 13th: : XIII. Jászai Mari tér 5. (T: +36 20 9424630), Szent István körút 6. (T: +36 1 4763685, +36 1 4763686), Gömb utca 2/a. (T: +36 1 2370235), Fiastyúk utca 61. (T: +36 70 6328365).\n}}"
+    },
+    {
+      "fields": {
+        "address": "XV. Régi Fóti út 66-68.",
+        "alt": "Penny Market diszkontáruház",
+        "content": "Discount store chain. More unit:X. Kőrösi Csoma Sándor út 42. (M-Sa 07:00-21:00, Su 07:00-20:00, X. Sibrik Miklós út 23. (M-Sa 07:00-21:00, Su 07:00-20:00), XIV. Füredi utca 37. (M-Sa 07:00-22:00, Su 07:00-21:00), XVIII. Margó Tivadar utca 31.(M-Sa 07:00-22:00, Su 07:00-21:00), XIX. Ady Endre út 32-40. (M-Sa 07:00-20:00, Su 07:00-20:00), XX. Topánka utca 7. (M-Sa 06:00-22:00, Su 07:00-20:00), XXI. Kossuth Lajos utca 69. (M-Sa 07:00-20:00, Su 07:00-20:00).",
+        "directions": "Bus 5, 96, 124, 296, 296A to stop 'Illyés Gyula utca' or bus 196, 196A, 225, 231, 231B to stop 'Szentmihályi út'",
+        "email": "ugyfelszolgalat@penny.hu",
+        "fax": "",
+        "hours": "Mon-Sat 07:00-22:00, Sun 07:00-21:00",
+        "lat": "47.56097",
+        "long": "19.12168",
+        "name": "Penny Market",
+        "phone": "+36 29 339345",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.penny.hu/Homepage/Homepage_kw29/pe_Home.aspx"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XV. Régi Fóti út 66-68.",
+        "alt": "Penny Market diszkontáruház",
+        "content": "Discount store chain. More unit:X. Kőrösi Csoma Sándor út 42. (M-Sa 07:00-21:00, Su 07:00-20:00, X. Sibrik Miklós út 23. (M-Sa 07:00-21:00, Su 07:00-20:00), XIV. Füredi utca 37. (M-Sa 07:00-22:00, Su 07:00-21:00), XVIII. Margó Tivadar utca 31.(M-Sa 07:00-22:00, Su 07:00-21:00), XIX. Ady Endre út 32-40. (M-Sa 07:00-20:00, Su 07:00-20:00), XX. Topánka utca 7. (M-Sa 06:00-22:00, Su 07:00-20:00), XXI. Kossuth Lajos utca 69. (M-Sa 07:00-20:00, Su 07:00-20:00).",
+        "directions": "Bus 5, 96, 124, 296, 296A to stop 'Illyés Gyula utca' or bus 196, 196A, 225, 231, 231B to stop 'Szentmihályi út'",
+        "email": "ugyfelszolgalat@penny.hu",
+        "fax": "",
+        "hours": "Mon-Sat 07:00-22:00, Sun 07:00-21:00",
+        "lat": "47.56097",
+        "long": "19.12168",
+        "name": "Penny Market",
+        "phone": "+36 29 339345",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.penny.hu/Homepage/Homepage_kw29/pe_Home.aspx"
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy | name=Penny Market | alt=Penny Market diszkontáruház | url=http://www.penny.hu/Homepage/Homepage_kw29/pe_Home.aspx | email=ugyfelszolgalat@penny.hu | address=XV. Régi Fóti út 66-68. | lat=47.56097 | long=19.12168 | directions=Bus 5, 96, 124, 296, 296A to stop 'Illyés Gyula utca' or bus 196, 196A, 225, 231, 231B to stop 'Szentmihályi út' | phone=+36 29 339345 | tollfree= | fax= | hours=Mon-Sat 07:00-22:00, Sun 07:00-21:00 | price= | content=Discount store chain. More unit:X. Kőrösi Csoma Sándor út 42. (M-Sa 07:00-21:00, Su 07:00-20:00, X. Sibrik Miklós út 23. (M-Sa 07:00-21:00, Su 07:00-20:00), XIV. Füredi utca 37. (M-Sa 07:00-22:00, Su 07:00-21:00), XVIII. Margó Tivadar utca 31.(M-Sa 07:00-22:00, Su 07:00-21:00), XIX. Ady Endre út 32-40. (M-Sa 07:00-20:00, Su 07:00-20:00), XX. Topánka utca 7. (M-Sa 06:00-22:00, Su 07:00-20:00), XXI. Kossuth Lajos utca 69. (M-Sa 07:00-20:00, Su 07:00-20:00).\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Váci út 60-62.",
+        "alt": "Baumax barkácsáruház",
+        "content": "Garden Centre, Paint Mixing Centre, Carpet Center, Building Material Centre more units- XVII. Pesti út 2 (M-Sa 07:00-20:00, Su 08:00-18:00), - XVIII. Üllői út 661. (M-Sa 07:00-20:00, Su 08:00-18:00), - XXI. Csepel, II. Rákóczi Ferenc út 277. (M-Sa 07:00-20:00, Su 08:00-18:00)",
+        "directions": "Next to Tesco Graham",
+        "email": "",
+        "fax": "",
+        "hours": "Mon-Sat 07:00-20.00, Sun 08.00-18.00",
+        "lat": "47.57144",
+        "long": "19.07944",
+        "name": "Baumax store",
+        "phone": "",
+        "price": "",
+        "url": "http://baumax.hu/c/cms/frontpage December 2020"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Váci út 60-62.",
+        "alt": "Baumax barkácsáruház",
+        "content": "Garden Centre, Paint Mixing Centre, Carpet Center, Building Material Centre more units- XVII. Pesti út 2 (M-Sa 07:00-20:00, Su 08:00-18:00), - XVIII. Üllői út 661. (M-Sa 07:00-20:00, Su 08:00-18:00), - XXI. Csepel, II. Rákóczi Ferenc út 277. (M-Sa 07:00-20:00, Su 08:00-18:00)",
+        "directions": "Next to Tesco Graham",
+        "email": "",
+        "fax": "",
+        "hours": "Mon-Sat 07:00-20.00, Sun 08.00-18.00",
+        "lat": "47.57144",
+        "long": "19.07944",
+        "name": "Baumax store",
+        "phone": "",
+        "price": "",
+        "url": "http://baumax.hu/c/cms/frontpage {{dead link|December 2020}}"
+      },
+      "section_path": [
+        "Buy",
+        "Other stores"
+      ],
+      "source_wikitext": "{{buy |name=Baumax store |alt=Baumax barkácsáruház |url=http://baumax.hu/c/cms/frontpage {{dead link|December 2020}} |email= |address=IV. Váci út 60-62. |lat=47.57144 |long=19.07944 |directions=Next to Tesco Graham |phone= |fax= |hours=Mon-Sat 07:00-20.00, Sun 08.00-18.00 |price= |content=Garden Centre, Paint Mixing Centre, Carpet Center, Building Material Centre more units- XVII. Pesti út 2 (M-Sa 07:00-20:00, Su 08:00-18:00), - XVIII. Üllői út 661. (M-Sa 07:00-20:00, Su 08:00-18:00), - XXI. Csepel, II. Rákóczi Ferenc út 277. (M-Sa 07:00-20:00, Su 08:00-18:00)\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Garam utca 3.",
+        "alt": "Tesco hipermarket",
+        "content": "Services: Wi-Fi, Credit card payment, ATMs, meat countertop, fresh bakery products, F & F clothing department, gift package making and packaging, free parking, home delivery.",
+        "directions": "'Újpest-városkapu'",
+        "email": "",
+        "fax": "",
+        "hours": "daily 06:00-22:00",
+        "lat": "47.5700",
+        "long": "19.07887",
+        "name": "Tesco hypermarket",
+        "phone": "+36 20 8270000",
+        "price": "",
+        "url": "http://tesco.hu/akcios-termekek"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Garam utca 3.",
+        "alt": "Tesco hipermarket",
+        "content": "Services: Wi-Fi, Credit card payment, ATMs, meat countertop, fresh bakery products, F & F clothing department, gift package making and packaging, free parking, home delivery.",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-városkapu'",
+        "email": "",
+        "fax": "",
+        "hours": "daily 06:00-22:00",
+        "lat": "47.5700",
+        "long": "19.07887",
+        "name": "Tesco hypermarket",
+        "phone": "+36 20 8270000",
+        "price": "",
+        "url": "http://tesco.hu/akcios-termekek"
+      },
+      "section_path": [
+        "Buy",
+        "Hypermarkets"
+      ],
+      "source_wikitext": "{{buy\n|name=Tesco hypermarket |alt=Tesco hipermarket |url=http://tesco.hu/akcios-termekek |email=|address=IV. Garam utca 3. |lat=47.5700 |long=19.07887|directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-városkapu' |phone=+36 20 8270000 | fax=|hours=daily 06:00-22:00|price= |content=Services: Wi-Fi, Credit card payment, ATMs, meat countertop, fresh bakery products, F & F clothing department, gift package making and packaging, free parking, home delivery.\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Berda József utca 50-54.",
+        "alt": "Bambi fagyizó",
+        "content": "",
+        "directions": "'Újpest-központ' further tram: 14 to Tél utca",
+        "email": "",
+        "hours": "Daily 10:00-20:00",
+        "lat": "47.55585",
+        "long": "19.08851",
+        "name": "Bambi Ice Cream",
+        "phone": "+36 30 566-5364",
+        "price": "",
+        "url": ""
+      },
+      "kind": "eat",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Berda József utca 50-54.",
+        "alt": "Bambi fagyizó",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further tram: 14 to Tél utca",
+        "email": "",
+        "hours": "Daily 10:00-20:00",
+        "lat": "47.55585",
+        "long": "19.08851",
+        "name": "Bambi Ice Cream",
+        "phone": "+36 30 566-5364",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "Eat",
+        "Confectionaries"
+      ],
+      "source_wikitext": "{{eat\n| name=Bambi Ice Cream | alt=Bambi fagyizó | url= | email=| address=IV. Berda József utca 50-54. | lat=47.55585 | long=19.08851 | directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further tram: 14 to Tél utca| phone=+36 30 566-5364| hours=Daily 10:00-20:00 | price=| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Telkes utca 14.",
+        "alt": "Vadgesztenye Cukrászda",
+        "content": "",
+        "directions": "Telkes utca 14 and Vadgesztenye utca corner. - 'Újpest-központ' further bus 220 to 'Nádor utca' or 'Bucka utca'",
+        "email": "",
+        "fax": "",
+        "hours": "Mon-Fri 11:00-19:00, Sat Sun 10:00-19:00",
+        "lat": "47.57564",
+        "long": "19.10063",
+        "name": "Vadgesztenye Confectionary",
+        "phone": "+36 1 233 1380",
+        "price": "",
+        "url": "http://www.vadgesztenyecuki.hu/"
+      },
+      "kind": "eat",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Telkes utca 14.",
+        "alt": "Vadgesztenye Cukrászda",
+        "content": "",
+        "directions": "Telkes utca 14 and Vadgesztenye utca corner. - [[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further bus 220 to 'Nádor utca' or 'Bucka utca'",
+        "email": "",
+        "fax": "",
+        "hours": "Mon-Fri 11:00-19:00, Sat Sun 10:00-19:00",
+        "lat": "47.57564",
+        "long": "19.10063",
+        "name": "Vadgesztenye Confectionary",
+        "phone": "+36 1 233 1380",
+        "price": "",
+        "url": "http://www.vadgesztenyecuki.hu/"
+      },
+      "section_path": [
+        "Eat",
+        "Confectionaries"
+      ],
+      "source_wikitext": "{{eat\n| name=Vadgesztenye Confectionary | alt=Vadgesztenye Cukrászda | url=http://www.vadgesztenyecuki.hu/ | email= | address=IV. Telkes utca 14. | lat=47.57564 | long=19.10063| directions=Telkes utca 14 and Vadgesztenye utca corner. - [[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' further bus 220 to 'Nádor utca' or 'Bucka utca'| phone=+36 1 233 1380| fax= | hours=Mon-Fri 11:00-19:00, Sat Sun 10:00-19:00\n| price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Szent István tér 1.",
+        "alt": "Központ Bisztró",
+        "content": "",
+        "directions": "'Újpest-központ' 400 m",
+        "email": "",
+        "fax": "",
+        "hours": "Mon-Fri 12:00-22:00, Sat Sun 12:00-24:00",
+        "lat": "47.56134",
+        "long": "19.08962",
+        "name": "Central Bistro",
+        "phone": "+36 20 912 7596",
+        "price": "",
+        "url": "http://kozpontbisztro.hu/"
+      },
+      "kind": "eat",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Szent István tér 1.",
+        "alt": "Központ Bisztró",
+        "content": "",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 400 m",
+        "email": "",
+        "fax": "",
+        "hours": "Mon-Fri 12:00-22:00, Sat Sun 12:00-24:00",
+        "lat": "47.56134",
+        "long": "19.08962",
+        "name": "Central Bistro",
+        "phone": "+36 20 912 7596",
+        "price": "",
+        "url": "http://kozpontbisztro.hu/"
+      },
+      "section_path": [
+        "Eat",
+        "Restaurants",
+        "Budget"
+      ],
+      "source_wikitext": "{{eat\n| name=Central Bistro | alt=Központ Bisztró | url=http://kozpontbisztro.hu/ | email=\n| address=IV. Szent István tér 1. | lat=47.56134 | long=19.08962 | directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 400 m | phone=+36 20 912 7596 | fax= | hours=Mon-Fri 12:00-22:00, Sat Sun 12:00-24:00| price= | content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Árpád út 98.",
+        "alt": "Csupa Csibe Csirke-Falatozó",
+        "content": "Delivery available.",
+        "directions": "'Újpest-központ' 300 m east",
+        "email": "",
+        "hours": "Mon-Fri 10:00-17:00",
+        "lastedit": "2024-12-04",
+        "lat": "",
+        "long": "",
+        "name": "Csupa Csibe Chicken",
+        "phone": "",
+        "price": "Fried chicken 220-350 Ft per 100 g",
+        "url": "http://www.csupacsibe.hu/"
+      },
+      "kind": "eat",
+      "price": "Fried chicken 220-350 Ft per 100 g",
+      "raw_fields": {
+        "address": "IV. Árpád út 98.",
+        "alt": "Csupa Csibe Csirke-Falatozó",
+        "content": "Delivery available.",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 300 m east",
+        "email": "",
+        "hours": "Mon-Fri 10:00-17:00",
+        "lastedit": "2024-12-04",
+        "lat": "",
+        "long": "",
+        "name": "Csupa Csibe Chicken",
+        "phone": "",
+        "price": "Fried chicken 220-350&nbsp;Ft per 100 g",
+        "url": "http://www.csupacsibe.hu/"
+      },
+      "section_path": [
+        "Eat",
+        "Restaurants",
+        "Budget"
+      ],
+      "source_wikitext": "{{eat\n| name=Csupa Csibe Chicken | alt=Csupa Csibe Csirke-Falatozó | url=http://www.csupacsibe.hu/ | email= | address=IV. Árpád út 98.| lat= | long= | directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' 300 m east| phone= | hours=Mon-Fri 10:00-17:00 | price=Fried chicken 220-350&nbsp;Ft per 100 g |lastedit=2024-12-04| content=Delivery available.\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Fóti út 75.",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "3-star with 20 a/c, dbl. rooms. With restaurant & pizzeria.",
+        "directions": "8 km N of centre. From Újpest-Központ metro station take bus 30, 30A, 147 or 230 to 'Baross utca / Fóti út' stop",
+        "email": "karinhotel@t-online.hu",
+        "fax": "+36 1 231 0146, +36 1 231 0147",
+        "lastedit": "2018-03-08",
+        "lat": "47.57766",
+        "long": "19.09237",
+        "name": "Hotel Karin",
+        "phone": "+36 1 370 4731",
+        "price": "sgl/dbl/tpl from €52/57/64",
+        "tollfree": "",
+        "url": "http://karinhotel.hu/"
+      },
+      "kind": "sleep",
+      "price": "sgl/dbl/tpl from €52/57/64",
+      "raw_fields": {
+        "address": "IV. Fóti út 75.",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "3-star with 20 a/c, dbl. rooms. With restaurant & pizzeria.",
+        "directions": "8 km N of centre. From Újpest-Központ metro station take bus 30, 30A, 147 or 230 to 'Baross utca / Fóti út' stop",
+        "email": "karinhotel@t-online.hu",
+        "fax": "+36 1 231 0146, +36 1 231 0147",
+        "lastedit": "2018-03-08",
+        "lat": "47.57766",
+        "long": "19.09237",
+        "name": "Hotel Karin",
+        "phone": "+36 1 370 4731",
+        "price": "sgl/dbl/tpl from €52/57/64",
+        "tollfree": "",
+        "url": "http://karinhotel.hu/"
+      },
+      "section_path": [
+        "Sleep"
+      ],
+      "source_wikitext": "{{sleep\n| name=Hotel Karin | alt= | url=http://karinhotel.hu/ | email=karinhotel@t-online.hu\n| address=IV. Fóti út 75. | lat=47.57766 | long=19.09237 | directions=8 km N of centre. From Újpest-Központ metro station take bus 30, 30A, 147 or 230 to 'Baross utca / Fóti út' stop\n| phone=+36 1 370 4731 | tollfree= | fax=+36 1 231 0146, +36 1 231 0147\n| checkin= | checkout= | price=sgl/dbl/tpl from €52/57/64\n| lastedit=2018-03-08\n| content=3-star with 20 a/c, dbl. rooms. With restaurant & pizzeria.\n}}"
+    },
+    {
+      "fields": {
+        "address": "IV. Pozsonyi utca 19.",
+        "alt": "Arany Horgony Gyógyszertár",
+        "content": "Újpest district signed Pharmacy for 24/7 'on duty'.",
+        "directions": "'Újpest-központ' and tram 12, 14 to 'Tél utca / Pozsonyi utca'",
+        "email": "",
+        "fax": "",
+        "hours": "Mon-Fri 08:00-20:00, Sat 8:00-13:00",
+        "lat": "47.55682",
+        "long": "19.08918",
+        "name": "Arany Horgony Pharmacy",
+        "phone": "+36 1 389-4079",
+        "price": "",
+        "url": ""
+      },
+      "kind": "listing",
+      "price": null,
+      "raw_fields": {
+        "address": "IV. Pozsonyi utca 19.",
+        "alt": "Arany Horgony Gyógyszertár",
+        "content": "Újpest district signed Pharmacy for 24/7 'on duty'.",
+        "directions": "[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' and tram 12, 14 to 'Tél utca / Pozsonyi utca'",
+        "email": "",
+        "fax": "",
+        "hours": "Mon-Fri 08:00-20:00, Sat 8:00-13:00",
+        "lat": "47.55682",
+        "long": "19.08918",
+        "name": "Arany Horgony Pharmacy",
+        "phone": "+36 1 389-4079",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "Pharmacies"
+      ],
+      "source_wikitext": "{{listing\n| name=Arany Horgony Pharmacy | alt=Arany Horgony Gyógyszertár | url= | email=\n| address=IV. Pozsonyi utca 19. | lat=47.55682 | long=19.08918 | directions=[[File:Budapest M3 Metro.svg|30px]] 'Újpest-központ' and tram 12, 14 to 'Tél utca / Pozsonyi utca'\n| phone=+36 1 389-4079| fax= | hours=Mon-Fri 08:00-20:00, Sat 8:00-13:00 | price=\n| content=Újpest district signed Pharmacy for 24/7 'on duty'.\n}}"
+    }
+  ],
+  "page_kind": "district",
+  "parser_version": "1.0.1",
+  "provenance": {
+    "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396095&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "attribution": "Budapest/North Pest — Wikivoyage contributors; see source history for authors.",
+    "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FNorth+Pest&action=history",
+    "license": {
+      "name": "Creative Commons Attribution-Share Alike 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+    "page_id": 137448,
+    "raw_path": "raw/api/b191e5a4de2555f8-36c54c02c4915af51c43a25371244e2b91cf83ec588a27baf17f721375430b5e.json",
+    "raw_sha256": "36c54c02c4915af51c43a25371244e2b91cf83ec588a27baf17f721375430b5e",
+    "retrieved_at": "2026-11-28T23:03:09.915458+00:00",
+    "revision_id": 5396095,
+    "revision_timestamp": "2026-10-20T00:24:12Z",
+    "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396095",
+    "source": "Wikivoyage",
+    "source_url": "https://en.wikivoyage.org/wiki/Budapest/North_Pest",
+    "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+  },
+  "schema_version": 1,
+  "sections": [
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "North Pest is in Budapest. It is formed by two districts. One of them is Újpest (German: Neu-Pest, English: New Pest), the 4th District in Budapest. The name Újpest means \"new Pest\" because the city was formed on the border of the city of Pest in 1838. Újpest was a village for six decades until 1907 when it became a town. In 1950, the town was unified with Budapest to form Greater Budapest. The main road #2 leading towards Vác. Northern tip of the 4th District is the newest Budapest bridge, the Megyeri bridge which give a short connection to Budakalász village just off from Óbuda. The other district is the 15th district, where Rákospalota and Pestújhely did not belong to Budapest until 1950. Rákospalota existed as Nyír-Palota in the 13th century. Újpalota was constructed in the 1960s-1970s as a large warren of the 15th district."
+        }
+      ],
+      "heading": "Introduction",
+      "level": 0,
+      "path": []
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Understand",
+      "level": 2,
+      "path": [
+        "Understand"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Újpest: the largest part of the district, which gave the name to the 4th District."
+        },
+        {
+          "kind": "list_item",
+          "text": "Megyer."
+        },
+        {
+          "kind": "list_item",
+          "text": "Káposztásmegyer."
+        },
+        {
+          "kind": "list_item",
+          "text": "Istvántelek: a train stop is here. A great agricultural charity institution with an educational model farm (for orphans) was founded here in 1887, by Count István Károlyi (who gave the name to this neighborhood)."
+        },
+        {
+          "kind": "list_item",
+          "text": "Székesdűlő."
+        },
+        {
+          "kind": "list_item",
+          "text": "Népsziget island (the northern tip)."
+        }
+      ],
+      "heading": "Neighborhoods in Újpest",
+      "level": 3,
+      "path": [
+        "Understand",
+        "Neighborhoods in Újpest"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Rákospalota: The largest part of the district, and the oldest area in the district."
+        },
+        {
+          "kind": "list_item",
+          "text": "Pestújhely: It has some churches and small churches."
+        },
+        {
+          "kind": "list_item",
+          "text": "Újpalota: It is the largest warren of the district."
+        }
+      ],
+      "heading": "Neighbourhoods in 15th District",
+      "level": 3,
+      "path": [
+        "Understand",
+        "Neighbourhoods in 15th District"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Get in",
+      "level": 2,
+      "path": [
+        "Get in"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Újpest-Városkapu Bus Station. Budapest, Újpest-Városkapu autóbusz-állomás. Balzsam utca. northernmost stop of 'Újpest-városkapu' metro station; also here is the 'Újpest' train stop. Suburban buses terminated here:#300-303 to Vác via Budakeszi, #308-311 to Fót, #312 Nézsa via Penc #313 Püspökszilágy via Vácrátot, #316 Galgamácsa via Fót and Veresegyház, 317 Gödöllő via Fót and Mogyorod, 320 Fót and Mogyorod, #872 Szentendre Bus Station connection to lines #880-889 to Esztergom (from Szentendre) via Leányfalu, Visegrád, #890 Tahitótfalu (31 km, hourly, one hour) via Szentendre, #893 Surány (daily, 1 hr 15 min) via Szentendre (from Szentendre 6-8 per day). Long distance buses: #1010-1012 Salgótarján via Vác, Rétság, Balassagyarmat, Szécsény, #1013 twice a day only to Balassagyarmat via Rétság. - Northern Pest -Vác Area bus lines network map (PDF)."
+        }
+      ],
+      "heading": "By bus",
+      "level": 3,
+      "path": [
+        "Get in",
+        "By bus"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "The Esztergom-Budapest railway line affected the northern border of the district 13th. There are two smaller train stops. Újpest-Városkapu and Budapest-Angyalföld stations could be useful for travel to Óbuda (via Újpest Rail Bridge) or exploring the Danube Bend western part and give some jumping off point to Pilis Mountain for some nice walking tours. Budapest–Vác–Szob and Budapest–Vácrátót–Vác railway lines passed the eastern side of the 4th District, here is two smaller train stops Istvántelek and Rákospalota-Újpest."
+        },
+        {
+          "kind": "list_item",
+          "text": "'Újpest, Árpád út' Boat Station. Újpest, Árpád út hajóállomás. 'Újpest-városkapu', bus 104, 104A, 196, 204"
+        }
+      ],
+      "heading": "By rail",
+      "level": 3,
+      "path": [
+        "Get in",
+        "By rail"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "By public transport",
+      "level": 3,
+      "path": [
+        "Get in",
+        "By public transport"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "The north–south (No. 3, marked blue) metro line terminates at Újpest központ station."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Surface public transport lines in Újpest / Káposztásmegyer:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Tram 12 and 14."
+        },
+        {
+          "kind": "list_item",
+          "text": "Bus 20E, 25, 30, 30A, 96, 104, 104A, 120, 121, 122E, 126, 147, 170, 196, 196A, 204, 220, 230, 270, 296, 296A"
+        },
+        {
+          "kind": "list_item",
+          "text": "Night lines: 914, 914A, 930, 950, 950A, 996, 996A"
+        },
+        {
+          "kind": "list_item",
+          "text": "Volánbusz lines (selected): #300 (to Vác), 317 (to Gödöllő passing Mogyoród, Formula One Race Track), 320 (Mogyoród), 872 (Szentendre), 880 (via Szentendre to Esztergom), 882 (via Szentendre to Visegrád), 884 (via Szentendre to Dunabogdány), 889 (via Szentendre to Pilismarót), 890 (via Szentendre to Tahitótfalu, Váci ferry boat pier), 893 (via Szentendre to Surány)."
+        },
+        {
+          "kind": "list_item",
+          "text": "Bus 204, 296 use the Megyeri Bridge connecting north Pest with Békásmegyer (3rd District)"
+        }
+      ],
+      "heading": "In the 4th District",
+      "level": 4,
+      "path": [
+        "Get in",
+        "By public transport",
+        "In the 4th District"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "The main route of the 15th district is the Szentmihályi út, it is the busiest road there. The highway M3 passes through the district, at Szerencs utca intersection there is a bus stop for long-distance buses (going to Salgótarján, Hatvan, Gyöngyös, Eger)."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Surface public transport lines in Rákospalota / Újpalota / Pestújhely:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Tram lines: 12, 62, 62A, 69."
+        },
+        {
+          "kind": "list_item",
+          "text": "Bus lines: 5, 7, 7E, 8E, 25, 46, 96, 104, 104A, 108E, 124, 125, 125B, 130, 133E, 146, 170, 175, 196, 196A, 204, 225, 231, 231B, 270, 277, 296, 296A."
+        },
+        {
+          "kind": "list_item",
+          "text": "Night lines: 950, 950A, 973, 979, 996, 996A."
+        },
+        {
+          "kind": "list_item",
+          "text": "Volánbusz lines (which are not going on the highway M3): 308-309(via Dunakeszi and Fót then back to Budapest), 310-311(reversed 308-309), 313(via Őrbottyán and Vácrátót to Püspökszilágy), 314(via Őrbottyán, Vácrátót and Vácduka to Vác), 315 (via Őrbottyán, Váchartyán to Püspökszilágy), 316(via Őrbottyán, Galgagyörk, Acsa to Bercel or to Nógrádkövesd), 317(from Gödöllő via Mogyoród, Fót to Budapest), 318-319(via Fót and Veresegyháza to Galgamácsa), 320 (via Fót to Mogyoród), 321 (via Hungaroring to Mogyoród)"
+        }
+      ],
+      "heading": "In the 15th District",
+      "level": 4,
+      "path": [
+        "Get in",
+        "By public transport",
+        "In the 15th District"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "See",
+      "level": 2,
+      "path": [
+        "See"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "This is the traditional name of the IV. district. The postal code is H-104X."
+        },
+        {
+          "kind": "list_item",
+          "text": "Ady Endre Cultural Center and Theatre. Ady Endre Művelődési Ház, Újpest Színház. http://www.ujkk.hu. ady@ujkk.hu. IV. Tavasz utca 4.. Újpest-központ. +36 1 231-6000"
+        },
+        {
+          "kind": "list_item",
+          "text": "Loverseny Square Community House. Lóverseny tér Közösségi ház. http://ujkk.hu/1/index.php/kozossegi-haz.html December 2020. kozossegi@ujkk.hu. IV. Lóverseny tér 6.. tram: 14 to stop 'Óceán árok'. +36 1 380-6760"
+        },
+        {
+          "kind": "list_item",
+          "text": "Local History Collection of Újpest. Újpesti Helytörténeti Gyűjtemény. helytorteneti@ujkk.hu. IV. Berda József utca 48.. 'Újpest-központ' further tram: 12, 14 to 'Tél utca'. +36 1 370-0652. +36 1 3695351. Tue-Fri 10:00-17:00, Sat 10:00-14:00. Admission: Free. The local history collection shows the history of Újpest. The exhibition can be viewed from the town's articles of association, Lajos Kossuth (former governor) honorary citizen charter, historical maps, 1906, military-style saddle and the Guild flag of carpenters."
+        },
+        {
+          "kind": "list_item",
+          "text": "Wax Cultural factory. WAX KULTÚRGYÁR. http://www.waxbudapest.com December 2020. info@waxbudapest.hu. IV. József Attila utca 4-6.. 'Újpest-városkapu'. +36 1 786 6041"
+        },
+        {
+          "kind": "list_item",
+          "text": "Karinthy Frigyes Cultural Center. Karinthy Frigyes Művelődési Ház. http://ujkk.hu/1/index.php/karinthy.html December 2020. karinthy@ujkk.hu. IV. Hajló utca 2-8.. 'Újpest-központ' further tram: 14 to stop 'Óceán árok'. +36 1 380-6163"
+        },
+        {
+          "kind": "list_item",
+          "text": "New Pest Galerie. http://ujkk.hu/1/index.php/polgar-centrum.html December 2020. polgar@ujkk.hu. IV. Árpád út 66.. 'Újpest-központ'. +36 1 379-3114. Opening hours of exhibition halls: Tue-Fri 11:00-18:00, Sat 09:00-18:00, Sun Mon closed. The Újpest gallery is a branch of the Ady Endre Cultural Centre. Hungarian and international contemporary art exhibitions are shown here. Periodic,architecture, photography and applied art exhibitions."
+        },
+        {
+          "kind": "list_item",
+          "text": "Clarisseum (Saint Stephen) Parish. Clarisseum (Szent István király) Plébánia. clarisseum@freemail.hu. IV. Árpád út 199.. 'Újpest-központ' further bus 104, 121, 170 to 'Viztorony'. +36 1 369-1904"
+        },
+        {
+          "kind": "list_item",
+          "text": "Holy Trinity Parish of Káposztásmegyer. Káposztásmegyeri Szentháromság Plébánia. http://www.kapmegyer.hu. tomkaf@t-online.hu. IV. Tóth Aladár utca 2-4. entry from Nádasdy Kálmán utca 2-4.. 'Újpest-központ' further tram 14 to 'Járműtelep utca'. +36 1 230-2687"
+        },
+        {
+          "kind": "list_item",
+          "text": "Saint Stephen Parish of Újpest-Kertváros. Újpest- Kertvárosi Szent István Plébánia. http://www.ujpestkertvaros.hu. palyi.lasz@gmail.com. IV. Rákóczi tér 4-8.. From 'Újpest-központ' take bus 220 to 'Szent László tér'. +36 1 369-0393. built in neo-Romanesque style between 1942 and 1946."
+        },
+        {
+          "kind": "list_item",
+          "text": "Megyer Parish. Megyeri Plebania. http://www.megyeriplebania.hu May 2020 December 2020. szikisa@gmail.com. IV. Aschner Lipót tér 10.. Bus 30, 30A, 96, 122E, 147, 196, 230 to stop 'Megyeri út / Fóti út'. +36 1 231-0603"
+        },
+        {
+          "kind": "list_item",
+          "text": "St. Joseph Parish and Church. Szent József plébánia és Egyházközség. http://www.szentjozsef.hu. piczy@mailbox.hu. IV. Nap utca 15.. From 'Újpest-központ' take tram 12, 14 to 'Angyalföld kocsiszín'. +36 1 389-0381"
+        },
+        {
+          "kind": "list_item",
+          "text": "Queen of Heavens Parish. Újpesti Egek Kiralynéja Főplébánia. http://www.egekkiralyneja.hu. iroda@egekkiralyneja.hu. IV. Szent István tér 13.. behind City Hall. - 'Újpest-központ'. +36 1 369-28-95. Masses: Sun 9:00, 11:00, 18:00; Mon Tue Wed 18:00; Thu 07:30; Fri 07:30, 17:30, 18:00; Sat 07:30, 08:00-12:00, 18:00,. It was the first Catholic church in the township. In historic Újpest neighborhoods of District 4th. The parish building was built in 1873, and with it, a school building as well. The parish church was built up between 1875 and 1881. The tower and the two side nave built before the World War I."
+        },
+        {
+          "kind": "list_item",
+          "text": "Greek Catholic Church of Újpest. Újpesti GöRÖG Katolikus Templom. legezajozsef@freemail.hu. IV. Árpád út 67. 1st.fl. Apt.7. - 'Újpest-központ'. +36 20 370-8030"
+        },
+        {
+          "kind": "list_item",
+          "text": "Újpest Reformed Church. Újpesti-Belsővárosi Református Templom. http://www.ubre.hu. lorant.ubre@gmail.com. IV. Szent István tér 24.. 'Újpest-központ' 300m. +36 1 369-6222, +36 30 218 9569 (Mobil). Ministry open: Mon 10:30-13:00, Tue 09:00-13:00, Thu 14:00-18:00, Fri 9:00-13:00; summer: Mon 09:00-13:00, Tue Fri closed, Thu 14:00-18:00. The Community of Budapest-Újpest Inner City Reformed Church or the 'Congregation' is date back to year 1873. The church was built in 1878; then turn completed the vicarage, the church house and other buildings. Simple, airy, light inside room."
+        },
+        {
+          "kind": "list_item",
+          "text": "Reformed Church of Káposztásmegyer. Káposztásmegyeri Református Templom. http://www.refkap.hu. refkap@freemail.hu. IV. Bőröndös utca 17.. 'Újpest-központ' further tram: 14 to 'Bőröndös utca'. +36 1 230-4530"
+        },
+        {
+          "kind": "list_item",
+          "text": "Presbyterian Church of Újpest-Újváros. Újpest-Újvárosi Református Templom. http://www.ujpestujvaros.blogspot.com. ujpujvref@gmail.com. IV. Attila utca 118.. 'Újpest-központ' further 30, 30A, 230 to 'Türr István utca / Nádor utca'. +36 1 369-8446"
+        },
+        {
+          "kind": "list_item",
+          "text": "Lutheran Church of Újpest. Újpesti Evangélikus Templom. http://www.ujpest.lutheran.hu. ujpestipap@gmail.com. IV. Lebstück Mária utca 36-38.. 'Újpest-központ' 500m. +36 20-824-4138. A modern renaissance, single nave, mid-tower church. Built in 1874, to height of the neighboring houses used bricks. The bell tower is made of iron. Enlarged in 1902. Its present form won in 1911. Entrance faced to the Lebstück Maria St. Inside one of the main sight is the Mauracher organ in 1928."
+        },
+        {
+          "kind": "list_item",
+          "text": "Baptist Church of Ujpest. Újpesti Baptista Gyülekezet. http://www.ujpest.baptist.hu. meko@baptist.hu. IV. Kassai utca 26.. 'Újpest-központ' 300m. +36 1 272-0433"
+        },
+        {
+          "kind": "list_item",
+          "text": "Újpest-Rákospalota synagogue. Újpest-Rákospalota zsinagóga. http://www.ujpestizsinagoga.hu. ujpestizsidok@gmail.com. IV. Berzeviczy Gergely utca 8.. 'Újpest-központ' 500m. +36 1 369-0827. A Neolog Judaism synagogue. The Romantic-style edifice was built in 1866 and holds 1,000 seats. The memorial, which was unveiled by Hungarian President Zoltán Tildy, is a wall with names of the 17,000 Jewish Ujpest residents that were victims of the Holocaust."
+        },
+        {
+          "kind": "list_item",
+          "text": "Seventh-day Adventist Church of Ujpest. Hetednapi Adventista Egyház Újpesti Gyülekezete. http://www.evangelium.hu. simonlaszlo@adventista.hu. IV. Kordován tér 10.. 'Újpest-központ' further Tram 14 to 'Bőröndös utca'. +36 30-664-3282"
+        },
+        {
+          "kind": "list_item",
+          "text": "Mantra Buddhist Community. Mantra buddhista Egyházközség. http://www.buddhistaegyhaz.hu. buddhistaegyhaz@gmail.com. IV. Szent László tér 7.. Bus 96 to 'Szent László tér'. +36 1 780-3269, +36 20 437-1564"
+        },
+        {
+          "kind": "list_item",
+          "text": "Water Tower. Víztorony. IV. Árpád út, ~187. 'Újpest-központ' further bus 104, 104A, 170, 196, 196A, 204, 270 to 'Víztorony'. 24/7 outside. Free. This is a symbol of Ujpest district. Built in 1911-12, by plans of Mihailich Gyozo and Dummerling Odon. The water tower of Ujpest is a 1,500 m³, built by an 'Intze system iron-based pool', that is 15m in diameter. The water tower foundation is a 19 m diameter and 2.40 m thick concrete slab. Bottom of the tower, the main load-bearing section, partly made of a brick wall, and its sizes internal diameter: 9.50 m, Wall thickness: 1.80 m."
+        },
+        {
+          "kind": "list_item",
+          "text": "Megyeri Cemetery. Megyeri úti (Újpest) temető. http://btirt.hu. megyeritemeto@btirt.hu. IV. Megyeri út 49.. 'Újpest-központ' further bus 30, 30A, 230 to 'Megyeri temető'. +36 1 435 6060. Jan, Feb Oct: 07:30-17:00; Mar: 07:00-17:30; Apr Aug: 07:00-19:00; May-Jul: 07:00-20:00; Sep: 07:00-18:00; Nov-Dec 07:30-17:00. Opened in 1921. The territory former was part of Foti Rd's estate of count Laszlo Karolyi. The traffic is served on the nearby tram line. Today's funeral home was built in the early 1940s. From 1922 worked a horticulture in cemetery. The extra plant materials, above the local needs, used in urban public parks.The horticulture discontinued at the end of the 1980s, but instead was created two parcels traditional burial and cremation. The Central Cross, also known as the Cross of Everyone, is located on the road which lead from the main entrance to the funeral home. Here visitors can make their piety, commemorating their away resting relatives. Tomb of some famous person: Lebstück Mary Hussar lieutenant, a hero of the War of 1848-49: (#26 Parcel), Dr. Gyula Ugró, the first mayor of Újpest (#20 Parcel), Dr. Aladar Semsey Mayor (#22 Parcel), Olivér Halassy, Olympic champion (#22 Parcel), Lajos Mády, pastor of the Reformed Church (Megyeri Rd's crypt row), Celestin Pally, painter (#16 Parcel), Sebestyén Pécsi, organist: (#16 Parcel). The Megyeri cemetery is the fourth largest cemetery in Budapest by size."
+        },
+        {
+          "kind": "list_item",
+          "text": "World War I memorial in Újpest. I. világháborús emlékmű Újpesten. IV. Tanoda tér. 'Újpest-központ' 200 m. 24/7. Free"
+        },
+        {
+          "kind": "list_item",
+          "text": "Tavern of Megyer. Megyeri Csárda. IV. Váci út 102-104.. 'Újpest-központ' further Bus 104, 104A, 204 to 'Fóti út'. Protected monument"
+        },
+        {
+          "kind": "list_item",
+          "text": "Former Wolfner Leather Factory. Wolfner Bőrgyár. IV. József Attila utca 4-8.. : 'Újpest-Városkapu' 400 m north"
+        },
+        {
+          "kind": "list_item",
+          "text": "Courthouse of Újpest district. Újpesti Bíróság. http://birosag.hu. IV. Tavasz utca 21.. 'Újpest-központ'. +36 1 231 6700"
+        },
+        {
+          "kind": "list_item",
+          "text": "Stately (Újpesti) Department Store. Állami Áruház, Újpesti Áruház. István út 10.. 'Újpest-központ'"
+        }
+      ],
+      "heading": "Újpest",
+      "level": 3,
+      "path": [
+        "See",
+        "Újpest"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "District 15",
+      "level": 3,
+      "path": [
+        "See",
+        "District 15"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Synagogue of Rákospalota. Rákospalotai zsinagóga. XV."
+        },
+        {
+          "kind": "list_item",
+          "text": "Great Lutheran Church in Rákospalota. Rákospalotai evangélikus nagytemplom. XV."
+        },
+        {
+          "kind": "list_item",
+          "text": "Reformed Church in Rákospalota-Óváros. Rákospalota-óvárosi református templom. XV."
+        },
+        {
+          "kind": "list_item",
+          "text": "Reformed church in MÁV-telep. MÁV-telepi Református templom. XV."
+        },
+        {
+          "kind": "list_item",
+          "text": "Pestújhely-Újpalota Lutheran Church. Rakospalota evangelikus templom, Pestújhelyi-Újpalotai evangélikus templom. XV. Templom tér 10."
+        },
+        {
+          "kind": "list_item",
+          "text": "Holy Trinity church in Rákospalota. Szentháromság-templom Rákospalotán. XV.. Roman Catholic church"
+        },
+        {
+          "kind": "list_item",
+          "text": "Our Lady of Hungary church in Budapest District XV. Rákospalotai Magyarok Nagyasszonya főplébániatemplom. XV.. Monument #13946. - Roman Catholic church"
+        },
+        {
+          "kind": "list_item",
+          "text": "Roman Catholic church in Pestújhely. XV.. Roman Catholic church"
+        },
+        {
+          "kind": "list_item",
+          "text": "Church of the transfiguration of Jesus Christ. Római katolikus templom Újpalotán. XV.. Roman Catholic church"
+        }
+      ],
+      "heading": "Churches in District 15",
+      "level": 4,
+      "path": [
+        "See",
+        "District 15",
+        "Churches in District 15"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Rákospalotai Museum. Rákospalotai Helytörténeti Múzeum. http://www.rakospalotaimuzeum.hu/. mail@rakospalotaimuzeum.hu. XV. Pestújhelyi út 81.. From M 2 Astoria take bus 107 to stop Apolló utca and walk cca. 800m. +36 1 419-8216. The museum was established in 1960 a protected monument school building. This includes an ethnographic collection and a gallery (include the legacy of the painter, Viktor Madarász). Here held, since 2006, the 'one-day exhibition garden' events, when local fine and applied artists show their works."
+        },
+        {
+          "kind": "list_item",
+          "text": "Town Hall. Városháza. XV. Hubay Jenő tér"
+        },
+        {
+          "kind": "list_item",
+          "text": "The 'skyscraper' of Újpalota. Újpalotai magasház. XV. An 18 storey building."
+        },
+        {
+          "kind": "list_item",
+          "text": "WW I memorial. Első világháborús emlékmű. XV.. Before the Town Hall"
+        },
+        {
+          "kind": "list_item",
+          "text": "Monument #16308. XV. Őrjárat utca 1-3."
+        },
+        {
+          "kind": "list_item",
+          "text": "Building complex of Girls' Educational Institute. Rákospalotai Leánynevelő Intézet épületegyüttese. XV. Pozsony utca 36.. Monument #1243"
+        }
+      ],
+      "heading": "Other sights in District 15",
+      "level": 4,
+      "path": [
+        "See",
+        "District 15",
+        "Other sights in District 15"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Halassy Olivér Swimming Pool. Halassy Olivér Uszoda, Újpest. http://haloujpest.hu/. info@haloujpest.hu. IV. Tóth Aladár utca 16-18.. 'Újpest-központ' further tram 14 to 'Járműtelep utca'. +36 1 696 1641. Mon-Fri 06:00-20:00, Sat 08:00-20:00, Sun 08:00-14:00"
+        },
+        {
+          "kind": "list_item",
+          "text": "Halassy Olivér Sport Centrum. http://madarfeszekakademia.hu/. sporttitkarsag@halassysport.hu. IV. Pozsonyi utca 4/C.. 'Újpest-központ' further tram 12, 14 to 'Tél utca / Pozsonyi utca'. +36 1 369-2118. Sports Hall: 06.00-23:30, Body room: 06:00-23:00, Bowling: 06:00-23:00, Small rooms (art movement, facing room): 06:00-23:00"
+        },
+        {
+          "kind": "list_item",
+          "text": "Hungaroring is a motor-racing circuit that hosts Formula One and other big events. It's near the suburb of Mogyoród. The next F1 races are 28-31 July 2022."
+        }
+      ],
+      "heading": "Do",
+      "level": 2,
+      "path": [
+        "Do"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Buy",
+      "level": 2,
+      "path": [
+        "Buy"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "OTP Bank. https://www.otpbank.hu/portal/en/Home. IV. Erzsébet utca 50.. 'Újpest-központ' station and walk or further bus 104, 104A, 120, 170, 204, 950, 950A, 996, 996A (one stop) to 'Erzsébet utca'. +36 1 366 6388. +36 1 2312119. Mon 7:45-18:00 Tue, Wed, Thu 07:45-17:00, Fri 7:45-16:00. Traded Currencies: USD, EUR. Other units in district 4th and 13th: IV. Árpád út 63-65., # IV. Kordován tér 4., # XIII. Babér utca 9., # XIII. Váci út 23-27., # XIII. Váci út 9-15., # XIII. Tátra utca 10., # XIII. Lehel utca 74-76., # XIII. Pozsonyi út 38., # XIII. Népfürdő utca 22. (Duna Tower)."
+        },
+        {
+          "kind": "list_item",
+          "text": "MKB Bank. Magyar Külkereskedelmi Bank. https://www.mkb.hu/lakossagi. info@mkb.hu. IV. Árpád út 183−185.. 'Újpest-központ' station and walk or further bus 104, 104A, 170, 196, 196A, 204, 270, 950, 950A, 996, 996A to stop 'Víztorony'. +36 40 333666. Mon-Thu 10:00-18:00, Fri 10:00-17:00. +Other units: XIII. Váci út 178.(Duna Plaza Shopping Centre, first floor 35)., XIII. Dévai utca 23. - General branches M 08:00-17:30, Tu-Th 08:00-16:30, F 08:00-15:00, Central Business branches M-Th 10:00-18:00, F 10:00-17:00."
+        }
+      ],
+      "heading": "Banks",
+      "level": 3,
+      "path": [
+        "Buy",
+        "Banks"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Farmers Market of Ujpest. Újpesti Piac. IV. Szent István tér. 'Újpest-központ' 300m"
+        }
+      ],
+      "heading": "Markets",
+      "level": 3,
+      "path": [
+        "Buy",
+        "Markets"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Árpád Shopping Center. Árpád Üzletház. IV, Árpád út 112.. 'Újpest-központ' and walk or further bus 104, 104A, 170, 196, 196A, 204, 270, 950, 950A, 996, 996A to stop 'Árpád üzletház'. +36 1 360 2266. CBA supermarket, Árpád PharmacyDecember 2020"
+        },
+        {
+          "kind": "list_item",
+          "text": "Asia Center. http://www.asiacenter.hu. asiacenter@asiacenter.hu. XV. Szentmihályi út 167-169.. From 'Keleti pályaudvar' take bus 7, 7E, 8E, 108E, 133E to stop 'Újpalota, Nyírpalota út' and walk 10 min. +36 1 688 8888. +36 1 688 8889. Daily 10:00–19:00. AsiaCenter operates a representative office in China to support its project of the China Brand Trade Center. General services: Free access for disabled persons and free parking, air-conditioning, security service, information desks, restaurants, cafés, bank, money exchange booths, airline ticket office and car rental services in house."
+        },
+        {
+          "kind": "list_item",
+          "text": "Pólus Center. http://www.polus.hu. polus@cbre.com. XV. Szentmihályi út 131.. From 'Keleti pályaudvar' take bus 7, 7E, 8E, 108E, 133E to stop 'Újpalota, Nyírpalota út' and walk 10 min. +36 1 4152134, +36 1 415 2114 (Information). Stores: Daily 10:00 to 20:00; restaurants, movie theater: Sun-Thu 10:00-24:00, Fri Sat 10:00-02:00; ice rink: daily 09:00-23:00, Tesco Hypermarket 24/7. 149 stores, 23 restaurants and cafes, 18 service units, five entertainment place (5D movie, playground, sport center)."
+        }
+      ],
+      "heading": "Malls and department stores",
+      "level": 3,
+      "path": [
+        "Buy",
+        "Malls and department stores"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "CBA Supermarket. http://www.cba.hu/. IV. István utca. 'Újpest-központ' 150 m"
+        },
+        {
+          "kind": "list_item",
+          "text": "Real. Reál élelmiszer. http://real.hu/. mail@real.hu. IV. Szilágyi út 1. (T: 37 507020). Near to Rákospalota-Újpest train station, 'Újpest-központ' further tram 12, 14 to stop 'Rákospalota-Újpest vasútállomás'. Daily. Discount store chain. More unit in district 13th: : XIII. Jászai Mari tér 5. (T: +36 20 9424630), Szent István körút 6. (T: +36 1 4763685, +36 1 4763686), Gömb utca 2/a. (T: +36 1 2370235), Fiastyúk utca 61. (T: +36 70 6328365)."
+        },
+        {
+          "kind": "list_item",
+          "text": "Penny Market. Penny Market diszkontáruház. http://www.penny.hu/Homepage/Homepage_kw29/pe_Home.aspx. ugyfelszolgalat@penny.hu. XV. Régi Fóti út 66-68.. Bus 5, 96, 124, 296, 296A to stop 'Illyés Gyula utca' or bus 196, 196A, 225, 231, 231B to stop 'Szentmihályi út'. +36 29 339345. Mon-Sat 07:00-22:00, Sun 07:00-21:00. Discount store chain. More unit:X. Kőrösi Csoma Sándor út 42. (M-Sa 07:00-21:00, Su 07:00-20:00, X. Sibrik Miklós út 23. (M-Sa 07:00-21:00, Su 07:00-20:00), XIV. Füredi utca 37. (M-Sa 07:00-22:00, Su 07:00-21:00), XVIII. Margó Tivadar utca 31.(M-Sa 07:00-22:00, Su 07:00-21:00), XIX. Ady Endre út 32-40. (M-Sa 07:00-20:00, Su 07:00-20:00), XX. Topánka utca 7. (M-Sa 06:00-22:00, Su 07:00-20:00), XXI. Kossuth Lajos utca 69. (M-Sa 07:00-20:00, Su 07:00-20:00)."
+        }
+      ],
+      "heading": "Supermarkets",
+      "level": 3,
+      "path": [
+        "Buy",
+        "Supermarkets"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Baumax store. Baumax barkácsáruház. http://baumax.hu/c/cms/frontpage December 2020. IV. Váci út 60-62.. Next to Tesco Graham. Mon-Sat 07:00-20.00, Sun 08.00-18.00. Garden Centre, Paint Mixing Centre, Carpet Center, Building Material Centre more units- XVII. Pesti út 2 (M-Sa 07:00-20:00, Su 08:00-18:00), - XVIII. Üllői út 661. (M-Sa 07:00-20:00, Su 08:00-18:00), - XXI. Csepel, II. Rákóczi Ferenc út 277. (M-Sa 07:00-20:00, Su 08:00-18:00)"
+        }
+      ],
+      "heading": "Other stores",
+      "level": 3,
+      "path": [
+        "Buy",
+        "Other stores"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Tesco hypermarket. Tesco hipermarket. http://tesco.hu/akcios-termekek. IV. Garam utca 3.. 'Újpest-városkapu'. +36 20 8270000. daily 06:00-22:00. Services: Wi-Fi, Credit card payment, ATMs, meat countertop, fresh bakery products, F & F clothing department, gift package making and packaging, free parking, home delivery."
+        }
+      ],
+      "heading": "Hypermarkets",
+      "level": 3,
+      "path": [
+        "Buy",
+        "Hypermarkets"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Eat",
+      "level": 2,
+      "path": [
+        "Eat"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Bambi Ice Cream. Bambi fagyizó. IV. Berda József utca 50-54.. 'Újpest-központ' further tram: 14 to Tél utca. +36 30 566-5364. Daily 10:00-20:00"
+        },
+        {
+          "kind": "list_item",
+          "text": "Vadgesztenye Confectionary. Vadgesztenye Cukrászda. http://www.vadgesztenyecuki.hu/. IV. Telkes utca 14.. Telkes utca 14 and Vadgesztenye utca corner. - 'Újpest-központ' further bus 220 to 'Nádor utca' or 'Bucka utca'. +36 1 233 1380. Mon-Fri 11:00-19:00, Sat Sun 10:00-19:00"
+        }
+      ],
+      "heading": "Confectionaries",
+      "level": 3,
+      "path": [
+        "Eat",
+        "Confectionaries"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Under Ft2000 Ft2000-3500 Above Ft3500"
+        }
+      ],
+      "heading": "Restaurants",
+      "level": 3,
+      "path": [
+        "Eat",
+        "Restaurants"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Central Bistro. Központ Bisztró. http://kozpontbisztro.hu/. IV. Szent István tér 1.. 'Újpest-központ' 400 m. +36 20 912 7596. Mon-Fri 12:00-22:00, Sat Sun 12:00-24:00"
+        },
+        {
+          "kind": "list_item",
+          "text": "Csupa Csibe Chicken. Csupa Csibe Csirke-Falatozó. http://www.csupacsibe.hu/. IV. Árpád út 98.. 'Újpest-központ' 300 m east. Mon-Fri 10:00-17:00. Fried chicken 220-350 Ft per 100 g. Delivery available."
+        }
+      ],
+      "heading": "Budget",
+      "level": 4,
+      "path": [
+        "Eat",
+        "Restaurants",
+        "Budget"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Drink",
+      "level": 2,
+      "path": [
+        "Drink"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Hotel Karin. http://karinhotel.hu/. karinhotel@t-online.hu. IV. Fóti út 75.. 8 km N of centre. From Újpest-Központ metro station take bus 30, 30A, 147 or 230 to 'Baross utca / Fóti út' stop. +36 1 370 4731. +36 1 231 0146, +36 1 231 0147. sgl/dbl/tpl from €52/57/64. 3-star with 20 a/c, dbl. rooms. With restaurant & pizzeria."
+        }
+      ],
+      "heading": "Sleep",
+      "level": 2,
+      "path": [
+        "Sleep"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Arany Horgony Pharmacy. Arany Horgony Gyógyszertár. IV. Pozsonyi utca 19.. 'Újpest-központ' and tram 12, 14 to 'Tél utca / Pozsonyi utca'. +36 1 389-4079. Mon-Fri 08:00-20:00, Sat 8:00-13:00. Újpest district signed Pharmacy for 24/7 'on duty'."
+        },
+        {
+          "kind": "list_item",
+          "text": "Újpesti 0-24 Pharmacy (Gyógyszertár), IV, 1047, Attila utca 12-18 B épület földszint 4. +36 1 426 4378"
+        }
+      ],
+      "heading": "Pharmacies",
+      "level": 2,
+      "path": [
+        "Pharmacies"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Connect",
+      "level": 2,
+      "path": [
+        "Connect"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Post Office (Posta), IV. István út 18."
+        },
+        {
+          "kind": "list_item",
+          "text": "Post Office (Posta), IV. Árpád út 112."
+        }
+      ],
+      "heading": "Post offices",
+      "level": 3,
+      "path": [
+        "Connect",
+        "Post offices"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Wi-Fi hotspot points of Budapest"
+        }
+      ],
+      "heading": "Internet",
+      "level": 2,
+      "path": [
+        "Internet"
+      ]
+    }
+  ],
+  "statistics": {
+    "blocks": 95,
+    "listings": 65,
+    "priced_listings": 5,
+    "sections": 33
+  },
+  "title": "Budapest/North Pest"
+}

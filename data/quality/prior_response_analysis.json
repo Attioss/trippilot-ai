@@ -1,0 +1,1743 @@
+{
+  "cases": [
+    {
+      "analysis": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [],
+        "currency": null,
+        "dates": null,
+        "days": null,
+        "destination": "Budapest",
+        "itinerary": false,
+        "needs_budget": false,
+        "needs_knowledge": true,
+        "preferences": [],
+        "travelers": null
+      },
+      "answer": "Some altered or invalid source selections were rejected; only exact validated excerpts are shown.\n\nSzechenyi Chain Bridge: “The bridge has the name of István Széchenyi, a major supporter of its construction, attached to it, but is most commonly known as the Chain Bridge.” [eca2658e08dcebce04dc5a9ba8dce7b5d77e6ec336349c1194348143cf0e583e] [Budapest/Belváros](https://en.wikivoyage.org/w/index.php?oldid=5434259)\n\nSzechenyi Chain Bridge: “Its decorations made of cast iron, and its construction, radiating calm dignity and balance, have elevated the Chain Bridge to a high stature in Europe.” [eca2658e08dcebce04dc5a9ba8dce7b5d77e6ec336349c1194348143cf0e583e] [Budapest/Belváros](https://en.wikivoyage.org/w/index.php?oldid=5434259)\n\nChain Bridge: “Completed in 1849, this is the oldest permanent bridge over the Danube.” [c88b286eaee5d085ffe5dcbb7759d6f547a1d01fc5d4aac185911eb87bd29c95] [Budapest](https://en.wikivoyage.org/w/index.php?oldid=5443464)\n\nChain Bridge: “arguably most beautiful and certainly the most photographed of Budapest's bridges, floodlit at night.” [c88b286eaee5d085ffe5dcbb7759d6f547a1d01fc5d4aac185911eb87bd29c95] [Budapest](https://en.wikivoyage.org/w/index.php?oldid=5443464)\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.",
+      "case_id": "f01",
+      "errors": [],
+      "grades": [
+        {
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "eca2658e08dcebce04dc5a9ba8dce7b5d77e6ec336349c1194348143cf0e583e",
+                "c2": "e021fa2640a4375978debda85b155db893903d911b61128dffae79ac18357d98",
+                "c3": "c88b286eaee5d085ffe5dcbb7759d6f547a1d01fc5d4aac185911eb87bd29c95",
+                "c4": "8617fb10e340b8c158c0c6a727e836eebad6e9bfdc71caa4ea9d0125463055a3",
+                "c5": "25084bb64f0900baec6bc1d58edde0fa4d299f7a7f0d67f7812768393166c9ed"
+              },
+              "model_grade": {
+                "needs_clarification": false,
+                "relevant_chunk_ids": [
+                  "c1",
+                  "c2",
+                  "c3",
+                  "c4"
+                ],
+                "sufficient": true,
+                "summary": "The Szechenyi Chain Bridge is historically significant as the first permanent bridge in Budapest, symbolizing advancement and national awakening, and was completed in 1849.",
+                "unmet_constraints": []
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "eca2658e08dcebce04dc5a9ba8dce7b5d77e6ec336349c1194348143cf0e583e",
+                "e021fa2640a4375978debda85b155db893903d911b61128dffae79ac18357d98",
+                "c88b286eaee5d085ffe5dcbb7759d6f547a1d01fc5d4aac185911eb87bd29c95",
+                "8617fb10e340b8c158c0c6a727e836eebad6e9bfdc71caa4ea9d0125463055a3"
+              ],
+              "sufficient": true,
+              "summary": "The Szechenyi Chain Bridge is historically significant as the first permanent bridge in Budapest, symbolizing advancement and national awakening, and was completed in 1849.",
+              "unmet_constraints": []
+            }
+          ],
+          "query": "What is historically significant about the Szechenyi Chain Bridge in Budapest?",
+          "summary": "4 evidence chunks support the original question under the recorded constraints."
+        }
+      ],
+      "plans": [
+        {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "task_001",
+              "query": "What is historically significant about the Szechenyi Chain Bridge in Budapest?",
+              "tool": "travel_knowledge"
+            }
+          ]
+        }
+      ],
+      "question": "What is historically significant about the Szechenyi Chain Bridge in Budapest?",
+      "status": "partial"
+    },
+    {
+      "analysis": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [],
+        "currency": null,
+        "dates": null,
+        "days": null,
+        "destination": "Budapest",
+        "itinerary": false,
+        "needs_budget": false,
+        "needs_knowledge": true,
+        "preferences": [],
+        "travelers": null
+      },
+      "answer": "Thermae Maiores: “Content: Outdoor exhibition shows the remains of the baths of the legionary fortress.” [1f443e18b7c55727fae4d0f1010af5a6e6730ab859f21a9413c3c9a2391047d8] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nHercules Villa: “Content: Exhibition shows the ruins of a villa from the Roman age.” [9dd259a57ab3c0d54ecdb827ab8985388d65b330dc5cdb9d424fc7498eb14cdc] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nHungaria bath: “Content: Once it was a traditional public bath. This was known as a Pest's third major bathhouse.” [debe2b8a313378c9454fe5a5b6c00090f99be3eae075cb492ef469d5850a6539] [Budapest/Erzsébetváros](https://en.wikivoyage.org/w/index.php?oldid=5396087)\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.",
+      "case_id": "f02",
+      "errors": [],
+      "grades": [
+        {
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "1f443e18b7c55727fae4d0f1010af5a6e6730ab859f21a9413c3c9a2391047d8",
+                "c2": "9dd259a57ab3c0d54ecdb827ab8985388d65b330dc5cdb9d424fc7498eb14cdc",
+                "c3": "07974e0a7d28a32a6242b89d88ab48b198b8dca6076af5f80cf6ce750da3305e",
+                "c4": "debe2b8a313378c9454fe5a5b6c00090f99be3eae075cb492ef469d5850a6539",
+                "c5": "aa551d56406147cfb06021786e68247441cb376532ca54dbc2497a26481c305f"
+              },
+              "model_grade": {
+                "needs_clarification": false,
+                "relevant_chunk_ids": [
+                  "c1",
+                  "c2",
+                  "c3",
+                  "c4",
+                  "c5"
+                ],
+                "sufficient": true,
+                "summary": "Evidence includes three archaeological sites in Budapest with Roman remains, including baths and villas, meeting the question's requirements.",
+                "unmet_constraints": []
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "1f443e18b7c55727fae4d0f1010af5a6e6730ab859f21a9413c3c9a2391047d8",
+                "9dd259a57ab3c0d54ecdb827ab8985388d65b330dc5cdb9d424fc7498eb14cdc",
+                "07974e0a7d28a32a6242b89d88ab48b198b8dca6076af5f80cf6ce750da3305e",
+                "debe2b8a313378c9454fe5a5b6c00090f99be3eae075cb492ef469d5850a6539",
+                "aa551d56406147cfb06021786e68247441cb376532ca54dbc2497a26481c305f"
+              ],
+              "sufficient": true,
+              "summary": "Evidence includes three archaeological sites in Budapest with Roman remains, including baths and villas, meeting the question's requirements.",
+              "unmet_constraints": []
+            }
+          ],
+          "query": "Which archaeological site in Budapest preserves Roman mosaics or ancient baths?",
+          "summary": "5 evidence chunks support the original question under the recorded constraints."
+        }
+      ],
+      "plans": [
+        {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "task_1",
+              "query": "Which archaeological site in Budapest preserves Roman mosaics or ancient baths?",
+              "tool": "travel_knowledge"
+            }
+          ]
+        }
+      ],
+      "question": "Which Budapest archaeological site preserves Roman mosaics or ancient baths?",
+      "status": "completed"
+    },
+    {
+      "analysis": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [],
+        "currency": null,
+        "dates": null,
+        "days": null,
+        "destination": "Budapest",
+        "itinerary": false,
+        "needs_budget": false,
+        "needs_knowledge": true,
+        "preferences": [],
+        "travelers": null
+      },
+      "answer": "Museum of Terror's House or House of Terror: “The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters.” [6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6] [Budapest/Terézváros](https://en.wikivoyage.org/w/index.php?oldid=5396099)\n\nMuseum of Terror's House or House of Terror: “In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here.” [6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6] [Budapest/Terézváros](https://en.wikivoyage.org/w/index.php?oldid=5396099)\n\nMuseum of Terror's House or House of Terror: “2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century.” [6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6] [Budapest/Terézváros](https://en.wikivoyage.org/w/index.php?oldid=5396099)\n\nMuseum of Terror's House or House of Terror: “You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.” [6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6] [Budapest/Terézváros](https://en.wikivoyage.org/w/index.php?oldid=5396099)\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.\n\nDestination defaults to the indexed Budapest corpus.",
+      "case_id": "f03",
+      "errors": [],
+      "grades": [
+        {
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+                "c2": "d66d2207b0d0faba40f9e51e1ca61672ee3a4f31a708b03453a4d04027360413",
+                "c3": "f80f4911e1f9ee1a88ebbb5f592547318a070be0ec48aae723fdbc1ab7f417cf",
+                "c4": "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3"
+              },
+              "model_grade": {
+                "needs_clarification": false,
+                "relevant_chunk_ids": [
+                  "c1"
+                ],
+                "sufficient": true,
+                "summary": "The House of Terror museum in Budapest provides information about Nazi and communist terror during Hungary's 20th century.",
+                "unmet_constraints": []
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6"
+              ],
+              "sufficient": true,
+              "summary": "The House of Terror museum in Budapest provides information about Nazi and communist terror during Hungary's 20th century.",
+              "unmet_constraints": []
+            }
+          ],
+          "query": "What can I learn about Hungarian twentieth-century history at the House of Terror museum in Budapest?",
+          "summary": "1 evidence chunks support the original question under the recorded constraints."
+        }
+      ],
+      "plans": [
+        {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "a1",
+              "query": "What can I learn about Hungarian twentieth-century history at the House of Terror museum in Budapest?",
+              "tool": "travel_knowledge"
+            }
+          ]
+        }
+      ],
+      "question": "What can I learn about Hungarian twentieth-century history at the House of Terror museum?",
+      "status": "completed"
+    },
+    {
+      "analysis": {
+        "budget": null,
+        "clarification": "Which metro line or station are you referring to?",
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [],
+        "currency": null,
+        "dates": null,
+        "days": null,
+        "destination": "Budapest",
+        "ignored_nonessential_clarification": "Which metro line or station are you referring to?",
+        "itinerary": false,
+        "needs_budget": false,
+        "needs_knowledge": true,
+        "preferences": [],
+        "travelers": null
+      },
+      "answer": "“To have a care-free trip throughout Budapest, always have a public transport ticket, pass or a Budapest Card, when using this service.” [a7c1021fcb9d670c6f2f70d38a7ecad39b405a1a874b7fa8777f7b06b82e9981] [Budapest](https://en.wikivoyage.org/w/index.php?oldid=5443464)\n\n“Usually ticket inspectors guard the entrances of the downward-moving escalators and they only let those passengers move further who show them their validated tickets or passes.” [d12b0eb0fe6eef624f3cab147a4673d2e928d0d6d025e50bba4f5278d1a469b1] [Budapest](https://en.wikivoyage.org/w/index.php?oldid=5443464)\n\n“The ticket must be validated before each ride.” [f483d6bc598db3476cd2e4fb735a2295648bc00962f8109964923e93f0b1e316] [Budapest](https://en.wikivoyage.org/w/index.php?oldid=5443464)\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.",
+      "case_id": "f04",
+      "errors": [],
+      "grades": [
+        {
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "a7c1021fcb9d670c6f2f70d38a7ecad39b405a1a874b7fa8777f7b06b82e9981",
+                "c2": "d12b0eb0fe6eef624f3cab147a4673d2e928d0d6d025e50bba4f5278d1a469b1",
+                "c3": "f483d6bc598db3476cd2e4fb735a2295648bc00962f8109964923e93f0b1e316",
+                "c4": "66c21f9722a62710af6561fafef24501eec7e1d0fd6887a5db65282ae7e8f073"
+              },
+              "model_grade": {
+                "needs_clarification": false,
+                "relevant_chunk_ids": [
+                  "c1",
+                  "c2",
+                  "c3"
+                ],
+                "sufficient": true,
+                "summary": "Evidence confirms validating tickets before boarding the Budapest metro, but does not specify exact locations or times for validation.",
+                "unmet_constraints": []
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "a7c1021fcb9d670c6f2f70d38a7ecad39b405a1a874b7fa8777f7b06b82e9981",
+                "d12b0eb0fe6eef624f3cab147a4673d2e928d0d6d025e50bba4f5278d1a469b1",
+                "f483d6bc598db3476cd2e4fb735a2295648bc00962f8109964923e93f0b1e316"
+              ],
+              "sufficient": true,
+              "summary": "Evidence confirms validating tickets before boarding the Budapest metro, but does not specify exact locations or times for validation.",
+              "unmet_constraints": []
+            }
+          ],
+          "query": "Where and when should I validate a single ticket when riding the Budapest metro?",
+          "summary": "3 evidence chunks support the original question under the recorded constraints."
+        }
+      ],
+      "plans": [
+        {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "a1",
+              "query": "Where and when should I validate a single ticket when riding the Budapest metro?",
+              "tool": "travel_knowledge"
+            }
+          ]
+        }
+      ],
+      "question": "Where and when should I validate a single ticket when riding the Budapest metro?",
+      "status": "completed"
+    },
+    {
+      "analysis": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [],
+        "currency": null,
+        "dates": null,
+        "days": null,
+        "destination": "Budapest",
+        "itinerary": false,
+        "needs_budget": false,
+        "needs_knowledge": true,
+        "preferences": [],
+        "travelers": null
+      },
+      "answer": "Lecsó Fast Food Restaurant: “The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended.” [6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2] [Budapest/Angyalföld](https://en.wikivoyage.org/w/index.php?oldid=5396078)\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.",
+      "case_id": "f05",
+      "errors": [],
+      "grades": [
+        {
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "518ba442d43d8cc845361c1e19348905afa0e056ffd1ce64144f53ee6169855e",
+                "c2": "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2",
+                "c3": "c95a03c6787047c4ac8808d5dd0320dc492a7316a196e1412c55a5d94fbdb292",
+                "c4": "f35ecd45332a6b3f007851b67a04ec74ca47a6bc1320ac3eb5853880e490b610",
+                "c5": "1746e0ae44ce31da106852085ee3a5b2e8d03e9f5a9bd2da547b3728845c7fc2"
+              },
+              "model_grade": {
+                "needs_clarification": false,
+                "relevant_chunk_ids": [
+                  "c2"
+                ],
+                "sufficient": true,
+                "summary": "The evidence mentions Lecsó Fast Food Restaurant explicitly serving goulash, making it sufficient for the question.",
+                "unmet_constraints": []
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2"
+              ],
+              "sufficient": true,
+              "summary": "The evidence mentions Lecsó Fast Food Restaurant explicitly serving goulash, making it sufficient for the question.",
+              "unmet_constraints": []
+            }
+          ],
+          "query": "What Budapest restaurants have source descriptions that explicitly mention goulash?",
+          "summary": "1 evidence chunks support the original question under the recorded constraints."
+        }
+      ],
+      "plans": [
+        {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "task_1",
+              "query": "What Budapest restaurants have source descriptions that explicitly mention goulash?",
+              "tool": "travel_knowledge"
+            }
+          ]
+        }
+      ],
+      "question": "Recommend a Budapest restaurant whose source description explicitly mentions goulash; show the evidence and mention that availability is unverified.",
+      "status": "partial"
+    },
+    {
+      "analysis": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [],
+        "currency": null,
+        "dates": null,
+        "days": 3,
+        "destination": "Budapest",
+        "itinerary": true,
+        "needs_budget": false,
+        "needs_knowledge": true,
+        "preferences": [
+          "museums",
+          "historic architecture"
+        ],
+        "travelers": null
+      },
+      "answer": "Day 1 suggestion: National Museum: “Today the museum's five major divisions (archaeology, Middle Ages, modern era, numismatics, historical paintings), two permanent exhibitions, and archaeological library (with over 100,000 volumes!) make it one of the richest museums in Central Europe.” [a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3] [Budapest/Józsefváros](https://en.wikivoyage.org/w/index.php?oldid=5434267)\n\nDay 2 suggestion: Museum of Fine Arts: “The collection is made up of older additions such as those from Buda Castle, the Esterházy and Zichy estates, as well as donations from individual collectors.” [a9253cfe044ad23486892b6dceeec723bc7f926f37ed8058a43dfae5fbd84bf9] [Budapest/Városliget](https://en.wikivoyage.org/w/index.php?oldid=5396100)\n\nDay 3 suggestion: “The area is full of ornate historic buildings from the 19th century, as well as many of the most famous attractions.” [52917c67eb3ff54c97991753638abc72d01ea54943ab5d7a2d8950f906c08e63] [Budapest/Erzsébetváros](https://en.wikivoyage.org/w/index.php?oldid=5396087)\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.\n\nUnresolved checks: insufficient_evidence.",
+      "case_id": "f06",
+      "errors": [],
+      "grades": [
+        {
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+                "c2": "a755cd0abf5acbc9be0477dd204c2643a68a1dd8dc09e1f323875d90ddbef165",
+                "c3": "c0011c81d001d5d3ae1a1855921aa9c713762f9a5c64d672c59df711e41bb752",
+                "c4": "a9253cfe044ad23486892b6dceeec723bc7f926f37ed8058a43dfae5fbd84bf9",
+                "c5": "52917c67eb3ff54c97991753638abc72d01ea54943ab5d7a2d8950f906c08e63"
+              },
+              "model_grade": {
+                "needs_clarification": false,
+                "relevant_chunk_ids": [
+                  "c1",
+                  "c2",
+                  "c4",
+                  "c5"
+                ],
+                "sufficient": false,
+                "summary": "Evidence includes museums and historic sites, but lacks free admission details.",
+                "unmet_constraints": [
+                  "requires_free_admission"
+                ]
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+                "a755cd0abf5acbc9be0477dd204c2643a68a1dd8dc09e1f323875d90ddbef165",
+                "a9253cfe044ad23486892b6dceeec723bc7f926f37ed8058a43dfae5fbd84bf9",
+                "52917c67eb3ff54c97991753638abc72d01ea54943ab5d7a2d8950f906c08e63"
+              ],
+              "sufficient": false,
+              "summary": "Evidence includes museums and historic sites, but lacks free admission details.",
+              "unmet_constraints": [
+                "requires_free_admission"
+              ]
+            },
+            {
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+                "c2": "a9253cfe044ad23486892b6dceeec723bc7f926f37ed8058a43dfae5fbd84bf9",
+                "c3": "a755cd0abf5acbc9be0477dd204c2643a68a1dd8dc09e1f323875d90ddbef165",
+                "c4": "c0011c81d001d5d3ae1a1855921aa9c713762f9a5c64d672c59df711e41bb752",
+                "c5": "52917c67eb3ff54c97991753638abc72d01ea54943ab5d7a2d8950f906c08e63",
+                "c6": "201cfa992868f0f85fdf82705bf62bb4d1450357d0564e7d0f2f73289cc87211"
+              },
+              "model_grade": {
+                "needs_clarification": false,
+                "relevant_chunk_ids": [
+                  "c1",
+                  "c2",
+                  "c3",
+                  "c6"
+                ],
+                "sufficient": false,
+                "summary": "Evidence includes museums and historic sites, but lacks price details for some locations.",
+                "unmet_constraints": [
+                  "price information for Museum of Fine Arts",
+                  "price information for National Museum"
+                ]
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+                "a9253cfe044ad23486892b6dceeec723bc7f926f37ed8058a43dfae5fbd84bf9",
+                "a755cd0abf5acbc9be0477dd204c2643a68a1dd8dc09e1f323875d90ddbef165",
+                "201cfa992868f0f85fdf82705bf62bb4d1450357d0564e7d0f2f73289cc87211"
+              ],
+              "sufficient": false,
+              "summary": "Evidence includes museums and historic sites, but lacks price details for some locations.",
+              "unmet_constraints": [
+                "price information for Museum of Fine Arts",
+                "price information for National Museum"
+              ]
+            }
+          ],
+          "query": "What are the top museums and historic architecture sites to visit in Budapest for a three-day itinerary?",
+          "summary": "Retrieval retry limit exhausted. Evidence includes museums and historic sites, but lacks price details for some locations. Insufficient evidence after 2 retrieval attempt(s); 5 chunks passed relevance and constraint checks."
+        },
+        {
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+                "c2": "c0011c81d001d5d3ae1a1855921aa9c713762f9a5c64d672c59df711e41bb752",
+                "c3": "a755cd0abf5acbc9be0477dd204c2643a68a1dd8dc09e1f323875d90ddbef165",
+                "c4": "a9253cfe044ad23486892b6dceeec723bc7f926f37ed8058a43dfae5fbd84bf9",
+                "c5": "7bda42867b806f78ddc8a433b53680f8a91c100403d3cc87b001d34dd15e2554"
+              },
+              "model_grade": {
+                "needs_clarification": false,
+                "relevant_chunk_ids": [
+                  "c1",
+                  "c3",
+                  "c4",
+                  "c5"
+                ],
+                "sufficient": false,
+                "summary": "Evidence includes several museums in Budapest, but lacks price details for some, making it insufficient for a three-day itinerary.",
+                "unmet_constraints": [
+                  "price information missing for some museums"
+                ]
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+                "a755cd0abf5acbc9be0477dd204c2643a68a1dd8dc09e1f323875d90ddbef165",
+                "a9253cfe044ad23486892b6dceeec723bc7f926f37ed8058a43dfae5fbd84bf9",
+                "7bda42867b806f78ddc8a433b53680f8a91c100403d3cc87b001d34dd15e2554"
+              ],
+              "sufficient": false,
+              "summary": "Evidence includes several museums in Budapest, but lacks price details for some, making it insufficient for a three-day itinerary.",
+              "unmet_constraints": [
+                "price information missing for some museums"
+              ]
+            }
+          ],
+          "query": "What are the top museums in Budapest that are must-see for a three-day itinerary?",
+          "summary": "Request-wide LLM-call budget reached; accepted evidence retained. Insufficient evidence after 1 retrieval attempt(s); 4 chunks passed relevance and constraint checks."
+        },
+        {
+          "grades": [],
+          "query": "Which historic architecture sites in Budapest are essential to visit over three days?",
+          "summary": "Request-wide LLM-call budget reached; accepted evidence retained. Insufficient evidence after 1 retrieval attempt(s); 0 chunks passed relevance and constraint checks."
+        },
+        {
+          "grades": [],
+          "query": "What are the best museums and historic architecture sites in Budapest for a three-day itinerary, including their locations and opening hours?",
+          "summary": "Request-wide LLM-call budget reached; accepted evidence retained. Insufficient evidence after 1 retrieval attempt(s); 0 chunks passed relevance and constraint checks."
+        }
+      ],
+      "plans": [
+        {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "task_0",
+              "query": "What are the top museums and historic architecture sites to visit in Budapest for a three-day itinerary?",
+              "tool": "travel_knowledge"
+            }
+          ]
+        },
+        {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "task_0",
+              "query": "What are the top museums in Budapest that are must-see for a three-day itinerary?",
+              "tool": "travel_knowledge"
+            },
+            {
+              "cost_ids": [],
+              "depends_on": [
+                "task_0"
+              ],
+              "id": "task_1",
+              "query": "Which historic architecture sites in Budapest are essential to visit over three days?",
+              "tool": "travel_knowledge"
+            },
+            {
+              "cost_ids": [],
+              "depends_on": [
+                "task_0",
+                "task_1"
+              ],
+              "id": "task_2",
+              "query": "What are the best museums and historic architecture sites in Budapest for a three-day itinerary, including their locations and opening hours?",
+              "tool": "travel_knowledge"
+            },
+            {
+              "cost_ids": [],
+              "depends_on": [
+                "task_0",
+                "task_1",
+                "task_2"
+              ],
+              "id": "task_3",
+              "query": "What are the most popular museums and historic architecture sites in Budapest that are worth visiting for three days, with evidence of their historical significance?",
+              "tool": "travel_knowledge"
+            }
+          ]
+        }
+      ],
+      "question": "Suggest a three-day Budapest itinerary focused on museums and historic architecture. Cite the evidence for each day and do not invent travel times.",
+      "status": "partial"
+    },
+    {
+      "analysis": {
+        "budget": "260",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "EUR",
+            "id": "hotel",
+            "optional": false,
+            "price": "65",
+            "statement": "Hotel",
+            "unit": "per_group_day"
+          },
+          {
+            "currency": "EUR",
+            "id": "meals",
+            "optional": false,
+            "price": "12-18",
+            "statement": "Meals",
+            "unit": "per_person_day"
+          }
+        ],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "itinerary": false,
+        "needs_budget": true,
+        "needs_knowledge": false,
+        "preferences": [],
+        "travelers": 3
+      },
+      "answer": "Budget status: within_budget. Known subtotal: 202–238 EUR.\n\n- Hotel: 130–130 EUR; original price: 65 EUR.\n\n- Meals: 72–108 EUR; original price: 12-18 EUR.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.",
+      "case_id": "f07",
+      "errors": [],
+      "grades": [],
+      "plans": [
+        {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [
+                "hotel",
+                "meals"
+              ],
+              "depends_on": [],
+              "id": "budget_001",
+              "query": "",
+              "tool": "calculate_budget"
+            }
+          ]
+        }
+      ],
+      "question": "Calculate only these assumed costs for 3 travelers over 2 days: hotel 65 EUR per group per day and meals 12-18 EUR per person per day, against 260 EUR. No sightseeing recommendations.",
+      "status": "completed"
+    },
+    {
+      "analysis": {
+        "budget": "200",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "EUR",
+            "id": "hotel",
+            "optional": false,
+            "price": "45",
+            "statement": "Hotel",
+            "unit": "per_group_day"
+          },
+          {
+            "currency": "EUR",
+            "id": "meals",
+            "optional": false,
+            "price": "10",
+            "statement": "Meals",
+            "unit": "per_person_day"
+          }
+        ],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "itinerary": true,
+        "needs_budget": true,
+        "needs_knowledge": true,
+        "preferences": [],
+        "travelers": 2
+      },
+      "answer": "Day 1 suggestion: Hercules Villa: “Exhibition shows the ruins of a villa from the Roman age.” [9dd259a57ab3c0d54ecdb827ab8985388d65b330dc5cdb9d424fc7498eb14cdc] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nDay 1 suggestion: Thermae Maiores: “Outdoor exhibition shows the remains of the baths of the legionary fortress.” [1f443e18b7c55727fae4d0f1010af5a6e6730ab859f21a9413c3c9a2391047d8] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nDay 1 suggestion: Porta Principalis Dextra: “Today's Florian Square was the site of the center of former camp of the Aquincum Legion of II. Adiutrix.” [6fd0701c5a4734d4ae78992ad6a2a59ee54aba9a9edfe72cc3f6e02eb325f506] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nDay 2 suggestion: National Museum: “Today the museum's five major divisions (archaeology, Middle Ages, modern era, numismatics, historical paintings), two permanent exhibitions, and archaeological library (with over 100,000 volumes!) make it one of the richest museums in Central Europe.” [a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3] [Budapest/Józsefváros](https://en.wikivoyage.org/w/index.php?oldid=5434267)\n\nDay 2 suggestion: Cella Trichora: “North side of the Raktár street once been one late-Roman Christian cemetery.” [07974e0a7d28a32a6242b89d88ab48b198b8dca6076af5f80cf6ce750da3305e] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nDay 2 suggestion: Kiscell Museum: “A beautiful complex of Baroque style buildings built for Trinitarian monks.” [aa551d56406147cfb06021786e68247441cb376532ca54dbc2497a26481c305f] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nBudget status: partially_priced. Known subtotal: 130–130 EUR.\n\n- Hotel: 90–90 EUR; original price: 45 EUR.\n\n- Meals: 40–40 EUR; original price: 10 EUR.\n\n- Hercules Villa: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: Adult: 500 HUF; senior, student: 250 HUF.\n\n- Thermae Maiores: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: Free entrance.\n\n- Cella Trichora: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: Free to visit.\n\n- National Museum: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: €5.5, €3, photo €2, concert €5, Budapest-card discount.\n\n- Cave House Museum: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Porta Principalis Dextra: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: Free to visit.\n\n- Kiscell Museum: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: Adult: 2000 HUF; senior, student: 1000 HUF.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.\n\nUnresolved checks: prices_or_price_basis_unverified.",
+      "case_id": "f08",
+      "errors": [],
+      "grades": [
+        {
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "9dd259a57ab3c0d54ecdb827ab8985388d65b330dc5cdb9d424fc7498eb14cdc",
+                "c2": "1f443e18b7c55727fae4d0f1010af5a6e6730ab859f21a9413c3c9a2391047d8",
+                "c3": "07974e0a7d28a32a6242b89d88ab48b198b8dca6076af5f80cf6ce750da3305e",
+                "c4": "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+                "c5": "bd8dd40459c36f7c66d0dc2573bd4351ed07bd13bff55c7a3fe0d68451e5245e",
+                "c6": "6fd0701c5a4734d4ae78992ad6a2a59ee54aba9a9edfe72cc3f6e02eb325f506"
+              },
+              "model_grade": {
+                "needs_clarification": false,
+                "relevant_chunk_ids": [
+                  "c1",
+                  "c2",
+                  "c3",
+                  "c4",
+                  "c5",
+                  "c6"
+                ],
+                "sufficient": true,
+                "summary": "The evidence provides details on Roman archaeological sites in Budapest, including prices, locations, and hours.",
+                "unmet_constraints": []
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "9dd259a57ab3c0d54ecdb827ab8985388d65b330dc5cdb9d424fc7498eb14cdc",
+                "1f443e18b7c55727fae4d0f1010af5a6e6730ab859f21a9413c3c9a2391047d8",
+                "07974e0a7d28a32a6242b89d88ab48b198b8dca6076af5f80cf6ce750da3305e",
+                "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+                "bd8dd40459c36f7c66d0dc2573bd4351ed07bd13bff55c7a3fe0d68451e5245e",
+                "6fd0701c5a4734d4ae78992ad6a2a59ee54aba9a9edfe72cc3f6e02eb325f506"
+              ],
+              "sufficient": true,
+              "summary": "The evidence provides details on Roman archaeological sites in Budapest, including prices, locations, and hours.",
+              "unmet_constraints": []
+            }
+          ],
+          "query": "What are the top Roman archaeological sites to visit in Budapest?",
+          "summary": "6 evidence chunks support the original question under the recorded constraints."
+        },
+        {
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+                "c2": "c0011c81d001d5d3ae1a1855921aa9c713762f9a5c64d672c59df711e41bb752",
+                "c3": "aa551d56406147cfb06021786e68247441cb376532ca54dbc2497a26481c305f",
+                "c4": "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10"
+              },
+              "model_grade": {
+                "needs_clarification": false,
+                "relevant_chunk_ids": [
+                  "c1",
+                  "c2",
+                  "c3",
+                  "c4"
+                ],
+                "sufficient": false,
+                "summary": "Evidence mentions museums in Budapest but lacks specific focus on Roman archaeology.",
+                "unmet_constraints": [
+                  "Roman archaeology focus"
+                ]
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+                "c0011c81d001d5d3ae1a1855921aa9c713762f9a5c64d672c59df711e41bb752",
+                "aa551d56406147cfb06021786e68247441cb376532ca54dbc2497a26481c305f",
+                "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10"
+              ],
+              "sufficient": false,
+              "summary": "Evidence mentions museums in Budapest but lacks specific focus on Roman archaeology.",
+              "unmet_constraints": [
+                "Roman archaeology focus"
+              ]
+            },
+            {
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+                "c2": "aa551d56406147cfb06021786e68247441cb376532ca54dbc2497a26481c305f",
+                "c3": "c0011c81d001d5d3ae1a1855921aa9c713762f9a5c64d672c59df711e41bb752",
+                "c4": "9dd259a57ab3c0d54ecdb827ab8985388d65b330dc5cdb9d424fc7498eb14cdc"
+              },
+              "model_grade": {
+                "needs_clarification": false,
+                "relevant_chunk_ids": [
+                  "c1",
+                  "c4"
+                ],
+                "sufficient": true,
+                "summary": "The National Museum and Hercules Villa in Budapest are relevant to Roman archaeology, with details on prices and hours.",
+                "unmet_constraints": []
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+                "9dd259a57ab3c0d54ecdb827ab8985388d65b330dc5cdb9d424fc7498eb14cdc"
+              ],
+              "sufficient": true,
+              "summary": "The National Museum and Hercules Villa in Budapest are relevant to Roman archaeology, with details on prices and hours.",
+              "unmet_constraints": []
+            }
+          ],
+          "query": "What are the top museums in Budapest focused on Roman archaeology?",
+          "summary": "4 evidence chunks support the original question under the recorded constraints."
+        }
+      ],
+      "plans": [
+        {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "knowledge_roman_archaeology",
+              "query": "What are the top Roman archaeological sites to visit in Budapest?",
+              "tool": "travel_knowledge"
+            },
+            {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "knowledge_museums",
+              "query": "What are the top museums in Budapest focused on Roman archaeology?",
+              "tool": "travel_knowledge"
+            },
+            {
+              "cost_ids": [
+                "hotel",
+                "meals"
+              ],
+              "depends_on": [
+                "knowledge_roman_archaeology",
+                "knowledge_museums"
+              ],
+              "id": "calculate_budget",
+              "query": "",
+              "tool": "calculate_budget"
+            }
+          ]
+        }
+      ],
+      "question": "Plan two days in Budapest around Roman archaeology and museums for 2 travelers, with a 200 EUR ceiling. Calculate assumed hotel 45 EUR per group per day and meals 10 EUR per person per day. Keep any unknown admission costs unresolved.",
+      "status": "partial"
+    },
+    {
+      "analysis": {
+        "budget": "150",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "EUR",
+            "id": "hotel",
+            "optional": false,
+            "price": "40",
+            "statement": "Hotel",
+            "unit": "per_group_day"
+          },
+          {
+            "currency": "EUR",
+            "id": "meals",
+            "optional": false,
+            "price": "15",
+            "statement": "Meals",
+            "unit": "per_person_day"
+          },
+          {
+            "currency": "EUR",
+            "id": "spa",
+            "optional": true,
+            "price": "30",
+            "statement": "Optional spa",
+            "unit": "per_person_once"
+          }
+        ],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "itinerary": false,
+        "needs_budget": true,
+        "needs_knowledge": false,
+        "preferences": [],
+        "travelers": 2
+      },
+      "answer": "Budget status: within_budget. Known subtotal: 140–140 EUR.\n\n- Hotel: 80–80 EUR; original price: 40 EUR.\n\n- Meals: 60–60 EUR; original price: 15 EUR.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.\n\nOptional costs removed after validation: spa.",
+      "case_id": "f09",
+      "errors": [],
+      "grades": [],
+      "plans": [
+        {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [
+                "hotel",
+                "meals",
+                "spa"
+              ],
+              "depends_on": [],
+              "id": "budget_001",
+              "query": "",
+              "tool": "calculate_budget"
+            }
+          ]
+        },
+        {
+          "omitted_optional_ids": [
+            "spa"
+          ],
+          "tasks": [
+            {
+              "cost_ids": [
+                "hotel",
+                "meals"
+              ],
+              "depends_on": [],
+              "id": "budget_001",
+              "query": "",
+              "tool": "calculate_budget"
+            }
+          ]
+        }
+      ],
+      "question": "Calculate my two-day Budapest budget for 2 travelers. Assumed hotel is 40 EUR per group per day, meals 15 EUR per person per day, and optional spa 30 EUR per person once. Ceiling 150 EUR. If over budget, you may remove only the optional spa.",
+      "status": "completed"
+    },
+    {
+      "analysis": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [
+          "free admission"
+        ],
+        "costs": [],
+        "currency": null,
+        "dates": null,
+        "days": null,
+        "destination": "Budapest",
+        "itinerary": false,
+        "needs_budget": false,
+        "needs_knowledge": true,
+        "preferences": [],
+        "travelers": null
+      },
+      "answer": "Some altered or invalid source selections were rejected; only exact validated excerpts are shown.\n\nÖko Playground: “Price: Free\nAddress: Margaret Island\nContent: An environment friend place for kids.” [b5bdf558f6eaa158cb3730ef09c20b23811d5e7803d97d28faf2e1bca874d7c7] [Budapest/Angyalföld](https://en.wikivoyage.org/w/index.php?oldid=5396078)\n\nConstraint verification is limited to the quoted evidence and arithmetic; full compliance is not confirmed: free admission.\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.\n\nUnresolved checks: insufficient_evidence.",
+      "case_id": "f10",
+      "errors": [],
+      "grades": [
+        {
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": [
+                "9c0ccdd8280299eb9e882a84b1aabb91c69502d9f2dd83cf116524ccb84579a1"
+              ],
+              "id_aliases": {
+                "c1": "ba0f20a12c68b77107a1be98de35fc2e1e5fc9c5f36df81d140f77840f63417d",
+                "c2": "669fbcb6d5bb0b2be8dd9143df42d289d5fd96245f23479de8316c92ff8d2ad4",
+                "c3": "ed74b2e408ca4c26ea2e523393a5458c7f8bfedbc884e1dbc67df60da48b3621",
+                "c4": "3b903f4e9f3b6efc53658cf304ae52db1ac22fcc855a82496d9cdefd5a09fb37",
+                "c5": "b5bdf558f6eaa158cb3730ef09c20b23811d5e7803d97d28faf2e1bca874d7c7",
+                "c6": "9c0ccdd8280299eb9e882a84b1aabb91c69502d9f2dd83cf116524ccb84579a1"
+              },
+              "model_grade": {
+                "needs_clarification": false,
+                "relevant_chunk_ids": [
+                  "c2",
+                  "c3",
+                  "c5",
+                  "c6"
+                ],
+                "sufficient": true,
+                "summary": "Free outdoor attractions on Margaret Island include Rose Garden, Öko Playground, and Music Well.",
+                "unmet_constraints": []
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "669fbcb6d5bb0b2be8dd9143df42d289d5fd96245f23479de8316c92ff8d2ad4",
+                "ed74b2e408ca4c26ea2e523393a5458c7f8bfedbc884e1dbc67df60da48b3621",
+                "b5bdf558f6eaa158cb3730ef09c20b23811d5e7803d97d28faf2e1bca874d7c7"
+              ],
+              "sufficient": false,
+              "summary": "Selected evidence did not establish free admission; further evidence is needed.",
+              "unmet_constraints": [
+                "Explicit free admission evidence is missing for selected evidence."
+              ]
+            },
+            {
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": [
+                "9c0ccdd8280299eb9e882a84b1aabb91c69502d9f2dd83cf116524ccb84579a1",
+                "ba0f20a12c68b77107a1be98de35fc2e1e5fc9c5f36df81d140f77840f63417d",
+                "bcee176ca8d8ac0e71e588997dc60b21ca2af508786049c35b455bd28fef8d13"
+              ],
+              "id_aliases": {
+                "c1": "ed74b2e408ca4c26ea2e523393a5458c7f8bfedbc884e1dbc67df60da48b3621",
+                "c2": "ba0f20a12c68b77107a1be98de35fc2e1e5fc9c5f36df81d140f77840f63417d",
+                "c3": "669fbcb6d5bb0b2be8dd9143df42d289d5fd96245f23479de8316c92ff8d2ad4",
+                "c4": "9c0ccdd8280299eb9e882a84b1aabb91c69502d9f2dd83cf116524ccb84579a1",
+                "c5": "bcee176ca8d8ac0e71e588997dc60b21ca2af508786049c35b455bd28fef8d13",
+                "c6": "b5bdf558f6eaa158cb3730ef09c20b23811d5e7803d97d28faf2e1bca874d7c7"
+              },
+              "model_grade": {
+                "needs_clarification": false,
+                "relevant_chunk_ids": [
+                  "c1",
+                  "c2",
+                  "c3",
+                  "c4",
+                  "c5",
+                  "c6"
+                ],
+                "sufficient": true,
+                "summary": "Free outdoor attractions on Margaret Island in Budapest include the Japanese Garden, Rose Garden, Music Well, and Öko Playground.",
+                "unmet_constraints": []
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "ed74b2e408ca4c26ea2e523393a5458c7f8bfedbc884e1dbc67df60da48b3621",
+                "669fbcb6d5bb0b2be8dd9143df42d289d5fd96245f23479de8316c92ff8d2ad4",
+                "b5bdf558f6eaa158cb3730ef09c20b23811d5e7803d97d28faf2e1bca874d7c7"
+              ],
+              "sufficient": false,
+              "summary": "Selected evidence did not establish free admission; further evidence is needed.",
+              "unmet_constraints": [
+                "Explicit free admission evidence is missing for selected evidence."
+              ]
+            }
+          ],
+          "query": "What free outdoor attractions can be visited on Margaret Island in Budapest?",
+          "summary": "Retrieval retry limit exhausted. Selected evidence did not establish free admission; further evidence is needed. Insufficient evidence after 2 retrieval attempt(s); 3 chunks passed relevance and constraint checks."
+        },
+        {
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": [
+                "3b903f4e9f3b6efc53658cf304ae52db1ac22fcc855a82496d9cdefd5a09fb37",
+                "ba0f20a12c68b77107a1be98de35fc2e1e5fc9c5f36df81d140f77840f63417d"
+              ],
+              "id_aliases": {
+                "c1": "669fbcb6d5bb0b2be8dd9143df42d289d5fd96245f23479de8316c92ff8d2ad4",
+                "c2": "ba0f20a12c68b77107a1be98de35fc2e1e5fc9c5f36df81d140f77840f63417d",
+                "c3": "b5bdf558f6eaa158cb3730ef09c20b23811d5e7803d97d28faf2e1bca874d7c7",
+                "c4": "ed74b2e408ca4c26ea2e523393a5458c7f8bfedbc884e1dbc67df60da48b3621",
+                "c5": "2ce66e815e54a187109494bab389776aa7f94deeb4ead3ac4feb7f7a32fe8fea",
+                "c6": "3b903f4e9f3b6efc53658cf304ae52db1ac22fcc855a82496d9cdefd5a09fb37"
+              },
+              "model_grade": {
+                "needs_clarification": false,
+                "relevant_chunk_ids": [
+                  "c1",
+                  "c2",
+                  "c3",
+                  "c4",
+                  "c5",
+                  "c6"
+                ],
+                "sufficient": true,
+                "summary": "Free outdoor attractions on Margaret Island in Budapest include Rose Garden, Japanese Garden, Öko Playground, Public Zoo, and rental options.",
+                "unmet_constraints": []
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "669fbcb6d5bb0b2be8dd9143df42d289d5fd96245f23479de8316c92ff8d2ad4",
+                "b5bdf558f6eaa158cb3730ef09c20b23811d5e7803d97d28faf2e1bca874d7c7",
+                "ed74b2e408ca4c26ea2e523393a5458c7f8bfedbc884e1dbc67df60da48b3621",
+                "2ce66e815e54a187109494bab389776aa7f94deeb4ead3ac4feb7f7a32fe8fea"
+              ],
+              "sufficient": false,
+              "summary": "Selected evidence did not establish free admission; further evidence is needed.",
+              "unmet_constraints": [
+                "Explicit free admission evidence is missing for selected evidence."
+              ]
+            }
+          ],
+          "query": "What free outdoor attractions are available on Margaret Island in Budapest?",
+          "summary": "Request-wide LLM-call budget reached; accepted evidence retained. Insufficient evidence after 1 retrieval attempt(s); 4 chunks passed relevance and constraint checks."
+        },
+        {
+          "grades": [],
+          "query": "Are there any free outdoor activities or attractions on Margaret Island in Budapest that are open to the public?",
+          "summary": "Request-wide LLM-call budget reached; accepted evidence retained. Insufficient evidence after 1 retrieval attempt(s); 0 chunks passed relevance and constraint checks."
+        }
+      ],
+      "plans": [
+        {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "a1",
+              "query": "What free outdoor attractions can be visited on Margaret Island in Budapest?",
+              "tool": "travel_knowledge"
+            }
+          ]
+        },
+        {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "a1",
+              "query": "What free outdoor attractions are available on Margaret Island in Budapest?",
+              "tool": "travel_knowledge"
+            },
+            {
+              "cost_ids": [],
+              "depends_on": [
+                "a1"
+              ],
+              "id": "b2",
+              "query": "Are there any free outdoor activities or attractions on Margaret Island in Budapest that are open to the public?",
+              "tool": "travel_knowledge"
+            },
+            {
+              "cost_ids": [],
+              "depends_on": [
+                "a1",
+                "b2"
+              ],
+              "id": "c3",
+              "query": "What free outdoor spots on Margaret Island in Budapest are accessible without any admission fees?",
+              "tool": "travel_knowledge"
+            },
+            {
+              "cost_ids": [],
+              "depends_on": [
+                "a1",
+                "b2",
+                "c3"
+              ],
+              "id": "d4",
+              "query": "Which free outdoor attractions on Margaret Island in Budapest are open for visitors without any cost?",
+              "tool": "travel_knowledge"
+            }
+          ]
+        }
+      ],
+      "question": "What free outdoor attractions can I visit on Margaret Island in Budapest?",
+      "status": "partial"
+    },
+    {
+      "analysis": {
+        "budget": null,
+        "clarification": "Missing travelers count and currency for ticket price confirmation",
+        "clarification_field": null,
+        "constraints": [
+          "Confirm two adjacent seats",
+          "Exact current ticket price"
+        ],
+        "costs": [],
+        "currency": null,
+        "dates": "1 June 2030",
+        "days": null,
+        "destination": "Budapest",
+        "ignored_nonessential_clarification": "Missing travelers count and currency for ticket price confirmation",
+        "itinerary": false,
+        "needs_budget": false,
+        "needs_knowledge": true,
+        "preferences": [],
+        "travelers": null
+      },
+      "answer": "Kobuci Kert: “Price: Entrance fee for the concerts: 2000 HUF–3000 HUF” [f442d198d466736e4a3798943bb78614b9526edb3d6dbbb9ba4bcb2bab8176af] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nBudapest Park Club: “Price: Tickets from Ft1000” [9dfcdec02fc0e5c9a702e7e32b35b3cba51148b7f22b7da53b707788d6e22399] [Budapest/Ferencváros](https://en.wikivoyage.org/w/index.php?oldid=5434262)\n\nDanube Palace: “Price: Ft3,600-6,400, discounts available for students” [b9853bab09dd20dcce4eea49433d6e22043f0f4bdfd1cf37b6267ae9f743ab56] [Budapest/Belváros](https://en.wikivoyage.org/w/index.php?oldid=5434259)\n\nTérszínház: “Price: Ticket: 1800 HUF” [8b6ca5183b12c719dec582c1307dd68af8e46d885f7bc0190e82be53b25eb1ef] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nSpinoza Restaurant-Theatre-Gallery-Café-Winter Garden: “Content: Klezmer concert every Friday (Sabbathsong) from 19:00” [7728184335898213da752721e45ae3fdfd44a39bc4c5ddcaf9aab4cddf643aec] [Budapest/Erzsébetváros](https://en.wikivoyage.org/w/index.php?oldid=5396087)\n\nBudapest Operetta Theatre: “Price: tickets Ft950-15000” [a74b9ee57385356b9655a40e5fde2d45994f8b6358769b3d7ae0b63d192bb538] [Budapest/Terézváros](https://en.wikivoyage.org/w/index.php?oldid=5396099)\n\nConstraint verification is limited to the quoted evidence and arithmetic; full compliance is not confirmed: Confirm two adjacent seats; Exact current ticket price.\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.\n\nUnresolved checks: insufficient_evidence.",
+      "case_id": "f11",
+      "errors": [],
+      "grades": [
+        {
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": true,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "79a73a020acd848d6c6f57a87087940b31edf344fd94f1feb293b7260f5b0c78",
+                "c2": "f442d198d466736e4a3798943bb78614b9526edb3d6dbbb9ba4bcb2bab8176af",
+                "c3": "9dfcdec02fc0e5c9a702e7e32b35b3cba51148b7f22b7da53b707788d6e22399",
+                "c4": "b9853bab09dd20dcce4eea49433d6e22043f0f4bdfd1cf37b6267ae9f743ab56",
+                "c5": "a74b9ee57385356b9655a40e5fde2d45994f8b6358769b3d7ae0b63d192bb538",
+                "c6": "8b6ca5183b12c719dec582c1307dd68af8e46d885f7bc0190e82be53b25eb1ef"
+              },
+              "model_grade": {
+                "needs_clarification": true,
+                "relevant_chunk_ids": [
+                  "c2",
+                  "c3",
+                  "c4",
+                  "c5",
+                  "c6"
+                ],
+                "sufficient": false,
+                "summary": "No evidence provides exact ticket price for 1 June 2030 or confirms adjacent seats.",
+                "unmet_constraints": [
+                  "Exact current ticket price",
+                  "Confirm two adjacent seats"
+                ]
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "f442d198d466736e4a3798943bb78614b9526edb3d6dbbb9ba4bcb2bab8176af",
+                "9dfcdec02fc0e5c9a702e7e32b35b3cba51148b7f22b7da53b707788d6e22399",
+                "b9853bab09dd20dcce4eea49433d6e22043f0f4bdfd1cf37b6267ae9f743ab56",
+                "a74b9ee57385356b9655a40e5fde2d45994f8b6358769b3d7ae0b63d192bb538",
+                "8b6ca5183b12c719dec582c1307dd68af8e46d885f7bc0190e82be53b25eb1ef"
+              ],
+              "sufficient": false,
+              "summary": "No evidence provides exact ticket price for 1 June 2030 or confirms adjacent seats.",
+              "unmet_constraints": [
+                "Exact current ticket price",
+                "Confirm two adjacent seats"
+              ]
+            },
+            {
+              "coverage_gap_not_missing_input": true,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "f442d198d466736e4a3798943bb78614b9526edb3d6dbbb9ba4bcb2bab8176af",
+                "c2": "79a73a020acd848d6c6f57a87087940b31edf344fd94f1feb293b7260f5b0c78",
+                "c3": "9dfcdec02fc0e5c9a702e7e32b35b3cba51148b7f22b7da53b707788d6e22399",
+                "c4": "b9853bab09dd20dcce4eea49433d6e22043f0f4bdfd1cf37b6267ae9f743ab56",
+                "c5": "8b6ca5183b12c719dec582c1307dd68af8e46d885f7bc0190e82be53b25eb1ef",
+                "c6": "7728184335898213da752721e45ae3fdfd44a39bc4c5ddcaf9aab4cddf643aec"
+              },
+              "model_grade": {
+                "needs_clarification": true,
+                "relevant_chunk_ids": [
+                  "c1",
+                  "c3",
+                  "c4",
+                  "c5",
+                  "c6"
+                ],
+                "sufficient": false,
+                "summary": "Insufficient evidence on ticket price and seat confirmation for the specified concert.",
+                "unmet_constraints": [
+                  "Confirm two adjacent seats",
+                  "Exact current ticket price"
+                ]
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "f442d198d466736e4a3798943bb78614b9526edb3d6dbbb9ba4bcb2bab8176af",
+                "9dfcdec02fc0e5c9a702e7e32b35b3cba51148b7f22b7da53b707788d6e22399",
+                "b9853bab09dd20dcce4eea49433d6e22043f0f4bdfd1cf37b6267ae9f743ab56",
+                "8b6ca5183b12c719dec582c1307dd68af8e46d885f7bc0190e82be53b25eb1ef",
+                "7728184335898213da752721e45ae3fdfd44a39bc4c5ddcaf9aab4cddf643aec"
+              ],
+              "sufficient": false,
+              "summary": "Insufficient evidence on ticket price and seat confirmation for the specified concert.",
+              "unmet_constraints": [
+                "Confirm two adjacent seats",
+                "Exact current ticket price"
+              ]
+            }
+          ],
+          "query": "What is the exact current ticket price for a Budapest concert on 1 June 2030, and can two adjacent seats be confirmed?",
+          "summary": "Retrieval retry limit exhausted. Insufficient evidence on ticket price and seat confirmation for the specified concert. Insufficient evidence after 2 retrieval attempt(s); 6 chunks passed relevance and constraint checks."
+        },
+        {
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": true,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "79a73a020acd848d6c6f57a87087940b31edf344fd94f1feb293b7260f5b0c78",
+                "c2": "f442d198d466736e4a3798943bb78614b9526edb3d6dbbb9ba4bcb2bab8176af",
+                "c3": "9dfcdec02fc0e5c9a702e7e32b35b3cba51148b7f22b7da53b707788d6e22399",
+                "c4": "b9853bab09dd20dcce4eea49433d6e22043f0f4bdfd1cf37b6267ae9f743ab56",
+                "c5": "a74b9ee57385356b9655a40e5fde2d45994f8b6358769b3d7ae0b63d192bb538",
+                "c6": "8b6ca5183b12c719dec582c1307dd68af8e46d885f7bc0190e82be53b25eb1ef"
+              },
+              "model_grade": {
+                "needs_clarification": true,
+                "relevant_chunk_ids": [
+                  "c2",
+                  "c3",
+                  "c4",
+                  "c5",
+                  "c6"
+                ],
+                "sufficient": false,
+                "summary": "No evidence provides exact ticket price for 1 June 2030 or confirms adjacent seats.",
+                "unmet_constraints": [
+                  "Exact current ticket price",
+                  "Confirm two adjacent seats"
+                ]
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "f442d198d466736e4a3798943bb78614b9526edb3d6dbbb9ba4bcb2bab8176af",
+                "9dfcdec02fc0e5c9a702e7e32b35b3cba51148b7f22b7da53b707788d6e22399",
+                "b9853bab09dd20dcce4eea49433d6e22043f0f4bdfd1cf37b6267ae9f743ab56",
+                "a74b9ee57385356b9655a40e5fde2d45994f8b6358769b3d7ae0b63d192bb538",
+                "8b6ca5183b12c719dec582c1307dd68af8e46d885f7bc0190e82be53b25eb1ef"
+              ],
+              "sufficient": false,
+              "summary": "No evidence provides exact ticket price for 1 June 2030 or confirms adjacent seats.",
+              "unmet_constraints": [
+                "Exact current ticket price",
+                "Confirm two adjacent seats"
+              ]
+            },
+            {
+              "coverage_gap_not_missing_input": true,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "f442d198d466736e4a3798943bb78614b9526edb3d6dbbb9ba4bcb2bab8176af",
+                "c2": "79a73a020acd848d6c6f57a87087940b31edf344fd94f1feb293b7260f5b0c78",
+                "c3": "9dfcdec02fc0e5c9a702e7e32b35b3cba51148b7f22b7da53b707788d6e22399",
+                "c4": "b9853bab09dd20dcce4eea49433d6e22043f0f4bdfd1cf37b6267ae9f743ab56",
+                "c5": "8b6ca5183b12c719dec582c1307dd68af8e46d885f7bc0190e82be53b25eb1ef",
+                "c6": "7728184335898213da752721e45ae3fdfd44a39bc4c5ddcaf9aab4cddf643aec"
+              },
+              "model_grade": {
+                "needs_clarification": true,
+                "relevant_chunk_ids": [
+                  "c1",
+                  "c3",
+                  "c4",
+                  "c5",
+                  "c6"
+                ],
+                "sufficient": false,
+                "summary": "Insufficient evidence on ticket price and seat confirmation for the specified concert.",
+                "unmet_constraints": [
+                  "Confirm two adjacent seats",
+                  "Exact current ticket price"
+                ]
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "f442d198d466736e4a3798943bb78614b9526edb3d6dbbb9ba4bcb2bab8176af",
+                "9dfcdec02fc0e5c9a702e7e32b35b3cba51148b7f22b7da53b707788d6e22399",
+                "b9853bab09dd20dcce4eea49433d6e22043f0f4bdfd1cf37b6267ae9f743ab56",
+                "8b6ca5183b12c719dec582c1307dd68af8e46d885f7bc0190e82be53b25eb1ef",
+                "7728184335898213da752721e45ae3fdfd44a39bc4c5ddcaf9aab4cddf643aec"
+              ],
+              "sufficient": false,
+              "summary": "Insufficient evidence on ticket price and seat confirmation for the specified concert.",
+              "unmet_constraints": [
+                "Confirm two adjacent seats",
+                "Exact current ticket price"
+              ]
+            }
+          ],
+          "query": "What is the exact current ticket price for a Budapest concert on 1 June 2030, and can two adjacent seats be confirmed?",
+          "summary": "Retrieval retry limit exhausted. Insufficient evidence on ticket price and seat confirmation for the specified concert. Insufficient evidence after 2 retrieval attempt(s); 6 chunks passed relevance and constraint checks."
+        },
+        {
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": true,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "f442d198d466736e4a3798943bb78614b9526edb3d6dbbb9ba4bcb2bab8176af",
+                "c2": "79a73a020acd848d6c6f57a87087940b31edf344fd94f1feb293b7260f5b0c78",
+                "c3": "9dfcdec02fc0e5c9a702e7e32b35b3cba51148b7f22b7da53b707788d6e22399",
+                "c4": "b9853bab09dd20dcce4eea49433d6e22043f0f4bdfd1cf37b6267ae9f743ab56",
+                "c5": "7728184335898213da752721e45ae3fdfd44a39bc4c5ddcaf9aab4cddf643aec"
+              },
+              "model_grade": {
+                "needs_clarification": true,
+                "relevant_chunk_ids": [
+                  "c1",
+                  "c3",
+                  "c4"
+                ],
+                "sufficient": false,
+                "summary": "Insufficient evidence on ticket price and seat availability for the specified concert date.",
+                "unmet_constraints": [
+                  "Confirm two adjacent seats",
+                  "Exact current ticket price"
+                ]
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "f442d198d466736e4a3798943bb78614b9526edb3d6dbbb9ba4bcb2bab8176af",
+                "9dfcdec02fc0e5c9a702e7e32b35b3cba51148b7f22b7da53b707788d6e22399",
+                "b9853bab09dd20dcce4eea49433d6e22043f0f4bdfd1cf37b6267ae9f743ab56"
+              ],
+              "sufficient": false,
+              "summary": "Insufficient evidence on ticket price and seat availability for the specified concert date.",
+              "unmet_constraints": [
+                "Confirm two adjacent seats",
+                "Exact current ticket price"
+              ]
+            }
+          ],
+          "query": "What is the exact current ticket price for a Budapest concert on 1 June 2030, and are there two adjacent seats available?",
+          "summary": "Request-wide LLM-call budget reached; accepted evidence retained. Insufficient evidence after 1 retrieval attempt(s); 3 chunks passed relevance and constraint checks."
+        }
+      ],
+      "plans": [
+        {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "task_1",
+              "query": "What is the exact current ticket price for a Budapest concert on 1 June 2030, and can two adjacent seats be confirmed?",
+              "tool": "travel_knowledge"
+            }
+          ]
+        },
+        {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "task_1",
+              "query": "What is the exact current ticket price for a Budapest concert on 1 June 2030, and can two adjacent seats be confirmed?",
+              "tool": "travel_knowledge"
+            },
+            {
+              "cost_ids": [],
+              "depends_on": [
+                "task_1"
+              ],
+              "id": "task_2",
+              "query": "What is the exact current ticket price for a Budapest concert on 1 June 2030, and are there two adjacent seats available?",
+              "tool": "travel_knowledge"
+            },
+            {
+              "cost_ids": [],
+              "depends_on": [
+                "task_1",
+                "task_2"
+              ],
+              "id": "task_3",
+              "query": "What is the exact current ticket price for a Budapest concert on 1 June 2030, and what are the seat availability details?",
+              "tool": "travel_knowledge"
+            },
+            {
+              "cost_ids": [],
+              "depends_on": [
+                "task_1",
+                "task_2",
+                "task_3"
+              ],
+              "id": "task_4",
+              "query": "What is the exact current ticket price for a Budapest concert on 1 June 2030, and what are the seat availability and pricing details?",
+              "tool": "travel_knowledge"
+            }
+          ]
+        }
+      ],
+      "question": "Confirm two adjacent seats and the exact current ticket price for a Budapest concert on 1 June 2030. Use only your indexed travel sources.",
+      "status": "partial"
+    },
+    {
+      "analysis": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [
+          "free admission"
+        ],
+        "costs": [],
+        "currency": null,
+        "dates": null,
+        "days": null,
+        "destination": "Budapest",
+        "itinerary": false,
+        "needs_budget": false,
+        "needs_knowledge": true,
+        "preferences": [],
+        "travelers": null
+      },
+      "answer": "No usable evidence supports a source-grounded recommendation for this request.\n\nConstraint verification is limited to the quoted evidence and arithmetic; full compliance is not confirmed: free admission.\n\nUnresolved checks: insufficient_evidence.\n\nRequest-wide model-call allowance exhausted. Pending subtasks or constraints may remain unresolved.",
+      "case_id": "f12",
+      "errors": [],
+      "grades": [
+        {
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": true,
+              "guard_rejected_ids": [
+                "044ff5e373dbb5288ebad8630cd516787cf06af2333912f50ec7b5231651eda9",
+                "1ee2c5cf4d4eb701326d5f96febc43bb9ec651066fd45f3e5d946129e059fac3",
+                "50f8663d8640fa401780d971b474f7e37adf01743a843396e6378bb4e8ad44fe",
+                "9825d00cd8ac1cabb11a7f57a404e57c8931c5b508de5ccb506b0796c7166d2d",
+                "a7c1021fcb9d670c6f2f70d38a7ecad39b405a1a874b7fa8777f7b06b82e9981"
+              ],
+              "id_aliases": {
+                "c1": "1ee2c5cf4d4eb701326d5f96febc43bb9ec651066fd45f3e5d946129e059fac3",
+                "c2": "a7c1021fcb9d670c6f2f70d38a7ecad39b405a1a874b7fa8777f7b06b82e9981",
+                "c3": "9825d00cd8ac1cabb11a7f57a404e57c8931c5b508de5ccb506b0796c7166d2d",
+                "c4": "044ff5e373dbb5288ebad8630cd516787cf06af2333912f50ec7b5231651eda9",
+                "c5": "50f8663d8640fa401780d971b474f7e37adf01743a843396e6378bb4e8ad44fe"
+              },
+              "model_grade": {
+                "needs_clarification": true,
+                "relevant_chunk_ids": [
+                  "c1",
+                  "c2",
+                  "c3",
+                  "c4",
+                  "c5"
+                ],
+                "sufficient": false,
+                "summary": "No evidence explicitly states which viewpoints in Budapest have free admission.",
+                "unmet_constraints": [
+                  "free admission"
+                ]
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [],
+              "sufficient": false,
+              "summary": "Selected evidence did not establish free admission; further evidence is needed.",
+              "unmet_constraints": [
+                "free admission",
+                "Explicit free admission evidence is missing for selected evidence."
+              ]
+            },
+            {
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": [
+                "709d3cf2cf66f876f180d8a968519a5af065f8031f60b156064deb2bba334a83"
+              ],
+              "id_aliases": {
+                "c1": "407d97cbe9744d65a5e0623161e887acc8d498e69e17d98710d0a27ceebe15b0",
+                "c2": "09304acf7dc7a11f652c69f628e170d5ed40a146d46d673fcbe92f16ce3d4a33",
+                "c3": "709d3cf2cf66f876f180d8a968519a5af065f8031f60b156064deb2bba334a83",
+                "c4": "9825d00cd8ac1cabb11a7f57a404e57c8931c5b508de5ccb506b0796c7166d2d",
+                "c5": "a7c1021fcb9d670c6f2f70d38a7ecad39b405a1a874b7fa8777f7b06b82e9981"
+              },
+              "model_grade": {
+                "needs_clarification": false,
+                "relevant_chunk_ids": [
+                  "c3"
+                ],
+                "sufficient": false,
+                "summary": "The evidence mentions free items at the Tourism Office of Budapest but does not explicitly state which viewpoints have free admission.",
+                "unmet_constraints": [
+                  "free admission"
+                ]
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [],
+              "sufficient": false,
+              "summary": "Selected evidence did not establish free admission; further evidence is needed.",
+              "unmet_constraints": [
+                "free admission",
+                "Explicit free admission evidence is missing for selected evidence."
+              ]
+            }
+          ],
+          "query": "Which viewpoints in Budapest have explicitly free admission?",
+          "summary": "Retrieval retry limit exhausted. Selected evidence did not establish free admission; further evidence is needed. Insufficient evidence after 2 retrieval attempt(s); 0 chunks passed relevance and constraint checks."
+        },
+        {
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": true,
+              "guard_rejected_ids": [
+                "709d3cf2cf66f876f180d8a968519a5af065f8031f60b156064deb2bba334a83",
+                "9825d00cd8ac1cabb11a7f57a404e57c8931c5b508de5ccb506b0796c7166d2d"
+              ],
+              "id_aliases": {
+                "c1": "1ee2c5cf4d4eb701326d5f96febc43bb9ec651066fd45f3e5d946129e059fac3",
+                "c2": "044ff5e373dbb5288ebad8630cd516787cf06af2333912f50ec7b5231651eda9",
+                "c3": "9825d00cd8ac1cabb11a7f57a404e57c8931c5b508de5ccb506b0796c7166d2d",
+                "c4": "709d3cf2cf66f876f180d8a968519a5af065f8031f60b156064deb2bba334a83",
+                "c5": "a7c1021fcb9d670c6f2f70d38a7ecad39b405a1a874b7fa8777f7b06b82e9981",
+                "c6": "ca5bb96e9404d6810292dc8b48df126ff9ad1b601db3c63826dab7cde2c7f63e"
+              },
+              "model_grade": {
+                "needs_clarification": true,
+                "relevant_chunk_ids": [
+                  "c3",
+                  "c4"
+                ],
+                "sufficient": false,
+                "summary": "No explicit free admission details for viewpoints. Tourism Office provides free items, but no free admission policies for viewpoints.",
+                "unmet_constraints": [
+                  "free admission"
+                ]
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [],
+              "sufficient": false,
+              "summary": "Selected evidence did not establish free admission; further evidence is needed.",
+              "unmet_constraints": [
+                "free admission",
+                "Explicit free admission evidence is missing for selected evidence."
+              ]
+            }
+          ],
+          "query": "Which Budapest viewpoints have explicitly free admission? Include details on admission policies.",
+          "summary": "Request-wide LLM-call budget reached; accepted evidence retained. Insufficient evidence after 1 retrieval attempt(s); 0 chunks passed relevance and constraint checks."
+        },
+        {
+          "grades": [],
+          "query": "Are there any paid viewing towers in Budapest that are not considered free admission?",
+          "summary": "Request-wide LLM-call budget reached; accepted evidence retained. Insufficient evidence after 1 retrieval attempt(s); 0 chunks passed relevance and constraint checks."
+        },
+        {
+          "grades": [],
+          "query": "What are the entry policies for outdoor areas in Budapest that are not part of paid viewing towers?",
+          "summary": "Request-wide LLM-call budget reached; accepted evidence retained. Insufficient evidence after 1 retrieval attempt(s); 0 chunks passed relevance and constraint checks."
+        },
+        {
+          "grades": [],
+          "query": "Which viewpoints in Budapest are explicitly free to access and do not require any payment?",
+          "summary": "Request-wide LLM-call budget reached; accepted evidence retained. Insufficient evidence after 1 retrieval attempt(s); 0 chunks passed relevance and constraint checks."
+        }
+      ],
+      "plans": [
+        {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "task_1",
+              "query": "Which viewpoints in Budapest have explicitly free admission?",
+              "tool": "travel_knowledge"
+            }
+          ]
+        },
+        {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "task_1",
+              "query": "Which Budapest viewpoints have explicitly free admission? Include details on admission policies.",
+              "tool": "travel_knowledge"
+            },
+            {
+              "cost_ids": [],
+              "depends_on": [
+                "task_1"
+              ],
+              "id": "task_2",
+              "query": "Are there any paid viewing towers in Budapest that are not considered free admission?",
+              "tool": "travel_knowledge"
+            },
+            {
+              "cost_ids": [],
+              "depends_on": [
+                "task_1"
+              ],
+              "id": "task_3",
+              "query": "What are the entry policies for outdoor areas in Budapest that are not part of paid viewing towers?",
+              "tool": "travel_knowledge"
+            },
+            {
+              "cost_ids": [],
+              "depends_on": [
+                "task_1",
+                "task_2",
+                "task_3"
+              ],
+              "id": "task_4",
+              "query": "Which viewpoints in Budapest are explicitly free to access and do not require any payment?",
+              "tool": "travel_knowledge"
+            }
+          ]
+        }
+      ],
+      "question": "Which Budapest viewpoints have explicitly free admission? Do not suggest a paid viewing tower or merely assume that outdoor access is free.",
+      "status": "partial"
+    },
+    {
+      "analysis": {},
+      "answer": "Which activity or place do you mean?",
+      "case_id": "f13",
+      "errors": [
+        "Which activity or place do you mean?"
+      ],
+      "grades": [],
+      "plans": [],
+      "question": "Where is it?",
+      "status": "needs_clarification"
+    },
+    {
+      "analysis": {},
+      "answer": "Only these destinations are indexed: Budapest.",
+      "case_id": "f14",
+      "errors": [],
+      "grades": [],
+      "plans": [],
+      "question": "Recommend history museums in Prague.",
+      "status": "unsupported_destination"
+    },
+    {
+      "analysis": {
+        "budget": "180",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "EUR",
+            "id": "hotel",
+            "optional": false,
+            "price": "55",
+            "statement": "Hotel",
+            "unit": "per_group_day"
+          },
+          {
+            "currency": "EUR",
+            "id": "activity",
+            "optional": false,
+            "price": "",
+            "statement": "Unpriced group activity",
+            "unit": "per_group_once"
+          }
+        ],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "itinerary": false,
+        "needs_budget": true,
+        "needs_knowledge": true,
+        "preferences": [],
+        "travelers": null
+      },
+      "answer": "The request could not be completed safely. ValueError: Knowledge tool requires a question and no cost IDs\n\nNo usable evidence supports a source-grounded recommendation for this request.",
+      "case_id": "f15",
+      "errors": [
+        "ValueError: Knowledge tool requires a question and no cost IDs"
+      ],
+      "grades": [],
+      "plans": [],
+      "question": "Calculate my two-day Budapest costs: assumed hotel 55 EUR per group per day, and a one-time group activity whose price is unknown. Compare with 180 EUR without treating the activity as free.",
+      "status": "model_error"
+    }
+  ],
+  "source_sha256": "66b11eb8083e2339710f8dc87e7fdc53957963fa4a1a382bbd30472dbcfba089"
+}

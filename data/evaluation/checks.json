@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-29",
+  "environment": "existing Docker app container, vscode user",
+  "checks": [
+    {"command":"uv run pytest -q","exit_code":0,"passed":338,"seconds":7.98},
+    {"command":"uv run ruff check .","exit_code":0,"result":"All checks passed"},
+    {"command":"uv run ruff format --check src tests streamlit_app.py","exit_code":0,"formatted_files":72},
+    {"command":"uv run mypy src streamlit_app.py","exit_code":0,"source_files":57,"result":"No issues"},
+    {"command":"uv sync --locked","exit_code":0,"resolved_packages":111,"checked_packages":108}
+  ],
+  "unit_tests_use_live_model": false,
+  "benchmark_runs_are_sequential": true
+}

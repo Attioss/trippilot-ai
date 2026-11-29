@@ -1,0 +1,57 @@
+{
+  "functional": {
+    "calls_with_token_metrics": 26,
+    "completion_rate": 0.0,
+    "elapsed_seconds": 34.77632098499453,
+    "error_rate": 0.8666666666666667,
+    "input_tokens": 26376,
+    "latency_seconds": {
+      "count": 15,
+      "max": 5.219002098005149,
+      "mean": 2.3174997373338555,
+      "median": 1.9434753009991255,
+      "p95": 5.219002098005149,
+      "total": 34.762496060007834
+    },
+    "llm_calls": {
+      "count": 15,
+      "max": 2.0,
+      "mean": 1.7333333333333334,
+      "median": 2.0,
+      "p95": 2.0,
+      "total": 26.0
+    },
+    "main_nodes_seconds": {
+      "analyze_request": {
+        "count": 15,
+        "max": 5.217678569999407,
+        "mean": 2.315982509999109,
+        "median": 1.942340506000619,
+        "p95": 5.217678569999407,
+        "total": 34.73973764998664
+      },
+      "generate_response": {
+        "count": 15,
+        "max": 1.9193001207895577e-05,
+        "mean": 8.912000339478254e-06,
+        "median": 7.938993803691119e-06,
+        "p95": 1.9193001207895577e-05,
+        "total": 0.00013368000509217381
+      }
+    },
+    "main_replans": 0,
+    "output_tokens": 2946,
+    "partial_rate": 0.0,
+    "rag_nodes_seconds": {},
+    "requests": 15,
+    "retrieval_retries": 0,
+    "status_counts": {
+      "model_error": 13,
+      "needs_clarification": 1,
+      "unsupported_destination": 1
+    },
+    "throughput_requests_per_second": 0.43132797188271527,
+    "tools_seconds": {}
+  },
+  "initialization_seconds": 7.807120397003018
+}

@@ -1,0 +1,25 @@
+{
+    "app_health":  "healthy",
+    "image_user":  "vscode",
+    "current_mode":  "CPU",
+    "initialization_exit_code":  0,
+    "host_port":  18501,
+    "live_smoke_image":  "sha256:3bbaee239d31a97a1aefbe0b36bdbc1303461c283335ddda701f9dd0094ae6da",
+    "ollama_health":  "healthy",
+    "image_bytes":  2348883108,
+    "app_mounts":  [
+                       {
+                           "Type":  "volume",
+                           "Name":  "trippilot-delivery-check_app_data",
+                           "Destination":  "/app/data"
+                       },
+                       {
+                           "Type":  "volume",
+                           "Name":  "trippilot-delivery-check_embedding_models",
+                           "Destination":  "/app/data/models"
+                       }
+                   ],
+    "cpu_gpu_device_requests":  null,
+    "final_image_delta":  "Only explicit Docker configuration allowlist; runtime source/configuration/dependencies/seed bytes unchanged. Final image startup/health passed.",
+    "image_id":  "sha256:c602264617fcebc6395421f6b3336a2e0567f4eedd3286c530551f58e02dd7b2"
+}

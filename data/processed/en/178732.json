@@ -1,0 +1,3656 @@
+{
+  "destination": "Budapest",
+  "language": "en",
+  "listings": [
+    {
+      "fields": {
+        "address": "at the intersection of Grand Boulevard and Váci Avenue.",
+        "alt": "Budapest-Nyugati Railway Terminal, Western Railway Station",
+        "content": "Nyugati (Hungarian for \"western\") is actually in the east of the city, but its name is due to that it used to serve western-oriented railway lines, which is no more the case, as the station is limited to handling domestic traffic, including this coming from the east like from Debrecen or Szeged. You may also end up there when coming from abroad, as the trains stopping at Ferihegy arrive here. You can use those trains to connect to bus 200E from Budapest Ferihegy International Airport. The bus-train combination is the quickest way to get to the city centre from the airport. The square in front of the station (predictably named Nyugati ter) also serves as a transport hub with several bus routes, tram routes 4 and 6, and a station on M3 line of the Budapest Metro.",
+        "directions": ": 'Nyugati pályaudvar' or tram: 4, 6 or bus 9, 26, 91, 191, 226, 291",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lat": "47.510278",
+        "long": "19.056667",
+        "name": "Nyugati pályaudvar",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "listing",
+      "price": null,
+      "raw_fields": {
+        "address": "at the intersection of Grand Boulevard and Váci Avenue.",
+        "alt": "Budapest-Nyugati Railway Terminal, Western Railway Station",
+        "content": "Nyugati (Hungarian for \"western\") is actually in the east of the city, but its name is due to that it used to serve western-oriented railway lines, which is no more the case, as the station is limited to handling domestic traffic, including this coming from the east like from [[Debrecen]] or [[Szeged]]. You may also end up there when coming from abroad, as the trains stopping at Ferihegy arrive here. You can use those trains to connect to bus 200E from Budapest Ferihegy International Airport. The bus-train combination is the quickest way to get to the city centre from the airport. The square in front of the station (predictably named ''Nyugati ter'') also serves as a transport hub with several bus routes, tram routes 4 and 6, and a station on M3 line of the Budapest Metro.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: 'Nyugati pályaudvar' or tram: 4, 6 or bus 9, 26, 91, 191, 226, 291",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lat": "47.510278",
+        "long": "19.056667",
+        "name": "Nyugati pályaudvar",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "Get in"
+      ],
+      "source_wikitext": "{{listing| name=Nyugati pályaudvar | alt=Budapest-Nyugati Railway Terminal, Western Railway Station | url= | email=| address= at the intersection of Grand Boulevard and Váci Avenue. | lat=47.510278| long=19.056667| directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: 'Nyugati pályaudvar' or tram: 4, 6 or bus 9, 26, 91, 191, 226, 291| phone= | fax=| hours= | price=| content=Nyugati (Hungarian for \"western\") is actually in the east of the city, but its name is due to that it used to serve western-oriented railway lines, which is no more the case, as the station is limited to handling domestic traffic, including this coming from the east like from [[Debrecen]] or [[Szeged]]. You may also end up there when coming from abroad, as the trains stopping at Ferihegy arrive here. You can use those trains to connect to bus 200E from Budapest Ferihegy International Airport. The bus-train combination is the quickest way to get to the city centre from the airport. The square in front of the station (predictably named ''Nyugati ter'') also serves as a transport hub with several bus routes, tram routes 4 and 6, and a station on M3 line of the Budapest Metro.}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Andrássy út 93",
+        "alt": "Budapesti Értéktőzsde (BÉT)",
+        "content": "Re-opened in 1990. The key institution of Hungarian financial markets and the official trading venue for publicly offered securities.",
+        "directions": ": Bajza utca",
+        "email": "info@bse.hu",
+        "fax": "",
+        "hours": "Mon-Fri 09:00-17:00",
+        "image": "Budapest stock exchange.jpg",
+        "lat": "47.510556",
+        "long": "19.071667",
+        "name": "Budapest Stock Exchange",
+        "phone": "+36 1 429-6700",
+        "price": "",
+        "url": "http://bse.hu/"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "VI. Andrássy út 93",
+        "alt": "Budapesti Értéktőzsde (BÉT)",
+        "content": "Re-opened in 1990. The key institution of Hungarian financial markets and the official trading venue for publicly offered securities.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Bajza utca",
+        "email": "info@bse.hu",
+        "fax": "",
+        "hours": "Mon-Fri 09:00-17:00",
+        "image": "Budapest stock exchange.jpg",
+        "lat": "47.510556",
+        "long": "19.071667",
+        "name": "Budapest Stock Exchange",
+        "phone": "+36 1 429-6700",
+        "price": "",
+        "url": "http://bse.hu/"
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see | image=Budapest stock exchange.jpg\n| name=Budapest Stock Exchange | alt=Budapesti Értéktőzsde (BÉT)\n| url=http://bse.hu/ |email=info@bse.hu| address=VI. Andrássy út 93 | lat=47.510556 | long=19.071667|directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Bajza utca|phone=+36 1 429-6700| fax=| hours=Mon-Fri 09:00-17:00| price=|content=Re-opened in 1990. The key institution of Hungarian financial markets and the official trading venue for publicly offered securities.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Andrássy út 27",
+        "alt": "Balettintézet",
+        "content": "The former Drechsler Palace.",
+        "directions": ": Opera",
+        "email": "",
+        "hours": "",
+        "image": "Balettintezetcivertanlegi.jpg",
+        "lat": "47.5020",
+        "long": "19.0593",
+        "name": "Former Institute of Ballet",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "VI. Andrássy út 27",
+        "alt": "Balettintézet",
+        "content": "The former Drechsler Palace.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Opera",
+        "email": "",
+        "hours": "",
+        "image": "Balettintezetcivertanlegi.jpg",
+        "lat": "47.5020",
+        "long": "19.0593",
+        "name": "Former Institute of Ballet",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see | image=Balettintezetcivertanlegi.jpg\n| name=Former Institute of Ballet | alt=Balettintézet | url= | email=\n| address=VI. Andrássy út 27| lat=47.5020 | long=19.0593| directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Opera| phone= | hours= | price=\n| content=The former Drechsler Palace.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Pethő Sándor utca 2",
+        "alt": "Avilai Szt.Teréz templom",
+        "content": "Founded 1777 in a wooden farmland building. Stone church built in 1801-1809. Inside finished in 1831, by Mihály Pollack.",
+        "directions": ": Opera",
+        "email": "",
+        "hours": "",
+        "image": "6.terezvarosi avilai szt.terez templom.jpg",
+        "lat": "47.5022",
+        "long": "19.0628",
+        "name": "St. Teresa of Avila Church",
+        "phone": "+36 1 342 0534",
+        "price": "",
+        "tollfree": "",
+        "url": "http://terezplebania.hu/"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "VI. Pethő Sándor utca 2",
+        "alt": "Avilai Szt.Teréz templom",
+        "content": "Founded 1777 in a wooden farmland building. Stone church built in 1801-1809. Inside finished in 1831, by Mihály Pollack.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Opera",
+        "email": "",
+        "hours": "",
+        "image": "6.terezvarosi avilai szt.terez templom.jpg",
+        "lat": "47.5022",
+        "long": "19.0628",
+        "name": "St. Teresa of Avila Church",
+        "phone": "+36 1 342 0534",
+        "price": "",
+        "tollfree": "",
+        "url": "http://terezplebania.hu/"
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see | name=St. Teresa of Avila Church | alt=Avilai Szt.Teréz templom | url=http://terezplebania.hu/ | email= | address=VI. Pethő Sándor utca 2 | lat=47.5022 | long=19.0628 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Opera | phone=+36 1 342 0534 | tollfree= | hours= | price= | image=6.terezvarosi avilai szt.terez templom.jpg | content=Founded 1777 in a wooden farmland building. Stone church built in 1801-1809. Inside finished in 1831, by Mihály Pollack.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Benczúr u. 27.",
+        "alt": "Bencur Ház",
+        "content": "Built in the 1880s. This is a three-storey mansion. Here is now on the 2nd and 3rd floor the Post Museum.",
+        "directions": ": Bajza utca",
+        "email": "info@benczurhaz.hu",
+        "hours": "",
+        "image": "",
+        "lat": "47.5109",
+        "long": "19.0751",
+        "name": "Bencur House",
+        "phone": "+36 1 322 4240",
+        "price": "",
+        "url": "http://www.benczurhaz.hu/"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "VI. Benczúr u. 27.",
+        "alt": "Bencur Ház",
+        "content": "Built in the 1880s. This is a three-storey mansion. Here is now on the 2nd and 3rd floor the [http://www.postamuzeum.hu Post Museum].",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Bajza utca",
+        "email": "info@benczurhaz.hu",
+        "hours": "",
+        "image": "",
+        "lat": "47.5109",
+        "long": "19.0751",
+        "name": "Bencur House",
+        "phone": "+36 1 322 4240",
+        "price": "",
+        "url": "http://www.benczurhaz.hu/"
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see | image=\n| name=Bencur House | alt=Bencur Ház | url=http://www.benczurhaz.hu/ | email=info@benczurhaz.hu| address=VI. Benczúr u. 27.| lat=47.5109 | long=19.0751 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Bajza utca| phone=+36 1 322 4240| hours= | price=| content=Built in the 1880s. This is a three-storey mansion. Here is now on the 2nd and 3rd floor the [http://www.postamuzeum.hu Post Museum].\n}}"
+    },
+    {
+      "fields": {
+        "address": "",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "Bencur Cafe and Restaurant",
+        "phone": "+36 20 928 5037",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "Bencur Cafe and Restaurant",
+        "phone": "+36 20 928 5037",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see\n| name=Bencur Cafe and Restaurant | alt= | url= | email=\n| address= | lat= | long= | directions=\n| phone=+36 20 928 5037 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "at the intersection of Grand Boulevard and Váci Avenue.",
+        "alt": "Budapest-Nyugati Railway Terminal, Western Railway Station",
+        "content": "Designed planned by August de Serres and was built by the Eiffel Company, the station opened on 28 October 1877, replacing the previous one razed to make place for the Nagykörút (Grand Boulevard). The station building retains the atmosphere of bygone days, in particular the ticket hall. There is a corridor between the main station entrance and McDonald's on the right-hand side of the main entrance. Formerly the station restaurant, this McDonald's is reputed to be the most elegant in the world. Apart from the ornate lighting, ceiling mouldings and general décor of the fast-food restaurant, Nyugati station McDonald's has a McCafé on the mezzanine floor, serving coffee and cakes in a more comfortable environment than the lower floor. Also worth mentioning is the Royal Waiting Room, built for Emperor Franz Joseph I. This can be found about 100 m on the left-hand side after entering the main station hall behind a pair of high doors. Beside the railway station and partially above its open area there is the WestEnd City Center shopping mall.",
+        "directions": ": 'Nyugati pályaudvar' or tram: 4, 6 or bus 9, 26, 91, 191, 226, 291",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Budapest nyugati trams.jpg",
+        "lat": "47.510278",
+        "long": "19.056667",
+        "name": "Nyugati pályaudvar",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "at the intersection of Grand Boulevard and Váci Avenue.",
+        "alt": "Budapest-Nyugati Railway Terminal, Western Railway Station",
+        "content": "Designed planned by August de Serres and was built by the Eiffel Company, the station opened on 28 October 1877, replacing the previous one razed to make place for the Nagykörút (Grand Boulevard). The station building retains the atmosphere of bygone days, in particular the ticket hall. There is a corridor between the main station entrance and McDonald's on the right-hand side of the main entrance. Formerly the station restaurant, this McDonald's is reputed to be the most elegant in the world. Apart from the ornate lighting, ceiling mouldings and general décor of the fast-food restaurant, Nyugati station McDonald's has a McCafé on the mezzanine floor, serving coffee and cakes in a more comfortable environment than the lower floor. Also worth mentioning is the '''[http://muza.hu/infoen-royal-waiting-room Royal Waiting Room]''', built for Emperor Franz Joseph I. This can be found about 100 m on the left-hand side after entering the main station hall behind a pair of high doors. Beside the railway station and partially above its open area there is the WestEnd City Center shopping mall.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: 'Nyugati pályaudvar' or tram: 4, 6 or bus 9, 26, 91, 191, 226, 291",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Budapest nyugati trams.jpg",
+        "lat": "47.510278",
+        "long": "19.056667",
+        "name": "Nyugati pályaudvar",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see\n| name=Nyugati pályaudvar | alt=Budapest-Nyugati Railway Terminal, Western Railway Station | url= | email=\n| address=at the intersection of Grand Boulevard and Váci Avenue. | lat=47.510278 | long=19.056667 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: 'Nyugati pályaudvar' or tram: 4, 6 or bus 9, 26, 91, 191, 226, 291\n| phone= | tollfree= | fax=\n| hours= | price=\n| image=Budapest nyugati trams.jpg\n| content=Designed planned by August de Serres and was built by the Eiffel Company, the station opened on 28 October 1877, replacing the previous one razed to make place for the Nagykörút (Grand Boulevard). The station building retains the atmosphere of bygone days, in particular the ticket hall. There is a corridor between the main station entrance and McDonald's on the right-hand side of the main entrance. Formerly the station restaurant, this McDonald's is reputed to be the most elegant in the world. Apart from the ornate lighting, ceiling mouldings and general décor of the fast-food restaurant, Nyugati station McDonald's has a McCafé on the mezzanine floor, serving coffee and cakes in a more comfortable environment than the lower floor. Also worth mentioning is the '''[http://muza.hu/infoen-royal-waiting-room Royal Waiting Room]''', built for Emperor Franz Joseph I. This can be found about 100 m on the left-hand side after entering the main station hall behind a pair of high doors. Beside the railway station and partially above its open area there is the WestEnd City Center shopping mall.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Bajcsy-Zsilinszky út 1-3",
+        "alt": "Anker Palota",
+        "content": "",
+        "directions": ": 'Deák tér'",
+        "email": "",
+        "hours": "",
+        "image": "Budapešť 1199.jpg",
+        "lat": "47.497974",
+        "long": "19.055341",
+        "name": "Anker Palace",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "Bajcsy-Zsilinszky út 1-3",
+        "alt": "Anker Palota",
+        "content": "",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]] [[File:BKV m 2 jms.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: 'Deák tér'",
+        "email": "",
+        "hours": "",
+        "image": "Budapešť 1199.jpg",
+        "lat": "47.497974",
+        "long": "19.055341",
+        "name": "Anker Palace",
+        "phone": "",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see | image=Budapešť 1199.jpg\n|name=Anker Palace|alt=Anker Palota| url= |email=|address=Bajcsy-Zsilinszky út 1-3 |lat=47.497974|long=19.055341| directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]] [[File:BKV m 2 jms.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: 'Deák tér'|phone=| hours= |price=| content= }}"
+    },
+    {
+      "fields": {
+        "address": "Andrássy út",
+        "alt": "Andrássy út",
+        "content": "This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A UNESCO World Heritage Site. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy of Music, Zoltán Kodály Memorial House, College of Fine Arts, Ferenc Hopp East-Asian Art Museum, Heroes' Square: the entrance of the City Park, with the Millennium Monument, the Palace of Art (Budapest), the Museum of Fine Arts (Budapest), famous luxury fashion shops like Dolce & Gabbana, Louis Vuitton, Armani, and Gucci.",
+        "directions": ": various stations",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Andrassy ut 01.jpg",
+        "lat": "",
+        "long": "",
+        "name": "Andrássy Avenue",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "http://wow.iit.bme.hu/hungary/budapest/bptour/bpand03.htm"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "Andrássy út",
+        "alt": "Andrássy út",
+        "content": "This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A [[UNESCO World Heritage Site]]. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy of Music, Zoltán Kodály Memorial House, College of Fine Arts, Ferenc Hopp East-Asian Art Museum, Heroes' Square: the entrance of the City Park, with the Millennium Monument, the Palace of Art (Budapest), the Museum of Fine Arts (Budapest), famous luxury fashion shops like Dolce & Gabbana, Louis Vuitton, Armani, and Gucci.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: various stations",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Andrassy ut 01.jpg",
+        "lat": "",
+        "long": "",
+        "name": "Andrássy Avenue",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "http://wow.iit.bme.hu/hungary/budapest/bptour/bpand03.htm"
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see| image=Andrassy ut 01.jpg| name=Andrássy Avenue| alt=Andrássy út| url=http://wow.iit.bme.hu/hungary/budapest/bptour/bpand03.htm| email=| address=Andrássy út| lat=| long=| directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: various stations| phone=| tollfree=| fax=| hours=| price=| content=This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A [[UNESCO World Heritage Site]]. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy of Music, Zoltán Kodály Memorial House, College of Fine Arts, Ferenc Hopp East-Asian Art Museum, Heroes' Square: the entrance of the City Park, with the Millennium Monument, the Palace of Art (Budapest), the Museum of Fine Arts (Budapest), famous luxury fashion shops like Dolce & Gabbana, Louis Vuitton, Armani, and Gucci.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Andrássy ut 22",
+        "alt": "Magyar Állami Operaház",
+        "content": "Built between 1875-1884 by the premier Hungarian architect of the day, Miklós Ybl, who also worked on nearby St Stephen's Cathedral. Cheapest opera on the planet: a full blooded production costs €1.50 in the upper rows.",
+        "directions": ": Opera",
+        "email": "ticket@opera.hu",
+        "hours": "",
+        "image": "Operaház budapest.jpg",
+        "lat": "47.50281",
+        "long": "19.0584",
+        "name": "State Opera House",
+        "phone": "+36 1 8147408, +36 1 8147225",
+        "price": "Tour €3.3, To stage €1.5, Operaball: €30-300",
+        "tollfree": "",
+        "url": "http://www.opera.hu/?lan=en"
+      },
+      "kind": "see",
+      "price": "Tour €3.3, To stage €1.5, Operaball: €30-300",
+      "raw_fields": {
+        "address": "VI. Andrássy ut 22",
+        "alt": "Magyar Állami Operaház",
+        "content": "Built between 1875-1884 by the premier Hungarian architect of the day, Miklós Ybl, who also worked on nearby St Stephen's Cathedral. Cheapest opera on the planet: a full blooded production costs €1.50 in the upper rows.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Opera",
+        "email": "ticket@opera.hu",
+        "hours": "",
+        "image": "Operaház budapest.jpg",
+        "lat": "47.50281",
+        "long": "19.0584",
+        "name": "State Opera House",
+        "phone": "+36 1 8147408, +36 1 8147225",
+        "price": "Tour €3.3, To stage €1.5, Operaball: €30-300",
+        "tollfree": "",
+        "url": "http://www.opera.hu/?lan=en"
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see\n| name=State Opera House | alt=Magyar Állami Operaház | url=http://www.opera.hu/?lan=en | email=ticket@opera.hu\n| address=VI. Andrássy ut 22 | lat=47.50281 | long=19.0584 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Opera\n| phone=+36 1 8147408, +36 1 8147225 | tollfree=\n| hours= | price=Tour €3.3, To stage €1.5, Operaball: €30-300\n| image=Operaház budapest.jpg\n| content=Built between 1875-1884 by the premier Hungarian architect of the day, Miklós Ybl, who also worked on nearby St Stephen's Cathedral. Cheapest opera on the planet: a full blooded production costs €1.50 in the upper rows.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Andrássy út 87-89.",
+        "alt": "Kodály Zoltán Emlékmúzeum és Archívum",
+        "content": "The flat consisted of four front rooms with conveniences. The furnishing was practical rather than luxurious; its individuality and charm was given by the taste of its residents. The rooms were decorated with folk ceramics and embroideries (souvenirs from the folk song collecting trips), and with keepsakes of the long-lasting artistic career: statues, laurel wreaths, programs of prominent performances abroad, as well as pictures of the closest family members and contemporary colleagues.",
+        "directions": ": 'Kodály körönd'",
+        "email": "kodalymuzeum@lisztakademia.hu",
+        "fax": "",
+        "hours": "Wed, Thu, Fri 10:00-12:00, 12:00-16:30",
+        "image": "Budapest, Andrássy út 87 - 89 szám (3).jpg",
+        "lat": "47.50995",
+        "long": "19.07122",
+        "name": "Kodály Museum",
+        "phone": "+36 1 352-7106",
+        "price": "Adult €3, €1.5",
+        "tollfree": "",
+        "url": "http://kodaly.hu/museum"
+      },
+      "kind": "see",
+      "price": "Adult €3, €1.5",
+      "raw_fields": {
+        "address": "VI. Andrássy út 87-89.",
+        "alt": "Kodály Zoltán Emlékmúzeum és Archívum",
+        "content": "The flat consisted of four front rooms with conveniences. The furnishing was practical rather than luxurious; its individuality and charm was given by the taste of its residents. The rooms were decorated with folk ceramics and embroideries (souvenirs from the folk song collecting trips), and with keepsakes of the long-lasting artistic career: statues, laurel wreaths, programs of prominent performances abroad, as well as pictures of the closest family members and contemporary colleagues.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: 'Kodály körönd'",
+        "email": "kodalymuzeum@lisztakademia.hu",
+        "fax": "",
+        "hours": "Wed, Thu, Fri 10:00-12:00, 12:00-16:30",
+        "image": "Budapest, Andrássy út 87 - 89 szám (3).jpg",
+        "lat": "47.50995",
+        "long": "19.07122",
+        "name": "Kodály Museum",
+        "phone": "+36 1 352-7106",
+        "price": "Adult €3, €1.5",
+        "tollfree": "",
+        "url": "http://kodaly.hu/museum"
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see | image=Budapest, Andrássy út 87 - 89 szám (3).jpg\n| name=Kodály Museum | alt=Kodály Zoltán Emlékmúzeum és Archívum | url=http://kodaly.hu/museum | email=kodalymuzeum@lisztakademia.hu\n| address=VI. Andrássy út 87-89. | lat=47.50995 | long=19.07122 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: 'Kodály körönd' | phone=+36 1 352-7106 | tollfree= | fax=| hours=Wed, Thu, Fri 10:00-12:00, 12:00-16:30 | price=Adult €3, €1.5\n| content=The flat consisted of four front rooms with conveniences. The furnishing was practical rather than luxurious; its individuality and charm was given by the taste of its residents. The rooms were decorated with folk ceramics and embroideries (souvenirs from the folk song collecting trips), and with keepsakes of the long-lasting artistic career: statues, laurel wreaths, programs of prominent performances abroad, as well as pictures of the closest family members and contemporary colleagues. }}"
+    },
+    {
+      "fields": {
+        "address": "VI. Vörösmarty utca 35",
+        "alt": "Liszt Ferenc Emlékmúzeum és Kutatóközpont",
+        "content": "Home of Ferenc Liszt, most famous Hungarian composer. Collection of his personal objects and instruments can be visited. - Liszt Ferenc Memorial Museum and Research Centre was opened in September, 1986 in the building of the Old Academy of Music. There are : Entrance room - Dining room, - Study bedroom, - Drawing room, - Concert hall",
+        "directions": ": Vörösmarty utca",
+        "email": "info@lisztmuseum.hu",
+        "fax": "",
+        "hours": "Mon-Fri 10:00-18:00, Sat 09:00-17:00",
+        "image": "Régi Zeneakadémia (711. számú műemlék) 2.jpg",
+        "lat": "47.50688",
+        "long": "19.06650",
+        "name": "Liszt Museum",
+        "phone": "+36 1 322-9804",
+        "price": "Adult €4.4, €2, Audioguide €2.4",
+        "url": "http://www.lisztmuseum.hu/"
+      },
+      "kind": "see",
+      "price": "Adult €4.4, €2, Audioguide €2.4",
+      "raw_fields": {
+        "address": "VI. Vörösmarty utca 35",
+        "alt": "Liszt Ferenc Emlékmúzeum és Kutatóközpont",
+        "content": "Home of Ferenc Liszt, most famous Hungarian composer. Collection of his personal objects and instruments can be visited. - Liszt Ferenc Memorial Museum and Research Centre was opened in September, 1986 in the building of the Old Academy of Music. There are : Entrance room - Dining room, - Study bedroom, - Drawing room, - Concert hall",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty utca",
+        "email": "info@lisztmuseum.hu",
+        "fax": "",
+        "hours": "Mon-Fri 10:00-18:00, Sat 09:00-17:00",
+        "image": "Régi Zeneakadémia (711. számú műemlék) 2.jpg",
+        "lat": "47.50688",
+        "long": "19.06650",
+        "name": "Liszt Museum",
+        "phone": "+36 1 322-9804",
+        "price": "Adult €4.4, €2, Audioguide €2.4",
+        "url": "http://www.lisztmuseum.hu/"
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see | image=Régi Zeneakadémia (711. számú műemlék) 2.jpg\n| name=Liszt Museum | alt=Liszt Ferenc Emlékmúzeum és Kutatóközpont | url=http://www.lisztmuseum.hu/ | email=info@lisztmuseum.hu| address=VI. Vörösmarty utca 35 | lat=47.50688 | long=19.06650 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty utca | phone=+36 1 322-9804 | fax=| hours=Mon-Fri 10:00-18:00, Sat 09:00-17:00 | price=Adult €4.4, €2, Audioguide €2.4| content=Home of Ferenc Liszt, most famous Hungarian composer. Collection of his personal objects and instruments can be visited. - Liszt Ferenc Memorial Museum and Research Centre was opened in September, 1986 in the building of the Old Academy of Music. There are : Entrance room - Dining room, - Study bedroom, - Drawing room, - Concert hall }}"
+    },
+    {
+      "fields": {
+        "address": "VI. Andrássy út 103.",
+        "alt": "Hopp Ferenc Kelet-Ázsiai Művészeti Múzeum",
+        "content": "The Hopp Museum of more than twenty thousand objects such as custody, which is related to the Indian, Korean, Vietnamese, Indonesian, and Islamic culture. And additionally also has two large collections of Chinese and Japanese culture.",
+        "directions": ": Bajza utca",
+        "email": "",
+        "fax": "",
+        "hours": "Tue-Sun 10:00-18:00",
+        "image": "Knorr-, majd Hopp-villa Budapest VI. kerület, Andrássy út 103..JPG",
+        "lastedit": "2018-09-23",
+        "lat": "47.51137",
+        "long": "19.07311",
+        "name": "Ferenc Hopp Museum of East Asian Arts",
+        "phone": "+36 1 322-8476",
+        "price": "Adults Ft1200, students & pensioners Ft600",
+        "tollfree": "",
+        "url": "http://hoppmuseum.hu/hopp_ferenc_en/"
+      },
+      "kind": "see",
+      "price": "Adults Ft1200, students & pensioners Ft600",
+      "raw_fields": {
+        "address": "VI. Andrássy út 103.",
+        "alt": "Hopp Ferenc Kelet-Ázsiai Művészeti Múzeum",
+        "content": "The Hopp Museum of more than twenty thousand objects such as custody, which is related to the Indian, Korean, Vietnamese, Indonesian, and Islamic culture. And additionally also has two large collections of Chinese and Japanese culture.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Bajza utca",
+        "email": "",
+        "fax": "",
+        "hours": "Tue-Sun 10:00-18:00",
+        "image": "Knorr-, majd Hopp-villa Budapest VI. kerület, Andrássy út 103..JPG",
+        "lastedit": "2018-09-23",
+        "lat": "47.51137",
+        "long": "19.07311",
+        "name": "Ferenc Hopp Museum of East Asian Arts",
+        "phone": "+36 1 322-8476",
+        "price": "Adults Ft1200, students & pensioners Ft600",
+        "tollfree": "",
+        "url": "http://hoppmuseum.hu/hopp_ferenc_en/"
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see | name=Ferenc Hopp Museum of East Asian Arts | alt=Hopp Ferenc Kelet-Ázsiai Művészeti Múzeum | url=http://hoppmuseum.hu/hopp_ferenc_en/ | email= | address=VI. Andrássy út 103. | lat=47.51137 | long=19.07311 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Bajza utca | phone=+36 1 322-8476 | tollfree= | fax= | hours=Tue-Sun 10:00-18:00 | price=Adults Ft1200, students & pensioners Ft600 | image=Knorr-, majd Hopp-villa Budapest VI. kerület, Andrássy út 103..JPG | lastedit=2018-09-23 | content=The Hopp Museum of more than twenty thousand objects such as custody, which is related to the Indian, Korean, Vietnamese, Indonesian, and Islamic culture. And additionally also has two large collections of Chinese and Japanese culture.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Városligeti fasor 12",
+        "alt": "Ráth György Múzeum",
+        "content": "Permanent exhibitions Hamvas őszibarack és mohamedánkék - the art of Chinese ceramics, Oriental collecting in Hungary; Ukiyo-e - Japanese woodcuts from the Count Péter Vay collection; György Ráth memorial room",
+        "directions": ": Bajza utca",
+        "email": "bodnar.zita@imm.hu",
+        "fax": "",
+        "hours": "Fri-Sun 10:00-18:00",
+        "image": "Rath Gyorgy muzeum P3160509-lev-1000.jpg",
+        "lat": "47.50896",
+        "long": "19.07395",
+        "name": "György Ráth Museum",
+        "phone": "+36 1 342-3916",
+        "price": "Adults Ft1000, students and pensioners Ft500, family Ft2300",
+        "tollfree": "",
+        "url": "http://www.imm.hu/en/contents/262,Gy%C3%B6rgy+R%C3%A1th+Museum"
+      },
+      "kind": "see",
+      "price": "Adults Ft1000, students and pensioners Ft500, family Ft2300",
+      "raw_fields": {
+        "address": "VI. Városligeti fasor 12",
+        "alt": "Ráth György Múzeum",
+        "content": "Permanent exhibitions Hamvas őszibarack és mohamedánkék - the art of Chinese ceramics, Oriental collecting in Hungary; Ukiyo-e - Japanese woodcuts from the Count Péter Vay collection; György Ráth memorial room",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Bajza utca",
+        "email": "bodnar.zita@imm.hu",
+        "fax": "",
+        "hours": "Fri-Sun 10:00-18:00",
+        "image": "Rath Gyorgy muzeum P3160509-lev-1000.jpg",
+        "lat": "47.50896",
+        "long": "19.07395",
+        "name": "György Ráth Museum",
+        "phone": "+36 1 342-3916",
+        "price": "Adults Ft1000, students and pensioners Ft500, family Ft2300",
+        "tollfree": "",
+        "url": "http://www.imm.hu/en/contents/262,Gy%C3%B6rgy+R%C3%A1th+Museum"
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see\n| name=György Ráth Museum | alt=Ráth György Múzeum | url=http://www.imm.hu/en/contents/262,Gy%C3%B6rgy+R%C3%A1th+Museum | email=bodnar.zita@imm.hu\n| address=VI. Városligeti fasor 12 | lat=47.50896 | long=19.07395 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Bajza utca\n| phone=+36 1 342-3916 | tollfree= | fax=\n| hours=Fri-Sun 10:00-18:00 | price=Adults Ft1000, students and pensioners Ft500, family Ft2300\n| image=Rath Gyorgy muzeum P3160509-lev-1000.jpg\n| content=Permanent exhibitions Hamvas őszibarack és mohamedánkék - the art of Chinese ceramics, Oriental collecting in Hungary; Ukiyo-e - Japanese woodcuts from the Count Péter Vay collection; György Ráth memorial room\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Andrássy út 60",
+        "alt": "Terror Háza",
+        "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+        "directions": ": Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+        "email": "muzeum@terrorhaza.hu",
+        "hours": "Tue-Sun 10:00-18:00",
+        "image": "Terrorhazacivertanlegi.jpg",
+        "lastedit": "2025-11-06",
+        "lat": "47.50677",
+        "long": "19.06507",
+        "name": "Museum of Terror's House or House of Terror",
+        "phone": "+36 (1) 374 26 00",
+        "price": "Adult Ft4000, Reduced 2000 HUF",
+        "tollfree": "",
+        "url": "https://www.terrorhaza.hu/en/visitor-information"
+      },
+      "kind": "see",
+      "price": "Adult Ft4000, Reduced 2000 HUF",
+      "raw_fields": {
+        "address": "VI. Andrássy út 60",
+        "alt": "Terror Háza",
+        "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+        "email": "muzeum@terrorhaza.hu",
+        "hours": "Tue-Sun 10:00-18:00",
+        "image": "Terrorhazacivertanlegi.jpg",
+        "lastedit": "2025-11-06",
+        "lat": "47.50677",
+        "long": "19.06507",
+        "name": "Museum of Terror's House or House of Terror",
+        "phone": "+36 (1) 374 26 00",
+        "price": "Adult Ft4000, Reduced 2000 HUF",
+        "tollfree": "",
+        "url": "https://www.terrorhaza.hu/en/visitor-information"
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see\n| name=Museum of Terror's House or House of Terror | alt=Terror Háza | url=https://www.terrorhaza.hu/en/visitor-information | email=muzeum@terrorhaza.hu\n| address=VI. Andrássy út 60 | lat=47.50677 | long=19.06507 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon\n| phone=+36 (1) 374 26 00 | tollfree=\n| hours=Tue-Sun 10:00-18:00 | price=Adult Ft4000, Reduced 2000 HUF\n| image=Terrorhazacivertanlegi.jpg\n| lastedit=2025-11-06\n| content=The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Dózsa György utca 84 b",
+        "alt": "ING Biztosító",
+        "content": "designed by Dutch architect Eric van Egeraat. Insurance company.",
+        "directions": ": Hősök tere, 300 metres, south-east on Felvonulási tér",
+        "email": "",
+        "hours": "09:00–16:00",
+        "lat": "47.5124",
+        "long": "19.07915",
+        "name": "ING office building",
+        "phone": "+36 40 464464",
+        "price": "Free",
+        "tollfree": "",
+        "url": "https://www.ing.hu/public/main/kezdooldal"
+      },
+      "kind": "see",
+      "price": "Free",
+      "raw_fields": {
+        "address": "VII. Dózsa György utca 84 b",
+        "alt": "ING Biztosító",
+        "content": "designed by Dutch architect Eric van Egeraat. Insurance company.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Hősök tere, 300 metres, south-east on ''Felvonulási tér''",
+        "email": "",
+        "hours": "09:00–16:00",
+        "lat": "47.5124",
+        "long": "19.07915",
+        "name": "ING office building",
+        "phone": "+36 40 464464",
+        "price": "Free",
+        "tollfree": "",
+        "url": "https://www.ing.hu/public/main/kezdooldal"
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see | name=ING office building | alt=ING Biztosító | url=https://www.ing.hu/public/main/kezdooldal | email= | address=VII. Dózsa György utca 84 b | lat=47.5124 | long=19.07915 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Hősök tere, 300 metres, south-east on ''Felvonulási tér'' | phone=+36 40 464464 | tollfree= | hours=09:00–16:00 | price=Free | content=designed by Dutch architect Eric van Egeraat. Insurance company.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Lázár u. 16",
+        "alt": "",
+        "content": "- Used English bookstore, bicycle rental and coffee shop. Smoke free and the staff is very friendly even if the book prices are extortionate. A good place to pick up a local city map with fresh recommendations.",
+        "directions": ": Opera",
+        "email": "info@treehugger.hu",
+        "fax": "",
+        "hours": "Mon-Fri: 09:30-18:30 Sat-Sun:10:00-16:00. summer daily 9:30-20:00",
+        "lat": "47.50329",
+        "long": "19.05745",
+        "name": "TreeHugger Dans Bookstore & Cafe",
+        "phone": "+36 70 5162716",
+        "price": "",
+        "url": "http://www.treehugger.hu/"
+      },
+      "kind": "do",
+      "price": null,
+      "raw_fields": {
+        "address": "Lázár u. 16",
+        "alt": "",
+        "content": "- Used English bookstore, bicycle rental and coffee shop. Smoke free and the staff is very friendly even if the book prices are extortionate. A good place to pick up a local city map with fresh recommendations.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Opera",
+        "email": "info@treehugger.hu",
+        "fax": "",
+        "hours": "Mon-Fri: 09:30-18:30 Sat-Sun:10:00-16:00. summer daily 9:30-20:00",
+        "lat": "47.50329",
+        "long": "19.05745",
+        "name": "TreeHugger Dans Bookstore & Cafe",
+        "phone": "+36 70 5162716",
+        "price": "",
+        "url": "http://www.treehugger.hu/"
+      },
+      "section_path": [
+        "Do",
+        "Rent bicycles"
+      ],
+      "source_wikitext": "{{do\n| name=TreeHugger Dans Bookstore & Cafe | alt= | url=http://www.treehugger.hu/ | email= info@treehugger.hu| address=Lázár u. 16 | lat=47.50329 | long=19.05745 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Opera| phone=+36 70 5162716| fax=\n| hours=Mon-Fri: 09:30-18:30 Sat-Sun:10:00-16:00. summer daily 9:30-20:00 | price=\n| content=- Used English bookstore, bicycle rental and coffee shop. Smoke free and the staff is very friendly even if the book prices are extortionate. A good place to pick up a local city map with fresh recommendations.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Lázár utca 16",
+        "alt": "",
+        "content": "Rents bicycle and also provides bicycle tours of the city",
+        "directions": ": Opera",
+        "email": "",
+        "hours": "Ap-Oct: 9AM-8:30PM Nov-Feb: 9AM-7PM",
+        "lat": "47.50329",
+        "long": "19.05745",
+        "name": "Yellow Zebra Bikes",
+        "phone": "+36 1 269384",
+        "price": "€2-6 depending on type; €10-16 more than half day (same day return)",
+        "tollfree": "",
+        "url": "http://www.yellowzebrabikes.com/ August 2020 December 2020"
+      },
+      "kind": "do",
+      "price": "€2-6 depending on type; €10-16 more than half day (same day return)",
+      "raw_fields": {
+        "address": "Lázár utca 16",
+        "alt": "",
+        "content": "Rents bicycle and also provides bicycle tours of the city",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Opera",
+        "email": "",
+        "hours": "Ap-Oct: 9AM-8:30PM Nov-Feb: 9AM-7PM",
+        "lat": "47.50329",
+        "long": "19.05745",
+        "name": "Yellow Zebra Bikes",
+        "phone": "+36 1 269384",
+        "price": "€2-6 depending on type; €10-16 more than half day (same day return)",
+        "tollfree": "",
+        "url": "http://www.yellowzebrabikes.com/ {{dead link|August 2020|December 2020}}"
+      },
+      "section_path": [
+        "Do",
+        "Rent bicycles"
+      ],
+      "source_wikitext": "{{do\n| name=Yellow Zebra Bikes | alt= | url=http://www.yellowzebrabikes.com/ {{dead link|August 2020|December 2020}} | email=\n| address=Lázár utca 16 | lat=47.50329 | long=19.05745 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Opera\n| phone=+36 1 269384 | tollfree=\n| hours=Ap-Oct: 9AM-8:30PM Nov-Feb: 9AM-7PM | price=€2-6 depending on type; €10-16 more than half day (same day return)\n| content=Rents bicycle and also provides bicycle tours of the city\n}}"
+    },
+    {
+      "fields": {
+        "address": "Teréz körút 30",
+        "alt": "Művész Mozi",
+        "content": "This is probably the most popular “Art Mozi” theatre in Budapest. Many Hungarian movies are on show with English subtitles; ask for them at the desk.",
+        "directions": ", tram: 4, 6 station/stop Oktogon",
+        "email": "",
+        "fax": "",
+        "hours": "11:00-23:30",
+        "lat": "47.50648",
+        "long": "19.06120",
+        "name": "Cinema Művész",
+        "phone": "+36 1 3326726",
+        "price": "Ft920-1050",
+        "tollfree": "",
+        "url": "http://muveszmozi.hu/"
+      },
+      "kind": "do",
+      "price": "Ft920-1050",
+      "raw_fields": {
+        "address": "Teréz körút 30",
+        "alt": "Művész Mozi",
+        "content": "This is probably the most popular “Art Mozi” theatre in Budapest. Many Hungarian movies are on show with English subtitles; ask for them at the desk.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]], tram: 4, 6 station/stop Oktogon",
+        "email": "",
+        "fax": "",
+        "hours": "11:00-23:30",
+        "lat": "47.50648",
+        "long": "19.06120",
+        "name": "Cinema Művész",
+        "phone": "+36 1 3326726",
+        "price": "Ft920-1050",
+        "tollfree": "",
+        "url": "http://muveszmozi.hu/"
+      },
+      "section_path": [
+        "Do",
+        "Cinemas"
+      ],
+      "source_wikitext": "{{do\n| name=Cinema Művész | alt=Művész Mozi |url=http://muveszmozi.hu/ | email=\n| address=Teréz körút 30 | lat=47.50648|long=19.06120 |directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]], tram: 4, 6 station/stop Oktogon| phone=+36 1 3326726 | tollfree= | fax=| hours=11:00-23:30 | price=Ft920-1050| content=This is probably the most popular “Art Mozi” theatre in Budapest. Many Hungarian movies are on show with English subtitles; ask for them at the desk.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Váci út 1-3",
+        "alt": "",
+        "content": "There is a rink on the top of WestEnd mall. It is smaller, but it usually less crowded than the rink at City Park.",
+        "directions": ": Nyugati",
+        "email": "",
+        "hours": "from Oct or Nov until Mar",
+        "lat": "47.51432",
+        "long": "19.06025",
+        "name": "WestEnd City Center",
+        "phone": "+36 1 2387777",
+        "price": "",
+        "url": ""
+      },
+      "kind": "do",
+      "price": null,
+      "raw_fields": {
+        "address": "Váci út 1-3",
+        "alt": "",
+        "content": "There is a rink on the top of WestEnd mall. It is smaller, but it usually less crowded than the rink at City Park.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati",
+        "email": "",
+        "hours": "from Oct or Nov until Mar",
+        "lat": "47.51432",
+        "long": "19.06025",
+        "name": "WestEnd City Center",
+        "phone": "+36 1 2387777",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "Do",
+        "Ice skating"
+      ],
+      "source_wikitext": "{{do\n| name=WestEnd City Center| alt= | url= | email= | address=Váci út 1-3\n| lat=47.51432 |long=19.06025 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati| phone=+36 1 2387777 | hours=from Oct or Nov until Mar | price=| content=There is a rink on the top of WestEnd mall. It is smaller, but it usually less crowded than the rink at City Park.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Nagymezõ utca 19",
+        "alt": "Budapesti Operett Színház",
+        "content": "The Operetta Theatre performs old-fashioned operettas for the nostalgic hearted and tries to be Madách's main rival in musicals.",
+        "directions": ": Opera or tram: 4, 6 station/stop Oktogon",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Budapest Operettszinhaz P2220407-lev-1000.jpg",
+        "lat": "47.50417",
+        "long": "19.06052",
+        "name": "Budapest Operetta Theatre",
+        "phone": "",
+        "price": "tickets Ft950-15000",
+        "tollfree": "",
+        "url": "http://www.operettszinhaz.hu/"
+      },
+      "kind": "do",
+      "price": "tickets Ft950-15000",
+      "raw_fields": {
+        "address": "VI. Nagymezõ utca 19",
+        "alt": "Budapesti Operett Színház",
+        "content": "The Operetta Theatre performs old-fashioned operettas for the nostalgic hearted and tries to be Madách's main rival in musicals.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Opera or tram: 4, 6 station/stop Oktogon",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Budapest Operettszinhaz P2220407-lev-1000.jpg",
+        "lat": "47.50417",
+        "long": "19.06052",
+        "name": "Budapest Operetta Theatre",
+        "phone": "",
+        "price": "tickets Ft950-15000",
+        "tollfree": "",
+        "url": "http://www.operettszinhaz.hu/"
+      },
+      "section_path": [
+        "Do",
+        "Theatres"
+      ],
+      "source_wikitext": "{{do\n| image=Budapest Operettszinhaz P2220407-lev-1000.jpg\n| name=Budapest Operetta Theatre\n| alt=Budapesti Operett Színház\n| url=http://www.operettszinhaz.hu/\n| email=\n| address=VI. Nagymezõ utca 19\n| lat=47.50417\n| long=19.06052\n| directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Opera or tram: 4, 6 station/stop Oktogon\n| phone=\n| tollfree=\n| fax=\n| hours=\n| price=tickets Ft950-15000\n| content=The Operetta Theatre performs old-fashioned operettas for the nostalgic hearted and tries to be Madách's main rival in musicals.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Andrássy út, 22",
+        "alt": "Magyar Állami Operaház",
+        "content": "It is home to the Budapest Opera Ball, a society event dating back to 1886. Before the closure of \"Népszínház\" in Budapest, it was the second largest opera building in Budapest. Today it is the largest Opera building in Budapest and Hungary. But even if tickets are expensive you will enjoy the performance even if you're not an opera buff. You can get cheaper tickets during the summer when there often are opera festivals. Most operas are in Italian, but at the State Opera they subtitle the entire performance in Hungarian. The hall is beautiful and in its original state. On the balcony surrounding the hall they have put the name of every classic opera performed there into the wood. It has to be seen to be fully appreciated. Appropriate dress: suits or sport coats for men, dress or skirt/blouse for women. However formal wear to backpacker wear is seen during the week. One of Europe's architecturally most breathtaking opera house's company performs traditional opera and ballet. The quality of its huge repertoire is not always up to international standards, but if you don't expect too much, you will spend a decent night. Cheaper tickets offering reduced visibility are a good deal if you don't want to pay Ft2,500 for the official guided tour to the building. The company also performs at Theatre Thália.",
+        "directions": ": 'Opera'",
+        "email": "info@opera.hu",
+        "fax": "",
+        "hours": "guided tours - every 3PM and 4PM",
+        "image": "Hungarian State Opera House(PDXdj).jpg",
+        "lat": "47.50257",
+        "long": "19.05807",
+        "name": "State Opera or Hungarian State Opera House",
+        "phone": "+36 1 814 7100",
+        "price": "Tours €3.4, just to stage €2.4 kabin or box seats: €17-27.",
+        "tollfree": "",
+        "url": "http://www.opera.hu/"
+      },
+      "kind": "do",
+      "price": "Tours €3.4, just to stage €2.4 kabin or box seats: €17-27.",
+      "raw_fields": {
+        "address": "VI. Andrássy út, 22",
+        "alt": "Magyar Állami Operaház",
+        "content": "It is home to the Budapest Opera Ball, a society event dating back to 1886. Before the closure of \"Népszínház\" in Budapest, it was the second largest opera building in Budapest. Today it is the largest Opera building in Budapest and Hungary. But even if tickets are expensive you will enjoy the performance even if you're not an opera buff. You can get cheaper tickets during the summer when there often are opera festivals. Most operas are in Italian, but at the State Opera they subtitle the entire performance in Hungarian. The hall is beautiful and in its original state. On the balcony surrounding the hall they have put the name of every classic opera performed there into the wood. It has to be seen to be fully appreciated. Appropriate dress: suits or sport coats for men, dress or skirt/blouse for women. However formal wear to backpacker wear is seen during the week. One of Europe's architecturally most breathtaking opera house's company performs traditional opera and ballet. The quality of its huge repertoire is not always up to international standards, but if you don't expect too much, you will spend a decent night. Cheaper tickets offering reduced visibility are a good deal if you don't want to pay Ft2,500 for the official [http://www.operavisit.hu/?lang=en guided tour ] to the building. The company also performs at '''Theatre Thália'''.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: 'Opera'",
+        "email": "info@opera.hu",
+        "fax": "",
+        "hours": "guided tours - every 3PM and 4PM",
+        "image": "Hungarian State Opera House(PDXdj).jpg",
+        "lat": "47.50257",
+        "long": "19.05807",
+        "name": "State Opera or Hungarian State Opera House",
+        "phone": "+36 1 814 7100",
+        "price": "Tours €3.4, just to stage €2.4 ''kabin'' or box seats: €17-27.",
+        "tollfree": "",
+        "url": "http://www.opera.hu/"
+      },
+      "section_path": [
+        "Do",
+        "Theatres"
+      ],
+      "source_wikitext": "{{do\n| name=State Opera or Hungarian State Opera House | alt=Magyar Állami Operaház | url=http://www.opera.hu/ | email=info@opera.hu\n| address=VI. Andrássy út, 22 | lat=47.50257 | long=19.05807 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: 'Opera'\n| phone=+36 1 814 7100 | tollfree= | fax=\n| hours=guided tours - every 3PM and 4PM | price=Tours €3.4, just to stage €2.4 ''kabin'' or box seats: €17-27.\n| image=Hungarian State Opera House(PDXdj).jpg\n| content=It is home to the Budapest Opera Ball, a society event dating back to 1886. Before the closure of \"Népszínház\" in Budapest, it was the second largest opera building in Budapest. Today it is the largest Opera building in Budapest and Hungary. But even if tickets are expensive you will enjoy the performance even if you're not an opera buff. You can get cheaper tickets during the summer when there often are opera festivals. Most operas are in Italian, but at the State Opera they subtitle the entire performance in Hungarian. The hall is beautiful and in its original state. On the balcony surrounding the hall they have put the name of every classic opera performed there into the wood. It has to be seen to be fully appreciated. Appropriate dress: suits or sport coats for men, dress or skirt/blouse for women. However formal wear to backpacker wear is seen during the week. One of Europe's architecturally most breathtaking opera house's company performs traditional opera and ballet. The quality of its huge repertoire is not always up to international standards, but if you don't expect too much, you will spend a decent night. Cheaper tickets offering reduced visibility are a good deal if you don't want to pay Ft2,500 for the official [http://www.operavisit.hu/?lang=en guided tour ] to the building. The company also performs at '''Theatre Thália'''.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Nagymező u. 22-24",
+        "alt": "Thália Színház",
+        "content": "Play areas: Main Stage, Microscope stage, New Studio, Arizona Studio",
+        "directions": ": Oktogon, or tram: 4,6 station/stop Oktogon, Trolley 70, 78",
+        "email": "",
+        "fax": "",
+        "hours": "Mon-Fri 10.00-21.00 Sat-Sun 14.00-19.00",
+        "lat": "47.50374",
+        "long": "19.05966",
+        "name": "Theatre Thália",
+        "phone": "+36 1 312-4230",
+        "price": "Ft2,900-4,900",
+        "tollfree": "",
+        "url": "http://www.thalia.hu/"
+      },
+      "kind": "do",
+      "price": "Ft2,900-4,900",
+      "raw_fields": {
+        "address": "VI. Nagymező u. 22-24",
+        "alt": "Thália Színház",
+        "content": "Play areas: Main Stage, Microscope stage, New Studio, Arizona Studio",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Oktogon, or tram: 4,6 station/stop Oktogon, Trolley 70, 78",
+        "email": "",
+        "fax": "",
+        "hours": "Mon-Fri 10.00-21.00 Sat-Sun 14.00-19.00",
+        "lat": "47.50374",
+        "long": "19.05966",
+        "name": "Theatre Thália",
+        "phone": "+36 1 312-4230",
+        "price": "Ft2,900-4,900",
+        "tollfree": "",
+        "url": "http://www.thalia.hu/"
+      },
+      "section_path": [
+        "Do",
+        "Theatres"
+      ],
+      "source_wikitext": "{{do\n| name=Theatre Thália | alt=Thália Színház | url=http://www.thalia.hu/ | email=\n| address=VI. Nagymező u. 22-24 | lat=47.50374 | long=19.05966 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Oktogon, or tram: 4,6 station/stop Oktogon, Trolley 70, 78| phone=+36 1 312-4230 | tollfree= | fax=| hours=Mon-Fri 10.00-21.00 Sat-Sun 14.00-19.00 | price=Ft2,900-4,900| content=Play areas: Main Stage, Microscope stage, New Studio, Arizona Studio\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Bajcsy−Zsilinszky út 5−7",
+        "content": "ATM 0-24: yes. +phone=+36 40 242242 Other units: # VI. Teréz körút 21. # VI. Váci út 1−3., WestEnd Shopping Mall−Pollack Mihály sétány 19. # VII. Baross tér 17. # VII. Erzsébet krt. 2. # VII. Károly krt. 3/b. # VIII. Kerepesi út 9. (Aréna Plaza üzletház) # VIII., József körút. 34.",
+        "directions": ": 'Bajcsy−Zsilinszky út'",
+        "email": "",
+        "fax": "+36 1 4896201",
+        "hours": "Mon-Thu 08:30-16:00, Fri 08:30-15:00",
+        "lat": "47.49866",
+        "long": "19.05511",
+        "name": "CIB Bank",
+        "phone": "+36 1 4231000",
+        "url": "http://www.cib.hu/index?defaultLanguage=english"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "VI. Bajcsy−Zsilinszky út 5−7",
+        "content": "ATM 0-24: yes. +phone=+36 40 242242 Other units: # VI. Teréz körút 21. # VI. Váci út 1−3., WestEnd Shopping Mall−Pollack Mihály sétány 19. # VII. Baross tér 17. # VII. Erzsébet krt. 2. # VII. Károly krt. 3/b. # VIII. Kerepesi út 9. (Aréna Plaza üzletház) # VIII., József körút. 34.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: 'Bajcsy−Zsilinszky út'",
+        "email": "",
+        "fax": "+36 1 4896201",
+        "hours": "Mon-Thu 08:30-16:00, Fri 08:30-15:00",
+        "lat": "47.49866",
+        "long": "19.05511",
+        "name": "CIB Bank",
+        "phone": "+36 1 4231000",
+        "url": "http://www.cib.hu/index?defaultLanguage=english"
+      },
+      "section_path": [
+        "Buy",
+        "Banks"
+      ],
+      "source_wikitext": "{{buy\n|name=CIB Bank |url=http://www.cib.hu/index?defaultLanguage=english |email= |address=VI. Bajcsy−Zsilinszky út 5−7 |lat=47.49866 | long=19.05511 |directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: 'Bajcsy−Zsilinszky út' |phone=+36 1 4231000 |fax=+36 1 4896201 |hours=Mon-Thu 08:30-16:00, Fri 08:30-15:00 |content=ATM 0-24: yes. +phone=+36 40 242242 Other units: # VI. Teréz körút 21. # VI. Váci út 1−3., WestEnd Shopping Mall−Pollack Mihály sétány 19. # VII. Baross tér 17. # VII. Erzsébet krt. 2. # VII. Károly krt. 3/b. # VIII. Kerepesi út 9. (Aréna Plaza üzletház) # VIII., József körút. 34.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Andrássy út 49",
+        "alt": "Kereskedelmi és Hitelbank",
+        "content": "ATM 24/7.",
+        "directions": ": Oktogon; tram 4, 6; bus 105",
+        "email": "",
+        "fax": "",
+        "hours": "Mon,Tue 08:00-17:00, Wed 08:00-18:00, Thu 08:00-16:00, Fri 08:00-15:00",
+        "lat": "47.50482",
+        "long": "19.063221",
+        "name": "Commercial and Credit Bank",
+        "phone": "+36 1 4112740",
+        "url": "https://www.kh.hu/publish/kh/en/products_services.html"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "VI. Andrássy út 49",
+        "alt": "Kereskedelmi és Hitelbank",
+        "content": "ATM 24/7.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Oktogon; tram 4, 6; bus 105",
+        "email": "",
+        "fax": "",
+        "hours": "Mon,Tue 08:00-17:00, Wed 08:00-18:00, Thu 08:00-16:00, Fri 08:00-15:00",
+        "lat": "47.50482",
+        "long": "19.063221",
+        "name": "Commercial and Credit Bank",
+        "phone": "+36 1 4112740",
+        "url": "https://www.kh.hu/publish/kh/en/products_services.html"
+      },
+      "section_path": [
+        "Buy",
+        "Banks"
+      ],
+      "source_wikitext": "{{buy\n|name=Commercial and Credit Bank |alt=Kereskedelmi és Hitelbank |url=https://www.kh.hu/publish/kh/en/products_services.html|email=|address=VI. Andrássy út 49 |lat=47.50482 | long=19.063221|directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Oktogon; tram 4, 6; bus 105 |phone=+36 1 4112740 | fax= |hours=Mon,Tue 08:00-17:00, Wed 08:00-18:00, Thu 08:00-16:00, Fri 08:00-15:00 |content= ATM 24/7.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Teréz krt. 1.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 1 4133240",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "VI. Teréz krt. 1.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 1 4133240",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Banks"
+      ],
+      "source_wikitext": "{{buy\n| name= | alt= | url= | email=\n| address= VI. Teréz krt. 1. | lat= | long= | directions=\n| phone=+36 1 4133240 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Károly krt. 17-19",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 1 3278030",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Károly krt. 17-19",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 1 3278030",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Banks"
+      ],
+      "source_wikitext": "{{buy\n| name= | alt= | url= | email=\n| address=VII. Károly krt. 17-19 | lat= | long= | directions=\n| phone=+36 1 3278030 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Váci út 1-3",
+        "content": "Other units: all other branch open M 08:00-18:00 Tu-Th 08:00-16:00 F 08:00-15:00, # VI. Teréz körút 24., # VII. Erzsébet körút 8., # VII. Károly körút 7., # VII. Baross Gábor tér 15., # VIII. Baross utca 1-3., # VIII. József körút 30-32., # VIII. József körút 86.",
+        "directions": "In the Westend City Center",
+        "email": "",
+        "hours": "Mon-Fri 10:00-19:00, Sat 10:00-14:00",
+        "lat": "47.51278",
+        "long": "19.05845",
+        "name": "Erste Bank",
+        "phone": "+36 40 222222",
+        "url": "http://www.erstebank.hu/en/english"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "VI. Váci út 1-3",
+        "content": "Other units: all other branch open M 08:00-18:00 Tu-Th 08:00-16:00 F 08:00-15:00, # VI. Teréz körút 24., # VII. Erzsébet körút 8., # VII. Károly körút 7., # VII. Baross Gábor tér 15., # VIII. Baross utca 1-3., # VIII. József körút 30-32., # VIII. József körút 86.",
+        "directions": "In the Westend City Center",
+        "email": "",
+        "hours": "Mon-Fri 10:00-19:00, Sat 10:00-14:00",
+        "lat": "47.51278",
+        "long": "19.05845",
+        "name": "Erste Bank",
+        "phone": "+36 40 222222",
+        "url": "http://www.erstebank.hu/en/english"
+      },
+      "section_path": [
+        "Buy",
+        "Banks"
+      ],
+      "source_wikitext": "{{buy |name=Erste Bank |url=http://www.erstebank.hu/en/english |email= |address=VI. Váci út 1-3 |lat=47.51278 |long=19.05845 |directions=In the Westend City Center |phone=+36 40 222222 |hours=Mon-Fri 10:00-19:00, Sat 10:00-14:00 |content=Other units: all other branch open M 08:00-18:00 Tu-Th 08:00-16:00 F 08:00-15:00, # VI. Teréz körút 24., # VII. Erzsébet körút 8., # VII. Károly körút 7., # VII. Baross Gábor tér 15., # VIII. Baross utca 1-3., # VIII. József körút 30-32., # VIII. József körút 86.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Nyugati tér 5",
+        "alt": "Magyar Külkereskedelmi Bank",
+        "content": "+Other units: VI. Andrássy út 17, VI. Váci út 1−3.(Westend City Center, 2nd floor Lechner Ödön krt. 29)",
+        "directions": ": Nyugati tér station, tram 4, 6",
+        "email": "info@mkb.hu",
+        "fax": "",
+        "hours": "Mon-Thu 10:00-18:00, Fri 10:00-17:00",
+        "lat": "47.51087",
+        "long": "19.05530",
+        "name": "MKB Bank",
+        "phone": "+36 40 333666",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.mkb.hu/lakossagi"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "VI. Nyugati tér 5",
+        "alt": "Magyar Külkereskedelmi Bank",
+        "content": "+Other units: VI. Andrássy út 17, VI. Váci út 1−3.(Westend City Center, 2nd floor Lechner Ödön krt. 29)",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati tér station, tram 4, 6",
+        "email": "info@mkb.hu",
+        "fax": "",
+        "hours": "Mon-Thu 10:00-18:00, Fri 10:00-17:00",
+        "lat": "47.51087",
+        "long": "19.05530",
+        "name": "MKB Bank",
+        "phone": "+36 40 333666",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.mkb.hu/lakossagi"
+      },
+      "section_path": [
+        "Buy",
+        "Banks"
+      ],
+      "source_wikitext": "{{buy\n| name=MKB Bank | alt=Magyar Külkereskedelmi Bank | url=https://www.mkb.hu/lakossagi | email=info@mkb.hu\n| address=VI. Nyugati tér 5 | lat=47.51087 | long=19.05530 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati tér station, tram 4, 6\n| phone=+36 40 333666 | tollfree= | fax=\n| hours=Mon-Thu 10:00-18:00, Fri 10:00-17:00 | price=\n| content=+Other units: VI. Andrássy út 17, VI. Váci út 1−3.(Westend City Center, 2nd floor Lechner Ödön krt. 29)\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Váci út 1-3",
+        "alt": "",
+        "content": "One of the largest shopping malls in Central Europe with over 400 shops, and one of the newest in Budapest. Pop into the pleasant roof garden for a break. Cinema: cash box is open: Su-Th: 9:30-23:00, F-Sa: 9:30-0:15.",
+        "directions": ": Nyugati tér, At the southern end of Váci út",
+        "email": "info@westend.hu",
+        "fax": "",
+        "hours": "shops: Mon-Sat: 10:00-20:00 or 21:00 Sun: 10:00-18:00 or 19:00",
+        "image": "Zuglo orscivertanlegi.jpg",
+        "lat": "47.51394",
+        "long": "19.05946",
+        "name": "WestEnd City Center",
+        "phone": "+36 1 238-7777",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.westend.hu"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "VI. Váci út 1-3",
+        "alt": "",
+        "content": "One of the largest shopping malls in Central Europe with over 400 shops, and one of the newest in Budapest. Pop into the pleasant roof garden for a break. Cinema: cash box is open: Su-Th: 9:30-23:00, F-Sa: 9:30-0:15.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati tér, At the southern end of Váci út",
+        "email": "info@westend.hu",
+        "fax": "",
+        "hours": "shops: Mon-Sat: 10:00-20:00 or 21:00 Sun: 10:00-18:00 or 19:00",
+        "image": "Zuglo orscivertanlegi.jpg",
+        "lat": "47.51394",
+        "long": "19.05946",
+        "name": "WestEnd City Center",
+        "phone": "+36 1 238-7777",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.westend.hu"
+      },
+      "section_path": [
+        "Buy",
+        "Malls and department stores"
+      ],
+      "source_wikitext": "{{buy | image=Zuglo orscivertanlegi.jpg\n| name=WestEnd City Center | alt= | url=http://www.westend.hu | email= info@westend.hu\n| address=VI. Váci út 1-3 | lat=47.51394 | long=19.05946 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati tér, At the southern end of Váci út\n| phone=+36 1 238-7777 | tollfree= | fax=\n| hours=shops: Mon-Sat: 10:00-20:00 or 21:00 Sun: 10:00-18:00 or 19:00 | price=\n| content=One of the largest shopping malls in Central Europe with over 400 shops, and one of the newest in Budapest. Pop into the pleasant roof garden for a break. Cinema: cash box is open: Su-Th: 9:30-23:00, F-Sa: 9:30-0:15.\n}}"
+    },
+    {
+      "fields": {
+        "alt": "CBA szupermarket",
+        "content": "Supermarket chain.",
+        "email": "",
+        "name": "CBA supermarket",
+        "url": "http://www.cba.hu/"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "alt": "CBA szupermarket",
+        "content": "Supermarket chain.",
+        "email": "",
+        "name": "CBA supermarket",
+        "url": "http://www.cba.hu/"
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n|name=CBA supermarket | alt=CBA szupermarket | url=http://www.cba.hu/ |email=\n|content=Supermarket chain.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI.kerület, Andrássy út 86.",
+        "content": "Supermarket chain.",
+        "directions": ": Kodály körönd",
+        "fax": "",
+        "hours": "Mon-Fri 06.30–21.00, Sat 07.00–16.00, Sun closed",
+        "lat": "47.50924",
+        "long": "19.06869",
+        "name": "",
+        "phone": "+36 1 4750400",
+        "price": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "VI.kerület, Andrássy út 86.",
+        "content": "Supermarket chain.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Kodály körönd",
+        "fax": "",
+        "hours": "Mon-Fri 06.30–21.00, Sat 07.00–16.00, Sun closed",
+        "lat": "47.50924",
+        "long": "19.06869",
+        "name": "",
+        "phone": "+36 1  4750400",
+        "price": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n|name=\n|address=VI.kerület, Andrássy út 86. |lat=47.50924 |long=19.06869 |directions= [[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Kodály körönd |phone=+36 1  4750400| fax=|hours=Mon-Fri 06.30–21.00, Sat 07.00–16.00, Sun closed|price= |content=Supermarket chain.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Andrássy út 30",
+        "directions": "district 6th",
+        "hours": "daily 09.00–22.00",
+        "name": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Andrássy út 30",
+        "directions": "district 6th",
+        "hours": "daily 09.00–22.00",
+        "name": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= |directions=district 6th\n| address=Andrássy út 30\n| hours= daily 09.00–22.00\n}}"
+    },
+    {
+      "fields": {
+        "address": "Anker köz 1.()",
+        "directions": "district 6th",
+        "hours": "Sun-Wed 06.00–22.00, Thu-Sat 06.00–23.00",
+        "name": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Anker köz 1.()",
+        "directions": "district 6th",
+        "hours": "Sun-Wed 06.00–22.00, Thu-Sat 06.00–23.00",
+        "name": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= |directions=district 6th\n| address=Anker köz 1.()\n| hours= Sun-Wed 06.00–22.00, Thu-Sat 06.00–23.00\n}}"
+    },
+    {
+      "fields": {
+        "address": "",
+        "alt": "Coop szupermarket 'abc' and COOP Minis",
+        "content": "Supermarket chain with three categories mini, szuper and abc.",
+        "directions": "",
+        "email": "uzletlanc@coop.hu",
+        "hours": "",
+        "lat": "NA",
+        "long": "NA",
+        "name": "Coop supermarket",
+        "phone": "",
+        "price": "",
+        "url": "http://www.coop.hu/"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "",
+        "alt": "Coop szupermarket 'abc' and   COOP Minis",
+        "content": "Supermarket chain with three categories mini, szuper and abc.",
+        "directions": "",
+        "email": "uzletlanc@coop.hu",
+        "hours": "",
+        "lat": "NA",
+        "long": "NA",
+        "name": "Coop supermarket",
+        "phone": "",
+        "price": "",
+        "url": "http://www.coop.hu/"
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n|name=Coop supermarket  |alt=Coop szupermarket 'abc' and   COOP Minis|url=http://www.coop.hu/ |email=uzletlanc@coop.hu|address=|lat=NA |long=NA|directions=|phone=|hours= |price= |content=Supermarket chain with three categories mini, szuper and abc.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Bajcsy-Zsilinszky út 19 / B",
+        "alt": "",
+        "content": "",
+        "directions": ": Arany János utca",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "47.50213",
+        "long": "19.05527",
+        "name": "",
+        "phone": "+36 1 3317546",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "VI. Bajcsy-Zsilinszky út 19 / B",
+        "alt": "",
+        "content": "",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]:  Arany János utca",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "47.50213",
+        "long": "19.05527",
+        "name": "",
+        "phone": "+36 1 3317546",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= | alt= | url= | email=\n| address=VI. Bajcsy-Zsilinszky út 19 / B | lat=47.50213 | long=19.05527 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]:  Arany János utca\n| phone=+36 1 3317546 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "BAJZA utca 58.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 30 619-8861, +36 26 329460",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "BAJZA utca 58.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 30 619-8861, +36 26 329460",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= | alt= | url= | email=\n| address= BAJZA utca 58. | lat= | long= | directions=\n| phone=+36 30 619-8861, +36 26 329460 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Podmaniczky utca 53.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 70 6053532",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Podmaniczky utca 53.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 70 6053532",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= | alt= | url= | email=\n| address=Podmaniczky utca 53. | lat= | long= | directions=\n| phone=+36 70 6053532 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Dessewffy utca 24.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 30 9322246",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Dessewffy utca 24.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 30 9322246",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= | alt= | url= | email=\n| address=Dessewffy utca 24. | lat= | long= | directions=\n| phone=+36 30 9322246 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Benczur utca 39 / B",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 1 4137366, +36 30 6638293",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Benczur utca 39 / B",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 1 4137366, +36 30 6638293",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= | alt= | url= | email=\n| address= Benczur utca 39 / B  | lat= | long= | directions=\n| phone= +36 1 4137366, +36 30 6638293 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Vörösmarty utca 63.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 30 6769143",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Vörösmarty utca 63.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 30 6769143",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= | alt= | url= | email=\n| address=Vörösmarty utca 63. | lat= | long= | directions=\n| phone=+36 30 6769143 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "",
+        "alt": "Reál élelmiszer",
+        "content": "Discount store chain.",
+        "directions": "",
+        "email": "mail@real.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "NA",
+        "long": "NA",
+        "name": "Real",
+        "phone": "",
+        "price": "",
+        "url": "http://real.hu/"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "",
+        "alt": "Reál élelmiszer",
+        "content": "Discount store chain.",
+        "directions": "",
+        "email": "mail@real.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "NA",
+        "long": "NA",
+        "name": "Real",
+        "phone": "",
+        "price": "",
+        "url": "http://real.hu/"
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy |image=\n|name=Real |alt=Reál élelmiszer |url=http://real.hu/ |email=mail@real.hu|address= |lat=NA |long=NA |directions= |phone=| fax=|hours=  |price= |content=Discount store chain.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Szondi u. 56",
+        "alt": "",
+        "content": "",
+        "directions": "M1 Kodály körönd 400 m",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "47.51261",
+        "long": "19.06780",
+        "name": "",
+        "phone": "+36 1 339-5030",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "VI. Szondi u. 56",
+        "alt": "",
+        "content": "",
+        "directions": "M1 Kodály körönd   400 m",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "47.51261",
+        "long": "19.06780",
+        "name": "",
+        "phone": "+36 1 339-5030",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= | alt= | url= | email=\n| address=VI. Szondi u. 56 | lat=47.51261 | long=19.06780 | directions=M1 Kodály körönd   400 m\n| phone= +36 1 339-5030| tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "",
+        "alt": "",
+        "content": "has several trendy restaurants and bars popular with tourists and locals; it is a nice place to stroll around while choosing",
+        "directions": "next to Andrássy út, between Opera and Oktogon",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lastedit": "2016-12-13",
+        "lat": "47.50392",
+        "long": "19.06322",
+        "name": "Liszt Ferenc tér",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "eat",
+      "price": null,
+      "raw_fields": {
+        "address": "",
+        "alt": "",
+        "content": "has several trendy restaurants and bars popular with tourists and locals; it is a nice place to stroll around while choosing",
+        "directions": "next to ''Andrássy út'', between ''Opera'' and ''Oktogon''",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lastedit": "2016-12-13",
+        "lat": "47.50392",
+        "long": "19.06322",
+        "name": "Liszt Ferenc tér",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "Eat"
+      ],
+      "source_wikitext": "{{eat\n| name=Liszt Ferenc tér | alt= | url= | email=\n| address= | lat=47.50392| long=19.06322 | directions=next to ''Andrássy út'', between ''Opera'' and ''Oktogon''\n| phone= | tollfree= | fax=\n| hours= | price=\n| lastedit=2016-12-13\n| content=has several trendy restaurants and bars popular with tourists and locals; it is a nice place to stroll around while choosing\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Andrássy út",
+        "alt": "Andrássy út",
+        "content": "It starts at Erzsebet Square and finishes at Heroes’ Square. You can use the Metro Yellow 1 or 105 bus. Many restaurants and coffee houses can be found.",
+        "directions": "",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Andrassy ut 01.jpg",
+        "lat": "47.5051",
+        "long": "19.0635",
+        "name": "Andrássy Avenue",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "eat",
+      "price": null,
+      "raw_fields": {
+        "address": "VI. Andrássy út",
+        "alt": "Andrássy út",
+        "content": "It starts at Erzsebet Square and finishes at Heroes’ Square. You can use the Metro Yellow  1 or 105 bus.  Many restaurants and coffee houses can be found.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Andrassy ut 01.jpg",
+        "lat": "47.5051",
+        "long": "19.0635",
+        "name": "Andrássy Avenue",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "Eat"
+      ],
+      "source_wikitext": "{{eat |image=Andrassy ut 01.jpg\n| name=Andrássy Avenue | alt=Andrássy út | url= | email=\n| address=VI. Andrássy út | lat=47.5051 | long=19.0635 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]\n| phone= | tollfree= | fax=\n| hours= | price=\n| content=It starts at Erzsebet Square and finishes at Heroes’ Square. You can use the Metro Yellow  1 or 105 bus.  Many restaurants and coffee houses can be found.\n}}"
+    },
+    {
+      "fields": {
+        "address": "1065 Budapest, Hajós utca 26/b",
+        "alt": "All-day breakfast & brunch",
+        "content": "All-day breakfast & brunch restaurant near the Hungarian Opera House serving international brunch favourites and Hungarian specialities.",
+        "directions": "M1 Opera or M3 Arany János utca",
+        "email": "opera@cafebrunchbudapest.com",
+        "hours": "8AM to 4PM",
+        "image": "Cafe Brunch Budapest - Opera terrace.jpg",
+        "lastedit": "2023-06-18",
+        "lat": "47.5047",
+        "long": "19.0564",
+        "name": "Cafe Brunch Budapest - Opera",
+        "phone": "+36-1-604-5647",
+        "price": "€10-15",
+        "tollfree": "",
+        "url": "https://www.cafebrunchbudapest.com"
+      },
+      "kind": "eat",
+      "price": "€10-15",
+      "raw_fields": {
+        "address": "1065 Budapest, Hajós utca 26/b",
+        "alt": "All-day breakfast & brunch",
+        "content": "All-day breakfast & brunch restaurant near the Hungarian Opera House serving international brunch favourites and Hungarian specialities.",
+        "directions": "M1 Opera or M3 Arany János utca",
+        "email": "opera@cafebrunchbudapest.com",
+        "hours": "8AM to 4PM",
+        "image": "Cafe Brunch Budapest - Opera terrace.jpg",
+        "lastedit": "2023-06-18",
+        "lat": "47.5047",
+        "long": "19.0564",
+        "name": "Cafe Brunch Budapest - Opera",
+        "phone": "+36-1-604-5647",
+        "price": "€10-15",
+        "tollfree": "",
+        "url": "https://www.cafebrunchbudapest.com"
+      },
+      "section_path": [
+        "Eat"
+      ],
+      "source_wikitext": "{{eat\n| name=Cafe Brunch Budapest - Opera | alt=All-day breakfast & brunch | url=https://www.cafebrunchbudapest.com | email=opera@cafebrunchbudapest.com\n| address=1065 Budapest, Hajós utca 26/b | lat=47.5047 | long=19.0564 | directions=M1 Opera or M3 Arany János utca\n| phone=+36-1-604-5647 | tollfree=\n| hours=8AM to 4PM | price=€10-15\n| image=Cafe Brunch Budapest - Opera terrace.jpg\n| lastedit=2023-06-18\n| content=All-day breakfast & brunch restaurant near the Hungarian Opera House serving international brunch favourites and Hungarian specialities.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Paulay Ede utca 48.",
+        "alt": "Cukorkaboltok",
+        "content": "Pastries, Cakes, Muffins, Mini Cakes, Chocolates, Candes, Lollies, Ice Cream, Milk Rice. - Other unit: Petőfi utca 35",
+        "directions": ": Opera",
+        "email": "Paulay@sugarshop.hu",
+        "fax": "",
+        "hours": "Mon 12:00-22:00, Tue-Sun 10:30-22:00",
+        "lat": "47.50282",
+        "long": "19.06093",
+        "name": "SugarShop",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "http://sugarshop.hu/"
+      },
+      "kind": "eat",
+      "price": null,
+      "raw_fields": {
+        "address": "Paulay Ede utca 48.",
+        "alt": "Cukorkaboltok",
+        "content": "Pastries, Cakes, Muffins, Mini Cakes, Chocolates, Candes, Lollies, Ice Cream, Milk Rice. - Other unit: Petőfi utca 35",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Opera",
+        "email": "Paulay@sugarshop.hu",
+        "fax": "",
+        "hours": "Mon 12:00-22:00, Tue-Sun 10:30-22:00",
+        "lat": "47.50282",
+        "long": "19.06093",
+        "name": "SugarShop",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "http://sugarshop.hu/"
+      },
+      "section_path": [
+        "Eat",
+        "Coffeehouses"
+      ],
+      "source_wikitext": "{{eat\n| name=SugarShop | alt=Cukorkaboltok | url=http://sugarshop.hu/ | email=Paulay@sugarshop.hu\n| address=Paulay Ede utca 48. | lat=47.50282 | long=19.06093 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Opera\n| phone= | tollfree= | fax=\n| hours=Mon 12:00-22:00, Tue-Sun 10:30-22:00 | price=\n| content=Pastries, Cakes, Muffins, Mini Cakes, Chocolates, Candes, Lollies, Ice Cream, Milk Rice. - Other unit: Petőfi utca 35\n}}"
+    },
+    {
+      "fields": {
+        "address": "Teréz körút 20",
+        "alt": "Chinese Restaurant",
+        "content": "Chinese Restaurant",
+        "directions": "",
+        "email": "",
+        "hours": "11:30-21:30",
+        "lastedit": "2019-03-01",
+        "lat": "47.5056291",
+        "long": "19.0624217",
+        "name": "Biang Bisztró",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "https://biang-bisztro.business.site"
+      },
+      "kind": "eat",
+      "price": null,
+      "raw_fields": {
+        "address": "Teréz körút 20",
+        "alt": "Chinese Restaurant",
+        "content": "Chinese Restaurant",
+        "directions": "",
+        "email": "",
+        "hours": "11:30-21:30",
+        "lastedit": "2019-03-01",
+        "lat": "47.5056291",
+        "long": "19.0624217",
+        "name": "Biang Bisztró",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "https://biang-bisztro.business.site"
+      },
+      "section_path": [
+        "Eat",
+        "Restaurants"
+      ],
+      "source_wikitext": "{{eat | name=Biang Bisztró | alt=Chinese Restaurant | url=https://biang-bisztro.business.site | email= | address=Teréz körút 20 | lat=47.5056291 | long=19.0624217 | directions= | phone= | tollfree= | hours=11:30-21:30 | price= | lastedit=2019-03-01 | content=Chinese Restaurant\n}}"
+    },
+    {
+      "fields": {
+        "address": "1065 Budapest, Bajcsy-Zsilinszky út 19/b",
+        "alt": "Brunch Bistro Budapest",
+        "content": "Part of the Cafe Brunch Budapest all-day breakfast restaurant chain with already 5 locations in the city. Serves delicious breakfast & brunch all day long.",
+        "directions": "M3 Arany János utca",
+        "email": "bistro@cafebrunchbudapest.com",
+        "hours": "08:00-16:00",
+        "image": "Brunch Bistro Budapest - outside terrace overlooking St. Stephen's Basilica.jpg",
+        "lastedit": "2023-06-18",
+        "lat": "47.50225",
+        "long": "19.05522",
+        "name": "Cafe Brunch Budapest - Brunch Bistro",
+        "phone": "+36-1-466-8024",
+        "price": "€10-15",
+        "tollfree": "",
+        "url": "https://www.brunchbistrobudapest.com"
+      },
+      "kind": "eat",
+      "price": "€10-15",
+      "raw_fields": {
+        "address": "1065 Budapest, Bajcsy-Zsilinszky út 19/b",
+        "alt": "Brunch Bistro Budapest",
+        "content": "Part of the Cafe Brunch Budapest all-day breakfast restaurant chain with already 5 locations in the city. Serves delicious breakfast & brunch all day long.",
+        "directions": "M3 Arany János utca",
+        "email": "bistro@cafebrunchbudapest.com",
+        "hours": "08:00-16:00",
+        "image": "Brunch Bistro Budapest - outside terrace overlooking St. Stephen's Basilica.jpg",
+        "lastedit": "2023-06-18",
+        "lat": "47.50225",
+        "long": "19.05522",
+        "name": "Cafe Brunch Budapest - Brunch Bistro",
+        "phone": "+36-1-466-8024",
+        "price": "€10-15",
+        "tollfree": "",
+        "url": "https://www.brunchbistrobudapest.com"
+      },
+      "section_path": [
+        "Eat",
+        "Restaurants"
+      ],
+      "source_wikitext": "{{eat\n| name=Cafe Brunch Budapest - Brunch Bistro | alt=Brunch Bistro Budapest | url=https://www.brunchbistrobudapest.com | email=bistro@cafebrunchbudapest.com\n| address=1065 Budapest, Bajcsy-Zsilinszky út 19/b | lat=47.50225 | long=19.05522 | directions=M3 Arany János utca\n| phone=+36-1-466-8024 | tollfree=\n| hours=08:00-16:00 | price=€10-15\n| image=Brunch Bistro Budapest - outside terrace overlooking St. Stephen's Basilica.jpg\n| lastedit=2023-06-18\n| content=Part of the Cafe Brunch Budapest all-day breakfast restaurant chain with already 5 locations in the city. Serves delicious breakfast & brunch all day long.\n}}"
+    },
+    {
+      "fields": {
+        "address": "1065 Budapest, Hajós utca 31",
+        "alt": "Cafe Brunch Budapest",
+        "content": "Part of the Cafe Brunch Budapest all-day breakfast restaurant chain. In the basement there the bakery from where all Cafe Brunch Budapest restaurants receive fresh sourdough bread and pastries. The restaurant serves classic brunch dishes and Hungarian specialities and you can also buy the bread and pastries to take home.",
+        "directions": "M3 Arany János utca",
+        "email": "kozpont@cafebrunchbudapest.com",
+        "hours": "08:00-17:00",
+        "image": "Cafe Brunch Budapest omelette.jpg",
+        "lastedit": "2023-06-18",
+        "lat": "47.5049",
+        "long": "19.0564",
+        "name": "Brunch Deli - Bakery & Sandwich",
+        "phone": "",
+        "price": "€10-15",
+        "tollfree": "",
+        "url": "https://www.cafebrunchbudapest.com/brunchdeli"
+      },
+      "kind": "eat",
+      "price": "€10-15",
+      "raw_fields": {
+        "address": "1065 Budapest, Hajós utca 31",
+        "alt": "Cafe Brunch Budapest",
+        "content": "Part of the Cafe Brunch Budapest all-day breakfast restaurant chain. In the basement there the bakery from where all Cafe Brunch Budapest restaurants receive fresh sourdough bread and pastries. The restaurant serves classic brunch dishes and Hungarian specialities and you can also buy the bread and pastries to take home.",
+        "directions": "M3 Arany János utca",
+        "email": "kozpont@cafebrunchbudapest.com",
+        "hours": "08:00-17:00",
+        "image": "Cafe Brunch Budapest omelette.jpg",
+        "lastedit": "2023-06-18",
+        "lat": "47.5049",
+        "long": "19.0564",
+        "name": "Brunch Deli - Bakery & Sandwich",
+        "phone": "",
+        "price": "€10-15",
+        "tollfree": "",
+        "url": "https://www.cafebrunchbudapest.com/brunchdeli"
+      },
+      "section_path": [
+        "Eat",
+        "Restaurants"
+      ],
+      "source_wikitext": "{{eat\n| name=Brunch Deli - Bakery & Sandwich | alt=Cafe Brunch Budapest | url=https://www.cafebrunchbudapest.com/brunchdeli | email=kozpont@cafebrunchbudapest.com\n| address=1065 Budapest, Hajós utca 31 | lat=47.5049 | long=19.0564 | directions=M3 Arany János utca\n| phone= | tollfree=\n| hours=08:00-17:00 | price=€10-15\n| image=Cafe Brunch Budapest omelette.jpg\n| lastedit=2023-06-18\n| content=Part of the Cafe Brunch Budapest all-day breakfast restaurant chain. In the basement there the bakery from where all Cafe Brunch Budapest restaurants receive fresh sourdough bread and pastries. The restaurant serves classic brunch dishes and Hungarian specialities and you can also buy the bread and pastries to take home.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Terez Krt. 25",
+        "alt": "Arriba Teréz krt.",
+        "content": "A decent taqueria in Budapest. Chips & salsa, guacamole, jalapeno. More units: Széna tér 1/A.(Buda, : Széll Kálmán), Arriba Allee Pláza, Október huszonharmadika u. 8-10 (Buda, near to Móricz Zsigmond tér)",
+        "directions": ": Oktogon. - After Aradi st., one block northwest from Octogon",
+        "email": "rendeles@arriba.hu",
+        "fax": "",
+        "hours": "Mon-Wed 11:00-22:00, Thu-Sat 11:00-24:00, Sun 11:00-22:00",
+        "lat": "47.50667",
+        "long": "19.06189",
+        "name": "Arriba! Taqueria",
+        "phone": "+36 1 374-0057",
+        "price": "Salads, tortilla soup €2-2.5, fish tacos with soft drink €6.3",
+        "tollfree": "",
+        "url": "http://www.arriba.hu"
+      },
+      "kind": "eat",
+      "price": "Salads, tortilla soup €2-2.5, fish tacos with soft drink €6.3",
+      "raw_fields": {
+        "address": "Terez Krt. 25",
+        "alt": "Arriba Teréz krt.",
+        "content": "A decent taqueria in Budapest. Chips & salsa, guacamole, jalapeno. More units: Széna tér 1/A.(Buda, [[File:BKV metro 2014.svg|15px]] [[File:BKV m 2 jms.svg|15px]]: Széll Kálmán), Arriba Allee Pláza, Október huszonharmadika u. 8-10 (Buda, near to Móricz Zsigmond tér)",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Oktogon. - After Aradi st., one block northwest from Octogon",
+        "email": "rendeles@arriba.hu",
+        "fax": "",
+        "hours": "Mon-Wed 11:00-22:00, Thu-Sat 11:00-24:00, Sun 11:00-22:00",
+        "lat": "47.50667",
+        "long": "19.06189",
+        "name": "Arriba! Taqueria",
+        "phone": "+36 1 374-0057",
+        "price": "Salads, tortilla soup €2-2.5, fish tacos with soft drink €6.3",
+        "tollfree": "",
+        "url": "http://www.arriba.hu"
+      },
+      "section_path": [
+        "Eat",
+        "Restaurants",
+        "Budget"
+      ],
+      "source_wikitext": "{{eat\n| name=Arriba! Taqueria | alt=Arriba Teréz krt. | url=http://www.arriba.hu | email=rendeles@arriba.hu\n| address=Terez Krt. 25 | lat=47.50667 | long=19.06189 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Oktogon. - After Aradi st., one block northwest from Octogon\n| phone=+36 1 374-0057 | tollfree= | fax=\n| hours=Mon-Wed 11:00-22:00, Thu-Sat 11:00-24:00, Sun 11:00-22:00 | price=Salads, tortilla soup €2-2.5, fish tacos with soft drink €6.3\n| content=A decent taqueria in Budapest. Chips & salsa, guacamole, jalapeno. More units: Széna tér 1/A.(Buda, [[File:BKV metro 2014.svg|15px]] [[File:BKV m 2 jms.svg|15px]]: Széll Kálmán), Arriba Allee Pláza, Október huszonharmadika u. 8-10 (Buda, near to Móricz Zsigmond tér)\n}}"
+    },
+    {
+      "fields": {
+        "address": "Bajcsy-Zsilinszky út 15c",
+        "alt": "",
+        "content": "Fantastic burgers and other meat dishes. Also great soups of the day. Lively ambiance, good for families. The space is tight and they book up quickly, so reserve in advance online or via telephone.",
+        "directions": "",
+        "email": "",
+        "hours": "10:00-22:00",
+        "lastedit": "2019-03-20",
+        "lat": "47.5009",
+        "long": "19.0552",
+        "name": "Meatology",
+        "phone": "+36 30 891 2250",
+        "tollfree": "",
+        "url": "https://meatologybudapest.hu/en/"
+      },
+      "kind": "eat",
+      "price": null,
+      "raw_fields": {
+        "address": "Bajcsy-Zsilinszky út 15c",
+        "alt": "",
+        "content": "Fantastic burgers and other meat dishes. Also great soups of the day. Lively ambiance, good for families. The space is tight and they book up quickly, so reserve in advance online or via telephone.",
+        "directions": "",
+        "email": "",
+        "hours": "10:00-22:00",
+        "lastedit": "2019-03-20",
+        "lat": "47.5009",
+        "long": "19.0552",
+        "name": "Meatology",
+        "phone": "+36 30 891 2250",
+        "tollfree": "",
+        "url": "https://meatologybudapest.hu/en/"
+      },
+      "section_path": [
+        "Eat",
+        "Restaurants",
+        "Mid-range"
+      ],
+      "source_wikitext": "{{eat | name=Meatology | alt= | url=https://meatologybudapest.hu/en/ | email= | address=Bajcsy-Zsilinszky út 15c | lat=47.5009 | long=19.0552 | directions= | phone=+36 30 891 2250 | tollfree= | hours=10:00-22:00 | lastedit=2019-03-20 | content=Fantastic burgers and other meat dishes. Also great soups of the day. Lively ambiance, good for families. The space is tight and they book up quickly, so reserve in advance online or via telephone.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Jokai utca 13",
+        "alt": "Indigó Indiai Étterem",
+        "content": "Has excellent Indian food, with great options for vegetarians.",
+        "directions": ":Oktogon",
+        "email": "info@indigo-restaurant.hu",
+        "fax": "",
+        "hours": "Daily 12:00-23:00",
+        "lat": "47.50696",
+        "long": "19.05921",
+        "name": "Indigo Restaurant",
+        "phone": "+36 1 428-2187",
+        "price": "Soups €2-3. Appetizers €3-6. Tandoori delights €6-15. Vegetarian dishes €4-6. Chicken dishes €7-8. Lamb dishes €10. Seafood dishes €10-11. Rice dishes €2-10. Indian bread €1.5-2. Salads and raita €2-3. Desserts €2. Soft drinks €1.3.",
+        "tollfree": "",
+        "url": "http://indigo-restaurant.hu/"
+      },
+      "kind": "eat",
+      "price": "Soups €2-3. Appetizers €3-6. Tandoori delights €6-15. Vegetarian dishes €4-6. Chicken dishes €7-8. Lamb dishes €10. Seafood dishes €10-11. Rice dishes €2-10. Indian bread €1.5-2. Salads and raita €2-3. Desserts €2. Soft drinks €1.3.",
+      "raw_fields": {
+        "address": "Jokai utca 13",
+        "alt": "Indigó Indiai Étterem",
+        "content": "Has excellent Indian food, with great options for vegetarians.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]:Oktogon",
+        "email": "info@indigo-restaurant.hu",
+        "fax": "",
+        "hours": "Daily 12:00-23:00",
+        "lat": "47.50696",
+        "long": "19.05921",
+        "name": "Indigo Restaurant",
+        "phone": "+36 1 428-2187",
+        "price": "Soups €2-3. Appetizers €3-6. Tandoori delights €6-15. Vegetarian dishes €4-6. Chicken dishes €7-8. Lamb dishes €10. Seafood dishes €10-11. Rice dishes €2-10. Indian bread €1.5-2. Salads and raita €2-3. Desserts €2. Soft drinks €1.3.",
+        "tollfree": "",
+        "url": "http://indigo-restaurant.hu/"
+      },
+      "section_path": [
+        "Eat",
+        "Restaurants",
+        "Mid-range"
+      ],
+      "source_wikitext": "{{eat\n| name=Indigo Restaurant | alt=Indigó Indiai Étterem | url=http://indigo-restaurant.hu/ | email=info@indigo-restaurant.hu\n| address=Jokai utca 13 | lat=47.50696 | long=19.05921 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]:Oktogon\n| phone=+36 1 428-2187 | tollfree= | fax=\n| hours=Daily 12:00-23:00 | price=Soups €2-3. Appetizers €3-6. Tandoori delights €6-15. Vegetarian dishes €4-6. Chicken dishes €7-8. Lamb dishes €10. Seafood dishes €10-11. Rice dishes €2-10. Indian bread €1.5-2. Salads and raita €2-3. Desserts €2. Soft drinks €1.3.\n| content=Has excellent Indian food, with great options for vegetarians.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Váci út 1-3",
+        "alt": "",
+        "content": "The jewel piece of the chain. Often plays live music. Mid to high-priced restaurant chain that offers Hungarian classics with other Italian and European cuisine. Very fashionable interiors and popular with the well-paid white collar crowd. Reservations are recommended during traditional peak times. When eating here, always make sure that you won't be slapped on an extra 100% service charge. Read the menu before entering the restaurant carefully and insist on talking to someone who speaks English. More unit: Kerepesi út (Aréna Plaza) December 2020 +phone=+36 70 3332074.",
+        "directions": ": Nyugati tér",
+        "email": "iroda@westendleroy.t-online.hu",
+        "fax": "",
+        "hours": "Daily 11:00-24:00",
+        "lat": "47.51375",
+        "long": "19.05950",
+        "name": "Leroy Cafe",
+        "phone": "+36 1 2387109",
+        "price": "Soups €3-5, mains €7-18, desserts €4, salads €3, coffees €2-3",
+        "tollfree": "",
+        "url": "http://westendleroy.hu/"
+      },
+      "kind": "eat",
+      "price": "Soups €3-5, mains €7-18, desserts €4, salads €3, coffees €2-3",
+      "raw_fields": {
+        "address": "VI. Váci út 1-3",
+        "alt": "",
+        "content": "The jewel piece of the chain. Often plays live music. Mid to high-priced restaurant chain that offers Hungarian classics with other Italian and European cuisine. Very fashionable interiors and popular with the well-paid white collar crowd. Reservations are recommended during traditional peak times. When eating here, always make sure that you won't be slapped on an extra 100% service charge. Read the menu before entering the restaurant carefully and insist on talking to someone who speaks English. More unit: [http://www.arenaplaza.hu/uzlet/leroy-cafe-leroy-sushi/ Kerepesi út (Aréna Plaza)] {{dead link|December 2020}} +phone=+36 70 3332074.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati tér",
+        "email": "iroda@westendleroy.t-online.hu",
+        "fax": "",
+        "hours": "Daily 11:00-24:00",
+        "lat": "47.51375",
+        "long": "19.05950",
+        "name": "Leroy Cafe",
+        "phone": "+36 1 2387109",
+        "price": "Soups €3-5, mains €7-18, desserts €4, salads €3, coffees €2-3",
+        "tollfree": "",
+        "url": "http://westendleroy.hu/"
+      },
+      "section_path": [
+        "Eat",
+        "Restaurants",
+        "Mid-range"
+      ],
+      "source_wikitext": "{{eat | name=Leroy Cafe | alt= | url=http://westendleroy.hu/ | email=iroda@westendleroy.t-online.hu | address=VI. Váci út 1-3 | lat=47.51375 | long=19.05950 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati tér | phone=+36 1 2387109 | tollfree= | fax= | hours=Daily 11:00-24:00 | price=Soups €3-5, mains €7-18, desserts €4, salads €3, coffees €2-3 | content=The jewel piece of the chain. Often plays live music. Mid to high-priced restaurant chain that offers Hungarian classics with other Italian and European cuisine. Very fashionable interiors and popular with the well-paid white collar crowd. Reservations are recommended during traditional peak times. When eating here, always make sure that you won't be slapped on an extra 100% service charge. Read the menu before entering the restaurant carefully and insist on talking to someone who speaks English. More unit: [http://www.arenaplaza.hu/uzlet/leroy-cafe-leroy-sushi/ Kerepesi út (Aréna Plaza)] {{dead link|December 2020}} +phone=+36 70 3332074.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Andrássy út (Terézváros) 53",
+        "alt": "",
+        "content": "Traditional Hungarian dishes",
+        "directions": "",
+        "email": "",
+        "fax": "",
+        "hours": "07:00-23:00",
+        "lastedit": "2019-01-30",
+        "lat": "47.505554",
+        "long": "19.064283",
+        "name": "Like Étterem",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "eat",
+      "price": null,
+      "raw_fields": {
+        "address": "Andrássy út (Terézváros) 53",
+        "alt": "",
+        "content": "Traditional Hungarian dishes",
+        "directions": "",
+        "email": "",
+        "fax": "",
+        "hours": "07:00-23:00",
+        "lastedit": "2019-01-30",
+        "lat": "47.505554",
+        "long": "19.064283",
+        "name": "Like Étterem",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "Eat",
+        "Restaurants",
+        "Mid-range"
+      ],
+      "source_wikitext": "{{eat\n| name=Like Étterem | alt= | url= | email=\n| address=Andrássy út (Terézváros) 53 | lat=47.505554 | long=19.064283 | directions=\n| phone= | tollfree= | fax=\n| hours=07:00-23:00 | price=\n| lastedit=2019-01-30\n| content=Traditional Hungarian dishes\n}}"
+    },
+    {
+      "fields": {
+        "address": "Podmaniczky utca 21",
+        "alt": "",
+        "content": "Excellent Japanese and Korean food. Lunch Ft3,790. The Buda unit: Szépvölgyi út 15 (train station Szépvölgyi út) 11:00-23:00.",
+        "directions": ":close to Nyugati station",
+        "email": "",
+        "fax": "",
+        "hours": "Mon-Fri 11:00-17:00",
+        "lat": "47.5083",
+        "long": "19.0574",
+        "name": "Wasabi",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.wasabi.hu"
+      },
+      "kind": "eat",
+      "price": null,
+      "raw_fields": {
+        "address": "Podmaniczky utca 21",
+        "alt": "",
+        "content": "Excellent Japanese and Korean food. Lunch Ft3,790. The Buda unit: Szépvölgyi út 15 (train station Szépvölgyi út) 11:00-23:00.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]:close to Nyugati station",
+        "email": "",
+        "fax": "",
+        "hours": "Mon-Fri 11:00-17:00",
+        "lat": "47.5083",
+        "long": "19.0574",
+        "name": "Wasabi",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.wasabi.hu"
+      },
+      "section_path": [
+        "Eat",
+        "Restaurants",
+        "Mid-range"
+      ],
+      "source_wikitext": "{{eat\n| name=Wasabi | alt= | url=http://www.wasabi.hu | email=\n| address=Podmaniczky utca 21 | lat=47.5083 | long=19.0574 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]:close to Nyugati station\n| phone= | tollfree= | fax=\n| hours=Mon-Fri 11:00-17:00 | price=\n| content=Excellent Japanese and Korean food. Lunch Ft3,790. The Buda unit: Szépvölgyi út 15 (train station Szépvölgyi út) 11:00-23:00.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Andrássy Avenue 8",
+        "alt": "",
+        "content": "Hungarian specialties with great wines to match. Relaxed but sleek atmosphere. Try to get a table at the window and watch the life on Andrassy with a glass of good Hungarian wine.",
+        "directions": "at the Momento hotel",
+        "email": "",
+        "fax": "",
+        "hours": "Daily 11:00-01:00, kitchen to 23:00",
+        "lastedit": "2016-12-13",
+        "lat": "47.500882",
+        "long": "19.0564887",
+        "name": "Bistro Fine",
+        "phone": "+36 1 6117090",
+        "price": "Ft4000 mains",
+        "tollfree": "",
+        "url": "http://www.bistrofine.hu/"
+      },
+      "kind": "eat",
+      "price": "Ft4000 mains",
+      "raw_fields": {
+        "address": "Andrássy Avenue 8",
+        "alt": "",
+        "content": "Hungarian specialties with great wines to match. Relaxed but sleek atmosphere. Try to get a table at the window and watch the life on Andrassy with a glass of good Hungarian wine.",
+        "directions": "at the Momento hotel",
+        "email": "",
+        "fax": "",
+        "hours": "Daily 11:00-01:00, kitchen to 23:00",
+        "lastedit": "2016-12-13",
+        "lat": "47.500882",
+        "long": "19.0564887",
+        "name": "Bistro Fine",
+        "phone": "+36 1 6117090",
+        "price": "Ft4000 mains",
+        "tollfree": "",
+        "url": "http://www.bistrofine.hu/"
+      },
+      "section_path": [
+        "Eat",
+        "Restaurants",
+        "Splurge"
+      ],
+      "source_wikitext": "{{eat | name=Bistro Fine | alt= | url=http://www.bistrofine.hu/ | email= | address=Andrássy Avenue 8 | lat=47.500882 | long=19.0564887 | directions=at the Momento hotel | phone=+36 1 6117090 | tollfree= | fax= | hours=Daily 11:00-01:00, kitchen to 23:00 | price=Ft4000 mains | lastedit=2016-12-13 | content=Hungarian specialties with great wines to match. Relaxed but sleek atmosphere. Try to get a table at the window and watch the life on Andrassy with a glass of good Hungarian wine.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Bajcsy-Zsilinszky ut 78",
+        "alt": "",
+        "content": "Stylish restaurant and wine bar with modern Hungarian cuisine.",
+        "directions": "at Nyugati Station",
+        "email": "",
+        "hours": "11:00-23:00; Sat 18:00-23:00; Sun off",
+        "lastedit": "2016-12-09",
+        "lat": "47.509470",
+        "long": "19.054737",
+        "name": "St Andrea",
+        "phone": "+36 1 269 0130",
+        "price": "Ft4000 main course, The Ft3200 lunch menu with wine is a great deal",
+        "tollfree": "",
+        "url": "http://standreaborbar.hu/"
+      },
+      "kind": "eat",
+      "price": "Ft4000 main course, The Ft3200 lunch menu with wine is a great deal",
+      "raw_fields": {
+        "address": "Bajcsy-Zsilinszky ut 78",
+        "alt": "",
+        "content": "Stylish restaurant and wine bar with modern Hungarian cuisine.",
+        "directions": "at Nyugati Station",
+        "email": "",
+        "hours": "11:00-23:00; Sat 18:00-23:00; Sun off",
+        "lastedit": "2016-12-09",
+        "lat": "47.509470",
+        "long": "19.054737",
+        "name": "St Andrea",
+        "phone": "+36 1 269 0130",
+        "price": "Ft4000 main course, The Ft3200 lunch menu with wine is a great deal",
+        "tollfree": "",
+        "url": "http://standreaborbar.hu/"
+      },
+      "section_path": [
+        "Eat",
+        "Restaurants",
+        "Splurge"
+      ],
+      "source_wikitext": "{{eat\n| name=St Andrea | alt= | url=http://standreaborbar.hu/ | email=\n| address=Bajcsy-Zsilinszky ut 78 | lat=47.509470 | long=19.054737 | directions=at Nyugati Station\n| phone=+36 1 269 0130 | tollfree=\n| hours=11:00-23:00; Sat 18:00-23:00; Sun off | price=Ft4000 main course, The Ft3200 lunch menu with wine is a great deal\n| lastedit=2016-12-09\n| content=Stylish restaurant and wine bar with modern Hungarian cuisine.\n}}"
+    },
+    {
+      "fields": {
+        "address": "6th district, Szív utca 32,",
+        "alt": "Chez Daniel Étterem",
+        "content": "French cuisine. French and Hungarian wines.",
+        "directions": ": Kodály körönd station or bus 105",
+        "email": "restaurant@chezdaniel.hu",
+        "fax": "",
+        "hours": "Daily 12:00-15:00 and 19:00-23:00",
+        "lat": "47.50983",
+        "long": "19.06734",
+        "name": "Chez Daniel Restaurant",
+        "phone": "+36 1 302-4039",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.facebook.com/Chezdaniel.hu/"
+      },
+      "kind": "eat",
+      "price": null,
+      "raw_fields": {
+        "address": "6th district, Szív utca 32,",
+        "alt": "Chez Daniel Étterem",
+        "content": "French cuisine. French and Hungarian wines.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Kodály körönd station or bus 105",
+        "email": "restaurant@chezdaniel.hu",
+        "fax": "",
+        "hours": "Daily 12:00-15:00 and 19:00-23:00",
+        "lat": "47.50983",
+        "long": "19.06734",
+        "name": "Chez Daniel Restaurant",
+        "phone": "+36 1 302-4039",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.facebook.com/Chezdaniel.hu/"
+      },
+      "section_path": [
+        "Eat",
+        "Restaurants",
+        "Splurge"
+      ],
+      "source_wikitext": "{{eat\n| name=Chez Daniel Restaurant | alt=Chez Daniel Étterem | url=https://www.facebook.com/Chezdaniel.hu/ | email=restaurant@chezdaniel.hu\n| address=6th district, Szív utca 32, | lat=47.50983 | long=19.06734 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Kodály körönd station or bus 105\n| phone=+36 1 302-4039 | tollfree= | fax=\n| hours=Daily 12:00-15:00 and 19:00-23:00 | price=\n| content=French cuisine. French and Hungarian wines.\n}}"
+    },
+    {
+      "fields": {
+        "address": "6th district, Király utca 100",
+        "alt": "Haxen Király Étterem",
+        "content": "A popular Bavarian beerhouse and restaurant, offering huge pork knuckles, knödels, sausages. +phone=+36 1 342-8193.",
+        "directions": "Vorosmarty utca station trolley buses: 73, 76, 78",
+        "email": "info@haxen.hu",
+        "fax": "",
+        "hours": "Sun-Thu 12:00–24:00, Fri Sat 12:00–01:00",
+        "lat": "47.50627",
+        "long": "19.070436",
+        "name": "Haxen Restaurant",
+        "phone": "+36 1 351-6793",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.haxen.hu/ August 2020 December 2020"
+      },
+      "kind": "eat",
+      "price": null,
+      "raw_fields": {
+        "address": "6th district, Király utca 100",
+        "alt": "Haxen Király Étterem",
+        "content": "A popular Bavarian beerhouse and restaurant, offering huge pork knuckles, knödels, sausages. +phone=+36 1 342-8193.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]] Vorosmarty utca station trolley buses: 73, 76, 78",
+        "email": "info@haxen.hu",
+        "fax": "",
+        "hours": "Sun-Thu 12:00–24:00, Fri Sat 12:00–01:00",
+        "lat": "47.50627",
+        "long": "19.070436",
+        "name": "Haxen Restaurant",
+        "phone": "+36 1 351-6793",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.haxen.hu/ {{dead link|August 2020|December 2020}}"
+      },
+      "section_path": [
+        "Eat",
+        "Restaurants",
+        "Splurge"
+      ],
+      "source_wikitext": "{{eat\n| name=Haxen Restaurant | alt=Haxen Király Étterem | url=http://www.haxen.hu/ {{dead link|August 2020|December 2020}}\n| email=info@haxen.hu| address=6th district, Király utca 100 | lat=47.50627 | long=19.070436 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]] Vorosmarty utca station trolley buses: 73, 76, 78 | phone=+36 1 351-6793 | tollfree= | fax= | hours=Sun-Thu 12:00–24:00, Fri Sat 12:00–01:00 | price=\n| content=A popular Bavarian beerhouse and restaurant, offering huge pork knuckles, knödels, sausages. +phone=+36 1 342-8193.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Nagymező utca, 38",
+        "content": "An alternative backyard bar spanning across multiple houses. Good for drinks and music in the cellar but no food served besides hot dogs. 23 rooms, 6 bar, two open-air garden, three disco",
+        "directions": ": Oktogon",
+        "email": "program.instant@gmail.com",
+        "hours": "Mon-Fri 18:00-02:00",
+        "lat": "47.50461",
+        "long": "19.05835",
+        "name": "Instant Bar/Club",
+        "phone": "+36 1 3110704",
+        "price": "",
+        "url": "http://instant.co.hu/"
+      },
+      "kind": "drink",
+      "price": null,
+      "raw_fields": {
+        "address": "VI. Nagymező utca, 38",
+        "content": "An alternative backyard bar spanning across multiple houses. Good for drinks and music in the cellar but no food served besides hot dogs. 23 rooms, 6 bar, two open-air garden, three disco",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Oktogon",
+        "email": "program.instant@gmail.com",
+        "hours": "Mon-Fri 18:00-02:00",
+        "lat": "47.50461",
+        "long": "19.05835",
+        "name": "Instant Bar/Club",
+        "phone": "+36 1 3110704",
+        "price": "",
+        "url": "http://instant.co.hu/"
+      },
+      "section_path": [
+        "Drink"
+      ],
+      "source_wikitext": "{{drink\n| name=Instant Bar/Club | url=http://instant.co.hu/ | email=program.instant@gmail.com | address=VI. Nagymező utca, 38 | lat=47.50461 | long=19.05835 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Oktogon | phone=+36 1 3110704 | hours=Mon-Fri 18:00-02:00 | price= | content= An alternative backyard bar spanning across multiple houses. Good for drinks and music in the cellar but no food served besides hot dogs. 23 rooms, 6 bar, two open-air garden, three disco\n}}"
+    },
+    {
+      "fields": {
+        "address": "Király utca 46",
+        "alt": "",
+        "content": "An underground bar located in an old garage, hence the name Kuplung, which means \"clutch\" in English. Has dancing, frequent live music, friendly bartenders, and decent drink prices. The walls are decorated with graffiti. Usually busy, especially later in the evening. Also, as with most Hungarian bars, has a few foosball (cso-cso) tables which are almost always occupied.",
+        "directions": ": Oktogon",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lat": "47.50131",
+        "long": "19.06150",
+        "name": "Kuplung",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.kuplung.net/"
+      },
+      "kind": "drink",
+      "price": null,
+      "raw_fields": {
+        "address": "Király utca 46",
+        "alt": "",
+        "content": "An underground bar located in an old garage, hence the name Kuplung, which means \"clutch\" in English. Has dancing, frequent live music, friendly bartenders, and decent drink prices. The walls are decorated with graffiti. Usually busy, especially later in the evening. Also, as with most Hungarian bars, has a few foosball (cso-cso) tables which are almost always occupied.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Oktogon",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lat": "47.50131",
+        "long": "19.06150",
+        "name": "Kuplung",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.kuplung.net/"
+      },
+      "section_path": [
+        "Drink"
+      ],
+      "source_wikitext": "{{drink\n| name=Kuplung | alt= | url=http://www.kuplung.net/ | email=\n| address=Király utca 46 | lat=47.50131 | long=19.06150 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Oktogon\n| phone= | tollfree= | fax=\n| hours= | price=\n| content=An underground bar located in an old garage, hence the name Kuplung, which means \"clutch\" in English. Has dancing, frequent live music, friendly bartenders, and decent drink prices. The walls are decorated with graffiti. Usually busy, especially later in the evening. Also, as with most Hungarian bars, has a few foosball (cso-cso) tables which are almost always occupied.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Revay utca, 25 / Andrássy út 20",
+        "alt": "",
+        "content": "An underground pub, with a dance floor and karaoke. It's a fun place to go with friends and they have cheap beer. You'll find a lot of travellers and local Hungarians.",
+        "directions": ": Opera",
+        "email": "",
+        "hours": "",
+        "lat": "47.50167",
+        "long": "19.05675",
+        "name": "Morrisons English Pub",
+        "phone": "+36 1 269-4060",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "drink",
+      "price": null,
+      "raw_fields": {
+        "address": "VI. Revay utca, 25 / Andrássy út 20",
+        "alt": "",
+        "content": "An underground pub, with a dance floor and karaoke. It's a fun place to go with friends and they have cheap beer. You'll find a lot of travellers and local Hungarians.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Opera",
+        "email": "",
+        "hours": "",
+        "lat": "47.50167",
+        "long": "19.05675",
+        "name": "Morrisons English Pub",
+        "phone": "+36 1 269-4060",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "Drink"
+      ],
+      "source_wikitext": "{{drink\n| name=Morrisons English Pub | alt= | url= | email=\n| address=VI. Revay utca, 25 / Andrássy út 20 | lat=47.50167 | long=19.05675 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Opera\n| phone=+36 1 269-4060 | tollfree=\n| hours= | price=\n| content=An underground pub, with a dance floor and karaoke. It's a fun place to go with friends and they have cheap beer. You'll find a lot of travellers and local Hungarians.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI., Szobi utca 5, Doorbell 13",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "30 beds, party atmosphere, ideal for single and young.",
+        "directions": "150 m SE of Nyugati station",
+        "email": "",
+        "fax": "",
+        "lastedit": "2018-03-07",
+        "lat": "47.50875",
+        "long": "19.05939",
+        "name": "Carpe Noctem Hostel",
+        "phone": "+36 70 670 0384",
+        "price": "8-bed dorm from Ft4500 ppn",
+        "tollfree": "",
+        "url": "http://carpenoctemhostel.com"
+      },
+      "kind": "sleep",
+      "price": "8-bed dorm from Ft4500 ppn",
+      "raw_fields": {
+        "address": "VI., Szobi utca 5, Doorbell 13",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "30 beds, party atmosphere, ideal for single and young.",
+        "directions": "150 m SE of Nyugati station",
+        "email": "",
+        "fax": "",
+        "lastedit": "2018-03-07",
+        "lat": "47.50875",
+        "long": "19.05939",
+        "name": "Carpe Noctem Hostel",
+        "phone": "+36 70 670 0384",
+        "price": "8-bed dorm from Ft4500 ppn",
+        "tollfree": "",
+        "url": "http://carpenoctemhostel.com"
+      },
+      "section_path": [
+        "Sleep",
+        "Budget"
+      ],
+      "source_wikitext": "{{sleep | name=Carpe Noctem Hostel | alt= | url=http://carpenoctemhostel.com | email= | address=VI., Szobi utca 5, Doorbell 13 | lat=47.50875 | long=19.05939 | directions=150 m SE of Nyugati station | phone=+36 70 670 0384 | tollfree= | fax= | checkin= | checkout= | price=8-bed dorm from Ft4500 ppn | lastedit=2018-03-07 | content=30 beds, party atmosphere, ideal for single and young.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Eötvös utca 25a",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "2-star hotel with small rooms.",
+        "directions": "150 m N of Oktogon metro",
+        "email": "",
+        "fax": "",
+        "lastedit": "2018-03-07",
+        "lat": "47.50649",
+        "long": "19.06384",
+        "name": "easyHotel Budapest Oktogon",
+        "phone": "+36 1 411 1982",
+        "price": "from €45",
+        "tollfree": "",
+        "url": "http://www.easyhotel.com"
+      },
+      "kind": "sleep",
+      "price": "from €45",
+      "raw_fields": {
+        "address": "Eötvös utca 25a",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "2-star hotel with small rooms.",
+        "directions": "150 m N of Oktogon metro",
+        "email": "",
+        "fax": "",
+        "lastedit": "2018-03-07",
+        "lat": "47.50649",
+        "long": "19.06384",
+        "name": "easyHotel Budapest Oktogon",
+        "phone": "+36 1 411 1982",
+        "price": "from €45",
+        "tollfree": "",
+        "url": "http://www.easyhotel.com"
+      },
+      "section_path": [
+        "Sleep",
+        "Budget"
+      ],
+      "source_wikitext": "{{sleep\n| name=easyHotel Budapest Oktogon | alt= | url=http://www.easyhotel.com | email=\n| address=Eötvös utca 25a | lat=47.50649 | long=19.06384 | directions=150 m N of Oktogon metro\n| phone=+36 1 411 1982 | tollfree= | fax=\n| checkin= | checkout= | price=from €45\n| lastedit=2018-03-07\n| content=2-star hotel with small rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "6th district, Teréz körút 4, 2nd floor",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "Very well located small hostel in a walking street. Clean, well equipped, friendly staff.",
+        "directions": "Just S of Oktogon metro",
+        "email": "info@friendshostel.hu",
+        "fax": "",
+        "lastedit": "2018-03-07",
+        "lat": "47.50355",
+        "long": "19.06507",
+        "name": "Friends Hostel",
+        "phone": "+36 20 808 1605",
+        "price": "Rooms from €40, Dorm 5 bed €12",
+        "tollfree": "",
+        "url": "http://www.friendshostel.hu"
+      },
+      "kind": "sleep",
+      "price": "Rooms from €40, Dorm 5 bed €12",
+      "raw_fields": {
+        "address": "6th district, Teréz körút 4, 2nd floor",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "Very well located small hostel in a walking street. Clean, well equipped, friendly staff.",
+        "directions": "Just S of Oktogon metro",
+        "email": "info@friendshostel.hu",
+        "fax": "",
+        "lastedit": "2018-03-07",
+        "lat": "47.50355",
+        "long": "19.06507",
+        "name": "Friends Hostel",
+        "phone": "+36 20 808 1605",
+        "price": "Rooms from €40, Dorm 5 bed €12",
+        "tollfree": "",
+        "url": "http://www.friendshostel.hu"
+      },
+      "section_path": [
+        "Sleep",
+        "Budget"
+      ],
+      "source_wikitext": "{{sleep\n| name=Friends Hostel | alt= | url=http://www.friendshostel.hu | email=info@friendshostel.hu\n| address=6th district, Teréz körút 4, 2nd floor | lat=47.50355 | long=19.06507 | directions=Just S of Oktogon metro\n| phone=+36 20 808 1605 | tollfree= | fax=\n| checkin= | checkout= | price=Rooms from €40, Dorm 5 bed €12\n| lastedit=2018-03-07\n| content=Very well located small hostel in a walking street. Clean, well equipped, friendly staff.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Teréz Körút, 58. Buzzer 64",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "Party hostel, fun place.",
+        "directions": "100 m S of Nyugati metro, just before intersection with Podmaniczky ut",
+        "email": "",
+        "fax": "",
+        "lastedit": "2018-03-07",
+        "lat": "47.50871",
+        "long": "19.05778",
+        "name": "Tiger Tim's Place",
+        "phone": "+36 20 883 1433",
+        "price": "Dorm 4-6-8 bed from Ft4,000, dbl Ft14,000-18,000, 12 bed from Ft1,800",
+        "tollfree": "",
+        "url": "http://www.tigertimsplace.com/ December 2020"
+      },
+      "kind": "sleep",
+      "price": "Dorm 4-6-8 bed from Ft4,000, dbl Ft14,000-18,000, 12 bed from Ft1,800",
+      "raw_fields": {
+        "address": "VI. Teréz Körút, 58. Buzzer 64",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "Party hostel, fun place.",
+        "directions": "100 m S of Nyugati metro, just before intersection with Podmaniczky ut",
+        "email": "",
+        "fax": "",
+        "lastedit": "2018-03-07",
+        "lat": "47.50871",
+        "long": "19.05778",
+        "name": "Tiger Tim's Place",
+        "phone": "+36 20 883 1433",
+        "price": "Dorm 4-6-8 bed from Ft4,000, dbl Ft14,000-18,000, 12 bed from Ft1,800",
+        "tollfree": "",
+        "url": "http://www.tigertimsplace.com/ {{dead link|December 2020}}"
+      },
+      "section_path": [
+        "Sleep",
+        "Budget"
+      ],
+      "source_wikitext": "{{sleep | name=Tiger Tim's Place | alt= | url=http://www.tigertimsplace.com/ {{dead link|December 2020}} | email= | address=VI. Teréz Körút, 58. Buzzer 64 | lat=47.50871 | long=19.05778 | directions=100 m S of Nyugati metro, just before intersection with Podmaniczky ut | phone=+36 20 883 1433 | tollfree= | fax= | checkin= | checkout= | price=Dorm 4-6-8 bed from Ft4,000, dbl Ft14,000-18,000, 12 bed from Ft1,800 | lastedit=2018-03-07 | content=Party hostel, fun place.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Kiraly utca 60. 3rd floor.",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "Free breakfast, tiny rooftop terrace. Cramped but clean, central, cheerful, safe and cheap. Lockers and kitchen.",
+        "directions": "200 m S of Oktogon metro",
+        "email": "info@unityhostel.com",
+        "fax": "+36 1 413 7378",
+        "lastedit": "2018-03-07",
+        "lat": "47.50276",
+        "long": "19.06418",
+        "name": "Unity Hostel",
+        "phone": "+36 1 413 7377",
+        "price": "Dorm from €12, Sgl/Dbl/tpl. 29/36/43/49. Apt from €57 (2014)",
+        "tollfree": "",
+        "url": "http://www.unityhostel.com/"
+      },
+      "kind": "sleep",
+      "price": "Dorm from €12, Sgl/Dbl/tpl. 29/36/43/49. Apt from €57 (2014)",
+      "raw_fields": {
+        "address": "VI. Kiraly utca 60. 3rd floor.",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "Free breakfast, tiny rooftop terrace. Cramped but clean, central, cheerful, safe and cheap. Lockers and kitchen.",
+        "directions": "200 m S of Oktogon metro",
+        "email": "info@unityhostel.com",
+        "fax": "+36 1 413 7378",
+        "lastedit": "2018-03-07",
+        "lat": "47.50276",
+        "long": "19.06418",
+        "name": "Unity Hostel",
+        "phone": "+36 1 413 7377",
+        "price": "Dorm from €12, Sgl/Dbl/tpl. 29/36/43/49. Apt from €57 (2014)",
+        "tollfree": "",
+        "url": "http://www.unityhostel.com/"
+      },
+      "section_path": [
+        "Sleep",
+        "Budget"
+      ],
+      "source_wikitext": "{{sleep\n| name=Unity Hostel | alt= | url=http://www.unityhostel.com/ | email=info@unityhostel.com\n| address=VI. Kiraly utca 60. 3rd floor. | lat=47.50276 | long=19.06418 | directions=200 m S of Oktogon metro\n| phone=+36 1 413 7377 | tollfree= | fax=+36 1 413 7378\n| checkin= | checkout= | price=Dorm from €12, Sgl/Dbl/tpl. 29/36/43/49. Apt from €57 (2014)\n| lastedit=2018-03-07\n| content=Free breakfast, tiny rooftop terrace. Cramped but clean, central, cheerful, safe and cheap. Lockers and kitchen.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Dózsa György út 106",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "The usual 3-star Ibis packed into an unusual postmodernist pink building, resulting in surprising layouts in some rooms and the common areas lit in creative ways. Otherwise, just what you may expect of a slightly dated Ibis.",
+        "directions": "100 m N of Hosok ter metro",
+        "email": "",
+        "lastedit": "2018-03-07",
+        "lat": "",
+        "long": "",
+        "name": "Ibis Budapest Heroes Square",
+        "phone": "+36 1 269 5300",
+        "price": "Doubles €90",
+        "tollfree": "",
+        "url": "https://all.accor.com/hotel/6564/index.en.shtml"
+      },
+      "kind": "sleep",
+      "price": "Doubles €90",
+      "raw_fields": {
+        "address": "Dózsa György út 106",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "The usual 3-star Ibis packed into an unusual postmodernist pink building, resulting in surprising layouts in some rooms and the common areas lit in creative ways. Otherwise, just what you may expect of a slightly dated Ibis.",
+        "directions": "100 m N of Hosok ter metro",
+        "email": "",
+        "lastedit": "2018-03-07",
+        "lat": "",
+        "long": "",
+        "name": "Ibis Budapest Heroes Square",
+        "phone": "+36 1 269 5300",
+        "price": "Doubles €90",
+        "tollfree": "",
+        "url": "https://all.accor.com/hotel/6564/index.en.shtml"
+      },
+      "section_path": [
+        "Sleep",
+        "Mid-range"
+      ],
+      "source_wikitext": "{{sleep\n| name=Ibis Budapest Heroes Square | alt= | url=https://all.accor.com/hotel/6564/index.en.shtml | email=\n| address=Dózsa György út 106 | lat= | long= | directions=100 m N of Hosok ter metro\n| phone=+36 1 269 5300 | tollfree=\n| checkin= | checkout= | price=Doubles €90\n| lastedit=2018-03-07\n| content=The usual 3-star Ibis packed into an unusual postmodernist pink building, resulting in surprising layouts in some rooms and the common areas lit in creative ways. Otherwise, just what you may expect of a slightly dated Ibis.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Révay utca 24",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "4-star close to the Opera House",
+        "directions": "Close to Metro Opera",
+        "email": "kk.hotel.opera@kkhotels.hu",
+        "fax": "+36 1 269 0230",
+        "lastedit": "2018-03-07",
+        "lat": "47.50224",
+        "long": "19.05780",
+        "name": "K+K Hotel Opera",
+        "phone": "+36 1 269 0222",
+        "price": "dbl €160",
+        "tollfree": "",
+        "url": "http://www.kkhotels.com"
+      },
+      "kind": "sleep",
+      "price": "dbl €160",
+      "raw_fields": {
+        "address": "VI. Révay utca 24",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "4-star close to the Opera House",
+        "directions": "Close to Metro Opera",
+        "email": "kk.hotel.opera@kkhotels.hu",
+        "fax": "+36 1 269 0230",
+        "lastedit": "2018-03-07",
+        "lat": "47.50224",
+        "long": "19.05780",
+        "name": "K+K Hotel Opera",
+        "phone": "+36 1 269 0222",
+        "price": "dbl €160",
+        "tollfree": "",
+        "url": "http://www.kkhotels.com"
+      },
+      "section_path": [
+        "Sleep",
+        "Mid-range"
+      ],
+      "source_wikitext": "{{sleep\n| name=K+K Hotel Opera | alt= | url=http://www.kkhotels.com | email=kk.hotel.opera@kkhotels.hu\n| address=VI. Révay utca 24 | lat=47.50224 | long=19.05780 | directions=Close to Metro Opera\n| phone=+36 1 269 0222 | tollfree= | fax=+36 1 269 0230\n| checkin= | checkout= | price=dbl €160\n| lastedit=2018-03-07\n| content=4-star close to the Opera House\n}}"
+    },
+    {
+      "fields": {
+        "address": "Váci út 1-3",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "12:00",
+        "content": "Boxy 5-star glued to the West End shopping centre, the Hilton is a fairly predictable affair, but delivering solid value.",
+        "directions": "on N side of Nyugati station - note this is NOT the Vaci utca in the very centre",
+        "email": "",
+        "fax": "+36 1 288 5588",
+        "lastedit": "2018-03-07",
+        "lat": "47.5136",
+        "long": "19.0588",
+        "name": "Hilton Budapest City",
+        "phone": "+36 1 288 5500",
+        "price": "Doubles from €161, Superior rooms from €188, Deluxe from €192, Executive from €215, Junior suite from €242, Executive suite from €287",
+        "tollfree": "",
+        "url": "http://www.hilton.com"
+      },
+      "kind": "sleep",
+      "price": "Doubles from €161, Superior rooms from €188, Deluxe from €192, Executive from €215, Junior suite from €242, Executive suite from €287",
+      "raw_fields": {
+        "address": "Váci út 1-3",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "12:00",
+        "content": "Boxy 5-star glued to the West End shopping centre, the Hilton is a fairly predictable affair, but delivering solid value.",
+        "directions": "on N side of Nyugati station - note this is NOT the Vaci utca in the very centre",
+        "email": "",
+        "fax": "+36 1 288 5588",
+        "lastedit": "2018-03-07",
+        "lat": "47.5136",
+        "long": "19.0588",
+        "name": "Hilton Budapest City",
+        "phone": "+36 1 288 5500",
+        "price": "Doubles from €161, Superior rooms from €188, Deluxe from €192, Executive from €215, Junior suite from €242, Executive suite from €287",
+        "tollfree": "",
+        "url": "http://www.hilton.com"
+      },
+      "section_path": [
+        "Sleep",
+        "Splurge"
+      ],
+      "source_wikitext": "{{sleep\n| name=Hilton Budapest City | alt= | url=http://www.hilton.com | email=\n| address=Váci út 1-3 | lat=47.5136 | long=19.0588 | directions=on N side of Nyugati station - note this is NOT the Vaci utca in the very centre\n| phone=+36 1 288 5500 | tollfree= | fax=+36 1 288 5588\n| checkin=14:00 | checkout=12:00 | price=Doubles from €161, Superior rooms from €188, Deluxe from €192, Executive from €215, Junior suite from €242, Executive suite from €287\n| lastedit=2018-03-07\n| content=Boxy 5-star glued to the West End shopping centre, the Hilton is a fairly predictable affair, but delivering solid value.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Terez Körut 43",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "Four-star in ornate 1913 building. With restaurant & fitness centre.",
+        "directions": "300 m SE of Nyugati / West mainline & metro stations",
+        "email": "sales.budapest@radissonblu.com",
+        "fax": "+36 1 889 3915",
+        "lastedit": "2018-03-07",
+        "lat": "47.50826",
+        "long": "19.05965",
+        "name": "Radisson Blu Béke Hotel",
+        "phone": "+36 1 889 3900",
+        "price": "Standard/Superior/Business Class Room Ft29,000/35,200/44,400, One Bedroom Suite Ft58,000 (2015), off season 20-30 percent discount",
+        "tollfree": "",
+        "url": "http://www.radissonblu.com/hotel-budapest"
+      },
+      "kind": "sleep",
+      "price": "Standard/Superior/Business Class Room Ft29,000/35,200/44,400, One Bedroom Suite Ft58,000 (2015), off season 20-30 percent discount",
+      "raw_fields": {
+        "address": "Terez Körut 43",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "Four-star in ornate 1913 building. With restaurant & fitness centre.",
+        "directions": "300 m SE of Nyugati / West mainline & metro stations",
+        "email": "sales.budapest@radissonblu.com",
+        "fax": "+36 1 889 3915",
+        "lastedit": "2018-03-07",
+        "lat": "47.50826",
+        "long": "19.05965",
+        "name": "Radisson Blu Béke Hotel",
+        "phone": "+36 1 889 3900",
+        "price": "Standard/Superior/Business Class Room Ft29,000/35,200/44,400, One Bedroom Suite Ft58,000 (2015), off season 20-30 percent discount",
+        "tollfree": "",
+        "url": "http://www.radissonblu.com/hotel-budapest"
+      },
+      "section_path": [
+        "Sleep",
+        "Splurge"
+      ],
+      "source_wikitext": "{{sleep\n| name=Radisson Blu Béke Hotel | alt= | url=http://www.radissonblu.com/hotel-budapest | email=sales.budapest@radissonblu.com\n| address=Terez Körut 43 | lat=47.50826 | long=19.05965 | directions=300 m SE of Nyugati / West mainline & metro stations\n| phone=+36 1 889 3900 | tollfree= | fax=+36 1 889 3915\n| checkin= | checkout= | price=Standard/Superior/Business Class Room Ft29,000/35,200/44,400, One Bedroom Suite Ft58,000 (2015), off season 20-30 percent discount\n| lastedit=2018-03-07\n| content=Four-star in ornate 1913 building. With restaurant & fitness centre.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Andrássy út 52",
+        "alt": "Fővárosi Szabó Ervin Könyvtár",
+        "content": "",
+        "directions": "Bus 105, tram 4, 6, : all to stop Oktogon, and a couple minutes walk away",
+        "email": "fszek0601@fszek.hu",
+        "hours": "Mon Wed Fri 13.00-19.00, Tue-Thu 10.00-16.00",
+        "image": "",
+        "lat": "47.50606",
+        "long": "19.06374",
+        "name": "Szabo Ervin Library, Andrassy branch",
+        "phone": "+36 1 311-3822",
+        "price": "",
+        "url": "http://www.fszek.hu/konyvtaraink/andrassy_ut_52_"
+      },
+      "kind": "listing",
+      "price": null,
+      "raw_fields": {
+        "address": "VI. Andrássy út 52",
+        "alt": "Fővárosi Szabó Ervin Könyvtár",
+        "content": "",
+        "directions": "Bus 105, tram 4, 6, [[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: all to stop Oktogon, and a couple minutes walk away",
+        "email": "fszek0601@fszek.hu",
+        "hours": "Mon Wed Fri 13.00-19.00, Tue-Thu 10.00-16.00",
+        "image": "",
+        "lat": "47.50606",
+        "long": "19.06374",
+        "name": "Szabo Ervin Library, Andrassy branch",
+        "phone": "+36 1 311-3822",
+        "price": "",
+        "url": "http://www.fszek.hu/konyvtaraink/andrassy_ut_52_"
+      },
+      "section_path": [
+        "Connect",
+        "Internet"
+      ],
+      "source_wikitext": "{{listing |image= |name=Szabo Ervin Library, Andrassy branch |alt=Fővárosi Szabó Ervin Könyvtár |url=http://www.fszek.hu/konyvtaraink/andrassy_ut_52_ |email=fszek0601@fszek.hu |address=VI. Andrássy út 52 |lat=47.50606 |long=19.06374 |directions=Bus 105, tram 4, 6, [[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: all to stop Oktogon, and a couple minutes walk away |phone=+36 1 311-3822 |hours=Mon Wed Fri 13.00-19.00, Tue-Thu 10.00-16.00 |price= |content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "VI. Teréz körút 51.",
+        "alt": "Magyar Posta",
+        "content": "+Call centre phone=+36 1 3121200. More units in district 6th: Hegedű / (KIRÁLY) utca 1 / A. (M-F 08:00-16:00), Szondy utca 54. (M-F 08:00-16:00), Andrássy út 53. (M-F 09:00-17:00)",
+        "directions": ": At Nyugati Railway Station",
+        "email": "ugyfelszolgalat@posta.hu",
+        "fax": "",
+        "hours": "Mon-Fri 07:00-20:00, Sat 08:00-18:00, Sun closed",
+        "lat": "47.50935",
+        "long": "19.05818",
+        "name": "Post Office",
+        "phone": "+36 1 3120436",
+        "price": "",
+        "url": "http://posta.hu/"
+      },
+      "kind": "listing",
+      "price": null,
+      "raw_fields": {
+        "address": "VI. Teréz körút 51.",
+        "alt": "Magyar Posta",
+        "content": "+Call centre phone=+36 1 3121200. More units in district 6th: Hegedű / (KIRÁLY) utca 1 / A. (M-F 08:00-16:00), Szondy utca 54. (M-F 08:00-16:00), Andrássy út 53. (M-F 09:00-17:00)",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: At Nyugati Railway Station",
+        "email": "ugyfelszolgalat@posta.hu",
+        "fax": "",
+        "hours": "Mon-Fri 07:00-20:00, Sat 08:00-18:00, Sun closed",
+        "lat": "47.50935",
+        "long": "19.05818",
+        "name": "Post Office",
+        "phone": "+36 1 3120436",
+        "price": "",
+        "url": "http://posta.hu/"
+      },
+      "section_path": [
+        "Connect",
+        "Post offices"
+      ],
+      "source_wikitext": "{{listing\n|name=Post Office |alt=Magyar Posta|url=http://posta.hu/ |email=ugyfelszolgalat@posta.hu\n|address=VI. Teréz körút 51.|lat= 47.50935 |long=19.05818 |directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: At Nyugati Railway Station |phone=+36 1 3120436 |fax= |hours=Mon-Fri 07:00-20:00, Sat 08:00-18:00, Sun closed|price=| content= +Call centre phone=+36 1 3121200. More units in district 6th: Hegedű / (KIRÁLY) utca 1 / A. (M-F 08:00-16:00), Szondy utca 54. (M-F 08:00-16:00), Andrássy út 53. (M-F 09:00-17:00)\n}}"
+    }
+  ],
+  "page_kind": "district",
+  "parser_version": "1.0.1",
+  "provenance": {
+    "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396099&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "attribution": "Budapest/Terézváros — Wikivoyage contributors; see source history for authors.",
+    "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FTer%C3%A9zv%C3%A1ros&action=history",
+    "license": {
+      "name": "Creative Commons Attribution-Share Alike 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+    "page_id": 178732,
+    "raw_path": "raw/api/46d29b664c1ba90e-902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52.json",
+    "raw_sha256": "902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52",
+    "retrieved_at": "2026-11-28T23:03:14.568706+00:00",
+    "revision_id": 5396099,
+    "revision_timestamp": "2026-10-20T00:33:38Z",
+    "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+    "source": "Wikivoyage",
+    "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros",
+    "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+  },
+  "schema_version": 1,
+  "sections": [
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Terézváros is the traditional name of the VI. district of Budapest. \"Teréz\" refers to Empress Maria Theresa of Austria and Hungary."
+        }
+      ],
+      "heading": "Introduction",
+      "level": 0,
+      "path": []
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "The main feature of Terézváros is Andrássy út, the avenue built to emulate the Champs-Élysées of Paris. It connects the Erzsébet Square in V. District and Heroes' Square in City Park. It crosses the körút (boulevard ringroad) at the always-busy Oktogon square, which got its name from its shape. At the end of Andrássy út the City Park (Városliget) is probably the most pleasant of Pest's districts and houses a number of interesting if low-key attractions often skipped by the package tour companies. The area is easily accessible with the yellow subway line (nearest station : Hősök tere) and entry into the park, including the castle grounds, is free. All this area, including the Underground Railway is part of the UNESCO World Heritage list."
+        }
+      ],
+      "heading": "Understand",
+      "level": 2,
+      "path": [
+        "Understand"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Nyugati pályaudvar. Budapest-Nyugati Railway Terminal, Western Railway Station. at the intersection of Grand Boulevard and Váci Avenue.. : 'Nyugati pályaudvar' or tram: 4, 6 or bus 9, 26, 91, 191, 226, 291. Nyugati (Hungarian for \"western\") is actually in the east of the city, but its name is due to that it used to serve western-oriented railway lines, which is no more the case, as the station is limited to handling domestic traffic, including this coming from the east like from Debrecen or Szeged. You may also end up there when coming from abroad, as the trains stopping at Ferihegy arrive here. You can use those trains to connect to bus 200E from Budapest Ferihegy International Airport. The bus-train combination is the quickest way to get to the city centre from the airport. The square in front of the station (predictably named Nyugati ter) also serves as a transport hub with several bus routes, tram routes 4 and 6, and a station on M3 line of the Budapest Metro."
+        },
+        {
+          "kind": "list_item",
+          "text": "From downtown take M1 metro."
+        }
+      ],
+      "heading": "Get in",
+      "level": 2,
+      "path": [
+        "Get in"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Budapest Stock Exchange. Budapesti Értéktőzsde (BÉT). http://bse.hu/. info@bse.hu. VI. Andrássy út 93. : Bajza utca. +36 1 429-6700. Mon-Fri 09:00-17:00. Re-opened in 1990. The key institution of Hungarian financial markets and the official trading venue for publicly offered securities."
+        },
+        {
+          "kind": "list_item",
+          "text": "Former Institute of Ballet. Balettintézet. VI. Andrássy út 27. : Opera. The former Drechsler Palace."
+        },
+        {
+          "kind": "list_item",
+          "text": "St. Teresa of Avila Church. Avilai Szt.Teréz templom. http://terezplebania.hu/. VI. Pethő Sándor utca 2. : Opera. +36 1 342 0534. Founded 1777 in a wooden farmland building. Stone church built in 1801-1809. Inside finished in 1831, by Mihály Pollack."
+        },
+        {
+          "kind": "list_item",
+          "text": "Bencur House. Bencur Ház. http://www.benczurhaz.hu/. info@benczurhaz.hu. VI. Benczúr u. 27.. : Bajza utca. +36 1 322 4240. Built in the 1880s. This is a three-storey mansion. Here is now on the 2nd and 3rd floor the Post Museum."
+        },
+        {
+          "kind": "list_item",
+          "text": "Bencur Cafe and Restaurant. +36 20 928 5037"
+        },
+        {
+          "kind": "list_item",
+          "text": "Nyugati pályaudvar. Budapest-Nyugati Railway Terminal, Western Railway Station. at the intersection of Grand Boulevard and Váci Avenue.. : 'Nyugati pályaudvar' or tram: 4, 6 or bus 9, 26, 91, 191, 226, 291. Designed planned by August de Serres and was built by the Eiffel Company, the station opened on 28 October 1877, replacing the previous one razed to make place for the Nagykörút (Grand Boulevard). The station building retains the atmosphere of bygone days, in particular the ticket hall. There is a corridor between the main station entrance and McDonald's on the right-hand side of the main entrance. Formerly the station restaurant, this McDonald's is reputed to be the most elegant in the world. Apart from the ornate lighting, ceiling mouldings and general décor of the fast-food restaurant, Nyugati station McDonald's has a McCafé on the mezzanine floor, serving coffee and cakes in a more comfortable environment than the lower floor. Also worth mentioning is the Royal Waiting Room, built for Emperor Franz Joseph I. This can be found about 100 m on the left-hand side after entering the main station hall behind a pair of high doors. Beside the railway station and partially above its open area there is the WestEnd City Center shopping mall."
+        },
+        {
+          "kind": "list_item",
+          "text": "Anker Palace. Anker Palota. Bajcsy-Zsilinszky út 1-3. : 'Deák tér'"
+        },
+        {
+          "kind": "list_item",
+          "text": "Andrássy Avenue. Andrássy út. http://wow.iit.bme.hu/hungary/budapest/bptour/bpand03.htm. Andrássy út. : various stations. This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A UNESCO World Heritage Site. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy of Music, Zoltán Kodály Memorial House, College of Fine Arts, Ferenc Hopp East-Asian Art Museum, Heroes' Square: the entrance of the City Park, with the Millennium Monument, the Palace of Art (Budapest), the Museum of Fine Arts (Budapest), famous luxury fashion shops like Dolce & Gabbana, Louis Vuitton, Armani, and Gucci."
+        },
+        {
+          "kind": "list_item",
+          "text": "State Opera House. Magyar Állami Operaház. http://www.opera.hu/?lan=en. ticket@opera.hu. VI. Andrássy ut 22. : Opera. +36 1 8147408, +36 1 8147225. Tour €3.3, To stage €1.5, Operaball: €30-300. Built between 1875-1884 by the premier Hungarian architect of the day, Miklós Ybl, who also worked on nearby St Stephen's Cathedral. Cheapest opera on the planet: a full blooded production costs €1.50 in the upper rows."
+        },
+        {
+          "kind": "list_item",
+          "text": "Kodály Museum. Kodály Zoltán Emlékmúzeum és Archívum. http://kodaly.hu/museum. kodalymuzeum@lisztakademia.hu. VI. Andrássy út 87-89.. : 'Kodály körönd'. +36 1 352-7106. Wed, Thu, Fri 10:00-12:00, 12:00-16:30. Adult €3, €1.5. The flat consisted of four front rooms with conveniences. The furnishing was practical rather than luxurious; its individuality and charm was given by the taste of its residents. The rooms were decorated with folk ceramics and embroideries (souvenirs from the folk song collecting trips), and with keepsakes of the long-lasting artistic career: statues, laurel wreaths, programs of prominent performances abroad, as well as pictures of the closest family members and contemporary colleagues."
+        },
+        {
+          "kind": "list_item",
+          "text": "Liszt Museum. Liszt Ferenc Emlékmúzeum és Kutatóközpont. http://www.lisztmuseum.hu/. info@lisztmuseum.hu. VI. Vörösmarty utca 35. : Vörösmarty utca. +36 1 322-9804. Mon-Fri 10:00-18:00, Sat 09:00-17:00. Adult €4.4, €2, Audioguide €2.4. Home of Ferenc Liszt, most famous Hungarian composer. Collection of his personal objects and instruments can be visited. - Liszt Ferenc Memorial Museum and Research Centre was opened in September, 1986 in the building of the Old Academy of Music. There are : Entrance room - Dining room, - Study bedroom, - Drawing room, - Concert hall"
+        },
+        {
+          "kind": "list_item",
+          "text": "Ferenc Hopp Museum of East Asian Arts. Hopp Ferenc Kelet-Ázsiai Művészeti Múzeum. http://hoppmuseum.hu/hopp_ferenc_en/. VI. Andrássy út 103.. : Bajza utca. +36 1 322-8476. Tue-Sun 10:00-18:00. Adults Ft1200, students & pensioners Ft600. The Hopp Museum of more than twenty thousand objects such as custody, which is related to the Indian, Korean, Vietnamese, Indonesian, and Islamic culture. And additionally also has two large collections of Chinese and Japanese culture."
+        },
+        {
+          "kind": "list_item",
+          "text": "György Ráth Museum. Ráth György Múzeum. http://www.imm.hu/en/contents/262,Gy%C3%B6rgy+R%C3%A1th+Museum. bodnar.zita@imm.hu. VI. Városligeti fasor 12. : Bajza utca. +36 1 342-3916. Fri-Sun 10:00-18:00. Adults Ft1000, students and pensioners Ft500, family Ft2300. Permanent exhibitions Hamvas őszibarack és mohamedánkék - the art of Chinese ceramics, Oriental collecting in Hungary; Ukiyo-e - Japanese woodcuts from the Count Péter Vay collection; György Ráth memorial room"
+        },
+        {
+          "kind": "list_item",
+          "text": "Museum of Terror's House or House of Terror. Terror Háza. https://www.terrorhaza.hu/en/visitor-information. muzeum@terrorhaza.hu. VI. Andrássy út 60. : Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon. +36 (1) 374 26 00. Tue-Sun 10:00-18:00. Adult Ft4000, Reduced 2000 HUF. The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian."
+        },
+        {
+          "kind": "list_item",
+          "text": "ING office building. ING Biztosító. https://www.ing.hu/public/main/kezdooldal. VII. Dózsa György utca 84 b. : Hősök tere, 300 metres, south-east on Felvonulási tér. +36 40 464464. 09:00–16:00. Free. designed by Dutch architect Eric van Egeraat. Insurance company."
+        }
+      ],
+      "heading": "See",
+      "level": 2,
+      "path": [
+        "See"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Do",
+      "level": 2,
+      "path": [
+        "Do"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "TreeHugger Dans Bookstore & Cafe. http://www.treehugger.hu/. info@treehugger.hu. Lázár u. 16. : Opera. +36 70 5162716. Mon-Fri: 09:30-18:30 Sat-Sun:10:00-16:00. summer daily 9:30-20:00. - Used English bookstore, bicycle rental and coffee shop. Smoke free and the staff is very friendly even if the book prices are extortionate. A good place to pick up a local city map with fresh recommendations."
+        },
+        {
+          "kind": "list_item",
+          "text": "Yellow Zebra Bikes. http://www.yellowzebrabikes.com/ August 2020 December 2020. Lázár utca 16. : Opera. +36 1 269384. Ap-Oct: 9AM-8:30PM Nov-Feb: 9AM-7PM. €2-6 depending on type; €10-16 more than half day (same day return). Rents bicycle and also provides bicycle tours of the city"
+        }
+      ],
+      "heading": "Rent bicycles",
+      "level": 4,
+      "path": [
+        "Do",
+        "Rent bicycles"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Cinema Művész. Művész Mozi. http://muveszmozi.hu/. Teréz körút 30. , tram: 4, 6 station/stop Oktogon. +36 1 3326726. 11:00-23:30. Ft920-1050. This is probably the most popular “Art Mozi” theatre in Budapest. Many Hungarian movies are on show with English subtitles; ask for them at the desk."
+        }
+      ],
+      "heading": "Cinemas",
+      "level": 3,
+      "path": [
+        "Do",
+        "Cinemas"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "WestEnd City Center. Váci út 1-3. : Nyugati. +36 1 2387777. from Oct or Nov until Mar. There is a rink on the top of WestEnd mall. It is smaller, but it usually less crowded than the rink at City Park."
+        }
+      ],
+      "heading": "Ice skating",
+      "level": 3,
+      "path": [
+        "Do",
+        "Ice skating"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Budapest Operetta Theatre. Budapesti Operett Színház. http://www.operettszinhaz.hu/. VI. Nagymezõ utca 19. : Opera or tram: 4, 6 station/stop Oktogon. tickets Ft950-15000. The Operetta Theatre performs old-fashioned operettas for the nostalgic hearted and tries to be Madách's main rival in musicals."
+        },
+        {
+          "kind": "list_item",
+          "text": "State Opera or Hungarian State Opera House. Magyar Állami Operaház. http://www.opera.hu/. info@opera.hu. VI. Andrássy út, 22. : 'Opera'. +36 1 814 7100. guided tours - every 3PM and 4PM. Tours €3.4, just to stage €2.4 kabin or box seats: €17-27.. It is home to the Budapest Opera Ball, a society event dating back to 1886. Before the closure of \"Népszínház\" in Budapest, it was the second largest opera building in Budapest. Today it is the largest Opera building in Budapest and Hungary. But even if tickets are expensive you will enjoy the performance even if you're not an opera buff. You can get cheaper tickets during the summer when there often are opera festivals. Most operas are in Italian, but at the State Opera they subtitle the entire performance in Hungarian. The hall is beautiful and in its original state. On the balcony surrounding the hall they have put the name of every classic opera performed there into the wood. It has to be seen to be fully appreciated. Appropriate dress: suits or sport coats for men, dress or skirt/blouse for women. However formal wear to backpacker wear is seen during the week. One of Europe's architecturally most breathtaking opera house's company performs traditional opera and ballet. The quality of its huge repertoire is not always up to international standards, but if you don't expect too much, you will spend a decent night. Cheaper tickets offering reduced visibility are a good deal if you don't want to pay Ft2,500 for the official guided tour to the building. The company also performs at Theatre Thália."
+        },
+        {
+          "kind": "list_item",
+          "text": "Theatre Thália. Thália Színház. http://www.thalia.hu/. VI. Nagymező u. 22-24. : Oktogon, or tram: 4,6 station/stop Oktogon, Trolley 70, 78. +36 1 312-4230. Mon-Fri 10.00-21.00 Sat-Sun 14.00-19.00. Ft2,900-4,900. Play areas: Main Stage, Microscope stage, New Studio, Arizona Studio"
+        }
+      ],
+      "heading": "Theatres",
+      "level": 3,
+      "path": [
+        "Do",
+        "Theatres"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Buy",
+      "level": 2,
+      "path": [
+        "Buy"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "CIB Bank. http://www.cib.hu/index?defaultLanguage=english. VI. Bajcsy−Zsilinszky út 5−7. : 'Bajcsy−Zsilinszky út'. +36 1 4231000. +36 1 4896201. Mon-Thu 08:30-16:00, Fri 08:30-15:00. ATM 0-24: yes. +phone=+36 40 242242 Other units: # VI. Teréz körút 21. # VI. Váci út 1−3., WestEnd Shopping Mall−Pollack Mihály sétány 19. # VII. Baross tér 17. # VII. Erzsébet krt. 2. # VII. Károly krt. 3/b. # VIII. Kerepesi út 9. (Aréna Plaza üzletház) # VIII., József körút. 34."
+        },
+        {
+          "kind": "list_item",
+          "text": "Commercial and Credit Bank. Kereskedelmi és Hitelbank. https://www.kh.hu/publish/kh/en/products_services.html. VI. Andrássy út 49. : Oktogon; tram 4, 6; bus 105. +36 1 4112740. Mon,Tue 08:00-17:00, Wed 08:00-18:00, Thu 08:00-16:00, Fri 08:00-15:00. ATM 24/7."
+        },
+        {
+          "kind": "list_item",
+          "text": "VI. Teréz krt. 1.. +36 1 4133240"
+        },
+        {
+          "kind": "list_item",
+          "text": "VII. Károly krt. 17-19. +36 1 3278030"
+        },
+        {
+          "kind": "list_item",
+          "text": "Erste Bank. http://www.erstebank.hu/en/english. VI. Váci út 1-3. In the Westend City Center. +36 40 222222. Mon-Fri 10:00-19:00, Sat 10:00-14:00. Other units: all other branch open M 08:00-18:00 Tu-Th 08:00-16:00 F 08:00-15:00, # VI. Teréz körút 24., # VII. Erzsébet körút 8., # VII. Károly körút 7., # VII. Baross Gábor tér 15., # VIII. Baross utca 1-3., # VIII. József körút 30-32., # VIII. József körút 86."
+        },
+        {
+          "kind": "list_item",
+          "text": "MKB Bank. Magyar Külkereskedelmi Bank. https://www.mkb.hu/lakossagi. info@mkb.hu. VI. Nyugati tér 5. : Nyugati tér station, tram 4, 6. +36 40 333666. Mon-Thu 10:00-18:00, Fri 10:00-17:00. +Other units: VI. Andrássy út 17, VI. Váci út 1−3.(Westend City Center, 2nd floor Lechner Ödön krt. 29)"
+        }
+      ],
+      "heading": "Banks",
+      "level": 3,
+      "path": [
+        "Buy",
+        "Banks"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "WestEnd City Center. http://www.westend.hu. info@westend.hu. VI. Váci út 1-3. : Nyugati tér, At the southern end of Váci út. +36 1 238-7777. shops: Mon-Sat: 10:00-20:00 or 21:00 Sun: 10:00-18:00 or 19:00. One of the largest shopping malls in Central Europe with over 400 shops, and one of the newest in Budapest. Pop into the pleasant roof garden for a break. Cinema: cash box is open: Su-Th: 9:30-23:00, F-Sa: 9:30-0:15."
+        }
+      ],
+      "heading": "Malls and department stores",
+      "level": 3,
+      "path": [
+        "Buy",
+        "Malls and department stores"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "CBA supermarket. CBA szupermarket. http://www.cba.hu/. Supermarket chain."
+        },
+        {
+          "kind": "list_item",
+          "text": "VI.kerület, Andrássy út 86.. : Kodály körönd. +36 1 4750400. Mon-Fri 06.30–21.00, Sat 07.00–16.00, Sun closed. Supermarket chain."
+        },
+        {
+          "kind": "list_item",
+          "text": "district 6th. Andrássy út 30. daily 09.00–22.00"
+        },
+        {
+          "kind": "list_item",
+          "text": "district 6th. Anker köz 1.(). Sun-Wed 06.00–22.00, Thu-Sat 06.00–23.00"
+        },
+        {
+          "kind": "list_item",
+          "text": "Coop supermarket. Coop szupermarket 'abc' and COOP Minis. http://www.coop.hu/. uzletlanc@coop.hu. Supermarket chain with three categories mini, szuper and abc."
+        },
+        {
+          "kind": "list_item",
+          "text": "VI. Bajcsy-Zsilinszky út 19 / B. : Arany János utca. +36 1 3317546"
+        },
+        {
+          "kind": "list_item",
+          "text": "BAJZA utca 58.. +36 30 619-8861, +36 26 329460"
+        },
+        {
+          "kind": "list_item",
+          "text": "Podmaniczky utca 53.. +36 70 6053532"
+        },
+        {
+          "kind": "list_item",
+          "text": "Dessewffy utca 24.. +36 30 9322246"
+        },
+        {
+          "kind": "list_item",
+          "text": "Benczur utca 39 / B. +36 1 4137366, +36 30 6638293"
+        },
+        {
+          "kind": "list_item",
+          "text": "Vörösmarty utca 63.. +36 30 6769143"
+        },
+        {
+          "kind": "list_item",
+          "text": "Real. Reál élelmiszer. http://real.hu/. mail@real.hu. Discount store chain."
+        },
+        {
+          "kind": "list_item",
+          "text": "VI. Szondi u. 56. M1 Kodály körönd 400 m. +36 1 339-5030"
+        },
+        {
+          "kind": "list_item",
+          "text": "VI. Király u. 94. +36 1 3426470,"
+        },
+        {
+          "kind": "list_item",
+          "text": "VI. Nagymező u. 25. +36 70 6358365,"
+        },
+        {
+          "kind": "list_item",
+          "text": "VI. Szondi u. 96. +36 1 473-0162,"
+        }
+      ],
+      "heading": "Supermarkets",
+      "level": 3,
+      "path": [
+        "Buy",
+        "Supermarkets"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Liszt Ferenc tér. next to Andrássy út, between Opera and Oktogon. has several trendy restaurants and bars popular with tourists and locals; it is a nice place to stroll around while choosing"
+        },
+        {
+          "kind": "list_item",
+          "text": "Andrássy Avenue. Andrássy út. VI. Andrássy út. . It starts at Erzsebet Square and finishes at Heroes’ Square. You can use the Metro Yellow 1 or 105 bus. Many restaurants and coffee houses can be found."
+        },
+        {
+          "kind": "list_item",
+          "text": "Cafe Brunch Budapest - Opera. All-day breakfast & brunch. https://www.cafebrunchbudapest.com. opera@cafebrunchbudapest.com. 1065 Budapest, Hajós utca 26/b. M1 Opera or M3 Arany János utca. +36-1-604-5647. 8AM to 4PM. €10-15. All-day breakfast & brunch restaurant near the Hungarian Opera House serving international brunch favourites and Hungarian specialities."
+        }
+      ],
+      "heading": "Eat",
+      "level": 2,
+      "path": [
+        "Eat"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "SugarShop. Cukorkaboltok. http://sugarshop.hu/. Paulay@sugarshop.hu. Paulay Ede utca 48.. : Opera. Mon 12:00-22:00, Tue-Sun 10:30-22:00. Pastries, Cakes, Muffins, Mini Cakes, Chocolates, Candes, Lollies, Ice Cream, Milk Rice. - Other unit: Petőfi utca 35"
+        }
+      ],
+      "heading": "Coffeehouses",
+      "level": 3,
+      "path": [
+        "Eat",
+        "Coffeehouses"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Under Ft2000 Ft2000-3500 Above Ft3500"
+        },
+        {
+          "kind": "list_item",
+          "text": "Biang Bisztró. Chinese Restaurant. https://biang-bisztro.business.site. Teréz körút 20. 11:30-21:30. Chinese Restaurant"
+        },
+        {
+          "kind": "list_item",
+          "text": "Cafe Brunch Budapest - Brunch Bistro. Brunch Bistro Budapest. https://www.brunchbistrobudapest.com. bistro@cafebrunchbudapest.com. 1065 Budapest, Bajcsy-Zsilinszky út 19/b. M3 Arany János utca. +36-1-466-8024. 08:00-16:00. €10-15. Part of the Cafe Brunch Budapest all-day breakfast restaurant chain with already 5 locations in the city. Serves delicious breakfast & brunch all day long."
+        },
+        {
+          "kind": "list_item",
+          "text": "Brunch Deli - Bakery & Sandwich. Cafe Brunch Budapest. https://www.cafebrunchbudapest.com/brunchdeli. kozpont@cafebrunchbudapest.com. 1065 Budapest, Hajós utca 31. M3 Arany János utca. 08:00-17:00. €10-15. Part of the Cafe Brunch Budapest all-day breakfast restaurant chain. In the basement there the bakery from where all Cafe Brunch Budapest restaurants receive fresh sourdough bread and pastries. The restaurant serves classic brunch dishes and Hungarian specialities and you can also buy the bread and pastries to take home."
+        }
+      ],
+      "heading": "Restaurants",
+      "level": 3,
+      "path": [
+        "Eat",
+        "Restaurants"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Arriba! Taqueria. Arriba Teréz krt.. http://www.arriba.hu. rendeles@arriba.hu. Terez Krt. 25. : Oktogon. - After Aradi st., one block northwest from Octogon. +36 1 374-0057. Mon-Wed 11:00-22:00, Thu-Sat 11:00-24:00, Sun 11:00-22:00. Salads, tortilla soup €2-2.5, fish tacos with soft drink €6.3. A decent taqueria in Budapest. Chips & salsa, guacamole, jalapeno. More units: Széna tér 1/A.(Buda, : Széll Kálmán), Arriba Allee Pláza, Október huszonharmadika u. 8-10 (Buda, near to Móricz Zsigmond tér)"
+        }
+      ],
+      "heading": "Budget",
+      "level": 4,
+      "path": [
+        "Eat",
+        "Restaurants",
+        "Budget"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Meatology. https://meatologybudapest.hu/en/. Bajcsy-Zsilinszky út 15c. +36 30 891 2250. 10:00-22:00. Fantastic burgers and other meat dishes. Also great soups of the day. Lively ambiance, good for families. The space is tight and they book up quickly, so reserve in advance online or via telephone."
+        },
+        {
+          "kind": "list_item",
+          "text": "Indigo Restaurant. Indigó Indiai Étterem. http://indigo-restaurant.hu/. info@indigo-restaurant.hu. Jokai utca 13. :Oktogon. +36 1 428-2187. Daily 12:00-23:00. Soups €2-3. Appetizers €3-6. Tandoori delights €6-15. Vegetarian dishes €4-6. Chicken dishes €7-8. Lamb dishes €10. Seafood dishes €10-11. Rice dishes €2-10. Indian bread €1.5-2. Salads and raita €2-3. Desserts €2. Soft drinks €1.3.. Has excellent Indian food, with great options for vegetarians."
+        },
+        {
+          "kind": "list_item",
+          "text": "Leroy Cafe. http://westendleroy.hu/. iroda@westendleroy.t-online.hu. VI. Váci út 1-3. : Nyugati tér. +36 1 2387109. Daily 11:00-24:00. Soups €3-5, mains €7-18, desserts €4, salads €3, coffees €2-3. The jewel piece of the chain. Often plays live music. Mid to high-priced restaurant chain that offers Hungarian classics with other Italian and European cuisine. Very fashionable interiors and popular with the well-paid white collar crowd. Reservations are recommended during traditional peak times. When eating here, always make sure that you won't be slapped on an extra 100% service charge. Read the menu before entering the restaurant carefully and insist on talking to someone who speaks English. More unit: Kerepesi út (Aréna Plaza) December 2020 +phone=+36 70 3332074."
+        },
+        {
+          "kind": "list_item",
+          "text": "Like Étterem. Andrássy út (Terézváros) 53. 07:00-23:00. Traditional Hungarian dishes"
+        },
+        {
+          "kind": "list_item",
+          "text": "Wasabi. http://www.wasabi.hu. Podmaniczky utca 21. :close to Nyugati station. Mon-Fri 11:00-17:00. Excellent Japanese and Korean food. Lunch Ft3,790. The Buda unit: Szépvölgyi út 15 (train station Szépvölgyi út) 11:00-23:00."
+        }
+      ],
+      "heading": "Mid-range",
+      "level": 4,
+      "path": [
+        "Eat",
+        "Restaurants",
+        "Mid-range"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Bistro Fine. http://www.bistrofine.hu/. Andrássy Avenue 8. at the Momento hotel. +36 1 6117090. Daily 11:00-01:00, kitchen to 23:00. Ft4000 mains. Hungarian specialties with great wines to match. Relaxed but sleek atmosphere. Try to get a table at the window and watch the life on Andrassy with a glass of good Hungarian wine."
+        },
+        {
+          "kind": "list_item",
+          "text": "St Andrea. http://standreaborbar.hu/. Bajcsy-Zsilinszky ut 78. at Nyugati Station. +36 1 269 0130. 11:00-23:00; Sat 18:00-23:00; Sun off. Ft4000 main course, The Ft3200 lunch menu with wine is a great deal. Stylish restaurant and wine bar with modern Hungarian cuisine."
+        },
+        {
+          "kind": "list_item",
+          "text": "Chez Daniel Restaurant. Chez Daniel Étterem. https://www.facebook.com/Chezdaniel.hu/. restaurant@chezdaniel.hu. 6th district, Szív utca 32,. : Kodály körönd station or bus 105. +36 1 302-4039. Daily 12:00-15:00 and 19:00-23:00. French cuisine. French and Hungarian wines."
+        },
+        {
+          "kind": "list_item",
+          "text": "Haxen Restaurant. Haxen Király Étterem. http://www.haxen.hu/ August 2020 December 2020. info@haxen.hu. 6th district, Király utca 100. Vorosmarty utca station trolley buses: 73, 76, 78. +36 1 351-6793. Sun-Thu 12:00–24:00, Fri Sat 12:00–01:00. A popular Bavarian beerhouse and restaurant, offering huge pork knuckles, knödels, sausages. +phone=+36 1 342-8193."
+        }
+      ],
+      "heading": "Splurge",
+      "level": 4,
+      "path": [
+        "Eat",
+        "Restaurants",
+        "Splurge"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Instant Bar/Club. http://instant.co.hu/. program.instant@gmail.com. VI. Nagymező utca, 38. : Oktogon. +36 1 3110704. Mon-Fri 18:00-02:00. An alternative backyard bar spanning across multiple houses. Good for drinks and music in the cellar but no food served besides hot dogs. 23 rooms, 6 bar, two open-air garden, three disco"
+        },
+        {
+          "kind": "list_item",
+          "text": "Kuplung. http://www.kuplung.net/. Király utca 46. : Oktogon. An underground bar located in an old garage, hence the name Kuplung, which means \"clutch\" in English. Has dancing, frequent live music, friendly bartenders, and decent drink prices. The walls are decorated with graffiti. Usually busy, especially later in the evening. Also, as with most Hungarian bars, has a few foosball (cso-cso) tables which are almost always occupied."
+        },
+        {
+          "kind": "list_item",
+          "text": "Morrisons English Pub. VI. Revay utca, 25 / Andrássy út 20. : Opera. +36 1 269-4060. An underground pub, with a dance floor and karaoke. It's a fun place to go with friends and they have cheap beer. You'll find a lot of travellers and local Hungarians."
+        }
+      ],
+      "heading": "Drink",
+      "level": 2,
+      "path": [
+        "Drink"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Sleep",
+      "level": 2,
+      "path": [
+        "Sleep"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Carpe Noctem Hostel. http://carpenoctemhostel.com. VI., Szobi utca 5, Doorbell 13. 150 m SE of Nyugati station. +36 70 670 0384. 8-bed dorm from Ft4500 ppn. 30 beds, party atmosphere, ideal for single and young."
+        },
+        {
+          "kind": "list_item",
+          "text": "easyHotel Budapest Oktogon. http://www.easyhotel.com. Eötvös utca 25a. 150 m N of Oktogon metro. +36 1 411 1982. from €45. 2-star hotel with small rooms."
+        },
+        {
+          "kind": "list_item",
+          "text": "Friends Hostel. http://www.friendshostel.hu. info@friendshostel.hu. 6th district, Teréz körút 4, 2nd floor. Just S of Oktogon metro. +36 20 808 1605. Rooms from €40, Dorm 5 bed €12. Very well located small hostel in a walking street. Clean, well equipped, friendly staff."
+        },
+        {
+          "kind": "list_item",
+          "text": "Tiger Tim's Place. http://www.tigertimsplace.com/ December 2020. VI. Teréz Körút, 58. Buzzer 64. 100 m S of Nyugati metro, just before intersection with Podmaniczky ut. +36 20 883 1433. Dorm 4-6-8 bed from Ft4,000, dbl Ft14,000-18,000, 12 bed from Ft1,800. Party hostel, fun place."
+        },
+        {
+          "kind": "list_item",
+          "text": "Unity Hostel. http://www.unityhostel.com/. info@unityhostel.com. VI. Kiraly utca 60. 3rd floor.. 200 m S of Oktogon metro. +36 1 413 7377. +36 1 413 7378. Dorm from €12, Sgl/Dbl/tpl. 29/36/43/49. Apt from €57 (2014). Free breakfast, tiny rooftop terrace. Cramped but clean, central, cheerful, safe and cheap. Lockers and kitchen."
+        }
+      ],
+      "heading": "Budget",
+      "level": 3,
+      "path": [
+        "Sleep",
+        "Budget"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Ibis Budapest Heroes Square. https://all.accor.com/hotel/6564/index.en.shtml. Dózsa György út 106. 100 m N of Hosok ter metro. +36 1 269 5300. Doubles €90. The usual 3-star Ibis packed into an unusual postmodernist pink building, resulting in surprising layouts in some rooms and the common areas lit in creative ways. Otherwise, just what you may expect of a slightly dated Ibis."
+        },
+        {
+          "kind": "list_item",
+          "text": "K+K Hotel Opera. http://www.kkhotels.com. kk.hotel.opera@kkhotels.hu. VI. Révay utca 24. Close to Metro Opera. +36 1 269 0222. +36 1 269 0230. dbl €160. 4-star close to the Opera House"
+        }
+      ],
+      "heading": "Mid-range",
+      "level": 3,
+      "path": [
+        "Sleep",
+        "Mid-range"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Hilton Budapest City. http://www.hilton.com. Váci út 1-3. on N side of Nyugati station - note this is NOT the Vaci utca in the very centre. +36 1 288 5500. +36 1 288 5588. 14:00. 12:00. Doubles from €161, Superior rooms from €188, Deluxe from €192, Executive from €215, Junior suite from €242, Executive suite from €287. Boxy 5-star glued to the West End shopping centre, the Hilton is a fairly predictable affair, but delivering solid value."
+        },
+        {
+          "kind": "list_item",
+          "text": "Radisson Blu Béke Hotel. http://www.radissonblu.com/hotel-budapest. sales.budapest@radissonblu.com. Terez Körut 43. 300 m SE of Nyugati / West mainline & metro stations. +36 1 889 3900. +36 1 889 3915. Standard/Superior/Business Class Room Ft29,000/35,200/44,400, One Bedroom Suite Ft58,000 (2015), off season 20-30 percent discount. Four-star in ornate 1913 building. With restaurant & fitness centre."
+        }
+      ],
+      "heading": "Splurge",
+      "level": 3,
+      "path": [
+        "Sleep",
+        "Splurge"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Connect",
+      "level": 2,
+      "path": [
+        "Connect"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Szabo Ervin Library, Andrassy branch. Fővárosi Szabó Ervin Könyvtár. http://www.fszek.hu/konyvtaraink/andrassy_ut_52_. fszek0601@fszek.hu. VI. Andrássy út 52. Bus 105, tram 4, 6, : all to stop Oktogon, and a couple minutes walk away. +36 1 311-3822. Mon Wed Fri 13.00-19.00, Tue-Thu 10.00-16.00"
+        }
+      ],
+      "heading": "Internet",
+      "level": 3,
+      "path": [
+        "Connect",
+        "Internet"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Post Office. Magyar Posta. http://posta.hu/. ugyfelszolgalat@posta.hu. VI. Teréz körút 51.. : At Nyugati Railway Station. +36 1 3120436. Mon-Fri 07:00-20:00, Sat 08:00-18:00, Sun closed. +Call centre phone=+36 1 3121200. More units in district 6th: Hegedű / (KIRÁLY) utca 1 / A. (M-F 08:00-16:00), Szondy utca 54. (M-F 08:00-16:00), Andrássy út 53. (M-F 09:00-17:00)"
+        }
+      ],
+      "heading": "Post offices",
+      "level": 3,
+      "path": [
+        "Connect",
+        "Post offices"
+      ]
+    }
+  ],
+  "statistics": {
+    "blocks": 81,
+    "listings": 74,
+    "priced_listings": 29,
+    "sections": 27
+  },
+  "title": "Budapest/Terézváros"
+}

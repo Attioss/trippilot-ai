@@ -1,0 +1,25 @@
+<style>
+:root { color-scheme: dark; }
+.stApp { background: radial-gradient(ellipse at 92% 0%, #17353155, transparent 42%), #0b1120; }
+.block-container { max-width: 1180px; padding-top: 2.4rem; padding-bottom: 3rem; }
+h1, h2, h3 { letter-spacing: -.035em; }
+[data-testid="stSidebar"] { border-right: 1px solid #26334a; }
+[data-testid="stSidebar"] .block-container { padding-top: 2rem; }
+[data-testid="stChatMessage"] { border: 1px solid #243148; border-radius: 18px; margin: 1rem 0; background: #101b2c; }
+[data-testid="stChatMessageContent"] { min-width: 0; overflow-wrap: anywhere; }
+[data-testid="stText"] { font-family: inherit; font-size: .95rem; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
+[data-testid="stVerticalBlockBorderWrapper"] { border-radius: 16px; }
+[data-testid="stMetricValue"] { font-size: 1.55rem; color: #a0f0da; }
+.stButton button { border-radius: 10px; text-align: left; border-color: #34445d; transition: border-color .15s, background .15s; }
+.stButton button:hover { border-color: #65dfc0; background: #17372f; color: #e8edf5; }
+[data-testid="stChatInput"] { border-radius: 16px; border: 1px solid #3d5c69; }
+.trip-hero { position: relative; overflow: hidden; padding: 2.4rem 2.5rem; margin: .4rem 0 2rem; border: 1px solid #304453; border-radius: 24px; background: linear-gradient(115deg, #152a32, #142139 67%, #20374a); }
+.trip-hero .eyebrow { color: #83e8ca; font-size: .74rem; letter-spacing: .18em; font-weight: 700; }
+.trip-hero h1 { font-size: clamp(2.3rem, 4vw, 3.8rem); line-height: 1.08; max-width: 620px; margin: 1.1rem 0; font-weight: 750; color: #f0f5f7; }
+.trip-hero h1 span { color: #80e3c5; }
+.trip-hero p { color: #b3c3d4; max-width: 510px; font-size: 1.04rem; line-height: 1.65; }
+.trip-hero .tags { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.6rem; }
+.trip-hero .tag { padding: .35rem .75rem; border: 1px solid #58757766; border-radius: 999px; color: #c1dbdc; font-size: .75rem; background: #10252a88; }
+.trip-hero svg { position: absolute; right: -55px; bottom: -5px; width: 40%; min-width: 250px; opacity: .45; pointer-events: none; }
+@media (max-width: 780px) { .block-container { padding: 1.4rem 1rem 2rem; } .trip-hero { padding: 1.7rem; } .trip-hero svg { opacity: .13; width: 70%; } }
+</style>

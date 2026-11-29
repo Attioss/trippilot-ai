@@ -1,0 +1,525 @@
+{
+  "after_integrity": {
+    "checks": [
+      {
+        "integrity": "passed",
+        "records": 1,
+        "split": "warmup"
+      },
+      {
+        "integrity": "passed",
+        "records": 15,
+        "split": "functional"
+      },
+      {
+        "integrity": "passed",
+        "records": 50,
+        "split": "benchmark"
+      }
+    ],
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "note": "Integrity and arithmetic audit only; no semantic correctness claim.",
+    "raw_sha256": {
+      "benchmark.jsonl": "cbfa533fa4e86489615fdcb52755721b377a21d1d97b0162ab5ebfb47c008372",
+      "functional.jsonl": "1ea466f8ce675ca3ef7ae15a2d8110d5473f3651ef3bbc99ef3635f080bf5c25",
+      "resources.json": "cdd3814ed05cc0f35953ad7294fbe2601f4b116ee9e4513c15101479133ea7bb",
+      "run.json": "b5d0f2cf971c82607043d4be99260721de8c86ff1a174fb0d29c9f0ed08b70ac",
+      "summary.json": "7ba947e61214626042d8cc6f8fedc625c735a7ad0c2ab6c75b4c4393be60501f",
+      "warmup.jsonl": "79b48c4ae31030af56f30feeea42d6bedb0bd7541574e64b3f9213223ec84ace"
+    },
+    "run": "data/evaluation/quality_final",
+    "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb"
+  },
+  "before_integrity": {
+    "checks": [
+      {
+        "integrity": "passed",
+        "records": 1,
+        "split": "warmup"
+      },
+      {
+        "integrity": "passed",
+        "records": 15,
+        "split": "functional"
+      },
+      {
+        "integrity": "passed",
+        "records": 50,
+        "split": "benchmark"
+      }
+    ],
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "note": "Integrity and arithmetic audit only; no semantic correctness claim.",
+    "raw_sha256": {
+      "benchmark.jsonl": "20bfdba49e400d550e057051a41cfebc3cd689c80456152651e2c7680b467868",
+      "functional.jsonl": "66b11eb8083e2339710f8dc87e7fdc53957963fa4a1a382bbd30472dbcfba089",
+      "resources.json": "2585ad6e87c89f4876cb671eb1ee25b43a88b9ed68b5559a4d2311470c230b44",
+      "run.json": "a51915a0354de328e968bde661a7cbd26048d572b08db896d6cb6e8bfba71aeb",
+      "summary.json": "a216166ff781d6eac3d95669feaa510120354ba74eed48d19bce2ee19ceab33c",
+      "warmup.jsonl": "d997b22dbd676cbe5ec9c9c6948b8b411740751a686ff26c3397682d4db153db"
+    },
+    "run": "data/evaluation/optimized_final",
+    "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb"
+  },
+  "causality": "Combined behavioral fixes and independently configurable performance controls; no isolated live ablation. One run per profile, sequential only; no significance or concurrency claim.",
+  "comparable_conditions": {
+    "cpu_count": true,
+    "cpu_model": true,
+    "index_fingerprint": true,
+    "model_digest": true,
+    "ollama_version": true,
+    "verified_artifact_hashes": true,
+    "versions": true
+  },
+  "execution_after": {
+    "main_decision_seconds": 508.18109697296313,
+    "main_early_stop_events": 0,
+    "ollama_decode_seconds": 502.708967995,
+    "ollama_load_seconds": 0.211009581,
+    "ollama_prompt_eval_seconds": 55.499232999,
+    "rag_decision_node_seconds": 84.56588606000878,
+    "rag_same_context_stop_events": 0,
+    "requests_with_blocked_decisions": 0,
+    "retrieval_cache_hits": 6
+  },
+  "execution_before": {
+    "main_decision_seconds": 320.99733234900486,
+    "main_early_stop_events": 7,
+    "ollama_decode_seconds": 342.054594,
+    "ollama_load_seconds": 0.202740637,
+    "ollama_prompt_eval_seconds": 27.165182997,
+    "rag_decision_node_seconds": 78.24184371799129,
+    "rag_same_context_stop_events": 0,
+    "requests_with_blocked_decisions": 14,
+    "retrieval_cache_hits": 3
+  },
+  "metrics": {
+    "completion_rate": {
+      "absolute": -0.03999999999999998,
+      "after": 0.28,
+      "before": 0.32,
+      "percentage": -12.499999999999995
+    },
+    "elapsed_seconds": {
+      "absolute": 193.2436210149972,
+      "after": 593.6534077819961,
+      "before": 400.4097867669989,
+      "percentage": 48.2614629815347
+    },
+    "error_rate": {
+      "absolute": -0.06,
+      "after": 0.0,
+      "before": 0.06,
+      "percentage": -100.0
+    },
+    "input_tokens": {
+      "absolute": 44399,
+      "after": 325325,
+      "before": 280926,
+      "percentage": 15.804517915750056
+    },
+    "latency_max_seconds": {
+      "absolute": 16.404362151002715,
+      "after": 35.19372683999973,
+      "before": 18.78936468899701,
+      "percentage": 87.30663554904044
+    },
+    "latency_mean_seconds": {
+      "absolute": 3.8643428118607694,
+      "after": 11.870754977500473,
+      "before": 8.006412165639704,
+      "percentage": 48.26559927110638
+    },
+    "latency_median_seconds": {
+      "absolute": 5.288613968501522,
+      "after": 12.238334963501984,
+      "before": 6.949720995000462,
+      "percentage": 76.09821994733431
+    },
+    "latency_p95_seconds": {
+      "absolute": 15.921875156003807,
+      "after": 33.92579559200385,
+      "before": 18.003920436000044,
+      "percentage": 88.4356005271327
+    },
+    "latency_total_seconds": {
+      "absolute": 193.2171405930385,
+      "after": 593.5377488750237,
+      "before": 400.3206082819852,
+      "percentage": 48.26559927110639
+    },
+    "llm_calls_total": {
+      "absolute": -16.0,
+      "after": 208.0,
+      "before": 224.0,
+      "percentage": -7.142857142857143
+    },
+    "main_replans": {
+      "absolute": -17,
+      "after": 4,
+      "before": 21,
+      "percentage": -80.95238095238095
+    },
+    "output_tokens": {
+      "absolute": 12667,
+      "after": 46587,
+      "before": 33920,
+      "percentage": 37.34375
+    },
+    "partial_rate": {
+      "absolute": 0.09999999999999998,
+      "after": 0.6,
+      "before": 0.5,
+      "percentage": 19.999999999999996
+    },
+    "retrieval_retries": {
+      "absolute": -14,
+      "after": 3,
+      "before": 17,
+      "percentage": -82.3529411764706
+    },
+    "throughput_requests_per_second": {
+      "absolute": -0.04064784464208575,
+      "after": 0.08422422805052138,
+      "before": 0.12487207269260713,
+      "percentage": -32.551589611351304
+    }
+  },
+  "per_case": {
+    "f01": {
+      "llm_calls": {
+        "absolute": 4,
+        "after": 20,
+        "before": 16,
+        "percentage": 25.0
+      },
+      "mean_seconds": {
+        "absolute": 3.7762467817510696,
+        "after": 13.580723167500764,
+        "before": 9.804476385749695,
+        "percentage": 38.51553752773224
+      },
+      "requests": 4,
+      "statuses_after": {
+        "completed": 4
+      },
+      "statuses_before": {
+        "partial": 4
+      }
+    },
+    "f02": {
+      "llm_calls": {
+        "absolute": 3,
+        "after": 15,
+        "before": 12,
+        "percentage": 25.0
+      },
+      "mean_seconds": {
+        "absolute": 11.399860847004067,
+        "after": 17.60687826366969,
+        "before": 6.207017416665622,
+        "percentage": 183.6608483874372
+      },
+      "requests": 3,
+      "statuses_after": {
+        "partial": 3
+      },
+      "statuses_before": {
+        "completed": 3
+      }
+    },
+    "f03": {
+      "llm_calls": {
+        "absolute": 3,
+        "after": 15,
+        "before": 12,
+        "percentage": 25.0
+      },
+      "mean_seconds": {
+        "absolute": 3.037135390002125,
+        "after": 10.936182979001993,
+        "before": 7.899047588999868,
+        "percentage": 38.44938716702515
+      },
+      "requests": 3,
+      "statuses_after": {
+        "partial": 3
+      },
+      "statuses_before": {
+        "completed": 3
+      }
+    },
+    "f04": {
+      "llm_calls": {
+        "absolute": 3,
+        "after": 15,
+        "before": 12,
+        "percentage": 25.0
+      },
+      "mean_seconds": {
+        "absolute": 3.88652405399868,
+        "after": 10.813827258665697,
+        "before": 6.927303204667017,
+        "percentage": 56.10443110646978
+      },
+      "requests": 3,
+      "statuses_after": {
+        "partial": 3
+      },
+      "statuses_before": {
+        "completed": 3
+      }
+    },
+    "f05": {
+      "llm_calls": {
+        "absolute": 4,
+        "after": 20,
+        "before": 16,
+        "percentage": 25.0
+      },
+      "mean_seconds": {
+        "absolute": 11.731085761502072,
+        "after": 16.021271215002344,
+        "before": 4.290185453500271,
+        "percentage": 273.4400619425654
+      },
+      "requests": 4,
+      "statuses_after": {
+        "partial": 4
+      },
+      "statuses_before": {
+        "partial": 4
+      }
+    },
+    "f06": {
+      "llm_calls": {
+        "absolute": -6,
+        "after": 18,
+        "before": 24,
+        "percentage": -25.0
+      },
+      "mean_seconds": {
+        "absolute": -2.5873323310006544,
+        "after": 14.016052065332284,
+        "before": 16.603384396332938,
+        "percentage": -15.583162259208422
+      },
+      "requests": 3,
+      "statuses_after": {
+        "completed": 3
+      },
+      "statuses_before": {
+        "partial": 3
+      }
+    },
+    "f07": {
+      "llm_calls": {
+        "absolute": 0,
+        "after": 6,
+        "before": 6,
+        "percentage": 0.0
+      },
+      "mean_seconds": {
+        "absolute": 0.27413192200159164,
+        "after": 3.4374062703354866,
+        "before": 3.163274348333895,
+        "percentage": 8.666081149299544
+      },
+      "requests": 3,
+      "statuses_after": {
+        "completed": 3
+      },
+      "statuses_before": {
+        "completed": 3
+      }
+    },
+    "f08": {
+      "llm_calls": {
+        "absolute": -4,
+        "after": 28,
+        "before": 32,
+        "percentage": -12.5
+      },
+      "mean_seconds": {
+        "absolute": 15.571549566001522,
+        "after": 33.80824998850039,
+        "before": 18.23670042249887,
+        "percentage": 85.38578364094134
+      },
+      "requests": 4,
+      "statuses_after": {
+        "partial": 4
+      },
+      "statuses_before": {
+        "partial": 4
+      }
+    },
+    "f09": {
+      "llm_calls": {
+        "absolute": 0,
+        "after": 12,
+        "before": 12,
+        "percentage": 0.0
+      },
+      "mean_seconds": {
+        "absolute": 0.35252931375180196,
+        "after": 4.936138091501562,
+        "before": 4.58360877774976,
+        "percentage": 7.691086452733209
+      },
+      "requests": 4,
+      "statuses_after": {
+        "completed": 4
+      },
+      "statuses_before": {
+        "completed": 4
+      }
+    },
+    "f10": {
+      "llm_calls": {
+        "absolute": -9,
+        "after": 15,
+        "before": 24,
+        "percentage": -37.5
+      },
+      "mean_seconds": {
+        "absolute": 2.77990894066655,
+        "after": 15.394258257998445,
+        "before": 12.614349317331895,
+        "percentage": 22.037672104473938
+      },
+      "requests": 3,
+      "statuses_after": {
+        "partial": 3
+      },
+      "statuses_before": {
+        "partial": 3
+      }
+    },
+    "f11": {
+      "llm_calls": {
+        "absolute": -6,
+        "after": 18,
+        "before": 24,
+        "percentage": -25.0
+      },
+      "mean_seconds": {
+        "absolute": -7.116084871999192,
+        "after": 9.241261944000144,
+        "before": 16.357346815999335,
+        "percentage": -43.50390654454337
+      },
+      "requests": 3,
+      "statuses_after": {
+        "partial": 3
+      },
+      "statuses_before": {
+        "partial": 3
+      }
+    },
+    "f12": {
+      "llm_calls": {
+        "absolute": -8,
+        "after": 20,
+        "before": 28,
+        "percentage": -28.571428571428573
+      },
+      "mean_seconds": {
+        "absolute": 8.289091931997064,
+        "after": 16.44594752449848,
+        "before": 8.156855592501415,
+        "percentage": 101.6211680836573
+      },
+      "requests": 4,
+      "statuses_after": {
+        "partial": 4
+      },
+      "statuses_before": {
+        "partial": 4
+      }
+    },
+    "f13": {
+      "llm_calls": {
+        "absolute": 0,
+        "after": 0,
+        "before": 0,
+        "percentage": null
+      },
+      "mean_seconds": {
+        "absolute": -1.896001776913181e-06,
+        "after": 0.0012109446640048798,
+        "before": 0.001212840665781793,
+        "percentage": -0.1563273586057592
+      },
+      "requests": 3,
+      "statuses_after": {
+        "needs_clarification": 3
+      },
+      "statuses_before": {
+        "needs_clarification": 3
+      }
+    },
+    "f14": {
+      "llm_calls": {
+        "absolute": 0,
+        "after": 0,
+        "before": 0,
+        "percentage": null
+      },
+      "mean_seconds": {
+        "absolute": 0.0002766443370395186,
+        "after": 0.0014994353356693562,
+        "before": 0.0012227909986298375,
+        "percentage": 22.62400830145988
+      },
+      "requests": 3,
+      "statuses_after": {
+        "unsupported_destination": 3
+      },
+      "statuses_before": {
+        "unsupported_destination": 3
+      }
+    },
+    "f15": {
+      "llm_calls": {
+        "absolute": 0,
+        "after": 6,
+        "before": 6,
+        "percentage": 0.0
+      },
+      "mean_seconds": {
+        "absolute": -0.22937630800030728,
+        "after": 3.340898889999759,
+        "before": 3.570275198000066,
+        "percentage": -6.424611417315821
+      },
+      "requests": 3,
+      "statuses_after": {
+        "partial": 3
+      },
+      "statuses_before": {
+        "model_error": 3
+      }
+    }
+  },
+  "resources_after": {
+    "cgroup_memory_peak_bytes": 3775008768,
+    "interval_seconds": 805.984829,
+    "ollama_max_resident_vram_bytes": 7411114966,
+    "process_cpu_percent_one_core": 4.188504024559003,
+    "process_cpu_seconds_delta": 33.758706999999994,
+    "process_peak_rss_kib": 756240,
+    "samples": 401,
+    "scope": "Warmup + functional + benchmark; app process CPU excludes separate Ollama process. Cgroup RAM includes other app processes/cache."
+  },
+  "resources_before": {
+    "cgroup_memory_peak_bytes": 3908083712,
+    "interval_seconds": 523.659022,
+    "ollama_max_resident_vram_bytes": 7411114966,
+    "process_cpu_percent_one_core": 4.422086706643241,
+    "process_cpu_seconds_delta": 23.156656000000005,
+    "process_peak_rss_kib": 742312,
+    "samples": 261,
+    "scope": "Warmup + functional + benchmark; app process CPU excludes separate Ollama process. Cgroup RAM includes other app processes/cache."
+  }
+}

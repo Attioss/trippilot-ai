@@ -1,0 +1,3402 @@
+{
+  "destination": "Budapest",
+  "language": "en",
+  "listings": [
+    {
+      "fields": {
+        "address": "Baross tér",
+        "alt": "Eastern Railway Station",
+        "content": "Keleti, or \"Eastern\" railway station, grew to became Budapest's main railway terminal, handling the vast majority of international train, mostly coming actually from the west. A number of domestic trains also arrive at Keleti, again, mostly from the west. The station is served by both lines M2 and M4 of the Budapest metro. To navigate the rather vast station, you may want to take a look at the station map in PDF.",
+        "directions": "'Keleti pályaudvar'; bus: 5, 7, 7E, 8E, 20E, 30, 30A, 107, 108E, 110, 112, 133E, 230; tram: 24, trolley: 73, 76, 78, 79, 80; night bus: 907, 907A, 908, 908A, 931, 931A, 956, 973, 973A, 990",
+        "email": "",
+        "fax": "",
+        "hours": "Station open daily 03:45-24:00, International cash desk in Business Waiting Room daily 06:00–21:15, Luggage storage daily 03:30-23:30, Customer Service Office beside track #9 open daily 04:00-23:30",
+        "image": "Keleti pályaudvar felvételi épülete (18151. számú műemlék) 5.jpg",
+        "lat": "47.50062",
+        "long": "19.08402",
+        "name": "Keleti pályaudvar",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "listing",
+      "price": null,
+      "raw_fields": {
+        "address": "Baross tér",
+        "alt": "Eastern Railway Station",
+        "content": "Keleti, or \"Eastern\" railway station, grew to became Budapest's main railway terminal, handling the vast majority of international train, mostly coming actually from the west. A number of domestic trains also arrive at Keleti, again, mostly from the west. The station is served by both lines M2 and M4 of the Budapest metro. To navigate the rather vast station, you may want to take a look at the [http://www.mav-start.hu/res/keleti_attekinto_terkep_1.pdf station map in PDF].",
+        "directions": "[[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar'; bus: 5, 7, 7E, 8E, 20E, 30, 30A, 107, 108E, 110, 112, 133E, 230; tram: 24, trolley: 73, 76, 78, 79, 80; night bus: 907, 907A, 908, 908A, 931, 931A, 956, 973, 973A, 990",
+        "email": "",
+        "fax": "",
+        "hours": "Station open daily 03:45-24:00, International cash desk in Business Waiting Room daily 06:00–21:15, Luggage storage daily 03:30-23:30, Customer Service Office beside track #9 open daily 04:00-23:30",
+        "image": "Keleti pályaudvar felvételi épülete (18151. számú műemlék) 5.jpg",
+        "lat": "47.50062",
+        "long": "19.08402",
+        "name": "Keleti pályaudvar",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "Get in"
+      ],
+      "source_wikitext": "{{listing | image=Keleti pályaudvar felvételi épülete (18151. számú műemlék) 5.jpg\n| name=Keleti pályaudvar | alt=Eastern Railway Station | url= | email=\n| address=Baross tér | lat=47.50062 | long=19.08402 | directions=[[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar'; bus: 5, 7, 7E, 8E, 20E, 30, 30A, 107, 108E, 110, 112, 133E, 230; tram: 24, trolley: 73, 76, 78, 79, 80; night bus: 907, 907A, 908, 908A, 931, 931A, 956, 973, 973A, 990\n| phone= | tollfree= | fax=\n| hours=Station open daily 03:45-24:00, International cash desk in Business Waiting Room daily 06:00–21:15, Luggage storage daily 03:30-23:30, Customer Service Office beside track #9 open daily 04:00-23:30 | price=\n| content=Keleti, or \"Eastern\" railway station, grew to became Budapest's main railway terminal, handling the vast majority of international train, mostly coming actually from the west. A number of domestic trains also arrive at Keleti, again, mostly from the west. The station is served by both lines M2 and M4 of the Budapest metro. To navigate the rather vast station, you may want to take a look at the [http://www.mav-start.hu/res/keleti_attekinto_terkep_1.pdf station map in PDF].\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Dohány utca 2-8.",
+        "alt": "Dohány utcai zsinagóga és a Zsidó Múzeum",
+        "content": "This synagogue is unique because of its size, and its two onion-shaped domes, which are forty-three meters high. Onion domes are typically found on Catholic churches, and Hungary is a very Catholic country. Perhaps Ludwig Förster, the architect, meant for it to blend in a bit.",
+        "directions": "'Astoria'",
+        "email": "avivtravel@gmail.com",
+        "fax": "",
+        "hours": "Mar-Oct, Sun-Thu: 10:00-18:00, Fri: 10:00-16:30; Winter 1.5h shorter",
+        "image": "Dohanyzsinagogacivertanlegi.jpg",
+        "lat": "47.49607",
+        "long": "19.06045",
+        "name": "Great Synagogue and the Jewish Museum",
+        "phone": "+36 1 343-0420",
+        "price": "Adults: €8, students: €4, Budapest card: €7, for student: €3.5",
+        "tollfree": "",
+        "url": "http://www.dohanystreetsynagogue.hu/"
+      },
+      "kind": "see",
+      "price": "Adults: €8, students: €4, Budapest card: €7, for student: €3.5",
+      "raw_fields": {
+        "address": "VII. Dohány utca 2-8.",
+        "alt": "Dohány utcai zsinagóga és a Zsidó Múzeum",
+        "content": "This synagogue is unique because of its size, and its two onion-shaped domes, which are forty-three meters high. Onion domes are typically found on Catholic churches, and Hungary is a very Catholic country. Perhaps Ludwig Förster, the architect, meant for it to blend in a bit.",
+        "directions": "[[File:Budapest M2 Metro.svg|30px]] 'Astoria'",
+        "email": "avivtravel@gmail.com",
+        "fax": "",
+        "hours": "Mar-Oct, Sun-Thu: 10:00-18:00, Fri: 10:00-16:30; Winter 1.5h shorter",
+        "image": "Dohanyzsinagogacivertanlegi.jpg",
+        "lat": "47.49607",
+        "long": "19.06045",
+        "name": "Great Synagogue and the Jewish Museum",
+        "phone": "+36 1 343-0420",
+        "price": "Adults: €8, students: €4, Budapest card: €7, for student: €3.5",
+        "tollfree": "",
+        "url": "http://www.dohanystreetsynagogue.hu/"
+      },
+      "section_path": [
+        "See",
+        "Holy places"
+      ],
+      "source_wikitext": "{{see\n| image=Dohanyzsinagogacivertanlegi.jpg\n| name=Great Synagogue and the Jewish Museum\n| alt=Dohány utcai zsinagóga és a Zsidó Múzeum\n| url=http://www.dohanystreetsynagogue.hu/\n| email=avivtravel@gmail.com\n| address=VII. Dohány utca 2-8.\n| lat=47.49607\n| long=19.06045\n| directions=[[File:Budapest M2 Metro.svg|30px]] 'Astoria'\n| phone=+36 1 343-0420\n| tollfree=\n| fax=\n| hours=Mar-Oct, Sun-Thu: 10:00-18:00, Fri: 10:00-16:30; Winter 1.5h shorter\n| price=Adults: €8, students: €4, Budapest card: €7, for student: €3.5\n| content=This synagogue is unique because of its size, and its two onion-shaped domes, which are forty-three meters high. Onion domes are typically found on Catholic churches, and Hungary is a very Catholic country. Perhaps Ludwig Förster, the architect, meant for it to blend in a bit.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Kazinczy utca 29-31",
+        "alt": "Sasz-Chevra ortodox nagyzsinagóga, Kazinczy utcai zsinagóga",
+        "content": "The city’s Orthodox Jewish congregation decided to build its own independent synagogue in 1909. Late Art Nouveau architecture, built between 1912–13, by the Löffler brothers. The most characteristic synagogue is part of a complex including a school and communal hall built in 1911. The façade of the synagogue which fronts onto Kazinczy Street is considered to be one of the outstanding works of Hungarian Late-Secessionist architecture. The interior of the house of worship also designed by the Loffler brothers. From all four corners staircases lead to the two-story female chorus. At the east (right) wall can be found the Ark of the Covenant with battlements. Also there are two artificial marble columns, the rabbi 's table and the reading desk for preprayer. Above this find you the symbol of kohanits the blessing hand and the Star of David. Also there the two tables of stone can be seen (Rákos Mano works). Middle of the room after five steps is the Torah reading platform. Fine pieces there the wrought iron grids by József Hochmann, the Ark of the Covenant and the carved benches age are originals made by Valkai István. The lights served with the hemispherical rosettes central chandelier and lamps on pillars of Wrought iron grid choirs, these lasts are in the shape of menorah.",
+        "directions": "'Astoria' or 'Opera'",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Kazinczy utcai zsinagoga 01.jpg",
+        "lat": "47.49855",
+        "long": "19.06249",
+        "name": "Kazinczy Street Synagogue",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Kazinczy utca 29-31",
+        "alt": "Sasz-Chevra ortodox nagyzsinagóga, Kazinczy utcai zsinagóga",
+        "content": "The city’s Orthodox Jewish congregation decided to build its own independent synagogue in 1909. Late Art Nouveau architecture, built between 1912–13, by the Löffler brothers. The most characteristic synagogue is part of a complex including a school and communal hall built in 1911. The façade of the synagogue which fronts onto Kazinczy Street is considered to be one of the outstanding works of Hungarian Late-Secessionist architecture. The interior of the house of worship also designed by the Loffler brothers. From all four corners staircases lead to the two-story female chorus. At the east (right) wall can be found the Ark of the Covenant with battlements. Also there are two artificial marble columns, the rabbi 's table and the reading desk for preprayer. Above this find you the symbol of kohanits the blessing hand and the Star of David. Also there the two tables of stone can be seen (Rákos Mano works). Middle of the room after five steps is the Torah reading platform. Fine pieces there the wrought iron grids by József Hochmann, the Ark of the Covenant and the carved benches age are originals made by Valkai István. The lights served with the hemispherical rosettes central chandelier and lamps on pillars of Wrought iron grid choirs, these lasts are in the shape of menorah.",
+        "directions": "[[File:Budapest M2 Metro.svg|30px]] 'Astoria' or [[File:Budapest M1 Metro.svg|30px]] 'Opera'",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "image": "Kazinczy utcai zsinagoga 01.jpg",
+        "lat": "47.49855",
+        "long": "19.06249",
+        "name": "Kazinczy Street Synagogue",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "Holy places"
+      ],
+      "source_wikitext": "{{see | image=Kazinczy utcai zsinagoga 01.jpg\n| name=Kazinczy Street Synagogue | alt=Sasz-Chevra ortodox nagyzsinagóga, Kazinczy utcai zsinagóga | url= | email=\n| address=VII. Kazinczy utca 29-31 | lat=47.49855 | long=19.06249 | directions=[[File:Budapest M2 Metro.svg|30px]] 'Astoria' or [[File:Budapest M1 Metro.svg|30px]] 'Opera'\n| phone= | tollfree= | fax= | hours= | price=\n| content=The city’s Orthodox Jewish congregation decided to build its own independent synagogue in 1909. Late Art Nouveau architecture, built between 1912–13, by the Löffler brothers. The most characteristic synagogue is part of a complex including a school and communal hall built in 1911. The façade of the synagogue which fronts onto Kazinczy Street is considered to be one of the outstanding works of Hungarian Late-Secessionist architecture. The interior of the house of worship also designed by the Loffler brothers. From all four corners staircases lead to the two-story female chorus. At the east (right) wall can be found the Ark of the Covenant with battlements. Also there are two artificial marble columns, the rabbi 's table and the reading desk for preprayer. Above this find you the symbol of kohanits the blessing hand and the Star of David. Also there the two tables of stone can be seen (Rákos Mano works). Middle of the room after five steps is the Torah reading platform. Fine pieces there the wrought iron grids by József Hochmann, the Ark of the Covenant and the carved benches age are originals made by Valkai István. The lights served with the hemispherical rosettes central chandelier and lamps on pillars of Wrought iron grid choirs, these lasts are in the shape of menorah.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Rumbach Sebestyén utca 11-13.",
+        "alt": "Rumbach utcai zsinagóga",
+        "content": "The same yellow-orange motif found in it, as the Dohány Street great Synagogue is. This is the house of worship built for the 'status quo ante ' Jews who have Neolog's building did not pass. The 'status-quo' synagogue in Rumbach Street was built in 1872, to the design of the Viennese architect, Otto Wagner; it is the only building in Hungary to be designed by him. Built in the Romantic style, the synagogue evidences a strong eastern influence; its two towers remind one of the minarets so characteristic of Islamic architecture. The interior of the synagogue, intricately patterened and painted in Islamic style, is defined by the octagonal, spacious, high, decorative dome which holds eight slender iron columns. It was built not as an exact replica of, but as an homage to the style of the octagonal, domed Dome of the Rock Muslim shrine in Jerusalem The column capitals are decorated with Alhambra Moorish character. Gold, blue and red coloured reliefs can be found on the walls.",
+        "directions": "'Deák Ferenc tér'",
+        "email": "",
+        "hours": "",
+        "image": "Rumbach zsinagoga.jpg",
+        "lat": "47.49769",
+        "long": "19.0587",
+        "name": "Rumbach Street Synagogue",
+        "phone": "+36 1 343 0420",
+        "price": "",
+        "url": "http://www.mazsihisz.hu/zsinagogak-8.html"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Rumbach Sebestyén utca 11-13.",
+        "alt": "Rumbach utcai zsinagóga",
+        "content": "The same yellow-orange motif found in it, as the Dohány Street great Synagogue is. This is the house of worship built for the 'status quo ante ' Jews who have Neolog's building did not pass. The 'status-quo' synagogue in Rumbach Street was built in 1872, to the design of the Viennese architect, Otto Wagner; it is the only building in Hungary to be designed by him. Built in the Romantic style, the synagogue evidences a strong eastern influence; its two towers remind one of the minarets so characteristic of Islamic architecture. The interior of the synagogue, intricately patterened and painted in Islamic style, is defined by the octagonal, spacious, high, decorative dome which holds eight slender iron columns. It was built not as an exact replica of, but as an homage to the style of the octagonal, domed Dome of the Rock Muslim shrine in Jerusalem The column capitals are decorated with Alhambra Moorish character. Gold, blue and red coloured reliefs can be found on the walls.",
+        "directions": "[[File:Budapest M1 Metro.svg|30px]] [[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M3 Metro.svg|30px]] 'Deák Ferenc tér'",
+        "email": "",
+        "hours": "",
+        "image": "Rumbach zsinagoga.jpg",
+        "lat": "47.49769",
+        "long": "19.0587",
+        "name": "Rumbach Street Synagogue",
+        "phone": "+36 1 343 0420",
+        "price": "",
+        "url": "http://www.mazsihisz.hu/zsinagogak-8.html"
+      },
+      "section_path": [
+        "See",
+        "Holy places"
+      ],
+      "source_wikitext": "{{see |image=Rumbach zsinagoga.jpg |name=Rumbach Street Synagogue |alt=Rumbach utcai zsinagóga |url=http://www.mazsihisz.hu/zsinagogak-8.html |email= |address=VII. Rumbach Sebestyén utca 11-13. |lat=47.49769 |long=19.0587 |directions=[[File:Budapest M1 Metro.svg|30px]] [[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M3 Metro.svg|30px]] 'Deák Ferenc tér' |phone=+36 1 343 0420 |hours= |price= |content=The same yellow-orange motif found in it, as the Dohány Street great Synagogue is. This is the house of worship built for the 'status quo ante ' Jews who have Neolog's building did not pass. The 'status-quo' synagogue in Rumbach Street was built in 1872, to the design of the Viennese architect, Otto Wagner; it is the only building in Hungary to be designed by him. Built in the Romantic style, the synagogue evidences a strong eastern influence; its two towers remind one of the minarets so characteristic of Islamic architecture. The interior of the synagogue, intricately patterened and painted in Islamic style, is defined by the octagonal, spacious, high, decorative dome which holds eight slender iron columns. It was built not as an exact replica of, but as an homage to the style of the octagonal, domed Dome of the Rock Muslim shrine in Jerusalem The column capitals are decorated with Alhambra Moorish character. Gold, blue and red coloured reliefs can be found on the walls.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Rózsák tere 8.",
+        "alt": "Árpád-házi Szent Erzsébet-plébániatemplom",
+        "content": "The two south tower of the church height of 76 m, the building width is 21.6 m, length of 62 m, floor area of ​​1,800 m². Nearly 2,600 people were able to receive. The largest church in the VII. district The building features of the French Gothic style combines with the modern age technology solutions. This is a three- cross-shaped naves church with two towers on the northwest main facade. the temple's main gate and two side entrances lies between the two towers. Above the gate is a statue of St Elizabeth and a Gothic rose window framed with ceramics. The facade are decorated with Statue Figures: St Ladislaus, St Stephen and Mary.",
+        "directions": "'Keleti pályaudvar' or bus 7 (Rákóczi út - Hotel Hungária).",
+        "email": "",
+        "hours": "masses: - Mon-Sat 7:30; 18:00, Sun 07:30; 09:00; 11:00; 18:00 Confessional system: Fri 16:00-17:30, Sun 09:00- 09:40; 11:00-11:40; 18:00-18:40. Office hours: Mon Wed 15:00-18:00, Thu 09:00-12:00, 15:00-18:00.",
+        "image": "Rozsakterecivertanlegi.jpg",
+        "lat": "47.5017",
+        "long": "19.0768",
+        "name": "Parish Church of St. Elizabeth",
+        "phone": "+36 1 3224 117",
+        "price": "",
+        "url": "http://rozsaktere.uw.hu/"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Rózsák tere 8.",
+        "alt": "Árpád-házi Szent Erzsébet-plébániatemplom",
+        "content": "The two south tower of the church height of 76 m, the building width is 21.6 m, length of 62 m, floor area of ​​1,800 m². Nearly 2,600 people were able to receive. The largest church in the VII. district The building features of the French Gothic style combines with the modern age technology solutions. This is a three- cross-shaped naves church with two towers on the northwest main facade. the temple's main gate and two side entrances lies between the two towers. Above the gate is a statue of St Elizabeth and a Gothic rose window framed with ceramics. The facade are decorated with Statue Figures: St Ladislaus, St Stephen and Mary.",
+        "directions": "[[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar' or bus 7 (Rákóczi út - Hotel Hungária).",
+        "email": "",
+        "hours": "masses: - Mon-Sat 7:30; 18:00, Sun 07:30; 09:00; 11:00; 18:00 Confessional system: Fri 16:00-17:30, Sun 09:00- 09:40; 11:00-11:40; 18:00-18:40. Office hours: Mon Wed 15:00-18:00, Thu 09:00-12:00, 15:00-18:00.",
+        "image": "Rozsakterecivertanlegi.jpg",
+        "lat": "47.5017",
+        "long": "19.0768",
+        "name": "Parish Church of St. Elizabeth",
+        "phone": "+36 1 3224 117",
+        "price": "",
+        "url": "http://rozsaktere.uw.hu/"
+      },
+      "section_path": [
+        "See",
+        "Holy places"
+      ],
+      "source_wikitext": "{{see | image=Rozsakterecivertanlegi.jpg\n|name=Parish Church of St. Elizabeth|alt=Árpád-házi Szent Erzsébet-plébániatemplom |url=http://rozsaktere.uw.hu/ |email=|address=VII. Rózsák tere 8. |lat= 47.5017|long= 19.0768| directions=[[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar' or bus 7 (Rákóczi út - Hotel Hungária).|phone=+36 1 3224 117|hours=masses: - Mon-Sat 7:30; 18:00, Sun 07:30; 09:00; 11:00; 18:00 Confessional system: Fri 16:00-17:30, Sun 09:00- 09:40; 11:00-11:40; 18:00-18:40. Office hours: Mon Wed 15:00-18:00, Thu 09:00-12:00, 15:00-18:00. |price=| content=The two south tower of the church height of 76 m, the building width is 21.6 m, length of 62 m, floor area of ​​1,800 m². Nearly 2,600 people were able to receive. The largest church in the VII. district The building features of the French Gothic style combines with the modern age technology solutions. This is a three- cross-shaped naves church with two towers on the northwest main facade. the temple's main gate and two side entrances lies between the two towers. Above the gate is a statue of St Elizabeth and a Gothic rose window framed with ceramics. The facade are decorated with Statue Figures: St Ladislaus, St Stephen and Mary. }}"
+    },
+    {
+      "fields": {
+        "address": "VII. Városligeti fasor 7.",
+        "alt": "Fasori református templom",
+        "content": "Designed by Árkay Aladár. He used English and Finnish architectural effects. The front wall-face is covered by ceramic slabs decorated with motives of folk-art. This is repeated internally, under the organ, on the solid parapet which includes the pulpit. The four vaulted archways framing the interior carry a reinforced concrete structured dome. Musical events.",
+        "directions": "",
+        "email": "hivatal@fasor.hu",
+        "hours": "",
+        "image": "",
+        "lat": "47.50781",
+        "long": "19.07385",
+        "name": "Fasori Reformed Church",
+        "phone": "+36 1 3427 311, +36 1 3224 499",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Városligeti fasor 7.",
+        "alt": "Fasori református templom",
+        "content": "Designed by Árkay Aladár. He used English and Finnish architectural effects. The front wall-face is covered by ceramic slabs decorated with motives of folk-art. This is repeated internally, under the organ, on the solid parapet which includes the pulpit. The four vaulted archways framing the interior carry a reinforced concrete structured dome. Musical events.",
+        "directions": "",
+        "email": "hivatal@fasor.hu",
+        "hours": "",
+        "image": "",
+        "lat": "47.50781",
+        "long": "19.07385",
+        "name": "Fasori Reformed Church",
+        "phone": "+36 1 3427 311, +36 1 3224 499",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "Holy places"
+      ],
+      "source_wikitext": "{{see | image=\n|name=Fasori Reformed Church|alt=Fasori református templom|url=|email=hivatal@fasor.hu |address=VII. Városligeti fasor 7.|lat=47.50781 |long=19.07385| directions=|phone=+36 1 3427 311, +36 1 3224 499|hours= |price=| content=Designed by Árkay Aladár. He used English and Finnish architectural effects. The front wall-face is covered by ceramic slabs decorated with motives of folk-art. This is repeated internally, under the organ, on the solid parapet which includes the pulpit. The four vaulted archways framing the interior carry a reinforced concrete structured dome. Musical events.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Damjanich utca 50.",
+        "alt": "Magyarok Nagyasszony Kápolna",
+        "content": "",
+        "directions": "Bus 30, 30A, 230, trolley 75, 79 to 'Damjanich utca / Dózsa György út'",
+        "hours": "",
+        "image": "",
+        "lat": "47.5092",
+        "long": "19.08122",
+        "name": "Chapel of Our Lady of Hungary",
+        "phone": "",
+        "price": "",
+        "url": "http://www.rozsafuzerkiralyneja.hu/"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "Damjanich utca 50.",
+        "alt": "Magyarok Nagyasszony Kápolna",
+        "content": "",
+        "directions": "Bus 30, 30A, 230, trolley 75, 79 to 'Damjanich utca / Dózsa György út'",
+        "hours": "",
+        "image": "",
+        "lat": "47.5092",
+        "long": "19.08122",
+        "name": "Chapel of Our Lady of Hungary",
+        "phone": "",
+        "price": "",
+        "url": "http://www.rozsafuzerkiralyneja.hu/"
+      },
+      "section_path": [
+        "See",
+        "Holy places"
+      ],
+      "source_wikitext": "{{see | image=\n|name=Chapel of Our Lady of Hungary |alt=Magyarok Nagyasszony Kápolna |url= http://www.rozsafuzerkiralyneja.hu/|address=Damjanich utca 50. |lat=47.5092 |long=19.08122 | directions=Bus 30, 30A, 230, trolley 75, 79 to 'Damjanich utca / Dózsa György út' |phone= |hours= |price=| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Damjanich utca 28/B.",
+        "alt": "Fasori Evangélikus Egyházközség",
+        "content": "",
+        "directions": "Bus 30, 30A, 230, trolley 75, 79 to 'Damjanich utca / Dózsa György út'",
+        "email": "fasor@lutheran.hu",
+        "fax": "",
+        "hours": "",
+        "lat": "47.50746",
+        "long": "19.07767",
+        "name": "Fasori Lutheran Church",
+        "phone": "+36 1 3222806, +36 6-20 7703700 (Mobil)",
+        "price": "",
+        "tollfree": "",
+        "url": "http://church.lutheran.hu/fasor/"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Damjanich utca 28/B.",
+        "alt": "Fasori Evangélikus Egyházközség",
+        "content": "",
+        "directions": "Bus 30, 30A, 230, trolley 75, 79 to 'Damjanich utca / Dózsa György út'",
+        "email": "fasor@lutheran.hu",
+        "fax": "",
+        "hours": "",
+        "lat": "47.50746",
+        "long": "19.07767",
+        "name": "Fasori Lutheran Church",
+        "phone": "+36 1 3222806, +36 6-20 7703700 (Mobil)",
+        "price": "",
+        "tollfree": "",
+        "url": "http://church.lutheran.hu/fasor/"
+      },
+      "section_path": [
+        "See",
+        "Holy places"
+      ],
+      "source_wikitext": "{{see\n| name=Fasori Lutheran Church | alt=Fasori Evangélikus Egyházközség | url=http://church.lutheran.hu/fasor/ | email=fasor@lutheran.hu\n| address=VII. Damjanich utca 28/B. | lat=47.50746 | long=19.07767 | directions=Bus 30, 30A, 230, trolley 75, 79 to 'Damjanich utca / Dózsa György út'\n| phone=+36 1 3222806, +36 6-20 7703700 (Mobil) | tollfree= | fax=\n| hours= | price=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Almássy tér 6.",
+        "alt": "Almássy téri Szabadidőközpont , Almássy téri Úttörő és Ifjúsági Ház, Szabadidőközpont",
+        "content": "A modern building designed by Eva Straub and Zoltán Jakab, the interior architect was Paul Somogyi. The five-storey building total floor area is ​​5,200 m². This has got a 470-person capacity grand hall, a chamber hall for 120 persons, a dance hall, smaller auditoriums, clubs and study circles rooms. There is a 25-m swimming pool on the basement. Within the walls of the leisure center vibrant community life going, but often moved to their programs to the square. Various courses, study groups, recreation programs, sports educations are organized. In addition, art exhibitions, classical music and theater performances, film screenings, dance evenings, pop music concerts are also held. Since 2007 planned rebuild for a hotel.",
+        "directions": "",
+        "hours": "Closed. Visit only outside",
+        "image": "Almássy tér Budapest.jpg",
+        "lat": "47.5008",
+        "long": "19.0722",
+        "name": "Recreation Centre of Almássy Square",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Almássy tér 6.",
+        "alt": "Almássy téri Szabadidőközpont , Almássy téri Úttörő és Ifjúsági Ház, Szabadidőközpont",
+        "content": "A modern building designed by Eva Straub and Zoltán Jakab, the interior architect was Paul Somogyi. The five-storey building total floor area is ​​5,200 m². This has got a 470-person capacity grand hall, a chamber hall for 120 persons, a dance hall, smaller auditoriums, clubs and study circles rooms. There is a 25-m swimming pool on the basement. Within the walls of the leisure center vibrant community life going, but often moved to their programs to the square. Various courses, study groups, recreation programs, sports educations are organized. In addition, art exhibitions, classical music and theater performances, film screenings, dance evenings, pop music concerts are also held. Since 2007 planned rebuild for a hotel.",
+        "directions": "",
+        "hours": "Closed. Visit only outside",
+        "image": "Almássy tér Budapest.jpg",
+        "lat": "47.5008",
+        "long": "19.0722",
+        "name": "Recreation Centre of Almássy Square",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "Other monuments"
+      ],
+      "source_wikitext": "{{see | image=Almássy tér Budapest.jpg\n|name=Recreation Centre of Almássy Square|alt=Almássy téri Szabadidőközpont , Almássy téri Úttörő és Ifjúsági Ház, Szabadidőközpont |url= |address=VII. Almássy tér 6. |lat=47.5008 |long=19.0722 | directions=|hours=Closed. Visit only outside |price=| content= A modern building designed by Eva Straub and Zoltán Jakab, the interior architect was Paul Somogyi. The five-storey building total floor area is ​​5,200 m². This has got a 470-person capacity grand hall, a chamber hall for 120 persons, a dance hall, smaller auditoriums, clubs and study circles rooms. There is a 25-m swimming pool on the basement. Within the walls of the leisure center vibrant community life going, but often moved to their programs to the square. Various courses, study groups, recreation programs, sports educations are organized. In addition, art exhibitions, classical music and theater performances, film screenings, dance evenings, pop music concerts are also held. Since 2007 planned rebuild for a hotel.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Király utca 13. and Dob utca 16. and Holló utca 10.",
+        "alt": "Gozsdu-udvar",
+        "content": "Include seven four-storey building (4,800 m²) and consists of six courtyards plus a four-storey building at Holló Street, 10. The building was built in 1901 by Gozsdu Foundation, designed by Czigler Gyõzõ.",
+        "directions": "'Deák Ferenc tér'",
+        "email": "",
+        "image": "Gozsdu-udvar (840. számú műemlék) 2.jpg",
+        "lat": "47.49934",
+        "long": "19.05869",
+        "name": "Gozsdu Yard Complex",
+        "phone": "",
+        "url": "http://www.muemlekem.hu/muemlek?id=840"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Király utca 13. and Dob utca 16. and Holló utca 10.",
+        "alt": "Gozsdu-udvar",
+        "content": "Include seven four-storey building (4,800 m²) and consists of six courtyards plus a four-storey building at Holló Street, 10. The building was built in 1901 by Gozsdu Foundation, designed by Czigler Gyõzõ.",
+        "directions": "[[File:Budapest M1 Metro.svg|30px]] [[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M3 Metro.svg|30px]] 'Deák Ferenc tér'",
+        "email": "",
+        "image": "Gozsdu-udvar (840. számú műemlék) 2.jpg",
+        "lat": "47.49934",
+        "long": "19.05869",
+        "name": "Gozsdu Yard Complex",
+        "phone": "",
+        "url": "http://www.muemlekem.hu/muemlek?id=840"
+      },
+      "section_path": [
+        "See",
+        "Other monuments"
+      ],
+      "source_wikitext": "{{see | image=Gozsdu-udvar (840. számú műemlék) 2.jpg\n|name=Gozsdu Yard Complex|alt=Gozsdu-udvar|url=http://www.muemlekem.hu/muemlek?id=840 |email=|address=VII. Király utca 13. and Dob utca 16. and Holló utca 10. |lat=47.49934 |long=19.05869 | directions=[[File:Budapest M1 Metro.svg|30px]] [[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M3 Metro.svg|30px]] 'Deák Ferenc tér'|phone=|content=Include seven four-storey building (4,800 m²) and consists of six courtyards plus a four-storey building at Holló Street, 10. The building was built in 1901 by Gozsdu Foundation, designed by Czigler Gyõzõ.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Dohány utca 44",
+        "alt": "Hungária fürdő",
+        "content": "Once it was a traditional public bath. This was known as a Pest's third major bathhouse. Active since 1820s. Today could be seen just the Dohány utca 44, heritage-listed Art Nouveau building, was erected in 1910, facade and part of its galleries. A significant part of the bath buildings were destroyed.",
+        "directions": "'Blaha Lujza tér'",
+        "email": "",
+        "hours": "",
+        "image": "Budapest Hungaria-furdo rekonstrualt bejarat 0846-1000.jpg",
+        "lat": "47.4967",
+        "long": "19.0667",
+        "name": "Hungaria bath",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Dohány utca 44",
+        "alt": "Hungária fürdő",
+        "content": "Once it was a traditional public bath. This was known as a Pest's third major bathhouse. Active since 1820s. Today could be seen just the Dohány utca 44, heritage-listed Art Nouveau building, was erected in 1910, facade and part of its galleries. A significant part of the bath buildings were destroyed.",
+        "directions": "[[File:Budapest M2 Metro.svg|30px]] 'Blaha Lujza tér'",
+        "email": "",
+        "hours": "",
+        "image": "Budapest Hungaria-furdo rekonstrualt bejarat 0846-1000.jpg",
+        "lat": "47.4967",
+        "long": "19.0667",
+        "name": "Hungaria bath",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "Other monuments"
+      ],
+      "source_wikitext": "{{see\n| name=Hungaria bath | alt=Hungária fürdő | url= | email=\n| address=VII. Dohány utca 44 | lat=47.4967 | long=19.0667 | directions=[[File:Budapest M2 Metro.svg|30px]] 'Blaha Lujza tér'\n| phone= | tollfree=\n| hours= | price=\n| image=Budapest Hungaria-furdo rekonstrualt bejarat 0846-1000.jpg\n| content=Once it was a traditional public bath. This was known as a Pest's third major bathhouse. Active since 1820s. Today could be seen just the Dohány utca 44, heritage-listed Art Nouveau building, was erected in 1910, facade and part of its galleries. A significant part of the bath buildings were destroyed.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Akácfa utca 42-48.",
+        "alt": "Klauzál téri vásárcsarnok",
+        "content": "Opened in 1897. Designed by Kommer József and Klunzinger Pál. Fruit and vegetables, meat, dairy products, flowers and food houses and stalls",
+        "directions": "tram: 4, 6 to 'Király utca / Erzsébet körút'",
+        "email": "",
+        "hours": "Mon-Fri 07.00–20.00, Sat 07.00–15.00",
+        "image": "Klauzál Square, Budapest 02.JPG",
+        "lat": "47.501",
+        "long": "19.065",
+        "name": "Klauzál Square market hall",
+        "phone": "",
+        "price": "",
+        "url": "http://7.kerulet.ittlakunk.hu/holmi/uzletek/klauzal-teri-vasarcsarnok"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Akácfa utca 42-48.",
+        "alt": "Klauzál téri vásárcsarnok",
+        "content": "Opened in 1897. Designed by Kommer József and Klunzinger Pál. Fruit and vegetables, meat, dairy products, flowers and food houses and stalls",
+        "directions": "tram: 4, 6 to 'Király utca / Erzsébet körút'",
+        "email": "",
+        "hours": "Mon-Fri 07.00–20.00, Sat 07.00–15.00",
+        "image": "Klauzál Square, Budapest 02.JPG",
+        "lat": "47.501",
+        "long": "19.065",
+        "name": "Klauzál Square market hall",
+        "phone": "",
+        "price": "",
+        "url": "http://7.kerulet.ittlakunk.hu/holmi/uzletek/klauzal-teri-vasarcsarnok"
+      },
+      "section_path": [
+        "See",
+        "Other monuments"
+      ],
+      "source_wikitext": "{{see | image=Klauzál Square, Budapest 02.JPG\n|name=Klauzál Square market hall |alt=Klauzál téri vásárcsarnok |url=http://7.kerulet.ittlakunk.hu/holmi/uzletek/klauzal-teri-vasarcsarnok |email=|address=VII. Akácfa utca 42-48.|lat=47.501 |long=19.065 |directions=tram: 4, 6 to 'Király utca / Erzsébet körút'|phone= |hours=Mon-Fri 07.00–20.00, Sat 07.00–15.00 |price=| content=Opened in 1897. Designed by Kommer József and Klunzinger Pál. Fruit and vegetables, meat, dairy products, flowers and food houses and stalls\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Erzsébet körút 9.",
+        "alt": "New York-palota",
+        "content": "Formerly known as the New York Café, it is now a hotel.",
+        "directions": "'Astoria'",
+        "email": "",
+        "hours": "",
+        "image": "20130612 Budapest 190.jpg",
+        "lat": "47.49835",
+        "long": "19.07039",
+        "name": "New York Palace",
+        "phone": "+36 1 886 6111",
+        "price": "",
+        "url": "http://budapest.boscolohotels.com/"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Erzsébet körút 9.",
+        "alt": "New York-palota",
+        "content": "Formerly known as the New York Café, it is now a hotel.",
+        "directions": "[[File:Budapest M2 Metro.svg|30px]] 'Astoria'",
+        "email": "",
+        "hours": "",
+        "image": "20130612 Budapest 190.jpg",
+        "lat": "47.49835",
+        "long": "19.07039",
+        "name": "New York Palace",
+        "phone": "+36 1 886 6111",
+        "price": "",
+        "url": "http://budapest.boscolohotels.com/"
+      },
+      "section_path": [
+        "See",
+        "Other monuments"
+      ],
+      "source_wikitext": "{{see |image=20130612 Budapest 190.jpg |name=New York Palace |alt=New York-palota |url=http://budapest.boscolohotels.com/ |email= |address=VII. Erzsébet körút 9. |lat=47.49835 |long=19.07039 |directions=[[File:Budapest M2 Metro.svg|30px]] 'Astoria' |phone=+36 1 886 6111 |hours= |price= |content=Formerly known as the New York Café, it is now a hotel.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Nefelejcs utca 26.",
+        "alt": "Róth Miksa Emlékház",
+        "content": "",
+        "directions": "'Keleti pályaudvar'",
+        "email": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.5036",
+        "long": "19.0809",
+        "name": "Roth Miksa Memorial House",
+        "phone": "+36 1 341 6789",
+        "price": "",
+        "url": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Nefelejcs utca 26.",
+        "alt": "Róth Miksa Emlékház",
+        "content": "",
+        "directions": "[[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar'",
+        "email": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.5036",
+        "long": "19.0809",
+        "name": "Roth Miksa Memorial House",
+        "phone": "+36 1 341 6789",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "See",
+        "Other monuments"
+      ],
+      "source_wikitext": "{{see | image=\n|name=Roth Miksa Memorial House |alt=Róth Miksa Emlékház |url= |email=|address=VII. Nefelejcs utca 26.|lat=47.5036 |long=19.0809| directions=[[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar' |phone=+36 1 341 6789 |hours= |price=| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. István utca",
+        "alt": "Állatorvosi Gyűjtemény",
+        "content": "A part of the University Library of Faculty of Veterinary Science of the Szent István University.",
+        "directions": "'Keleti pályaudvar' three blocks away",
+        "email": "library.univet@aotk.szie.hu",
+        "fax": "+36 1 478-4227",
+        "hours": "Wed 13-16 (no login), other weekdays 8-16 (by appointment only), the University open: 30 Jun– 25 Jul and 25 Aug–1 Sept:Mon-Thu 08.30-16.00, Fri 09.00-13.00, 1 Sept- 31 Oct. - the Library Building: Mon-Wed 08.00-18.00, Thu 8.30-20.00, Fri 09.00-17.00, - the Reading Room Mon-Wed 08.30-18.00, Thu 08.30-20.00, Fri 09.00-17.00",
+        "lat": "47.50315",
+        "long": "19.07709",
+        "name": "Veterinary History Collection",
+        "phone": "+36 1 4784228",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.museum.hu/muzeum/3/allatorvos-torteneti_Gyujtemeny"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. István utca",
+        "alt": "Állatorvosi Gyűjtemény",
+        "content": "A part of the University Library of Faculty of Veterinary Science of the Szent István University.",
+        "directions": "[[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar' three blocks away",
+        "email": "library.univet@aotk.szie.hu",
+        "fax": "+36 1 478-4227",
+        "hours": "Wed 13-16 (no login), other weekdays 8-16 (by appointment only), the University open: 30 Jun– 25 Jul and 25 Aug–1 Sept:Mon-Thu 08.30-16.00, Fri 09.00-13.00, 1 Sept- 31 Oct. - the Library Building: Mon-Wed 08.00-18.00, Thu 8.30-20.00, Fri 09.00-17.00, - the Reading Room Mon-Wed 08.30-18.00, Thu 08.30-20.00, Fri 09.00-17.00",
+        "lat": "47.50315",
+        "long": "19.07709",
+        "name": "Veterinary History Collection",
+        "phone": "+36 1 4784228",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.museum.hu/muzeum/3/allatorvos-torteneti_Gyujtemeny"
+      },
+      "section_path": [
+        "See",
+        "Other monuments"
+      ],
+      "source_wikitext": "{{see\n| name=Veterinary History Collection | alt=Állatorvosi Gyűjtemény | url=http://www.museum.hu/muzeum/3/allatorvos-torteneti_Gyujtemeny | email=library.univet@aotk.szie.hu\n| address=VII. István utca | lat=47.50315 | long=19.07709 | directions=[[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar' three blocks away\n| phone=+36 1 4784228 | tollfree= | fax=+36 1 478-4227\n| hours=Wed 13-16 (no login), other weekdays 8-16 (by appointment only), the University open: 30 Jun– 25 Jul and 25 Aug–1 Sept:Mon-Thu 08.30-16.00, Fri 09.00-13.00, 1 Sept- 31 Oct. - the Library Building: Mon-Wed 08.00-18.00, Thu 8.30-20.00, Fri 09.00-17.00, - the Reading Room Mon-Wed 08.30-18.00, Thu 08.30-20.00, Fri 09.00-17.00 | price=\n| content=A part of the University Library of Faculty of Veterinary Science of the Szent István University.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Múzeum körút",
+        "alt": "Magyar Nemzeti Múzeum",
+        "content": "Inaugurated in 1802, this museum presents the relics dedicated to the history of Hungary.",
+        "directions": "",
+        "email": "tomka.gabor@mnm.hu",
+        "fax": "",
+        "hours": "",
+        "lat": "47.491111",
+        "long": "19.062778",
+        "name": "Hungarian National Museum",
+        "phone": "+36 1 338 2122",
+        "price": "",
+        "tollfree": "",
+        "url": "https://mnm.hu/en"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "Múzeum körút",
+        "alt": "Magyar Nemzeti Múzeum",
+        "content": "Inaugurated in 1802, this museum presents the relics dedicated to the history of Hungary.",
+        "directions": "",
+        "email": "tomka.gabor@mnm.hu",
+        "fax": "",
+        "hours": "",
+        "lat": "47.491111",
+        "long": "19.062778",
+        "name": "Hungarian National Museum",
+        "phone": "+36 1 338 2122",
+        "price": "",
+        "tollfree": "",
+        "url": "https://mnm.hu/en"
+      },
+      "section_path": [
+        "See",
+        "Museums"
+      ],
+      "source_wikitext": "{{see\n|name=Hungarian National Museum |alt=Magyar Nemzeti Múzeum |url=https://mnm.hu/en |email=tomka.gabor@mnm.hu |address=Múzeum körút|lat=47.491111 |long=19.062778 |directions= |phone=+36 1 338 2122 |tollfree= |fax= |hours= |price= |content=Inaugurated in 1802, this museum presents the relics dedicated to the history of Hungary.}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Erzsébet körút 43-49.",
+        "alt": "",
+        "content": "A symbol of history, culture, architecture and the tradition of hospitality opens its doors in all its original splendour. The Royal Spa has been beautifully restored to its original splendour and now offers the latest state-of-the-art spa facilities and treatments. The Royal Spa is one of the most expensive in Budapest. It is a spectacle of opulence and luxury in the amazing art deco setting. Included in the price is bath robe, towels, lockers, hydromassage, fruit juices and water. Although expensive it is a truly unforgettable experience.",
+        "directions": "'Oktogon' further tram 4, 6",
+        "email": "royalres@corinthia.hu",
+        "fax": "+36 1 479-4333",
+        "hours": "",
+        "lat": "47.50259",
+        "long": "19.06683",
+        "name": "Corinthia Grand Hotel Royal Spa",
+        "phone": "+36 1 479-4000",
+        "price": "day pass €35",
+        "tollfree": "",
+        "url": "http://www.corinthia.com/hotels/budapest/spa-and-wellbeing/royal-spa/"
+      },
+      "kind": "do",
+      "price": "day pass €35",
+      "raw_fields": {
+        "address": "VII. Erzsébet körút 43-49.",
+        "alt": "",
+        "content": "A symbol of history, culture, architecture and the tradition of hospitality opens its doors in all its original splendour. The Royal Spa has been beautifully restored to its original splendour and now offers the latest state-of-the-art spa facilities and treatments. The Royal Spa is one of the most expensive in Budapest. It is a spectacle of opulence and luxury in the amazing art deco setting. Included in the price is bath robe, towels, lockers, hydromassage, fruit juices and water. Although expensive it is a truly unforgettable experience.",
+        "directions": "[[File:Budapest M1 Metro.svg|30px]] 'Oktogon' further tram 4, 6",
+        "email": "royalres@corinthia.hu",
+        "fax": "+36 1 479-4333",
+        "hours": "",
+        "lat": "47.50259",
+        "long": "19.06683",
+        "name": "Corinthia Grand Hotel Royal Spa",
+        "phone": "+36 1 479-4000",
+        "price": "day pass €35",
+        "tollfree": "",
+        "url": "http://www.corinthia.com/hotels/budapest/spa-and-wellbeing/royal-spa/"
+      },
+      "section_path": [
+        "Do",
+        "Baths"
+      ],
+      "source_wikitext": "{{do\n| name=Corinthia Grand Hotel Royal Spa\n| alt=\n| url=http://www.corinthia.com/hotels/budapest/spa-and-wellbeing/royal-spa/\n| email=royalres@corinthia.hu\n| address=VII. Erzsébet körút 43-49.\n| lat=47.50259\n| long=19.06683\n| directions=[[File:Budapest M1 Metro.svg|30px]] 'Oktogon' further tram 4, 6\n| phone=+36 1 479-4000\n| tollfree=\n| fax=+36 1 479-4333\n| hours=\n| price=day pass €35\n| content=A symbol of history, culture, architecture and the tradition of hospitality opens its doors in all its original splendour. The Royal Spa has been beautifully restored to its original splendour and now offers the latest state-of-the-art spa facilities and treatments. The Royal Spa is one of the most expensive in Budapest. It is a spectacle of opulence and luxury in the amazing art deco setting. Included in the price is bath robe, towels, lockers, hydromassage, fruit juices and water. Although expensive it is a truly unforgettable experience.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Erzsébet körút 39.",
+        "alt": "Örökmozgó Filmmúzeum",
+        "content": "“Perpetual motion” (that’s what the name means) is your best choice if you’re in mood to see a movie from the times when Leonardo DiCaprio was a child. Most of the oldies speak their original language and are subtitled in Hungarian.",
+        "directions": "tram 4, 6, stop 'Király utca / Erzsébet körút'",
+        "email": "orokmozi@gmail.com",
+        "fax": "",
+        "hours": "",
+        "lat": "47.50184",
+        "long": "19.06746",
+        "name": "Movie Museum Örökmozgó",
+        "phone": "+36 1 342-2167",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "do",
+      "price": null,
+      "raw_fields": {
+        "address": "Erzsébet körút 39.",
+        "alt": "Örökmozgó Filmmúzeum",
+        "content": "“Perpetual motion” (that’s what the name means) is your best choice if you’re in mood to see a movie from the times when Leonardo DiCaprio was a child. Most of the oldies speak their original language and are subtitled in Hungarian.",
+        "directions": "tram 4, 6, stop 'Király utca / Erzsébet körút'",
+        "email": "orokmozi@gmail.com",
+        "fax": "",
+        "hours": "",
+        "lat": "47.50184",
+        "long": "19.06746",
+        "name": "Movie Museum Örökmozgó",
+        "phone": "+36 1 342-2167",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "Do",
+        "Cinemas"
+      ],
+      "source_wikitext": "{{do\n| name=Movie Museum Örökmozgó | alt=Örökmozgó Filmmúzeum | url= | email=orokmozi@gmail.com\n| address=Erzsébet körút 39. | lat=47.50184 | long=19.06746 | directions=tram 4, 6, stop 'Király utca / Erzsébet körút'\n| phone=+36 1 342-2167 | tollfree= | fax=\n| hours= | price=\n| content=“Perpetual motion” (that’s what the name means) is your best choice if you’re in mood to see a movie from the times when Leonardo DiCaprio was a child. Most of the oldies speak their original language and are subtitled in Hungarian.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Károly körút 3/A.",
+        "alt": "Belvárosi Színház",
+        "content": "is qualified for performances, chamber- concerts, shows, award and graduation ceremonies, press conferences, professional presentations, seminars, conferences, ordinary meetings, fashion shows, auctions, associate meetings and conferences.",
+        "directions": "'Astoria'",
+        "email": "info@belvarosiszinhaz.hu",
+        "hours": "Operetta performances start at 20.30 o'clock",
+        "image": "",
+        "lat": "47.4954",
+        "long": "19.0596",
+        "name": "Belvárosi Theatre",
+        "phone": "+36 1 266-7130",
+        "price": "",
+        "url": "http://www.belvarosiszinhaz.hu"
+      },
+      "kind": "do",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Károly körút 3/A.",
+        "alt": "Belvárosi Színház",
+        "content": "is qualified for performances, chamber- concerts, shows, award and graduation ceremonies, press conferences, professional presentations, seminars, conferences, ordinary meetings, fashion shows, auctions, associate meetings and conferences.",
+        "directions": "[[File:Budapest M2 Metro.svg|30px]] 'Astoria'",
+        "email": "info@belvarosiszinhaz.hu",
+        "hours": "Operetta performances start at 20.30 o'clock",
+        "image": "",
+        "lat": "47.4954",
+        "long": "19.0596",
+        "name": "Belvárosi Theatre",
+        "phone": "+36 1 266-7130",
+        "price": "",
+        "url": "http://www.belvarosiszinhaz.hu"
+      },
+      "section_path": [
+        "Do",
+        "Theatres"
+      ],
+      "source_wikitext": "{{do | image=\n|name=Belvárosi Theatre|alt=Belvárosi Színház |url=http://www.belvarosiszinhaz.hu |email=info@belvarosiszinhaz.hu | address=VII. Károly körút 3/A. |lat=47.4954 |long=19.0596 | directions=[[File:Budapest M2 Metro.svg|30px]] 'Astoria'|phone=+36 1 266-7130 |hours=Operetta performances start at 20.30 o'clock |price=| content=is qualified for performances, chamber- concerts, shows, award and graduation ceremonies, press conferences, professional presentations, seminars, conferences, ordinary meetings, fashion shows, auctions, associate meetings and conferences.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Bethlen Gábor tér 3.",
+        "alt": "Bethlen Square Theatre, Közép-Európa Táncszínház, Bethlen Téri Színház",
+        "content": "The Bethlen Gallery holds photo exhibition. CEDT's company performs renowned contemporary dance theatre.",
+        "directions": "'Keleti pályaudvar', trolley 78",
+        "email": "bethlen@bethlenszinhaz.hu",
+        "fax": "",
+        "hours": "",
+        "lat": "47.50424",
+        "long": "19.07893",
+        "name": "Central European Dance Theatre",
+        "phone": "+36 1 3427163",
+        "price": "Ft1,200; senior Ft700; student Ft800",
+        "url": "http://www.szinhaz.hu/ket/"
+      },
+      "kind": "do",
+      "price": "Ft1,200; senior Ft700; student Ft800",
+      "raw_fields": {
+        "address": "VII. Bethlen Gábor tér 3.",
+        "alt": "Bethlen Square Theatre, Közép-Európa Táncszínház, Bethlen Téri Színház",
+        "content": "The Bethlen Gallery holds photo exhibition. CEDT's company performs renowned contemporary dance [http://www.bethlenszinhaz.hu/ theatre].",
+        "directions": "[[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar', trolley 78",
+        "email": "bethlen@bethlenszinhaz.hu",
+        "fax": "",
+        "hours": "",
+        "lat": "47.50424",
+        "long": "19.07893",
+        "name": "Central European Dance Theatre",
+        "phone": "+36 1 3427163",
+        "price": "Ft1,200; senior Ft700; student Ft800",
+        "url": "http://www.szinhaz.hu/ket/"
+      },
+      "section_path": [
+        "Do",
+        "Theatres"
+      ],
+      "source_wikitext": "{{do\n| name=Central European Dance Theatre | alt=Bethlen Square Theatre, Közép-Európa Táncszínház, Bethlen Téri Színház\n| url=http://www.szinhaz.hu/ket/ | email=bethlen@bethlenszinhaz.hu| address=VII. Bethlen Gábor tér 3.\n| lat=47.50424 | long=19.07893 | directions=[[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar', trolley 78| phone=+36 1 3427163 | fax=| hours= | price=Ft1,200; senior Ft700; student Ft800| content=The Bethlen Gallery holds photo exhibition. CEDT's company performs renowned contemporary dance [http://www.bethlenszinhaz.hu/ theatre].\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Erzsébet körút 29-33.",
+        "alt": "Madách Színház",
+        "content": "If you want to see the Hungarian version of blockbuster musicals like The Phantom of the Opera or Producers, this is your place. Madách is widely popular among musical fans, and some of their shows have been critically acclaimed, so book well in advance.",
+        "directions": "Blaha Lujza tér, tram: 4, 6 stop 'Wesselényi utca / Erzsébet körút'",
+        "email": "titkarsag@madachszinhaz.hu",
+        "fax": "",
+        "hours": "10:00-12:30 & 13:00-18:30",
+        "lat": "47.50128",
+        "long": "19.06811",
+        "name": "Theatre Madách",
+        "phone": "+36 1 478 2000",
+        "price": "€6-30",
+        "tollfree": "",
+        "url": "http://www.madachszinhaz.hu/flash_eng.php"
+      },
+      "kind": "do",
+      "price": "€6-30",
+      "raw_fields": {
+        "address": "VII. Erzsébet körút 29-33.",
+        "alt": "Madách Színház",
+        "content": "If you want to see the Hungarian version of blockbuster musicals like ''The Phantom of the Opera'' or ''Producers'', this is your place. Madách is widely popular among musical fans, and some of their shows have been critically acclaimed, so [http://www.madachjegy.hu book] well in advance.",
+        "directions": "[[File:Budapest M2 Metro.svg|30px]] Blaha Lujza tér, tram: 4, 6 stop 'Wesselényi utca / Erzsébet körút'",
+        "email": "titkarsag@madachszinhaz.hu",
+        "fax": "",
+        "hours": "10:00-12:30 & 13:00-18:30",
+        "lat": "47.50128",
+        "long": "19.06811",
+        "name": "Theatre Madách",
+        "phone": "+36 1 478 2000",
+        "price": "€6-30",
+        "tollfree": "",
+        "url": "http://www.madachszinhaz.hu/flash_eng.php"
+      },
+      "section_path": [
+        "Do",
+        "Theatres"
+      ],
+      "source_wikitext": "{{do | name=Theatre Madách | alt=Madách Színház | url=http://www.madachszinhaz.hu/flash_eng.php | email=titkarsag@madachszinhaz.hu | address=VII. Erzsébet körút 29-33. | lat=47.50128 | long=19.06811 | directions=[[File:Budapest M2 Metro.svg|30px]] Blaha Lujza tér, tram: 4, 6 stop 'Wesselényi utca / Erzsébet körút' | phone=+36 1 478 2000 | tollfree= | fax= | hours=10:00-12:30 & 13:00-18:30 | price=€6-30 | content=If you want to see the Hungarian version of blockbuster musicals like ''The Phantom of the Opera'' or ''Producers'', this is your place. Madách is widely popular among musical fans, and some of their shows have been critically acclaimed, so [http://www.madachjegy.hu book] well in advance.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Hevesi Sándor tér 4.",
+        "alt": "Magyar Színház,Hungarian Theatre (former National Theatre, volt Nemzeti Színház)",
+        "content": "Designed by Adolf Láng, and founded by the Rákosi-Beöthy family was built in 1897 in the then-suburban Izabella (today Hevesi Sándor) square. The premiere was on 16 October 1897. The two-storied auditorium had 996 seats. In 1914, the theater was rebuilt by architect Laszlo Editor, at time a new hall was built. The last big remodelling happened in 1964-66, when it was rebuilt according to the plans of architect Alexander Azbej. The new building was built Žilina's (Slovakia) pyrogranite. The facades are decorated with a relief consisting of 757 elements which is Gyula Illes sculptor's work. In the foyer is located a large mosaic image, its showing a woman Greek chorus. The actor's lounge inlaid decorative wall picture made by Szinte Gabor painter, stage designer. The auditorium capacity 665 people today.",
+        "directions": "'Vörösmarty utca', trolley 73, 76 to 'Dob utca' or 'Wesselényi utca / Izabella utca' stop or 'Keleti pályaudvar'",
+        "email": "titkarsag@mszinhaz.hu",
+        "fax": "",
+        "hours": "Mon-Fri 10:00-18:00",
+        "lat": "47.50340",
+        "long": "19.07266",
+        "name": "Magyar Theatre",
+        "phone": "+36 1 341-3849",
+        "price": "Ft4000-12,000 (2014) discount with Hungary Card",
+        "tollfree": "",
+        "url": "http://pestimagyarszinhaz.hu/ December 2020"
+      },
+      "kind": "do",
+      "price": "Ft4000-12,000 (2014) discount with Hungary Card",
+      "raw_fields": {
+        "address": "VII. Hevesi Sándor tér 4.",
+        "alt": "Magyar Színház,Hungarian Theatre (former National Theatre, volt Nemzeti Színház)",
+        "content": "Designed by Adolf Láng, and founded by the Rákosi-Beöthy family was built in 1897 in the then-suburban Izabella (today Hevesi Sándor) square. The premiere was on 16 October 1897. The two-storied auditorium had 996 seats. In 1914, the theater was rebuilt by architect Laszlo Editor, at time a new hall was built. The last big remodelling happened in 1964-66, when it was rebuilt according to the plans of architect Alexander Azbej. The new building was built Žilina's (Slovakia) pyrogranite. The facades are decorated with a relief consisting of 757 elements which is Gyula Illes sculptor's work. In the foyer is located a large mosaic image, its showing a woman Greek chorus. The actor's lounge inlaid decorative wall picture made by Szinte Gabor painter, stage designer. The auditorium capacity 665 people today.",
+        "directions": "[[File:Budapest M1 Metro.svg|30px]] 'Vörösmarty utca', trolley 73, 76 to 'Dob utca' or 'Wesselényi utca / Izabella utca' stop or [[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar'",
+        "email": "titkarsag@mszinhaz.hu",
+        "fax": "",
+        "hours": "Mon-Fri 10:00-18:00",
+        "lat": "47.50340",
+        "long": "19.07266",
+        "name": "Magyar Theatre",
+        "phone": "+36 1 341-3849",
+        "price": "Ft4000-12,000 (2014) discount with Hungary Card",
+        "tollfree": "",
+        "url": "http://pestimagyarszinhaz.hu/ {{dead link|December 2020}}"
+      },
+      "section_path": [
+        "Do",
+        "Theatres"
+      ],
+      "source_wikitext": "{{do\n| name=Magyar Theatre | alt=Magyar Színház,Hungarian Theatre (former National Theatre, volt Nemzeti Színház) | url=http://pestimagyarszinhaz.hu/ {{dead link|December 2020}} | email=titkarsag@mszinhaz.hu\n| address=VII. Hevesi Sándor tér 4. | lat=47.50340 | long=19.07266 | directions=[[File:Budapest M1 Metro.svg|30px]] 'Vörösmarty utca', trolley 73, 76 to 'Dob utca' or 'Wesselényi utca / Izabella utca' stop or [[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar'\n| phone=+36 1 341-3849 | tollfree= | fax=\n| hours=Mon-Fri 10:00-18:00 | price=Ft4000-12,000 (2014) discount with Hungary Card\n| content=Designed by Adolf Láng, and founded by the Rákosi-Beöthy family was built in 1897 in the then-suburban Izabella (today Hevesi Sándor) square. The premiere was on 16 October 1897. The two-storied auditorium had 996 seats. In 1914, the theater was rebuilt by architect Laszlo Editor, at time a new hall was built. The last big remodelling happened in 1964-66, when it was rebuilt according to the plans of architect Alexander Azbej. The new building was built Žilina's (Slovakia) pyrogranite. The facades are decorated with a relief consisting of 757 elements which is Gyula Illes sculptor's work. In the foyer is located a large mosaic image, its showing a woman Greek chorus. The actor's lounge inlaid decorative wall picture made by Szinte Gabor painter, stage designer. The auditorium capacity 665 people today.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Madách Imre tér 6.",
+        "alt": "Örkény István Színház",
+        "content": "",
+        "directions": "'Deák Ferenc tér'",
+        "email": "",
+        "hours": "",
+        "lat": "47.4974",
+        "long": "19.0567",
+        "name": "Örkény Theater",
+        "phone": "+36 1 267-3770",
+        "price": "",
+        "url": ""
+      },
+      "kind": "do",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Madách Imre tér 6.",
+        "alt": "Örkény István Színház",
+        "content": "",
+        "directions": "[[File:Budapest M1 Metro.svg|30px]] [[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M3 Metro.svg|30px]] 'Deák Ferenc tér'",
+        "email": "",
+        "hours": "",
+        "lat": "47.4974",
+        "long": "19.0567",
+        "name": "Örkény Theater",
+        "phone": "+36 1 267-3770",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "Do",
+        "Theatres"
+      ],
+      "source_wikitext": "{{do\n|name=Örkény Theater|alt=Örkény István Színház|url=|email=|address=VII. Madách Imre tér 6.|lat=47.4974 |long=19.0567 |directions=[[File:Budapest M1 Metro.svg|30px]] [[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M3 Metro.svg|30px]] 'Deák Ferenc tér'|phone=+36 1 267-3770 |hours= |price=| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Rumbach Sebestyén utca 9.",
+        "alt": "R.S.9. Színház",
+        "content": "",
+        "directions": "'Deák Ferenc tér' or 'Astoria'",
+        "email": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.4974",
+        "long": "19.0593",
+        "name": "R.S.9. theater",
+        "phone": "+36 1 269-6609",
+        "price": "",
+        "url": ""
+      },
+      "kind": "do",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Rumbach Sebestyén utca 9.",
+        "alt": "R.S.9. Színház",
+        "content": "",
+        "directions": "[[File:Budapest M1 Metro.svg|30px]] [[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M3 Metro.svg|30px]] 'Deák Ferenc tér' or [[File:Budapest M2 Metro.svg|30px]] 'Astoria'",
+        "email": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.4974",
+        "long": "19.0593",
+        "name": "R.S.9. theater",
+        "phone": "+36 1 269-6609",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "Do",
+        "Theatres"
+      ],
+      "source_wikitext": "{{do | image=\n|name=R.S.9. theater |alt=R.S.9. Színház|url= |email=|address=VII. Rumbach Sebestyén utca 9. |lat=47.4974 |long=19.0593 | directions=[[File:Budapest M1 Metro.svg|30px]] [[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M3 Metro.svg|30px]] 'Deák Ferenc tér' or [[File:Budapest M2 Metro.svg|30px]] 'Astoria' |phone=+36 1 269-6609|hours= |price=| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Dob utca 15",
+        "alt": "",
+        "content": "Klezmer concert every Friday (Sabbathsong) from 19:00",
+        "directions": "'Astoria'",
+        "email": "spinozahaz@spinozahaz.hu",
+        "fax": "+36 1 4137488",
+        "hours": "",
+        "lat": "47.4975",
+        "long": "19.0606",
+        "name": "Spinoza Restaurant-Theatre-Gallery-Café-Winter Garden",
+        "phone": "+36 1 4137489",
+        "price": "3-course dinner for Ft7,500/person(2014)",
+        "tollfree": "",
+        "url": "http://www.spinozahaz.hu"
+      },
+      "kind": "do",
+      "price": "3-course dinner for Ft7,500/person(2014)",
+      "raw_fields": {
+        "address": "VII. Dob utca 15",
+        "alt": "",
+        "content": "Klezmer concert every Friday (Sabbathsong) from 19:00",
+        "directions": "[[File:Budapest M2 Metro.svg|30px]] 'Astoria'",
+        "email": "spinozahaz@spinozahaz.hu",
+        "fax": "+36 1 4137488",
+        "hours": "",
+        "lat": "47.4975",
+        "long": "19.0606",
+        "name": "Spinoza Restaurant-Theatre-Gallery-Café-Winter Garden",
+        "phone": "+36 1 4137489",
+        "price": "3-course dinner for Ft7,500/person(2014)",
+        "tollfree": "",
+        "url": "http://www.spinozahaz.hu"
+      },
+      "section_path": [
+        "Do",
+        "Theatres"
+      ],
+      "source_wikitext": "{{do\n| name=Spinoza Restaurant-Theatre-Gallery-Café-Winter Garden | alt= | url=http://www.spinozahaz.hu | email=spinozahaz@spinozahaz.hu\n| address=VII. Dob utca 15 | lat=47.4975 | long=19.0606 | directions=[[File:Budapest M2 Metro.svg|30px]] 'Astoria'\n| phone=+36 1 4137489 | tollfree= | fax=+36 1 4137488\n| hours= | price=3-course dinner for Ft7,500/person(2014)\n| content=Klezmer concert every Friday (Sabbathsong) from 19:00\n}}"
+    },
+    {
+      "fields": {
+        "address": "VIII. Erzsébet körút 41.",
+        "content": "+Other units in districts 6th, 7th, 8th, 9th: VI. Andrássy út 6. VI. Andrássy út 83., VI. Váci út 1-3. (Westend City Center), VI. Oktogon tér 3., VII. Dohány utca 65., VII. Rákóczi út 84., VII. Károly körút 1., VII. Károly körút 25., VII. Király utca 49., VIII. Népszínház utca 3-5. (Europeum Shopping Mall) - entree from Blaha Lujza tér), VIII. József körút 33., VIII. József körút, 53; VIII. József körút 80, VIII. Kálvin tér 12-13.VIII. Kerepesi út 9. (Aréna Plaza), VIII. Könyves Kálmán körút 76.",
+        "directions": "Tram 4, 6 to stop 'Király utca / Erzsébet körút'",
+        "email": "",
+        "fax": "+36 1 479-2059",
+        "hours": "Mon 07:45-17:00, Tue-Fri 07:45-16:00",
+        "lat": "47.50218",
+        "long": "19.06732",
+        "name": "OTP Bank",
+        "phone": "+36 1 3666-388",
+        "price": "",
+        "url": "https://www.otpbank.hu/portal/en/Home"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "VIII. Erzsébet körút 41.",
+        "content": "+Other units in districts 6th, 7th, 8th, 9th: VI. Andrássy út 6. VI. Andrássy út 83., VI. Váci út 1-3. (Westend City Center), VI. Oktogon tér 3., VII. Dohány utca 65., VII. Rákóczi út 84., VII. Károly körút 1., VII. Károly körút 25., VII. Király utca 49., VIII. Népszínház utca 3-5. (Europeum Shopping Mall) - entree from Blaha Lujza tér), VIII. József körút 33., VIII. József körút, 53; VIII. József körút 80, VIII. Kálvin tér 12-13.VIII. Kerepesi út 9. (Aréna Plaza), VIII. Könyves Kálmán körút 76.",
+        "directions": "Tram 4, 6 to stop 'Király utca / Erzsébet körút'",
+        "email": "",
+        "fax": "+36 1 479-2059",
+        "hours": "Mon 07:45-17:00, Tue-Fri 07:45-16:00",
+        "lat": "47.50218",
+        "long": "19.06732",
+        "name": "OTP Bank",
+        "phone": "+36 1 3666-388",
+        "price": "",
+        "url": "https://www.otpbank.hu/portal/en/Home"
+      },
+      "section_path": [
+        "Buy",
+        "Banks"
+      ],
+      "source_wikitext": "{{buy\n| name=OTP Bank|url=https://www.otpbank.hu/portal/en/Home| email=| address=VIII. Erzsébet körút 41.\n| lat=47.50218| long=19.06732 | directions=Tram 4, 6 to stop 'Király utca / Erzsébet körút' | phone=+36 1 3666-388 | fax=+36 1 479-2059 | hours=Mon 07:45-17:00, Tue-Fri 07:45-16:00 | price= | content=+Other units in districts 6th, 7th, 8th, 9th: VI. Andrássy út 6. VI. Andrássy út 83., VI. Váci út 1-3. (Westend City Center), VI. Oktogon tér 3., VII. Dohány utca 65., VII. Rákóczi út 84., VII. Károly körút 1., VII. Károly körút 25., VII. Király utca 49., VIII. Népszínház utca 3-5. (Europeum Shopping Mall) - entree from Blaha Lujza tér), VIII. József körút 33., VIII. József körút, 53; VIII. József körút 80, VIII. Kálvin tér 12-13.VIII. Kerepesi út 9. (Aréna Plaza), VIII. Könyves Kálmán körút 76.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Garay tér 20.",
+        "alt": "Garay Üzletközpont és Piac",
+        "content": "The Garay market located on level A-1. First hour parking free, after Ft150 every hour. Pothanszky Flower, DM-Drogerie Markt, MiMi General store, 5aSec Dry Cleaning, Caesar pet store, Papír-írószer shop (paper - stationery), Penny Market (food discount), Azsia Buffet (Eastern tastes), Prima Bakery, Bormegálló (wine tasting, wine shop), Talpallak - sarkallak (shoe repair, key cutting, engraving, stamp making), Hírlap és Lottózó (magazines and gambling), Török Óra- és Ékszer (watch repair, battery replacement, repair silver jewelry, belt repair and buckle replacement), Ázsia Divat Áruház (fashion store), Autómosó (car wash), Kaucsuk (tyre service, repair, sales), Gombóc Artúr Gombócdája (artisan ice cream and crushed ice, entrance from the Garay street), Spectrum Optika (eyeglass frames and sunglasses), Házi Diszkont (household and chemical goods), Gyereksarok Toy Store.",
+        "directions": "Erzsébetváros, 'Keleti pályaudvar' and trolley 79 to 'Cserhát utca' or walk cca. 800 m - Also stop nearby the buses: 5, 7, 30, 30A, 110, 112, 133E, 230, and trolley buses: 78, 79",
+        "email": "office@garaycenter.hu",
+        "fax": "+36 1 9500084",
+        "hours": "Daily 06:00-21.00, stores: Mon-Fri 09:00-18: 00, Sat 09:00-15:00, Sun varies per store. Restaurants: Kemco's Kitchen Mon-Sat 06:00-18:00, Sun 06:00-14:00; Asia Buffet Mon-Sat 09:00-20:00, Sun 09:00-18:00; Penny Market Mon-Sat 07:00-20:00, Sun 07:00-18:00; Garay market Mon 7:00-17: 00, Tue-Fri 06:00-18:00, Sat 06:00-14:00, Sun closed",
+        "lat": "47.50370",
+        "long": "19.085349",
+        "name": "Garay Shopping Center and Marketplace",
+        "phone": "+36 1 8724189",
+        "price": "",
+        "url": "http://www.garaycenter.hu"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Garay tér 20.",
+        "alt": "Garay Üzletközpont és Piac",
+        "content": "The Garay market located on level A-1. First hour parking free, after Ft150 every hour. Pothanszky Flower, DM-Drogerie Markt, MiMi General store, 5aSec Dry Cleaning, Caesar pet store, Papír-írószer shop (paper - stationery), Penny Market (food discount), Azsia Buffet (Eastern tastes), Prima Bakery, Bormegálló (wine tasting, wine shop), Talpallak - sarkallak (shoe repair, key cutting, engraving, stamp making), Hírlap és Lottózó (magazines and gambling), Török Óra- és Ékszer (watch repair, battery replacement, repair silver jewelry, belt repair and buckle replacement), Ázsia Divat Áruház (fashion store), Autómosó (car wash), Kaucsuk (tyre service, repair, sales), Gombóc Artúr Gombócdája (artisan ice cream and crushed ice, entrance from the Garay street), Spectrum Optika (eyeglass frames and sunglasses), Házi Diszkont (household and chemical goods), Gyereksarok Toy Store.",
+        "directions": "Erzsébetváros, [[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar' and trolley 79 to 'Cserhát utca' or walk cca. 800 m - Also stop nearby the buses: 5, 7, 30, 30A, 110, 112, 133E, 230, and trolley buses: 78, 79",
+        "email": "office@garaycenter.hu",
+        "fax": "+36 1 9500084",
+        "hours": "Daily 06:00-21.00, stores: Mon-Fri 09:00-18: 00, Sat 09:00-15:00, Sun varies per store. Restaurants: Kemco's Kitchen Mon-Sat 06:00-18:00, Sun 06:00-14:00; Asia Buffet Mon-Sat 09:00-20:00, Sun 09:00-18:00; Penny Market Mon-Sat 07:00-20:00, Sun 07:00-18:00; Garay market Mon 7:00-17: 00, Tue-Fri 06:00-18:00, Sat 06:00-14:00, Sun closed",
+        "lat": "47.50370",
+        "long": "19.085349",
+        "name": "Garay Shopping Center and Marketplace",
+        "phone": "+36 1 8724189",
+        "price": "",
+        "url": "http://www.garaycenter.hu"
+      },
+      "section_path": [
+        "Buy",
+        "Malls and department stores"
+      ],
+      "source_wikitext": "{{buy\n|name=Garay Shopping Center and Marketplace |alt=Garay Üzletközpont és Piac |url=http://www.garaycenter.hu |email=office@garaycenter.hu|address=VII. Garay tér 20. |lat=47.50370 |long=19.085349 |directions= Erzsébetváros, [[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar' and trolley 79 to 'Cserhát utca' or walk cca. 800 m - Also stop nearby the buses: 5, 7, 30, 30A, 110, 112, 133E, 230, and trolley buses: 78, 79 |phone=+36 1 8724189 | fax=+36 1 9500084|hours=Daily 06:00-21.00, stores: Mon-Fri 09:00-18: 00, Sat 09:00-15:00, Sun varies per store. Restaurants: Kemco's Kitchen Mon-Sat 06:00-18:00, Sun 06:00-14:00; Asia Buffet Mon-Sat 09:00-20:00, Sun 09:00-18:00; Penny Market Mon-Sat 07:00-20:00, Sun 07:00-18:00; Garay market Mon 7:00-17: 00, Tue-Fri 06:00-18:00, Sat 06:00-14:00, Sun closed |price= |content= The Garay market located on level A-1. First hour parking free, after Ft150 every hour. Pothanszky Flower, DM-Drogerie Markt, MiMi General store, 5aSec Dry Cleaning, Caesar pet store, Papír-írószer shop (paper - stationery), Penny Market (food discount), Azsia Buffet (Eastern tastes), Prima Bakery, Bormegálló (wine tasting, wine shop), Talpallak - sarkallak (shoe repair, key cutting, engraving, stamp making), Hírlap és Lottózó (magazines and gambling), Török Óra- és Ékszer (watch repair, battery replacement, repair silver jewelry, belt repair and buckle replacement), Ázsia Divat Áruház (fashion store), Autómosó (car wash), Kaucsuk (tyre service, repair, sales), Gombóc Artúr Gombócdája (artisan ice cream and crushed ice, entrance from the Garay street), Spectrum Optika (eyeglass frames and sunglasses), Házi Diszkont (household and chemical goods), Gyereksarok Toy Store.\n}}"
+    },
+    {
+      "fields": {
+        "alt": "CBA szupermarket",
+        "content": "Supermarket chain.",
+        "email": "",
+        "name": "CBA supermarket",
+        "url": "http://www.cba.hu/"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "alt": "CBA szupermarket",
+        "content": "Supermarket chain.",
+        "email": "",
+        "name": "CBA supermarket",
+        "url": "http://www.cba.hu/"
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n|name=CBA supermarket | alt=CBA szupermarket | url=http://www.cba.hu/ |email=\n|content=Supermarket chain.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Damjanich utca 23.",
+        "directions": "district 7th",
+        "hours": "",
+        "name": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Damjanich utca 23.",
+        "directions": "district 7th",
+        "hours": "",
+        "name": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= |directions=district 7th\n| address=Damjanich utca 23.\n| hours=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Dózsa György út 54.",
+        "directions": "district 7th",
+        "hours": "",
+        "name": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Dózsa György út 54.",
+        "directions": "district 7th",
+        "hours": "",
+        "name": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= |directions=district 7th\n| address= Dózsa György út 54.\n| hours=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Rákóczi út 48-50.",
+        "directions": "district 7th",
+        "hours": "",
+        "name": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Rákóczi út 48-50.",
+        "directions": "district 7th",
+        "hours": "",
+        "name": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= |directions=district 7th\n| address=Rákóczi út 48-50.\n| hours=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Károly körút 9.",
+        "directions": "district 7th",
+        "hours": "",
+        "name": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Károly körút 9.",
+        "directions": "district 7th",
+        "hours": "",
+        "name": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= |directions=district 7th\n| address=Károly körút 9.\n| hours=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Rumbach Sebestyén utca 3.",
+        "directions": "district 7th",
+        "hours": "",
+        "name": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Rumbach Sebestyén utca 3.",
+        "directions": "district 7th",
+        "hours": "",
+        "name": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= |directions=district 7th\n| address= Rumbach Sebestyén utca 3.\n| hours=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Thököly út 24.",
+        "directions": "district 7th",
+        "hours": "",
+        "name": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Thököly út 24.",
+        "directions": "district 7th",
+        "hours": "",
+        "name": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= |directions=district 7th\n| address= Thököly út 24.\n| hours=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Erzsébet körút. 58.",
+        "directions": "district 7th",
+        "hours": "",
+        "name": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Erzsébet körút. 58.",
+        "directions": "district 7th",
+        "hours": "",
+        "name": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= |directions=district 7th\n| address=Erzsébet körút. 58.\n| hours=\n}}"
+    },
+    {
+      "fields": {
+        "address": "",
+        "alt": "Coop szupermarket 'ABC' and COOP Minis",
+        "content": "Supermarket chain with three categories mini, szuper and abc.",
+        "directions": "",
+        "email": "uzletlanc@coop.hu",
+        "hours": "",
+        "lat": "NA",
+        "long": "NA",
+        "name": "Coop supermarket",
+        "phone": "",
+        "price": "",
+        "url": "http://www.coop.hu/"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "",
+        "alt": "Coop szupermarket 'ABC' and COOP Minis",
+        "content": "Supermarket chain with three categories mini, szuper and abc.",
+        "directions": "",
+        "email": "uzletlanc@coop.hu",
+        "hours": "",
+        "lat": "NA",
+        "long": "NA",
+        "name": "Coop supermarket",
+        "phone": "",
+        "price": "",
+        "url": "http://www.coop.hu/"
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n|name=Coop supermarket |alt=Coop szupermarket 'ABC' and COOP Minis|url=http://www.coop.hu/ |email=uzletlanc@coop.hu|address=|lat=NA |long=NA|directions=|phone=|hours= |price= |content=Supermarket chain with three categories mini, szuper and abc.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Damjanich utca 40.",
+        "alt": "",
+        "content": "",
+        "directions": "Trolley 70 to stop Nefelejcs utca / Damjanich utca",
+        "email": "",
+        "hours": "",
+        "lat": "47.50867",
+        "long": "19.07916",
+        "name": "",
+        "phone": "+36 1 3224697, +36 30 6706518",
+        "price": "",
+        "url": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Damjanich utca 40.",
+        "alt": "",
+        "content": "",
+        "directions": "Trolley 70 to stop Nefelejcs utca / Damjanich utca",
+        "email": "",
+        "hours": "",
+        "lat": "47.50867",
+        "long": "19.07916",
+        "name": "",
+        "phone": "+36 1 3224697, +36 30 6706518",
+        "price": "",
+        "url": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n|name= |alt= |url= |email=|address=VII. Damjanich utca 40.|lat=47.50867 |long=19.07916\n|directions=Trolley 70 to stop Nefelejcs utca / Damjanich utca\n|phone= +36 1 3224697, +36 30 6706518|hours= |price= |content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Rottenbiller utca 12.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 30 9128756",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Rottenbiller utca 12.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 30 9128756",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= | alt= | url= | email=\n| address=Rottenbiller utca 12. | lat= | long= | directions=\n| phone=+36 30 9128756 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Bethlen Gábor utca 5.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 1 3426361",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Bethlen Gábor utca 5.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 1 3426361",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= | alt= | url= | email=\n| address=Bethlen Gábor utca 5. | lat= | long= | directions=\n| phone=+36 1 3426361 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Wesselényi utca 61.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 20 463-8362",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Wesselényi utca 61.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 20 463-8362",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= | alt= | url= | email=\n| address=Wesselényi utca 61. | lat= | long= | directions=\n| phone=+36 20 463-8362 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Nagydiófa utca 3.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 30 4716311",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Nagydiófa utca 3.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 30 4716311",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= | alt= | url= | email=\n| address=Nagydiófa utca 3. | lat= | long= | directions=\n| phone= +36 30 4716311 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Akácfa utca 27.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 30 372715",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Akácfa utca 27.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 30 372715",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= | alt= | url= | email=\n| address=Akácfa utca 27. | lat= | long= | directions=\n| phone=+36 30 372715 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Wesselényi utca 63.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 30 933 7459",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Wesselényi utca 63.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 30 933 7459",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= | alt= | url= | email=\n| address=Wesselényi utca 63. | lat= | long= | directions=\n| phone=+36 30 933 7459 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Sajó utca 2.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 9 509 580",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Sajó utca 2.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 9 509 580",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= | alt= | url= | email=\n| address=Sajó utca 2. | lat= | long= | directions=\n| phone=+36 9 509 580 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "István utca 5.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 20 577-8556",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "István utca 5.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "",
+        "phone": "+36 20 577-8556",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name= | alt= | url= | email=\n| address=István utca 5. | lat= | long= | directions=\n| phone=+36 20 577-8556 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "Rákóczi út 78.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "COOP szuper",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "Rákóczi út 78.",
+        "alt": "",
+        "content": "",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "",
+        "lat": "",
+        "long": "",
+        "name": "COOP szuper",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy\n| name=COOP szuper | alt= | url= | email=\n| address=Rákóczi út 78. | lat= | long= | directions=\n| phone= | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "",
+        "alt": "Reál élelmiszer",
+        "content": "Discount store chain.",
+        "directions": "",
+        "email": "mail@real.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "NA",
+        "long": "NA",
+        "name": "Real",
+        "phone": "",
+        "price": "",
+        "url": "http://real.hu/"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "",
+        "alt": "Reál élelmiszer",
+        "content": "Discount store chain.",
+        "directions": "",
+        "email": "mail@real.hu",
+        "fax": "",
+        "hours": "",
+        "image": "",
+        "lat": "NA",
+        "long": "NA",
+        "name": "Real",
+        "phone": "",
+        "price": "",
+        "url": "http://real.hu/"
+      },
+      "section_path": [
+        "Buy",
+        "Supermarkets"
+      ],
+      "source_wikitext": "{{buy |image=\n|name=Real |alt=Reál élelmiszer |url=http://real.hu/ |email=mail@real.hu|address= |lat=NA |long=NA |directions= |phone=| fax=|hours= |price= |content=Discount store chain.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Klauzál utca 4.",
+        "alt": "",
+        "content": "Hip locally-designed and locally-made handicrafts and souvenirs from Budapest",
+        "directions": "",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lastedit": "2016-03-15",
+        "lat": "",
+        "long": "",
+        "name": "Artushka",
+        "phone": "+36 30 310 5459",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Klauzál utca 4.",
+        "alt": "",
+        "content": "Hip locally-designed and locally-made handicrafts and souvenirs from Budapest",
+        "directions": "",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lastedit": "2016-03-15",
+        "lat": "",
+        "long": "",
+        "name": "Artushka",
+        "phone": "+36 30 310 5459",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "Buy",
+        "Other"
+      ],
+      "source_wikitext": "{{buy\n| name=Artushka | alt= | url= | email=\n| address=VII. Klauzál utca 4. | lat= | long= | directions=\n| phone=+36 30 310 5459 | tollfree= | fax=\n| hours= | price=\n| lastedit=2016-03-15\n| content=Hip locally-designed and locally-made handicrafts and souvenirs from Budapest\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Rózsa utca 18/b",
+        "alt": "",
+        "content": "Escape rooms with immersive adventure.",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "2026-01-17",
+        "lat": "",
+        "long": "",
+        "name": "Play! - Escape Room",
+        "phone": "+36 20 325 7315",
+        "price": "",
+        "tollfree": "",
+        "url": "https://elotarsasjatek.hu/",
+        "wikidata": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Rózsa utca 18/b",
+        "alt": "",
+        "content": "Escape rooms with immersive adventure.",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "lastedit": "2026-01-17",
+        "lat": "",
+        "long": "",
+        "name": "Play! - Escape Room",
+        "phone": "+36 20 325 7315",
+        "price": "",
+        "tollfree": "",
+        "url": "https://elotarsasjatek.hu/",
+        "wikidata": ""
+      },
+      "section_path": [
+        "Buy",
+        "Other"
+      ],
+      "source_wikitext": "{{buy\n| name=Play! - Escape Room | alt= | url=https://elotarsasjatek.hu/ | email=\n| address= VII. Rózsa utca 18/b | lat= | long= | directions=\n| phone= +36 20 325 7315 | tollfree=\n| hours= | price=\n| wikidata=\n| lastedit=2026-01-17\n| content=Escape rooms with immersive adventure.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Erzsébet körút 9-11",
+        "alt": "New York Kávéház",
+        "content": "This is the complete opposite of Buda's Ruszwurm: absolutely over the top ornate, shiny, dazzling. The New York has been a writer's haven for years -- before World War II writers would often come to \"work\" first thing in the morning, buy some coffee and write in the café all day until it was time to go home. This café was rammed by a Russian tank in the 1956 Hungarian uprising, and the damage has still not been repaired! The Russians knew what would sting the most: damaging a popular coffee house. A lengthy renovation was completed in 2006 and it's now back in business.",
+        "directions": "'Blaha Lujza tér'",
+        "email": "newyorkcafe@budapest.boscolo.com",
+        "hours": "9AM-Midnight",
+        "lat": "47.49850",
+        "long": "19.07061",
+        "name": "New York Café",
+        "phone": "+36 1 322-1648",
+        "price": "Snacks €11, soups €7, main course €14-18, cafes: €3-4, tea €6",
+        "tollfree": "",
+        "url": "http://www.newyorkcafe.hu/"
+      },
+      "kind": "eat",
+      "price": "Snacks €11, soups €7, main course €14-18, cafes: €3-4, tea €6",
+      "raw_fields": {
+        "address": "Erzsébet körút 9-11",
+        "alt": "New York Kávéház",
+        "content": "This is the complete opposite of [[Budapest/Buda#Eat|Buda]]'s Ruszwurm: absolutely over the top ornate, shiny, dazzling. The New York has been a writer's haven for years -- before World War II writers would often come to \"work\" first thing in the morning, buy some coffee and write in the café all day until it was time to go home. This café was rammed by a Russian tank in the 1956 Hungarian uprising, and the damage has still not been repaired! The Russians knew what would sting the most: damaging a popular coffee house. A lengthy renovation was completed in 2006 and it's now back in business.",
+        "directions": "[[File:Budapest M2 Metro.svg|30px]] 'Blaha Lujza tér'",
+        "email": "newyorkcafe@budapest.boscolo.com",
+        "hours": "9AM-Midnight",
+        "lat": "47.49850",
+        "long": "19.07061",
+        "name": "New York Café",
+        "phone": "+36 1 322-1648",
+        "price": "Snacks €11, soups €7, main course €14-18, cafes: €3-4, tea €6",
+        "tollfree": "",
+        "url": "http://www.newyorkcafe.hu/"
+      },
+      "section_path": [
+        "Eat",
+        "Coffeehouses"
+      ],
+      "source_wikitext": "{{eat\n| name=New York Café | alt=New York Kávéház | url=http://www.newyorkcafe.hu/ | email=newyorkcafe@budapest.boscolo.com\n| address=Erzsébet körút 9-11 | lat=47.49850 | long=19.07061 | directions=[[File:Budapest M2 Metro.svg|30px]] 'Blaha Lujza tér'\n| phone=+36 1 322-1648 | tollfree=\n| hours=9AM-Midnight | price=Snacks €11, soups €7, main course €14-18, cafes: €3-4, tea €6\n| content=This is the complete opposite of [[Budapest/Buda#Eat|Buda]]'s Ruszwurm: absolutely over the top ornate, shiny, dazzling. The New York has been a writer's haven for years -- before World War II writers would often come to \"work\" first thing in the morning, buy some coffee and write in the café all day until it was time to go home. This café was rammed by a Russian tank in the 1956 Hungarian uprising, and the damage has still not been repaired! The Russians knew what would sting the most: damaging a popular coffee house. A lengthy renovation was completed in 2006 and it's now back in business.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Király utca 59/B.",
+        "alt": "Magdalena Merlo Étterem",
+        "content": "Nice interior and good-looking visitors are promising enough to give it a try.",
+        "directions": "'Oktogon'. Near Academy of Music",
+        "email": "info@magdalenamerlo.hu",
+        "fax": "",
+        "hours": "Daily 10:00-24:00",
+        "lat": "47.50264",
+        "long": "19.06433",
+        "name": "Magdalena Merlo restaurant",
+        "phone": "+36 1 322-3278",
+        "price": "mains are under €15 (2014)",
+        "tollfree": "",
+        "url": "http://www.magdalenamerlo.hu"
+      },
+      "kind": "eat",
+      "price": "mains are under €15 (2014)",
+      "raw_fields": {
+        "address": "Király utca 59/B.",
+        "alt": "Magdalena Merlo Étterem",
+        "content": "Nice interior and good-looking visitors are promising enough to give it a try.",
+        "directions": "[[File:Budapest M1 Metro.svg|30px]] 'Oktogon'. Near Academy of Music",
+        "email": "info@magdalenamerlo.hu",
+        "fax": "",
+        "hours": "Daily 10:00-24:00",
+        "lat": "47.50264",
+        "long": "19.06433",
+        "name": "Magdalena Merlo restaurant",
+        "phone": "+36 1 322-3278",
+        "price": "mains are under €15 (2014)",
+        "tollfree": "",
+        "url": "http://www.magdalenamerlo.hu"
+      },
+      "section_path": [
+        "Eat",
+        "Restaurants",
+        "Mid-range"
+      ],
+      "source_wikitext": "{{eat\n| name=Magdalena Merlo restaurant | alt=Magdalena Merlo Étterem | url=http://www.magdalenamerlo.hu | email=info@magdalenamerlo.hu\n| address=Király utca 59/B. | lat=47.50264 | long=19.06433 | directions=[[File:Budapest M1 Metro.svg|30px]] 'Oktogon'. Near Academy of Music\n| phone=+36 1 322-3278 | tollfree= | fax=\n| hours=Daily 10:00-24:00 | price=mains are under €15 (2014)\n| content=Nice interior and good-looking visitors are promising enough to give it a try.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Dohány utca 40.",
+        "alt": "",
+        "content": "Italian restaurant. Pizzas",
+        "directions": "'Astoria', tram 47, 48, 49, trolley 72, 74 or bus 5, 7, 8E, 9, 107, 108E, 110, 112, 133E",
+        "email": "",
+        "fax": "",
+        "hours": "Daily 12:00–23:30",
+        "lat": "47.49663",
+        "long": "19.0663",
+        "name": "Ristorante Il Terzo Cerchio",
+        "phone": "+36 1-354-0788",
+        "price": "Starters, soups, salads, pastas, mains, desserts: Ft2500/1300-2500/2200/2000-3300/2200-5000/1000-1200",
+        "url": "http://www.ilterzocerchio.hu/"
+      },
+      "kind": "eat",
+      "price": "Starters, soups, salads, pastas, mains, desserts: Ft2500/1300-2500/2200/2000-3300/2200-5000/1000-1200",
+      "raw_fields": {
+        "address": "VII. Dohány utca 40.",
+        "alt": "",
+        "content": "Italian restaurant. Pizzas",
+        "directions": "[[File:Budapest M2 Metro.svg|30px]] 'Astoria', tram 47, 48, 49, trolley 72, 74 or bus 5, 7, 8E, 9, 107, 108E, 110, 112, 133E",
+        "email": "",
+        "fax": "",
+        "hours": "Daily 12:00–23:30",
+        "lat": "47.49663",
+        "long": "19.0663",
+        "name": "Ristorante Il Terzo Cerchio",
+        "phone": "+36 1-354-0788",
+        "price": "Starters, soups, salads, pastas, mains, desserts: Ft2500/1300-2500/2200/2000-3300/2200-5000/1000-1200",
+        "url": "http://www.ilterzocerchio.hu/"
+      },
+      "section_path": [
+        "Eat",
+        "Restaurants",
+        "Splurge"
+      ],
+      "source_wikitext": "{{eat\n| name=Ristorante Il Terzo Cerchio | alt= | url=http://www.ilterzocerchio.hu/ | email=\n| address=VII. Dohány utca 40.| lat=47.49663 | long=19.0663 | directions=[[File:Budapest M2 Metro.svg|30px]] 'Astoria', tram 47, 48, 49, trolley 72, 74 or bus 5, 7, 8E, 9, 107, 108E, 110, 112, 133E | phone=+36 1-354-0788 | fax=\n| hours=Daily 12:00–23:30 | price= Starters, soups, salads, pastas, mains, desserts: Ft2500/1300-2500/2200/2000-3300/2200-5000/1000-1200 | content=Italian restaurant. Pizzas\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Dob utca 35",
+        "alt": "",
+        "content": "Features classic Hungarian food, but Kosher.",
+        "directions": "",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lat": "",
+        "long": "",
+        "name": "Hanna's Kosher Kitchen",
+        "phone": "+361 342-1072",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "eat",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Dob utca 35",
+        "alt": "",
+        "content": "Features classic Hungarian food, but Kosher.",
+        "directions": "",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lat": "",
+        "long": "",
+        "name": "Hanna's Kosher Kitchen",
+        "phone": "+361 342-1072",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "Eat",
+        "Kosher"
+      ],
+      "source_wikitext": "{{eat\n| name=Hanna's Kosher Kitchen | alt= | url= | email=\n| address=VII. Dob utca 35 | lat= | long= | directions=\n| phone=+361 342-1072 | tollfree= | fax=\n| hours= | price=\n| content=Features classic Hungarian food, but Kosher.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Dohány utca",
+        "alt": "",
+        "content": "",
+        "directions": "next to the big Dohány Temple",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lat": "",
+        "long": "",
+        "name": "Kinor David",
+        "phone": "+36 1 413-7304 or +36 1 413-7305",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "eat",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Dohány utca",
+        "alt": "",
+        "content": "",
+        "directions": "next to the big Dohány Temple",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lat": "",
+        "long": "",
+        "name": "Kinor David",
+        "phone": "+36 1 413-7304 or +36 1 413-7305",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "Eat",
+        "Kosher"
+      ],
+      "source_wikitext": "{{eat\n| name=Kinor David | alt= | url= | email=\n| address=VII. Dohány utca | lat= | long= | directions=next to the big Dohány Temple\n| phone=+36 1 413-7304 or +36 1 413-7305 | tollfree= | fax=\n| hours= | price=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "1072 Budapest, VII. Nagydiófa u. 27",
+        "alt": "",
+        "content": "",
+        "directions": "next to King's Hotel",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lat": "",
+        "long": "",
+        "name": "Salamon glatt kosher restaurant",
+        "phone": "+36 1 413-1487, +36 1 413-1488, +36 30 743 6938 (Cell), +36 20 966 6160 (Cell)",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "eat",
+      "price": null,
+      "raw_fields": {
+        "address": "1072 Budapest, VII. Nagydiófa u. 27",
+        "alt": "",
+        "content": "",
+        "directions": "next to King's Hotel",
+        "email": "",
+        "fax": "",
+        "hours": "",
+        "lat": "",
+        "long": "",
+        "name": "Salamon glatt kosher restaurant",
+        "phone": "+36 1 413-1487, +36 1 413-1488, +36 30 743 6938 (Cell), +36 20 966 6160 (Cell)",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "Eat",
+        "Kosher"
+      ],
+      "source_wikitext": "{{eat\n| name=Salamon glatt kosher restaurant | alt= | url= | email=\n| address=1072 Budapest, VII. Nagydiófa u. 27 | lat= | long= | directions=next to King's Hotel\n| phone=+36 1 413-1487, +36 1 413-1488, +36 30 743 6938 (Cell), +36 20 966 6160 (Cell) | tollfree= | fax=\n| hours= | price=\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Kazinczy utca 14.",
+        "content": "Apart from the huge ruin-like bar/club/cinema that is frequented by Hungarians and foreigners, \"Szimpla\" is also the name of a project to support alternative culture on a profit oriented basis. The place is definitely worth visiting: good atmosphere, good music, great people and a very interesting location.",
+        "directions": "'Astoria', or bus 5, 7, 8E, 107, 108E, 110, 112, 133E to stop to stop Uránia",
+        "email": "szimpla@szimpla.hu",
+        "hours": "",
+        "lat": "47.49698",
+        "long": "19.06339",
+        "name": "Szimpla Kert/Mozi",
+        "phone": "",
+        "price": "Hungarian pizzas from the oven: Ft600, snacks Ft780, salad Ft880, warm sandwiches Ft850, vegetarian warm sandwiches Ft800, hamburger (giant) Ft1200. Hotdog Ft600, fried onion rings Ft600, French fries Ft650. Ratatouille with sausage Ft850, Chicken liver Ft850, sausage Ft850",
+        "url": "http://www.szimpla.hu/budapest/home"
+      },
+      "kind": "drink",
+      "price": "Hungarian pizzas from the oven: Ft600, snacks Ft780, salad Ft880, warm sandwiches Ft850, vegetarian warm sandwiches Ft800, hamburger (giant) Ft1200. Hotdog Ft600, fried onion rings Ft600, French fries Ft650. Ratatouille with sausage Ft850, Chicken liver Ft850, sausage Ft850",
+      "raw_fields": {
+        "address": "VII. Kazinczy utca 14.",
+        "content": "Apart from the huge ruin-like bar/club/cinema that is frequented by Hungarians and foreigners, \"Szimpla\" is also the name of a project to support alternative culture on a profit oriented basis. The place is definitely worth visiting: good atmosphere, good music, great people and a very interesting location.",
+        "directions": "[[File:Budapest M2 Metro.svg|30px]] 'Astoria', or bus 5, 7, 8E, 107, 108E, 110, 112, 133E to stop to stop Uránia",
+        "email": "szimpla@szimpla.hu",
+        "hours": "",
+        "lat": "47.49698",
+        "long": "19.06339",
+        "name": "Szimpla Kert/Mozi",
+        "phone": "",
+        "price": "Hungarian pizzas from the oven: Ft600, snacks Ft780, salad Ft880, warm sandwiches Ft850, vegetarian warm sandwiches Ft800, hamburger (giant) Ft1200. Hotdog Ft600, fried onion rings Ft600, French fries Ft650. Ratatouille with sausage Ft850, Chicken liver Ft850, sausage Ft850",
+        "url": "http://www.szimpla.hu/budapest/home"
+      },
+      "section_path": [
+        "Drink"
+      ],
+      "source_wikitext": "{{drink | name=Szimpla Kert/Mozi | url=http://www.szimpla.hu/budapest/home | email=szimpla@szimpla.hu | address=VII. Kazinczy utca 14. | lat=47.49698 | long=19.06339 | directions=[[File:Budapest M2 Metro.svg|30px]] 'Astoria', or bus 5, 7, 8E, 107, 108E, 110, 112, 133E to stop to stop Uránia | phone= | hours= | price=Hungarian pizzas from the oven: Ft600, snacks Ft780, salad Ft880, warm sandwiches Ft850, vegetarian warm sandwiches Ft800, hamburger (giant) Ft1200. Hotdog Ft600, fried onion rings Ft600, French fries Ft650. Ratatouille with sausage Ft850, Chicken liver Ft850, sausage Ft850 | content=Apart from the huge ruin-like bar/club/cinema that is frequented by Hungarians and foreigners, \"Szimpla\" is also the name of a project to support alternative culture on a profit oriented basis. The place is definitely worth visiting: good atmosphere, good music, great people and a very interesting location.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Wesselényi utca 18",
+        "alt": "",
+        "content": "Another place to go out. By day it's a cafe in the old Ghetto; close to the Shul, but by night it is a strangely unique bar for dancing and enjoying Budapest! Check out this real Hungarian place.",
+        "directions": "'Astoria', or bus 5, 7, 8E, 107, 108E, 110, 112, 133E to stop 'Uránia'",
+        "email": "szoda@vnet.hu",
+        "hours": "",
+        "lat": "47.49738",
+        "long": "19.06251",
+        "name": "Szóda",
+        "phone": "+36 1 461-0007",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "kind": "drink",
+      "price": null,
+      "raw_fields": {
+        "address": "Wesselényi utca 18",
+        "alt": "",
+        "content": "Another place to go out. By day it's a cafe in the old Ghetto; close to the Shul, but by night it is a strangely unique bar for dancing and enjoying Budapest! Check out this real Hungarian place.",
+        "directions": "[[File:Budapest M2 Metro.svg|30px]] 'Astoria', or bus 5, 7, 8E, 107, 108E, 110, 112, 133E to stop 'Uránia'",
+        "email": "szoda@vnet.hu",
+        "hours": "",
+        "lat": "47.49738",
+        "long": "19.06251",
+        "name": "Szóda",
+        "phone": "+36 1 461-0007",
+        "price": "",
+        "tollfree": "",
+        "url": ""
+      },
+      "section_path": [
+        "Drink"
+      ],
+      "source_wikitext": "{{drink\n| name=Szóda | alt= | url= | email=szoda@vnet.hu\n| address=Wesselényi utca 18 | lat=47.49738 | long=19.06251 | directions=[[File:Budapest M2 Metro.svg|30px]] 'Astoria', or bus 5, 7, 8E, 107, 108E, 110, 112, 133E to stop 'Uránia'\n| phone=+36 1 461-0007 | tollfree=\n| hours= | price=\n| content=Another place to go out. By day it's a cafe in the old Ghetto; close to the Shul, but by night it is a strangely unique bar for dancing and enjoying Budapest! Check out this real Hungarian place.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Nyár utca 6.",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "Very clean and well maintained.",
+        "directions": "Off Rakoczi út, 300 m from Blaha Lujza tér metro station",
+        "email": "",
+        "fax": "",
+        "lastedit": "2018-03-07",
+        "lat": "47.49705",
+        "long": "19.06626",
+        "name": "Marco Polo Hostel",
+        "phone": "+36 1 413 2555",
+        "price": "Single €33-40, douboe €40-48, 12-bed dorm €12-14",
+        "tollfree": "",
+        "url": "http://www.marcopolohostel.com"
+      },
+      "kind": "sleep",
+      "price": "Single €33-40, douboe €40-48, 12-bed dorm €12-14",
+      "raw_fields": {
+        "address": "VII. Nyár utca 6.",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "Very clean and well maintained.",
+        "directions": "Off Rakoczi út, 300 m from Blaha Lujza tér metro station",
+        "email": "",
+        "fax": "",
+        "lastedit": "2018-03-07",
+        "lat": "47.49705",
+        "long": "19.06626",
+        "name": "Marco Polo Hostel",
+        "phone": "+36 1 413 2555",
+        "price": "Single €33-40, douboe €40-48, 12-bed dorm €12-14",
+        "tollfree": "",
+        "url": "http://www.marcopolohostel.com"
+      },
+      "section_path": [
+        "Sleep",
+        "Budget"
+      ],
+      "source_wikitext": "{{sleep\n| name=Marco Polo Hostel | alt= | url=http://www.marcopolohostel.com | email=\n| address=VII. Nyár utca 6. | lat=47.49705 | long=19.06626 | directions=Off Rakoczi út, 300 m from Blaha Lujza tér metro station\n| phone=+36 1 413 2555 | tollfree= | fax=\n| checkin= | checkout= | price=Single €33-40, douboe €40-48, 12-bed dorm €12-14\n| lastedit=2018-03-07\n| content=Very clean and well maintained.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Ferenciek tere 2",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "Clean hostel with friendly English-speaking 24-hour reception. Free coffee, tea, WiFi, computers. Shared kitchen. Dorms and private rooms with and without ensuite bath.",
+        "directions": "",
+        "email": "reservation@mavericklodges.com",
+        "fax": "+36 1 7004598",
+        "lastedit": "2019-12-07",
+        "lat": "",
+        "long": "",
+        "name": "Maverick Hostel & Ensuites",
+        "phone": "+36 1 2673166",
+        "price": "Dorm from €12",
+        "tollfree": "",
+        "url": "https://mavericklodges.com/en/hostel-budapest"
+      },
+      "kind": "sleep",
+      "price": "Dorm from €12",
+      "raw_fields": {
+        "address": "Ferenciek tere 2",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "Clean hostel with friendly English-speaking 24-hour reception. Free coffee, tea, WiFi, computers. Shared kitchen. Dorms and private rooms with and without ensuite bath.",
+        "directions": "",
+        "email": "reservation@mavericklodges.com",
+        "fax": "+36 1 7004598",
+        "lastedit": "2019-12-07",
+        "lat": "",
+        "long": "",
+        "name": "Maverick Hostel & Ensuites",
+        "phone": "+36 1 2673166",
+        "price": "Dorm from €12",
+        "tollfree": "",
+        "url": "https://mavericklodges.com/en/hostel-budapest"
+      },
+      "section_path": [
+        "Sleep",
+        "Budget"
+      ],
+      "source_wikitext": "{{sleep\n| name=Maverick Hostel & Ensuites\n| alt=\n| url=https://mavericklodges.com/en/hostel-budapest\n| email=reservation@mavericklodges.com\n| address=Ferenciek tere 2\n| lat=\n| long=\n| directions=\n| phone=+36 1 2673166\n| tollfree=\n| fax=+36 1 7004598\n| checkin=\n| checkout=\n| price=Dorm from €12\n| lastedit=2019-12-07\n| content=Clean hostel with friendly English-speaking 24-hour reception. Free coffee, tea, WiFi, computers. Shared kitchen. Dorms and private rooms with and without ensuite bath.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Kazinczy utca 24-26",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "Clean hostel with friendly English-speaking 24-hour reception. Free coffee, tea, WiFi, computers. Shared kitchen. Dorms and private rooms with and without ensuite bath.",
+        "directions": "",
+        "email": "reservation@mavericklodges.com",
+        "fax": "+36 1 7004598",
+        "lastedit": "2019-12-07",
+        "lat": "",
+        "long": "",
+        "name": "Maverick City Lodge",
+        "phone": "+36 1 7931605",
+        "price": "Dorm from €12",
+        "tollfree": "",
+        "url": "https://mavericklodges.com/en/city-lodge-budapest-hostel"
+      },
+      "kind": "sleep",
+      "price": "Dorm from €12",
+      "raw_fields": {
+        "address": "Kazinczy utca 24-26",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "Clean hostel with friendly English-speaking 24-hour reception. Free coffee, tea, WiFi, computers. Shared kitchen. Dorms and private rooms with and without ensuite bath.",
+        "directions": "",
+        "email": "reservation@mavericklodges.com",
+        "fax": "+36 1 7004598",
+        "lastedit": "2019-12-07",
+        "lat": "",
+        "long": "",
+        "name": "Maverick City Lodge",
+        "phone": "+36 1 7931605",
+        "price": "Dorm from €12",
+        "tollfree": "",
+        "url": "https://mavericklodges.com/en/city-lodge-budapest-hostel"
+      },
+      "section_path": [
+        "Sleep",
+        "Budget"
+      ],
+      "source_wikitext": "{{sleep\n| name=Maverick City Lodge\n| alt=\n| url=https://mavericklodges.com/en/city-lodge-budapest-hostel\n| email=reservation@mavericklodges.com\n| address=Kazinczy utca 24-26\n| lat=\n| long=\n| directions=\n| phone=+36 1 7931605\n| tollfree=\n| fax=+36 1 7004598\n| checkin=\n| checkout=\n| price=Dorm from €12\n| lastedit=2019-12-07\n| content=Clean hostel with friendly English-speaking 24-hour reception. Free coffee, tea, WiFi, computers. Shared kitchen. Dorms and private rooms with and without ensuite bath.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Akácfa utca 1-3.",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "Slabby facade, standard 3-star Ibis accommodation within.",
+        "directions": "near Blaha Lujza tér metro station",
+        "email": "",
+        "lastedit": "2018-03-07",
+        "lat": "47.4973002",
+        "long": "19.0695303",
+        "name": "Ibis Budapest City",
+        "phone": "+36 1 478 3650",
+        "price": "Doubles €80",
+        "tollfree": "",
+        "url": "https://all.accor.com/hotel/1681/index.en.shtml"
+      },
+      "kind": "sleep",
+      "price": "Doubles €80",
+      "raw_fields": {
+        "address": "Akácfa utca 1-3.",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "Slabby facade, standard 3-star Ibis accommodation within.",
+        "directions": "near Blaha Lujza tér metro station",
+        "email": "",
+        "lastedit": "2018-03-07",
+        "lat": "47.4973002",
+        "long": "19.0695303",
+        "name": "Ibis Budapest City",
+        "phone": "+36 1 478 3650",
+        "price": "Doubles €80",
+        "tollfree": "",
+        "url": "https://all.accor.com/hotel/1681/index.en.shtml"
+      },
+      "section_path": [
+        "Sleep",
+        "Mid-range"
+      ],
+      "source_wikitext": "{{sleep\n| name=Ibis Budapest City | alt= | url=https://all.accor.com/hotel/1681/index.en.shtml | email=\n| address=Akácfa utca 1-3. | lat=47.4973002 | long=19.0695303 | directions=near Blaha Lujza tér metro station\n| phone=+36 1 478 3650 | tollfree=\n| checkin= | checkout= | price=Doubles €80\n| lastedit=2018-03-07\n| content=Slabby facade, standard 3-star Ibis accommodation within.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Nagy Diófa utca 25-27.",
+        "alt": "",
+        "checkin": "11:00",
+        "checkout": "15:00",
+        "content": "Three star with 79 rooms in the heart of the Ghetto.",
+        "directions": "300 m NW of Blaha Lujza tér metro station",
+        "email": "reservation@kingshotel.hu",
+        "fax": "+36 1 352 7696",
+        "lastedit": "2018-03-07",
+        "lat": "47.49835",
+        "long": "19.06430",
+        "name": "King's Hotel",
+        "phone": "+36 1 352 7675",
+        "price": "Doubles with breakfast €60/70",
+        "tollfree": "",
+        "url": "http://www.kingshotel.hu/"
+      },
+      "kind": "sleep",
+      "price": "Doubles with breakfast €60/70",
+      "raw_fields": {
+        "address": "VII. Nagy Diófa utca 25-27.",
+        "alt": "",
+        "checkin": "11:00",
+        "checkout": "15:00",
+        "content": "Three star with 79 rooms in the heart of the Ghetto.",
+        "directions": "300 m NW of Blaha Lujza tér metro station",
+        "email": "reservation@kingshotel.hu",
+        "fax": "+36 1 352 7696",
+        "lastedit": "2018-03-07",
+        "lat": "47.49835",
+        "long": "19.06430",
+        "name": "King's Hotel",
+        "phone": "+36 1 352 7675",
+        "price": "Doubles with breakfast €60/70",
+        "tollfree": "",
+        "url": "http://www.kingshotel.hu/"
+      },
+      "section_path": [
+        "Sleep",
+        "Mid-range"
+      ],
+      "source_wikitext": "{{sleep\n| name=King's Hotel | alt= | url=http://www.kingshotel.hu/ | email=reservation@kingshotel.hu\n| address=VII. Nagy Diófa utca 25-27. | lat=47.49835 | long=19.06430 | directions=300 m NW of Blaha Lujza tér metro station\n| phone=+36 1 352 7675 | tollfree= | fax=+36 1 352 7696\n| checkin=11:00 | checkout=15:00 | price=Doubles with breakfast €60/70\n| lastedit=2018-03-07\n| content=Three star with 79 rooms in the heart of the Ghetto.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Erzsébet körút 43.",
+        "alt": "formerly Grand Hotel Royal",
+        "checkin": "",
+        "checkout": "",
+        "content": "This 19th C 5-star has reverted to its old name of \"Corinthia\". Inside, the Royal Spa has been beautifully restored to its original splendour - see also 'do' chapter",
+        "directions": "200 m SE of Oktogon metro station",
+        "email": "budapest@corinthia.com",
+        "fax": "+36 1 479 4333",
+        "image": "",
+        "lastedit": "2018-03-07",
+        "lat": "47.50269",
+        "long": "19.06672",
+        "name": "Corinthia Hotel",
+        "phone": "+36 1 479 4000",
+        "price": "Double from €200",
+        "tollfree": "",
+        "url": "http://www.corinthia.com/hotels/budapest/",
+        "wikidata": "Q16972971",
+        "wikipedia": "Corinthia Hotel Budapest"
+      },
+      "kind": "sleep",
+      "price": "Double from €200",
+      "raw_fields": {
+        "address": "Erzsébet körút 43.",
+        "alt": "formerly Grand Hotel Royal",
+        "checkin": "",
+        "checkout": "",
+        "content": "This 19th C 5-star has reverted to its old name of \"Corinthia\". Inside, the Royal Spa has been beautifully restored to its original splendour - see also [[Budapest/Pest#Do|'do' chapter]]",
+        "directions": "200 m SE of Oktogon metro station",
+        "email": "budapest@corinthia.com",
+        "fax": "+36 1 479 4333",
+        "image": "",
+        "lastedit": "2018-03-07",
+        "lat": "47.50269",
+        "long": "19.06672",
+        "name": "Corinthia Hotel",
+        "phone": "+36 1 479 4000",
+        "price": "Double from €200",
+        "tollfree": "",
+        "url": "http://www.corinthia.com/hotels/budapest/",
+        "wikidata": "Q16972971",
+        "wikipedia": "Corinthia Hotel Budapest"
+      },
+      "section_path": [
+        "Sleep",
+        "Splurge"
+      ],
+      "source_wikitext": "{{sleep | name=Corinthia Hotel | alt=formerly Grand Hotel Royal | url=http://www.corinthia.com/hotels/budapest/ | email=budapest@corinthia.com | address=Erzsébet körút 43. | lat=47.50269 | long=19.06672 | directions=200 m SE of Oktogon metro station | phone=+36 1 479 4000 | tollfree= | fax=+36 1 479 4333 | checkin= | checkout= | price=Double from €200 | wikidata=Q16972971 | wikipedia=Corinthia Hotel Budapest | image= | lastedit=2018-03-07 | content=This 19th C 5-star has reverted to its old name of \"Corinthia\". Inside, the Royal Spa has been beautifully restored to its original splendour - see also [[Budapest/Pest#Do|'do' chapter]]\n}}"
+    },
+    {
+      "fields": {
+        "address": "Erzsebet körút 9-11.",
+        "alt": "New York Café, New York Palota",
+        "checkin": "",
+        "checkout": "",
+        "content": "The Boscolo, a part of Marriott's Autograph Collection, occupies the building of the historic New York Hotel - and is just as opulent on the inside as it is on the outside. One of Budapest's highest-end hotels, it is luxurious and tasteful - and has prices to match that standard.",
+        "directions": "150 m N of Blaha Lujza tér metro station",
+        "email": "reservation@budapest.boscolo.com",
+        "fax": "+36 1 886 6192",
+        "image": "New-york-kavehaz-budapest-2.jpg",
+        "lastedit": "2018-03-07",
+        "lat": "47.4987",
+        "long": "19.0705",
+        "name": "Boscolo Budapest, Autograph Collection",
+        "phone": "+36 1 886 6111, +36 1 886 6145",
+        "price": "Classic/Superior/Exclusive Room €136/180/200; Junior Suite/Executive Suite/Presidential Suite €383/595/3000",
+        "tollfree": "+800 8099 8099",
+        "url": "http://budapest.boscolohotels.com/",
+        "wikidata": "Q717739",
+        "wikipedia": "Boscolo Budapest Hotel"
+      },
+      "kind": "sleep",
+      "price": "Classic/Superior/Exclusive Room €136/180/200; Junior Suite/Executive Suite/Presidential Suite €383/595/3000",
+      "raw_fields": {
+        "address": "Erzsebet körút 9-11.",
+        "alt": "New York Café, New York Palota",
+        "checkin": "",
+        "checkout": "",
+        "content": "The Boscolo, a part of Marriott's Autograph Collection, occupies the building of the historic New York Hotel - and is just as opulent on the inside as it is on the outside. One of Budapest's highest-end hotels, it is luxurious and tasteful - and has prices to match that standard.",
+        "directions": "150 m N of Blaha Lujza tér metro station",
+        "email": "reservation@budapest.boscolo.com",
+        "fax": "+36 1 886 6192",
+        "image": "New-york-kavehaz-budapest-2.jpg",
+        "lastedit": "2018-03-07",
+        "lat": "47.4987",
+        "long": "19.0705",
+        "name": "Boscolo Budapest, Autograph Collection",
+        "phone": "+36 1 886 6111, +36 1 886 6145",
+        "price": "Classic/Superior/Exclusive Room €136/180/200; Junior Suite/Executive Suite/Presidential Suite €383/595/3000",
+        "tollfree": "+800 8099 8099",
+        "url": "http://budapest.boscolohotels.com/",
+        "wikidata": "Q717739",
+        "wikipedia": "Boscolo Budapest Hotel"
+      },
+      "section_path": [
+        "Sleep",
+        "Splurge"
+      ],
+      "source_wikitext": "{{sleep | name=Boscolo Budapest, Autograph Collection | alt=New York Café, New York Palota | url=http://budapest.boscolohotels.com/ | email=reservation@budapest.boscolo.com | address=Erzsebet körút 9-11. | lat=47.4987 | long=19.0705 | directions=150 m N of Blaha Lujza tér metro station | phone=+36 1 886 6111, +36 1 886 6145 | tollfree=+800 8099 8099 | fax=+36 1 886 6192 | checkin= | checkout= | price=Classic/Superior/Exclusive Room €136/180/200; Junior Suite/Executive Suite/Presidential Suite €383/595/3000 | wikidata=Q717739 | wikipedia=Boscolo Budapest Hotel | image=New-york-kavehaz-budapest-2.jpg | lastedit=2018-03-07 | content=The Boscolo, a part of Marriott's Autograph Collection, occupies the building of the historic New York Hotel - and is just as opulent on the inside as it is on the outside. One of Budapest's highest-end hotels, it is luxurious and tasteful - and has prices to match that standard.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Dob utca 86.",
+        "alt": "Felnőtt orvosi ügyelet",
+        "content": "In urgent cases, call the 112 number. Paramedics direct telephone number: 104.",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.50353",
+        "long": "19.07044",
+        "name": "Adult Emergency Medical Service for districts 6th and 7th",
+        "phone": "+36 1 321-0440, +36 1 321-0358",
+        "price": "",
+        "url": "http://7.kerulet.ittlakunk.hu/holmi/legfontosabbak/erzsebetvarosi-24-oras-surgossegi-ambulans-es-kijaro-orvosi-ugyelet"
+      },
+      "kind": "listing",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Dob utca 86.",
+        "alt": "Felnőtt orvosi ügyelet",
+        "content": "In urgent cases, call the 112 number. Paramedics direct telephone number: 104.",
+        "directions": "",
+        "email": "",
+        "hours": "",
+        "image": "",
+        "lat": "47.50353",
+        "long": "19.07044",
+        "name": "Adult Emergency Medical Service for districts 6th and 7th",
+        "phone": "+36 1 321-0440, +36 1 321-0358",
+        "price": "",
+        "url": "http://7.kerulet.ittlakunk.hu/holmi/legfontosabbak/erzsebetvarosi-24-oras-surgossegi-ambulans-es-kijaro-orvosi-ugyelet"
+      },
+      "section_path": [
+        "Cope"
+      ],
+      "source_wikitext": "{{listing | image=\n|name=Adult Emergency Medical Service for districts 6th and 7th |alt=Felnőtt orvosi ügyelet |url=http://7.kerulet.ittlakunk.hu/holmi/legfontosabbak/erzsebetvarosi-24-oras-surgossegi-ambulans-es-kijaro-orvosi-ugyelet |email=|address=VII. Dob utca 86. |lat=47.50353 |long=19.07044 |directions= |phone=+36 1 321-0440, +36 1 321-0358 |hours=|price= |content=In urgent cases, call the 112 number. Paramedics direct telephone number: 104.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Király utca 47.",
+        "alt": "Erzsébetvárosi Gyógyszertár",
+        "content": "",
+        "directions": "M1 Opera and ten min walk or trolley 70, 78 to stop Akácfa utca",
+        "email": "",
+        "hours": "Mon-Fri 08.00–22.00, Sat 08.00–12.00",
+        "image": "",
+        "lat": "47.50148",
+        "long": "19.06252",
+        "name": "Erzsébetváros Pharmacy",
+        "phone": "+36 1 342-0112",
+        "price": "",
+        "url": "http://erzsebetvarosi-budapest-vi.gyongypatikak.hu/"
+      },
+      "kind": "listing",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Király utca 47.",
+        "alt": "Erzsébetvárosi Gyógyszertár",
+        "content": "",
+        "directions": "M1 Opera and ten min walk or trolley 70, 78 to stop Akácfa utca",
+        "email": "",
+        "hours": "Mon-Fri 08.00–22.00, Sat 08.00–12.00",
+        "image": "",
+        "lat": "47.50148",
+        "long": "19.06252",
+        "name": "Erzsébetváros Pharmacy",
+        "phone": "+36 1 342-0112",
+        "price": "",
+        "url": "http://erzsebetvarosi-budapest-vi.gyongypatikak.hu/"
+      },
+      "section_path": [
+        "Cope",
+        "Pharmacies"
+      ],
+      "source_wikitext": "{{listing|image=|name=Erzsébetváros Pharmacy|alt=Erzsébetvárosi Gyógyszertár|url=http://erzsebetvarosi-budapest-vi.gyongypatikak.hu/|email=|address=VII. Király utca 47.|lat=47.50148|long=19.06252|directions=M1 Opera and ten min walk or trolley 70, 78 to stop Akácfa utca|phone=+36 1 342-0112|hours=Mon-Fri 08.00–22.00, Sat 08.00–12.00|price=|content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Rottenbiller utca 10.",
+        "alt": "Fővárosi Szabó Ervin Könyvtár",
+        "content": "Famous for its (rock) music CD collection. Services: CD rental, rental CD-ROM, DVD rental, foreign language documents, internet access, computer use, WiFi.",
+        "directions": "'Keleti pályaudvar'",
+        "email": "fszek0702@fszek.hu",
+        "hours": "Mon Wed Fri 13.00-19.00, Tue Thu 10.00-16.00",
+        "image": "",
+        "lat": "47.50089",
+        "long": "19.07793",
+        "name": "Szabó Ervin Library, Rottenbiller branch",
+        "phone": "+36 1 342-5362",
+        "price": "",
+        "url": "http://www.fszek.hu/?tPath=/konyvtaraink/eszak-pesti_regio/rottenbiller_u__10_"
+      },
+      "kind": "listing",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Rottenbiller utca 10.",
+        "alt": "Fővárosi Szabó Ervin Könyvtár",
+        "content": "Famous for its (rock) music CD collection. Services: CD rental, rental CD-ROM, DVD rental, foreign language documents, internet access, computer use, WiFi.",
+        "directions": "[[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar'",
+        "email": "fszek0702@fszek.hu",
+        "hours": "Mon Wed Fri 13.00-19.00, Tue Thu 10.00-16.00",
+        "image": "",
+        "lat": "47.50089",
+        "long": "19.07793",
+        "name": "Szabó Ervin Library, Rottenbiller branch",
+        "phone": "+36 1 342-5362",
+        "price": "",
+        "url": "http://www.fszek.hu/?tPath=/konyvtaraink/eszak-pesti_regio/rottenbiller_u__10_"
+      },
+      "section_path": [
+        "Connect",
+        "Internet"
+      ],
+      "source_wikitext": "{{listing | image=\n|name=Szabó Ervin Library, Rottenbiller branch |alt=Fővárosi Szabó Ervin Könyvtár |url=http://www.fszek.hu/?tPath=/konyvtaraink/eszak-pesti_regio/rottenbiller_u__10_ |email=fszek0702@fszek.hu|address=VII. Rottenbiller utca 10. |lat=47.50089 |long=19.07793 |directions=[[File:Budapest M2 Metro.svg|30px]] [[File:Budapest M4 Metro.svg|30px]] 'Keleti pályaudvar' |phone=+36 1 342-5362 |hours=Mon Wed Fri 13.00-19.00, Tue Thu 10.00-16.00|price= |content=Famous for its (rock) music CD collection. Services: CD rental, rental CD-ROM, DVD rental, foreign language documents, internet access, computer use, WiFi.\n}}"
+    },
+    {
+      "fields": {
+        "address": "VII. Hársfa utca 47.",
+        "alt": "Magyar Posta",
+        "content": "Located at Stamp Museum - More units in district 7th: Városligeti fasor 1. (M-F 08:00-15:30), Damjanich utca 58., at City Park (M-F 08:00-15:30)",
+        "directions": "Tram 4, 6 to stop 'Király utca / Erzsébet körút'",
+        "email": "ugyfelszolgalat@posta.hu",
+        "fax": "+36 1 4131202",
+        "hours": "Mon-Fri 08:00-18:00",
+        "lat": "47.50232",
+        "long": "19.06880",
+        "name": "Post Office",
+        "phone": "+36 1 3422592",
+        "price": "",
+        "url": "http://posta.hu/"
+      },
+      "kind": "listing",
+      "price": null,
+      "raw_fields": {
+        "address": "VII. Hársfa utca 47.",
+        "alt": "Magyar Posta",
+        "content": "Located at Stamp Museum - More units in district 7th: Városligeti fasor 1. (M-F 08:00-15:30), Damjanich utca 58., at City Park (M-F 08:00-15:30)",
+        "directions": "Tram 4, 6 to stop 'Király utca / Erzsébet körút'",
+        "email": "ugyfelszolgalat@posta.hu",
+        "fax": "+36 1 4131202",
+        "hours": "Mon-Fri 08:00-18:00",
+        "lat": "47.50232",
+        "long": "19.06880",
+        "name": "Post Office",
+        "phone": "+36 1 3422592",
+        "price": "",
+        "url": "http://posta.hu/"
+      },
+      "section_path": [
+        "Connect",
+        "Post offices"
+      ],
+      "source_wikitext": "{{listing\n|name=Post Office |alt=Magyar Posta |url=http://posta.hu/ |email=ugyfelszolgalat@posta.hu |address=VII. Hársfa utca 47. |lat=47.50232 |long=19.06880 |directions=Tram 4, 6 to stop 'Király utca / Erzsébet körút' |phone=+36 1 3422592 |fax=+36 1 4131202 |hours=Mon-Fri 08:00-18:00 |price=| content=Located at Stamp Museum - More units in district 7th: Városligeti fasor 1. (M-F 08:00-15:30), Damjanich utca 58., at City Park (M-F 08:00-15:30)\n}}"
+    }
+  ],
+  "page_kind": "district",
+  "parser_version": "1.0.1",
+  "provenance": {
+    "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396087&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "attribution": "Budapest/Erzsébetváros — Wikivoyage contributors; see source history for authors.",
+    "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FErzs%C3%A9betv%C3%A1ros&action=history",
+    "license": {
+      "name": "Creative Commons Attribution-Share Alike 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+    "page_id": 137316,
+    "raw_path": "raw/api/8bc3f0553d3fe2c7-684f19e02beb5e476fc0e492c600e614386752a442bbbced0ab2b7e9b48aa97b.json",
+    "raw_sha256": "684f19e02beb5e476fc0e492c600e614386752a442bbbced0ab2b7e9b48aa97b",
+    "retrieved_at": "2026-11-28T23:03:00.562196+00:00",
+    "revision_id": 5396087,
+    "revision_timestamp": "2026-10-19T23:55:31Z",
+    "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396087",
+    "source": "Wikivoyage",
+    "source_url": "https://en.wikivoyage.org/wiki/Budapest/Erzs%C3%A9betv%C3%A1ros",
+    "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+  },
+  "schema_version": 1,
+  "sections": [
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Erzsébetváros (lit. \"Elizabethtown\") is the traditional name of the VII. district of Budapest. The name refers to Empress Elizabeth of Austria and Hungary, popularly known as Sissi. This is the smallest of Budapest's 23 districts, covering only 2 km²."
+        }
+      ],
+      "heading": "Introduction",
+      "level": 0,
+      "path": []
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "The area is full of ornate historic buildings from the 19th century, as well as many of the most famous attractions."
+        }
+      ],
+      "heading": "Understand",
+      "level": 2,
+      "path": [
+        "Understand"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "This area of the Hungarian capital is also known as the Jewish Quarter. It was established as such at the turn of the 19th century, when the Jewish community gathered in this district, along the road leading to the bridge that crosses the Danube. The center of this area became Kiraly Street. Budapest today is home to the largest Jewish community in Central Europe. This area one can find most of Budapest's site's of Jewish cultural heritage, like the \"Synagogue Triangle\". (This was also where in 1944 the Pest Ghetto was built.) At Dohany Street 2. you will find the world's second largest and Europe's largest synagogue, the Dohany Street Synagogue. The site of this building is also the birthplace of Theodor Herzl, Father of Zionism. In the garden is the Martyrs' Cemetery and the Raoul Wallenberg Memorial. Adjacent to the temple is the Jewish Museum."
+        },
+        {
+          "kind": "paragraph",
+          "text": "The second point of the Triangle is the synagogue on Rumbach Street, also known as \"the little synagogue\". The third point is the Kazinczy Street Orthodox Synagogue. This area is home to kosher shops and Budapest's only mikveh (ritual bath). This historic district, as a part of the city's rehabilitation strategy, has looked towards youth culture and tourism. Since 2002 some now very popular cafes, bars and summer music venues opened in buildings that were earlier considered for demolition: the Szimpla, the Gozsdu Mano Klub, or the Koleves (Stone Soup) to name a few. Since then the area, especially Kazinczy Street is not only known for its rich history and cultural heritage, but for its unique cultural present, with \"ruin pubs\", art and design shops, like the Kék Ló (Blue Horse)and Printa graphic design studio which incidentally also function as pubs/cafes. In 2002 this historic neighborhood bordered by Kiraly and Csanyi Street, Klauzal Square, Kisdiofa and Dohany Street and Karoly Boulevard was named the old Jewish Quarter of Pest and was entered into the UNESCO World Heritage Conservation Zone."
+        }
+      ],
+      "heading": "Jewish quarter",
+      "level": 3,
+      "path": [
+        "Understand",
+        "Jewish quarter"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Erzsébetváros City Hall website"
+        }
+      ],
+      "heading": "Local information",
+      "level": 3,
+      "path": [
+        "Understand",
+        "Local information"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Keleti pályaudvar. Eastern Railway Station. Baross tér. 'Keleti pályaudvar'; bus: 5, 7, 7E, 8E, 20E, 30, 30A, 107, 108E, 110, 112, 133E, 230; tram: 24, trolley: 73, 76, 78, 79, 80; night bus: 907, 907A, 908, 908A, 931, 931A, 956, 973, 973A, 990. Station open daily 03:45-24:00, International cash desk in Business Waiting Room daily 06:00–21:15, Luggage storage daily 03:30-23:30, Customer Service Office beside track #9 open daily 04:00-23:30. Keleti, or \"Eastern\" railway station, grew to became Budapest's main railway terminal, handling the vast majority of international train, mostly coming actually from the west. A number of domestic trains also arrive at Keleti, again, mostly from the west. The station is served by both lines M2 and M4 of the Budapest metro. To navigate the rather vast station, you may want to take a look at the station map in PDF."
+        },
+        {
+          "kind": "list_item",
+          "text": "From downtown take M2 metro."
+        }
+      ],
+      "heading": "Get in",
+      "level": 2,
+      "path": [
+        "Get in"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "All area is walkable."
+        },
+        {
+          "kind": "list_item",
+          "text": "Tram 4, 6 crossing the all district."
+        }
+      ],
+      "heading": "Get around",
+      "level": 2,
+      "path": [
+        "Get around"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "On Weekdays almost all part of the area is covered by paid street parking scheme."
+        }
+      ],
+      "heading": "Parking",
+      "level": 3,
+      "path": [
+        "Get around",
+        "Parking"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "See",
+      "level": 2,
+      "path": [
+        "See"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Great Synagogue and the Jewish Museum. Dohány utcai zsinagóga és a Zsidó Múzeum. http://www.dohanystreetsynagogue.hu/. avivtravel@gmail.com. VII. Dohány utca 2-8.. 'Astoria'. +36 1 343-0420. Mar-Oct, Sun-Thu: 10:00-18:00, Fri: 10:00-16:30; Winter 1.5h shorter. Adults: €8, students: €4, Budapest card: €7, for student: €3.5. This synagogue is unique because of its size, and its two onion-shaped domes, which are forty-three meters high. Onion domes are typically found on Catholic churches, and Hungary is a very Catholic country. Perhaps Ludwig Förster, the architect, meant for it to blend in a bit."
+        },
+        {
+          "kind": "list_item",
+          "text": "Kazinczy Street Synagogue. Sasz-Chevra ortodox nagyzsinagóga, Kazinczy utcai zsinagóga. VII. Kazinczy utca 29-31. 'Astoria' or 'Opera'. The city’s Orthodox Jewish congregation decided to build its own independent synagogue in 1909. Late Art Nouveau architecture, built between 1912–13, by the Löffler brothers. The most characteristic synagogue is part of a complex including a school and communal hall built in 1911. The façade of the synagogue which fronts onto Kazinczy Street is considered to be one of the outstanding works of Hungarian Late-Secessionist architecture. The interior of the house of worship also designed by the Loffler brothers. From all four corners staircases lead to the two-story female chorus. At the east (right) wall can be found the Ark of the Covenant with battlements. Also there are two artificial marble columns, the rabbi 's table and the reading desk for preprayer. Above this find you the symbol of kohanits the blessing hand and the Star of David. Also there the two tables of stone can be seen (Rákos Mano works). Middle of the room after five steps is the Torah reading platform. Fine pieces there the wrought iron grids by József Hochmann, the Ark of the Covenant and the carved benches age are originals made by Valkai István. The lights served with the hemispherical rosettes central chandelier and lamps on pillars of Wrought iron grid choirs, these lasts are in the shape of menorah."
+        },
+        {
+          "kind": "list_item",
+          "text": "Rumbach Street Synagogue. Rumbach utcai zsinagóga. http://www.mazsihisz.hu/zsinagogak-8.html. VII. Rumbach Sebestyén utca 11-13.. 'Deák Ferenc tér'. +36 1 343 0420. The same yellow-orange motif found in it, as the Dohány Street great Synagogue is. This is the house of worship built for the 'status quo ante ' Jews who have Neolog's building did not pass. The 'status-quo' synagogue in Rumbach Street was built in 1872, to the design of the Viennese architect, Otto Wagner; it is the only building in Hungary to be designed by him. Built in the Romantic style, the synagogue evidences a strong eastern influence; its two towers remind one of the minarets so characteristic of Islamic architecture. The interior of the synagogue, intricately patterened and painted in Islamic style, is defined by the octagonal, spacious, high, decorative dome which holds eight slender iron columns. It was built not as an exact replica of, but as an homage to the style of the octagonal, domed Dome of the Rock Muslim shrine in Jerusalem The column capitals are decorated with Alhambra Moorish character. Gold, blue and red coloured reliefs can be found on the walls."
+        },
+        {
+          "kind": "list_item",
+          "text": "Parish Church of St. Elizabeth. Árpád-házi Szent Erzsébet-plébániatemplom. http://rozsaktere.uw.hu/. VII. Rózsák tere 8.. 'Keleti pályaudvar' or bus 7 (Rákóczi út - Hotel Hungária).. +36 1 3224 117. masses: - Mon-Sat 7:30; 18:00, Sun 07:30; 09:00; 11:00; 18:00 Confessional system: Fri 16:00-17:30, Sun 09:00- 09:40; 11:00-11:40; 18:00-18:40. Office hours: Mon Wed 15:00-18:00, Thu 09:00-12:00, 15:00-18:00.. The two south tower of the church height of 76 m, the building width is 21.6 m, length of 62 m, floor area of ​​1,800 m². Nearly 2,600 people were able to receive. The largest church in the VII. district The building features of the French Gothic style combines with the modern age technology solutions. This is a three- cross-shaped naves church with two towers on the northwest main facade. the temple's main gate and two side entrances lies between the two towers. Above the gate is a statue of St Elizabeth and a Gothic rose window framed with ceramics. The facade are decorated with Statue Figures: St Ladislaus, St Stephen and Mary."
+        },
+        {
+          "kind": "list_item",
+          "text": "Fasori Reformed Church. Fasori református templom. hivatal@fasor.hu. VII. Városligeti fasor 7.. +36 1 3427 311, +36 1 3224 499. Designed by Árkay Aladár. He used English and Finnish architectural effects. The front wall-face is covered by ceramic slabs decorated with motives of folk-art. This is repeated internally, under the organ, on the solid parapet which includes the pulpit. The four vaulted archways framing the interior carry a reinforced concrete structured dome. Musical events."
+        },
+        {
+          "kind": "list_item",
+          "text": "Chapel of Our Lady of Hungary. Magyarok Nagyasszony Kápolna. http://www.rozsafuzerkiralyneja.hu/. Damjanich utca 50.. Bus 30, 30A, 230, trolley 75, 79 to 'Damjanich utca / Dózsa György út'"
+        },
+        {
+          "kind": "list_item",
+          "text": "Fasori Lutheran Church. Fasori Evangélikus Egyházközség. http://church.lutheran.hu/fasor/. fasor@lutheran.hu. VII. Damjanich utca 28/B.. Bus 30, 30A, 230, trolley 75, 79 to 'Damjanich utca / Dózsa György út'. +36 1 3222806, +36 6-20 7703700 (Mobil)"
+        }
+      ],
+      "heading": "Holy places",
+      "level": 4,
+      "path": [
+        "See",
+        "Holy places"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Recreation Centre of Almássy Square. Almássy téri Szabadidőközpont , Almássy téri Úttörő és Ifjúsági Ház, Szabadidőközpont. VII. Almássy tér 6.. Closed. Visit only outside. A modern building designed by Eva Straub and Zoltán Jakab, the interior architect was Paul Somogyi. The five-storey building total floor area is ​​5,200 m². This has got a 470-person capacity grand hall, a chamber hall for 120 persons, a dance hall, smaller auditoriums, clubs and study circles rooms. There is a 25-m swimming pool on the basement. Within the walls of the leisure center vibrant community life going, but often moved to their programs to the square. Various courses, study groups, recreation programs, sports educations are organized. In addition, art exhibitions, classical music and theater performances, film screenings, dance evenings, pop music concerts are also held. Since 2007 planned rebuild for a hotel."
+        },
+        {
+          "kind": "list_item",
+          "text": "Gozsdu Yard Complex. Gozsdu-udvar. http://www.muemlekem.hu/muemlek?id=840. VII. Király utca 13. and Dob utca 16. and Holló utca 10.. 'Deák Ferenc tér'. Include seven four-storey building (4,800 m²) and consists of six courtyards plus a four-storey building at Holló Street, 10. The building was built in 1901 by Gozsdu Foundation, designed by Czigler Gyõzõ."
+        },
+        {
+          "kind": "list_item",
+          "text": "Hungaria bath. Hungária fürdő. VII. Dohány utca 44. 'Blaha Lujza tér'. Once it was a traditional public bath. This was known as a Pest's third major bathhouse. Active since 1820s. Today could be seen just the Dohány utca 44, heritage-listed Art Nouveau building, was erected in 1910, facade and part of its galleries. A significant part of the bath buildings were destroyed."
+        },
+        {
+          "kind": "list_item",
+          "text": "Klauzál Square market hall. Klauzál téri vásárcsarnok. http://7.kerulet.ittlakunk.hu/holmi/uzletek/klauzal-teri-vasarcsarnok. VII. Akácfa utca 42-48.. tram: 4, 6 to 'Király utca / Erzsébet körút'. Mon-Fri 07.00–20.00, Sat 07.00–15.00. Opened in 1897. Designed by Kommer József and Klunzinger Pál. Fruit and vegetables, meat, dairy products, flowers and food houses and stalls"
+        },
+        {
+          "kind": "list_item",
+          "text": "New York Palace. New York-palota. http://budapest.boscolohotels.com/. VII. Erzsébet körút 9.. 'Astoria'. +36 1 886 6111. Formerly known as the New York Café, it is now a hotel."
+        },
+        {
+          "kind": "list_item",
+          "text": "Roth Miksa Memorial House. Róth Miksa Emlékház. VII. Nefelejcs utca 26.. 'Keleti pályaudvar'. +36 1 341 6789"
+        },
+        {
+          "kind": "list_item",
+          "text": "Veterinary History Collection. Állatorvosi Gyűjtemény. http://www.museum.hu/muzeum/3/allatorvos-torteneti_Gyujtemeny. library.univet@aotk.szie.hu. VII. István utca. 'Keleti pályaudvar' three blocks away. +36 1 4784228. +36 1 478-4227. Wed 13-16 (no login), other weekdays 8-16 (by appointment only), the University open: 30 Jun– 25 Jul and 25 Aug–1 Sept:Mon-Thu 08.30-16.00, Fri 09.00-13.00, 1 Sept- 31 Oct. - the Library Building: Mon-Wed 08.00-18.00, Thu 8.30-20.00, Fri 09.00-17.00, - the Reading Room Mon-Wed 08.30-18.00, Thu 08.30-20.00, Fri 09.00-17.00. A part of the University Library of Faculty of Veterinary Science of the Szent István University."
+        }
+      ],
+      "heading": "Other monuments",
+      "level": 4,
+      "path": [
+        "See",
+        "Other monuments"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Hungarian National Museum. Magyar Nemzeti Múzeum. https://mnm.hu/en. tomka.gabor@mnm.hu. Múzeum körút. +36 1 338 2122. Inaugurated in 1802, this museum presents the relics dedicated to the history of Hungary."
+        }
+      ],
+      "heading": "Museums",
+      "level": 4,
+      "path": [
+        "See",
+        "Museums"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Do",
+      "level": 2,
+      "path": [
+        "Do"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Corinthia Grand Hotel Royal Spa. http://www.corinthia.com/hotels/budapest/spa-and-wellbeing/royal-spa/. royalres@corinthia.hu. VII. Erzsébet körút 43-49.. 'Oktogon' further tram 4, 6. +36 1 479-4000. +36 1 479-4333. day pass €35. A symbol of history, culture, architecture and the tradition of hospitality opens its doors in all its original splendour. The Royal Spa has been beautifully restored to its original splendour and now offers the latest state-of-the-art spa facilities and treatments. The Royal Spa is one of the most expensive in Budapest. It is a spectacle of opulence and luxury in the amazing art deco setting. Included in the price is bath robe, towels, lockers, hydromassage, fruit juices and water. Although expensive it is a truly unforgettable experience."
+        }
+      ],
+      "heading": "Baths",
+      "level": 3,
+      "path": [
+        "Do",
+        "Baths"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Movie Museum Örökmozgó. Örökmozgó Filmmúzeum. orokmozi@gmail.com. Erzsébet körút 39.. tram 4, 6, stop 'Király utca / Erzsébet körút'. +36 1 342-2167. “Perpetual motion” (that’s what the name means) is your best choice if you’re in mood to see a movie from the times when Leonardo DiCaprio was a child. Most of the oldies speak their original language and are subtitled in Hungarian."
+        }
+      ],
+      "heading": "Cinemas",
+      "level": 3,
+      "path": [
+        "Do",
+        "Cinemas"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Belvárosi Theatre. Belvárosi Színház. http://www.belvarosiszinhaz.hu. info@belvarosiszinhaz.hu. VII. Károly körút 3/A.. 'Astoria'. +36 1 266-7130. Operetta performances start at 20.30 o'clock. is qualified for performances, chamber- concerts, shows, award and graduation ceremonies, press conferences, professional presentations, seminars, conferences, ordinary meetings, fashion shows, auctions, associate meetings and conferences."
+        },
+        {
+          "kind": "list_item",
+          "text": "Central European Dance Theatre. Bethlen Square Theatre, Közép-Európa Táncszínház, Bethlen Téri Színház. http://www.szinhaz.hu/ket/. bethlen@bethlenszinhaz.hu. VII. Bethlen Gábor tér 3.. 'Keleti pályaudvar', trolley 78. +36 1 3427163. Ft1,200; senior Ft700; student Ft800. The Bethlen Gallery holds photo exhibition. CEDT's company performs renowned contemporary dance theatre."
+        },
+        {
+          "kind": "list_item",
+          "text": "Theatre Madách. Madách Színház. http://www.madachszinhaz.hu/flash_eng.php. titkarsag@madachszinhaz.hu. VII. Erzsébet körút 29-33.. Blaha Lujza tér, tram: 4, 6 stop 'Wesselényi utca / Erzsébet körút'. +36 1 478 2000. 10:00-12:30 & 13:00-18:30. €6-30. If you want to see the Hungarian version of blockbuster musicals like The Phantom of the Opera or Producers, this is your place. Madách is widely popular among musical fans, and some of their shows have been critically acclaimed, so book well in advance."
+        },
+        {
+          "kind": "list_item",
+          "text": "Magyar Theatre. Magyar Színház,Hungarian Theatre (former National Theatre, volt Nemzeti Színház). http://pestimagyarszinhaz.hu/ December 2020. titkarsag@mszinhaz.hu. VII. Hevesi Sándor tér 4.. 'Vörösmarty utca', trolley 73, 76 to 'Dob utca' or 'Wesselényi utca / Izabella utca' stop or 'Keleti pályaudvar'. +36 1 341-3849. Mon-Fri 10:00-18:00. Ft4000-12,000 (2014) discount with Hungary Card. Designed by Adolf Láng, and founded by the Rákosi-Beöthy family was built in 1897 in the then-suburban Izabella (today Hevesi Sándor) square. The premiere was on 16 October 1897. The two-storied auditorium had 996 seats. In 1914, the theater was rebuilt by architect Laszlo Editor, at time a new hall was built. The last big remodelling happened in 1964-66, when it was rebuilt according to the plans of architect Alexander Azbej. The new building was built Žilina's (Slovakia) pyrogranite. The facades are decorated with a relief consisting of 757 elements which is Gyula Illes sculptor's work. In the foyer is located a large mosaic image, its showing a woman Greek chorus. The actor's lounge inlaid decorative wall picture made by Szinte Gabor painter, stage designer. The auditorium capacity 665 people today."
+        },
+        {
+          "kind": "list_item",
+          "text": "Örkény Theater. Örkény István Színház. VII. Madách Imre tér 6.. 'Deák Ferenc tér'. +36 1 267-3770"
+        },
+        {
+          "kind": "list_item",
+          "text": "R.S.9. theater. R.S.9. Színház. VII. Rumbach Sebestyén utca 9.. 'Deák Ferenc tér' or 'Astoria'. +36 1 269-6609"
+        },
+        {
+          "kind": "list_item",
+          "text": "Spinoza Restaurant-Theatre-Gallery-Café-Winter Garden. http://www.spinozahaz.hu. spinozahaz@spinozahaz.hu. VII. Dob utca 15. 'Astoria'. +36 1 4137489. +36 1 4137488. 3-course dinner for Ft7,500/person(2014). Klezmer concert every Friday (Sabbathsong) from 19:00"
+        }
+      ],
+      "heading": "Theatres",
+      "level": 3,
+      "path": [
+        "Do",
+        "Theatres"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Buy",
+      "level": 2,
+      "path": [
+        "Buy"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "OTP Bank. https://www.otpbank.hu/portal/en/Home. VIII. Erzsébet körút 41.. Tram 4, 6 to stop 'Király utca / Erzsébet körút'. +36 1 3666-388. +36 1 479-2059. Mon 07:45-17:00, Tue-Fri 07:45-16:00. +Other units in districts 6th, 7th, 8th, 9th: VI. Andrássy út 6. VI. Andrássy út 83., VI. Váci út 1-3. (Westend City Center), VI. Oktogon tér 3., VII. Dohány utca 65., VII. Rákóczi út 84., VII. Károly körút 1., VII. Károly körút 25., VII. Király utca 49., VIII. Népszínház utca 3-5. (Europeum Shopping Mall) - entree from Blaha Lujza tér), VIII. József körút 33., VIII. József körút, 53; VIII. József körút 80, VIII. Kálvin tér 12-13.VIII. Kerepesi út 9. (Aréna Plaza), VIII. Könyves Kálmán körút 76."
+        }
+      ],
+      "heading": "Banks",
+      "level": 3,
+      "path": [
+        "Buy",
+        "Banks"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Garay Shopping Center and Marketplace. Garay Üzletközpont és Piac. http://www.garaycenter.hu. office@garaycenter.hu. VII. Garay tér 20.. Erzsébetváros, 'Keleti pályaudvar' and trolley 79 to 'Cserhát utca' or walk cca. 800 m - Also stop nearby the buses: 5, 7, 30, 30A, 110, 112, 133E, 230, and trolley buses: 78, 79. +36 1 8724189. +36 1 9500084. Daily 06:00-21.00, stores: Mon-Fri 09:00-18: 00, Sat 09:00-15:00, Sun varies per store. Restaurants: Kemco's Kitchen Mon-Sat 06:00-18:00, Sun 06:00-14:00; Asia Buffet Mon-Sat 09:00-20:00, Sun 09:00-18:00; Penny Market Mon-Sat 07:00-20:00, Sun 07:00-18:00; Garay market Mon 7:00-17: 00, Tue-Fri 06:00-18:00, Sat 06:00-14:00, Sun closed. The Garay market located on level A-1. First hour parking free, after Ft150 every hour. Pothanszky Flower, DM-Drogerie Markt, MiMi General store, 5aSec Dry Cleaning, Caesar pet store, Papír-írószer shop (paper - stationery), Penny Market (food discount), Azsia Buffet (Eastern tastes), Prima Bakery, Bormegálló (wine tasting, wine shop), Talpallak - sarkallak (shoe repair, key cutting, engraving, stamp making), Hírlap és Lottózó (magazines and gambling), Török Óra- és Ékszer (watch repair, battery replacement, repair silver jewelry, belt repair and buckle replacement), Ázsia Divat Áruház (fashion store), Autómosó (car wash), Kaucsuk (tyre service, repair, sales), Gombóc Artúr Gombócdája (artisan ice cream and crushed ice, entrance from the Garay street), Spectrum Optika (eyeglass frames and sunglasses), Házi Diszkont (household and chemical goods), Gyereksarok Toy Store."
+        }
+      ],
+      "heading": "Malls and department stores",
+      "level": 3,
+      "path": [
+        "Buy",
+        "Malls and department stores"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "CBA supermarket. CBA szupermarket. http://www.cba.hu/. Supermarket chain."
+        },
+        {
+          "kind": "list_item",
+          "text": "district 7th. Damjanich utca 23."
+        },
+        {
+          "kind": "list_item",
+          "text": "district 7th. Dózsa György út 54."
+        },
+        {
+          "kind": "list_item",
+          "text": "district 7th. Rákóczi út 48-50."
+        },
+        {
+          "kind": "list_item",
+          "text": "district 7th. Károly körút 9."
+        },
+        {
+          "kind": "list_item",
+          "text": "district 7th. Rumbach Sebestyén utca 3."
+        },
+        {
+          "kind": "list_item",
+          "text": "district 7th. Thököly út 24."
+        },
+        {
+          "kind": "list_item",
+          "text": "district 7th. Erzsébet körút. 58."
+        },
+        {
+          "kind": "list_item",
+          "text": "Coop supermarket. Coop szupermarket 'ABC' and COOP Minis. http://www.coop.hu/. uzletlanc@coop.hu. Supermarket chain with three categories mini, szuper and abc."
+        },
+        {
+          "kind": "list_item",
+          "text": "VII. Damjanich utca 40.. Trolley 70 to stop Nefelejcs utca / Damjanich utca. +36 1 3224697, +36 30 6706518"
+        },
+        {
+          "kind": "list_item",
+          "text": "Rottenbiller utca 12.. +36 30 9128756"
+        },
+        {
+          "kind": "list_item",
+          "text": "Bethlen Gábor utca 5.. +36 1 3426361"
+        },
+        {
+          "kind": "list_item",
+          "text": "Wesselényi utca 61.. +36 20 463-8362"
+        },
+        {
+          "kind": "list_item",
+          "text": "Nagydiófa utca 3.. +36 30 4716311"
+        },
+        {
+          "kind": "list_item",
+          "text": "Akácfa utca 27.. +36 30 372715"
+        },
+        {
+          "kind": "list_item",
+          "text": "Wesselényi utca 63.. +36 30 933 7459"
+        },
+        {
+          "kind": "list_item",
+          "text": "Sajó utca 2.. +36 9 509 580"
+        },
+        {
+          "kind": "list_item",
+          "text": "István utca 5.. +36 20 577-8556"
+        },
+        {
+          "kind": "list_item",
+          "text": "COOP szuper. Rákóczi út 78."
+        },
+        {
+          "kind": "list_item",
+          "text": "Real. Reál élelmiszer. http://real.hu/. mail@real.hu. Discount store chain."
+        },
+        {
+          "kind": "list_item",
+          "text": "VII. Rákóczi út 80. +36 1 3226265,"
+        },
+        {
+          "kind": "list_item",
+          "text": "VII. Dohány utca 71. +36 30 4075142,"
+        },
+        {
+          "kind": "list_item",
+          "text": "VIII. Baross utca 88-90."
+        },
+        {
+          "kind": "list_item",
+          "text": "VIII. Krúdy Gyula utca 20. +36 1 4290225,"
+        },
+        {
+          "kind": "list_item",
+          "text": "G'Roby: VIII. Teleki tér 1-3. +36 1 4550180"
+        }
+      ],
+      "heading": "Supermarkets",
+      "level": 3,
+      "path": [
+        "Buy",
+        "Supermarkets"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Artushka. VII. Klauzál utca 4.. +36 30 310 5459. Hip locally-designed and locally-made handicrafts and souvenirs from Budapest"
+        },
+        {
+          "kind": "list_item",
+          "text": "Play! - Escape Room. https://elotarsasjatek.hu/. VII. Rózsa utca 18/b. +36 20 325 7315. Escape rooms with immersive adventure."
+        }
+      ],
+      "heading": "Other",
+      "level": 3,
+      "path": [
+        "Buy",
+        "Other"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Eat",
+      "level": 2,
+      "path": [
+        "Eat"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "New York Café. New York Kávéház. http://www.newyorkcafe.hu/. newyorkcafe@budapest.boscolo.com. Erzsébet körút 9-11. 'Blaha Lujza tér'. +36 1 322-1648. 9AM-Midnight. Snacks €11, soups €7, main course €14-18, cafes: €3-4, tea €6. This is the complete opposite of Buda's Ruszwurm: absolutely over the top ornate, shiny, dazzling. The New York has been a writer's haven for years -- before World War II writers would often come to \"work\" first thing in the morning, buy some coffee and write in the café all day until it was time to go home. This café was rammed by a Russian tank in the 1956 Hungarian uprising, and the damage has still not been repaired! The Russians knew what would sting the most: damaging a popular coffee house. A lengthy renovation was completed in 2006 and it's now back in business."
+        }
+      ],
+      "heading": "Coffeehouses",
+      "level": 3,
+      "path": [
+        "Eat",
+        "Coffeehouses"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Restaurants",
+      "level": 3,
+      "path": [
+        "Eat",
+        "Restaurants"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Budget",
+      "level": 4,
+      "path": [
+        "Eat",
+        "Restaurants",
+        "Budget"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Magdalena Merlo restaurant. Magdalena Merlo Étterem. http://www.magdalenamerlo.hu. info@magdalenamerlo.hu. Király utca 59/B.. 'Oktogon'. Near Academy of Music. +36 1 322-3278. Daily 10:00-24:00. mains are under €15 (2014). Nice interior and good-looking visitors are promising enough to give it a try."
+        }
+      ],
+      "heading": "Mid-range",
+      "level": 4,
+      "path": [
+        "Eat",
+        "Restaurants",
+        "Mid-range"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Ristorante Il Terzo Cerchio. http://www.ilterzocerchio.hu/. VII. Dohány utca 40.. 'Astoria', tram 47, 48, 49, trolley 72, 74 or bus 5, 7, 8E, 9, 107, 108E, 110, 112, 133E. +36 1-354-0788. Daily 12:00–23:30. Starters, soups, salads, pastas, mains, desserts: Ft2500/1300-2500/2200/2000-3300/2200-5000/1000-1200. Italian restaurant. Pizzas"
+        }
+      ],
+      "heading": "Splurge",
+      "level": 4,
+      "path": [
+        "Eat",
+        "Restaurants",
+        "Splurge"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Hanna's Kosher Kitchen. VII. Dob utca 35. +361 342-1072. Features classic Hungarian food, but Kosher."
+        },
+        {
+          "kind": "list_item",
+          "text": "Kinor David. VII. Dohány utca. next to the big Dohány Temple. +36 1 413-7304 or +36 1 413-7305"
+        },
+        {
+          "kind": "list_item",
+          "text": "Salamon glatt kosher restaurant. 1072 Budapest, VII. Nagydiófa u. 27. next to King's Hotel. +36 1 413-1487, +36 1 413-1488, +36 30 743 6938 (Cell), +36 20 966 6160 (Cell)"
+        }
+      ],
+      "heading": "Kosher",
+      "level": 3,
+      "path": [
+        "Eat",
+        "Kosher"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "There are dozens of romkocsma (literally translated: ruin-pubs) in city centre (V.-VI.-VII. districts). These inhabit ruined courts of old houses, therefore they are hard to be found. Ask locals for hints and go for the unique post-socialist atmosphere!"
+        },
+        {
+          "kind": "list_item",
+          "text": "Szimpla Kert/Mozi. http://www.szimpla.hu/budapest/home. szimpla@szimpla.hu. VII. Kazinczy utca 14.. 'Astoria', or bus 5, 7, 8E, 107, 108E, 110, 112, 133E to stop to stop Uránia. Hungarian pizzas from the oven: Ft600, snacks Ft780, salad Ft880, warm sandwiches Ft850, vegetarian warm sandwiches Ft800, hamburger (giant) Ft1200. Hotdog Ft600, fried onion rings Ft600, French fries Ft650. Ratatouille with sausage Ft850, Chicken liver Ft850, sausage Ft850. Apart from the huge ruin-like bar/club/cinema that is frequented by Hungarians and foreigners, \"Szimpla\" is also the name of a project to support alternative culture on a profit oriented basis. The place is definitely worth visiting: good atmosphere, good music, great people and a very interesting location."
+        },
+        {
+          "kind": "list_item",
+          "text": "Szóda. szoda@vnet.hu. Wesselényi utca 18. 'Astoria', or bus 5, 7, 8E, 107, 108E, 110, 112, 133E to stop 'Uránia'. +36 1 461-0007. Another place to go out. By day it's a cafe in the old Ghetto; close to the Shul, but by night it is a strangely unique bar for dancing and enjoying Budapest! Check out this real Hungarian place."
+        }
+      ],
+      "heading": "Drink",
+      "level": 2,
+      "path": [
+        "Drink"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Sleep",
+      "level": 2,
+      "path": [
+        "Sleep"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Marco Polo Hostel. http://www.marcopolohostel.com. VII. Nyár utca 6.. Off Rakoczi út, 300 m from Blaha Lujza tér metro station. +36 1 413 2555. Single €33-40, douboe €40-48, 12-bed dorm €12-14. Very clean and well maintained."
+        },
+        {
+          "kind": "list_item",
+          "text": "Maverick Hostel & Ensuites. https://mavericklodges.com/en/hostel-budapest. reservation@mavericklodges.com. Ferenciek tere 2. +36 1 2673166. +36 1 7004598. Dorm from €12. Clean hostel with friendly English-speaking 24-hour reception. Free coffee, tea, WiFi, computers. Shared kitchen. Dorms and private rooms with and without ensuite bath."
+        },
+        {
+          "kind": "list_item",
+          "text": "Maverick City Lodge. https://mavericklodges.com/en/city-lodge-budapest-hostel. reservation@mavericklodges.com. Kazinczy utca 24-26. +36 1 7931605. +36 1 7004598. Dorm from €12. Clean hostel with friendly English-speaking 24-hour reception. Free coffee, tea, WiFi, computers. Shared kitchen. Dorms and private rooms with and without ensuite bath."
+        }
+      ],
+      "heading": "Budget",
+      "level": 3,
+      "path": [
+        "Sleep",
+        "Budget"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Ibis Budapest City. https://all.accor.com/hotel/1681/index.en.shtml. Akácfa utca 1-3.. near Blaha Lujza tér metro station. +36 1 478 3650. Doubles €80. Slabby facade, standard 3-star Ibis accommodation within."
+        },
+        {
+          "kind": "list_item",
+          "text": "King's Hotel. http://www.kingshotel.hu/. reservation@kingshotel.hu. VII. Nagy Diófa utca 25-27.. 300 m NW of Blaha Lujza tér metro station. +36 1 352 7675. +36 1 352 7696. 11:00. 15:00. Doubles with breakfast €60/70. Three star with 79 rooms in the heart of the Ghetto."
+        }
+      ],
+      "heading": "Mid-range",
+      "level": 3,
+      "path": [
+        "Sleep",
+        "Mid-range"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Corinthia Hotel. formerly Grand Hotel Royal. http://www.corinthia.com/hotels/budapest/. budapest@corinthia.com. Erzsébet körút 43.. 200 m SE of Oktogon metro station. +36 1 479 4000. +36 1 479 4333. Double from €200. This 19th C 5-star has reverted to its old name of \"Corinthia\". Inside, the Royal Spa has been beautifully restored to its original splendour - see also 'do' chapter"
+        },
+        {
+          "kind": "list_item",
+          "text": "Boscolo Budapest, Autograph Collection. New York Café, New York Palota. http://budapest.boscolohotels.com/. reservation@budapest.boscolo.com. Erzsebet körút 9-11.. 150 m N of Blaha Lujza tér metro station. +36 1 886 6111, +36 1 886 6145. +800 8099 8099. +36 1 886 6192. Classic/Superior/Exclusive Room €136/180/200; Junior Suite/Executive Suite/Presidential Suite €383/595/3000. The Boscolo, a part of Marriott's Autograph Collection, occupies the building of the historic New York Hotel - and is just as opulent on the inside as it is on the outside. One of Budapest's highest-end hotels, it is luxurious and tasteful - and has prices to match that standard."
+        }
+      ],
+      "heading": "Splurge",
+      "level": 3,
+      "path": [
+        "Sleep",
+        "Splurge"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Adult Emergency Medical Service for districts 6th and 7th. Felnőtt orvosi ügyelet. http://7.kerulet.ittlakunk.hu/holmi/legfontosabbak/erzsebetvarosi-24-oras-surgossegi-ambulans-es-kijaro-orvosi-ugyelet. VII. Dob utca 86.. +36 1 321-0440, +36 1 321-0358. In urgent cases, call the 112 number. Paramedics direct telephone number: 104."
+        }
+      ],
+      "heading": "Cope",
+      "level": 2,
+      "path": [
+        "Cope"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Erzsébetváros Pharmacy. Erzsébetvárosi Gyógyszertár. http://erzsebetvarosi-budapest-vi.gyongypatikak.hu/. VII. Király utca 47.. M1 Opera and ten min walk or trolley 70, 78 to stop Akácfa utca. +36 1 342-0112. Mon-Fri 08.00–22.00, Sat 08.00–12.00"
+        }
+      ],
+      "heading": "Pharmacies",
+      "level": 3,
+      "path": [
+        "Cope",
+        "Pharmacies"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Connect",
+      "level": 2,
+      "path": [
+        "Connect"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Szabó Ervin Library, Rottenbiller branch. Fővárosi Szabó Ervin Könyvtár. http://www.fszek.hu/?tPath=/konyvtaraink/eszak-pesti_regio/rottenbiller_u__10_. fszek0702@fszek.hu. VII. Rottenbiller utca 10.. 'Keleti pályaudvar'. +36 1 342-5362. Mon Wed Fri 13.00-19.00, Tue Thu 10.00-16.00. Famous for its (rock) music CD collection. Services: CD rental, rental CD-ROM, DVD rental, foreign language documents, internet access, computer use, WiFi."
+        },
+        {
+          "kind": "list_item",
+          "text": "Wi-Fi hotspot points of Budapest"
+        }
+      ],
+      "heading": "Internet",
+      "level": 3,
+      "path": [
+        "Connect",
+        "Internet"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Post Office. Magyar Posta. http://posta.hu/. ugyfelszolgalat@posta.hu. VII. Hársfa utca 47.. Tram 4, 6 to stop 'Király utca / Erzsébet körút'. +36 1 3422592. +36 1 4131202. Mon-Fri 08:00-18:00. Located at Stamp Museum - More units in district 7th: Városligeti fasor 1. (M-F 08:00-15:30), Damjanich utca 58., at City Park (M-F 08:00-15:30)"
+        }
+      ],
+      "heading": "Post offices",
+      "level": 3,
+      "path": [
+        "Connect",
+        "Post offices"
+      ]
+    }
+  ],
+  "statistics": {
+    "blocks": 84,
+    "listings": 68,
+    "priced_listings": 17,
+    "sections": 37
+  },
+  "title": "Budapest/Erzsébetváros"
+}

@@ -1,0 +1,8 @@
+{
+  "page_id": 172292,
+  "raw_path": "raw/api/c3ccdad0ff9f9937-0642d8b656b5af097ae1d0fa47615c4f64babc85a90cef47616bb7cf41d37d08.json",
+  "request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434262&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+  "retrieved_at": "2026-11-28T23:03:02.060430+00:00",
+  "revision_id": 5434262,
+  "sha256": "0642d8b656b5af097ae1d0fa47615c4f64babc85a90cef47616bb7cf41d37d08"
+}

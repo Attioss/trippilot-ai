@@ -1,0 +1,400 @@
+{
+  "all_evidence_metadata_matches_index": true,
+  "checks": {
+    "format": "36 files formatted",
+    "mypy": "27 source files passed",
+    "pytest": "157 passed in 2.16s",
+    "ruff": "passed",
+    "uv_sync_locked": "89 packages checked"
+  },
+  "dependency_load_seconds": 6.674781383999289,
+  "gpu_resident_bytes": 6312228290,
+  "guard_overridden_grades": 3,
+  "index_chunks": 2703,
+  "index_fingerprint": "709f521ef0598d93244e2765b0350900046b2dbc060f4da1c3c46541da7bc056",
+  "max_evidence_context_bytes": 4566,
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model_executed_queries": 6,
+  "model_query_end_to_end_median_seconds": 2.6045491494996895,
+  "node_timings": {
+    "grade_evidence": {
+      "calls": 8,
+      "max_ms": 3634.37795200025,
+      "median_ms": 2055.5129034996753,
+      "min_ms": 1356.5787070001534
+    },
+    "prepare_query": {
+      "calls": 8,
+      "max_ms": 1.873745000011695,
+      "median_ms": 0.18225399981020018,
+      "min_ms": 0.024828000277921092
+    },
+    "retrieve_evidence": {
+      "calls": 8,
+      "max_ms": 109.95491900030174,
+      "median_ms": 10.846501500054728,
+      "min_ms": 7.470908000868803
+    },
+    "return_evidence": {
+      "calls": 8,
+      "max_ms": 0.0055750006140442565,
+      "median_ms": 0.003112500053248368,
+      "min_ms": 0.0020979996406822465
+    },
+    "rewrite_query": {
+      "calls": 2,
+      "max_ms": 322.1566080001139,
+      "median_ms": 305.542316500123,
+      "min_ms": 288.92802500013204
+    }
+  },
+  "ollama_version": "0.40.18",
+  "queries": [
+    {
+      "context_bytes": 3680,
+      "duration_seconds": 2.3162030759995105,
+      "evidence_ids": [
+        "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10",
+        "fa7d569a31613df8879dd700602bf8e740e677e6c4ae36a6c378212f6b6769c5"
+      ],
+      "llm_calls": 1,
+      "node_sequence": [
+        "prepare_query",
+        "retrieve_evidence",
+        "grade_evidence",
+        "return_evidence"
+      ],
+      "per_node_ms": [
+        {
+          "ms": 1.873745000011695,
+          "node": "prepare_query",
+          "route": "retrieve_evidence"
+        },
+        {
+          "ms": 109.95491900030174,
+          "node": "retrieve_evidence",
+          "route": "grade_evidence"
+        },
+        {
+          "ms": 2200.779154999509,
+          "node": "grade_evidence",
+          "route": "return_evidence"
+        },
+        {
+          "ms": 0.003920000381185673,
+          "node": "return_evidence",
+          "route": "end"
+        }
+      ],
+      "question": "Which museum has Hungarian paintings and fine art?",
+      "retrieval_attempts": 1,
+      "retry_count": 0,
+      "status": "sufficient"
+    },
+    {
+      "context_bytes": 4566,
+      "duration_seconds": 2.6146127419997356,
+      "evidence_ids": [
+        "26dd4c3d0df498e9a7717c754b3af1a1efdd114b505d9e5ab59e8b5682b8d8cc",
+        "9dd259a57ab3c0d54ecdb827ab8985388d65b330dc5cdb9d424fc7498eb14cdc",
+        "1f443e18b7c55727fae4d0f1010af5a6e6730ab859f21a9413c3c9a2391047d8"
+      ],
+      "llm_calls": 1,
+      "node_sequence": [
+        "prepare_query",
+        "retrieve_evidence",
+        "grade_evidence",
+        "return_evidence"
+      ],
+      "per_node_ms": [
+        {
+          "ms": 0.17534800008434104,
+          "node": "prepare_query",
+          "route": "retrieve_evidence"
+        },
+        {
+          "ms": 12.18559999961144,
+          "node": "retrieve_evidence",
+          "route": "grade_evidence"
+        },
+        {
+          "ms": 2600.3323579998323,
+          "node": "grade_evidence",
+          "route": "return_evidence"
+        },
+        {
+          "ms": 0.004845999683311675,
+          "node": "return_evidence",
+          "route": "end"
+        }
+      ],
+      "question": "Where can I see Roman ruins and archaeological exhibits in Aquincum?",
+      "retrieval_attempts": 1,
+      "retry_count": 0,
+      "status": "sufficient"
+    },
+    {
+      "context_bytes": 4165,
+      "duration_seconds": 2.5944855569996434,
+      "evidence_ids": [
+        "a7c1021fcb9d670c6f2f70d38a7ecad39b405a1a874b7fa8777f7b06b82e9981",
+        "de5c404b659ff7f5092ced6598b1014e38c2aa131e13d13e72c39319670c0718",
+        "d12b0eb0fe6eef624f3cab147a4673d2e928d0d6d025e50bba4f5278d1a469b1"
+      ],
+      "llm_calls": 1,
+      "node_sequence": [
+        "prepare_query",
+        "retrieve_evidence",
+        "grade_evidence",
+        "return_evidence"
+      ],
+      "per_node_ms": [
+        {
+          "ms": 0.2079559999401681,
+          "node": "prepare_query",
+          "route": "retrieve_evidence"
+        },
+        {
+          "ms": 11.176800000612275,
+          "node": "retrieve_evidence",
+          "route": "grade_evidence"
+        },
+        {
+          "ms": 2581.099967999762,
+          "node": "grade_evidence",
+          "route": "return_evidence"
+        },
+        {
+          "ms": 0.003091000507993158,
+          "node": "return_evidence",
+          "route": "end"
+        }
+      ],
+      "question": "How do I buy and validate tickets for the Budapest metro?",
+      "retrieval_attempts": 1,
+      "retry_count": 0,
+      "status": "sufficient"
+    },
+    {
+      "context_bytes": 4519,
+      "duration_seconds": 5.716284084000108,
+      "evidence_ids": [
+        "ed74b2e408ca4c26ea2e523393a5458c7f8bfedbc884e1dbc67df60da48b3621",
+        "669fbcb6d5bb0b2be8dd9143df42d289d5fd96245f23479de8316c92ff8d2ad4"
+      ],
+      "llm_calls": 3,
+      "node_sequence": [
+        "prepare_query",
+        "retrieve_evidence",
+        "grade_evidence",
+        "rewrite_query",
+        "retrieve_evidence",
+        "grade_evidence",
+        "return_evidence"
+      ],
+      "per_node_ms": [
+        {
+          "ms": 0.17042699982994236,
+          "node": "prepare_query",
+          "route": "retrieve_evidence"
+        },
+        {
+          "ms": 8.776069000305142,
+          "node": "retrieve_evidence",
+          "route": "grade_evidence"
+        },
+        {
+          "ms": 3634.37795200025,
+          "node": "grade_evidence",
+          "route": "rewrite_query"
+        },
+        {
+          "ms": 288.92802500013204,
+          "node": "rewrite_query",
+          "route": "retrieve_evidence"
+        },
+        {
+          "ms": 11.288215000604396,
+          "node": "retrieve_evidence",
+          "route": "grade_evidence"
+        },
+        {
+          "ms": 1769.349489999513,
+          "node": "grade_evidence",
+          "route": "return_evidence"
+        },
+        {
+          "ms": 0.0026970001272275113,
+          "node": "return_evidence",
+          "route": "end"
+        }
+      ],
+      "question": "Which attractions on Margaret Island have free admission?",
+      "retrieval_attempts": 2,
+      "retry_count": 1,
+      "status": "sufficient"
+    },
+    {
+      "context_bytes": 3982,
+      "duration_seconds": 3.512262950999684,
+      "evidence_ids": [],
+      "llm_calls": 3,
+      "node_sequence": [
+        "prepare_query",
+        "retrieve_evidence",
+        "grade_evidence",
+        "rewrite_query",
+        "retrieve_evidence",
+        "grade_evidence",
+        "return_evidence"
+      ],
+      "per_node_ms": [
+        {
+          "ms": 0.18915999953605933,
+          "node": "prepare_query",
+          "route": "retrieve_evidence"
+        },
+        {
+          "ms": 9.716241000205628,
+          "node": "retrieve_evidence",
+          "route": "grade_evidence"
+        },
+        {
+          "ms": 1356.5787070001534,
+          "node": "grade_evidence",
+          "route": "rewrite_query"
+        },
+        {
+          "ms": 322.1566080001139,
+          "node": "rewrite_query",
+          "route": "retrieve_evidence"
+        },
+        {
+          "ms": 7.470908000868803,
+          "node": "retrieve_evidence",
+          "route": "grade_evidence"
+        },
+        {
+          "ms": 1812.8124039994873,
+          "node": "grade_evidence",
+          "route": "return_evidence"
+        },
+        {
+          "ms": 0.0055750006140442565,
+          "node": "return_evidence",
+          "route": "end"
+        }
+      ],
+      "question": "Where can I enjoy city views without paying an entrance fee?",
+      "retrieval_attempts": 2,
+      "retry_count": 1,
+      "status": "insufficient_evidence"
+    },
+    {
+      "context_bytes": 3959,
+      "duration_seconds": 1.9233207200004472,
+      "evidence_ids": [
+        "2808e0e2610af51ebb0ce63ec16f391ae44a5e711f5c3dcdd507c88c7512fc03",
+        "407d97cbe9744d65a5e0623161e887acc8d498e69e17d98710d0a27ceebe15b0"
+      ],
+      "llm_calls": 1,
+      "node_sequence": [
+        "prepare_query",
+        "retrieve_evidence",
+        "grade_evidence",
+        "return_evidence"
+      ],
+      "per_node_ms": [
+        {
+          "ms": 0.36470200029725675,
+          "node": "prepare_query",
+          "route": "retrieve_evidence"
+        },
+        {
+          "ms": 10.516202999497182,
+          "node": "retrieve_evidence",
+          "route": "grade_evidence"
+        },
+        {
+          "ms": 1910.2466519998416,
+          "node": "grade_evidence",
+          "route": "return_evidence"
+        },
+        {
+          "ms": 0.0031339995985035785,
+          "node": "return_evidence",
+          "route": "end"
+        }
+      ],
+      "question": "Where should I go in the evening?",
+      "retrieval_attempts": 1,
+      "retry_count": 0,
+      "status": "sufficient"
+    },
+    {
+      "context_bytes": 2,
+      "duration_seconds": 0.0010365439993620384,
+      "evidence_ids": [],
+      "llm_calls": 0,
+      "node_sequence": [
+        "prepare_query",
+        "return_evidence"
+      ],
+      "per_node_ms": [
+        {
+          "ms": 0.02843000038410537,
+          "node": "prepare_query",
+          "route": "return_evidence"
+        },
+        {
+          "ms": 0.0025279996407334693,
+          "node": "return_evidence",
+          "route": "end"
+        }
+      ],
+      "question": "How much does it cost?",
+      "retrieval_attempts": 0,
+      "retry_count": 0,
+      "status": "needs_clarification"
+    },
+    {
+      "context_bytes": 2,
+      "duration_seconds": 0.0014266929993027588,
+      "evidence_ids": [],
+      "llm_calls": 0,
+      "node_sequence": [
+        "prepare_query",
+        "return_evidence"
+      ],
+      "per_node_ms": [
+        {
+          "ms": 0.024828000277921092,
+          "node": "prepare_query",
+          "route": "return_evidence"
+        },
+        {
+          "ms": 0.0020979996406822465,
+          "node": "return_evidence",
+          "route": "end"
+        }
+      ],
+      "question": "Which museums can I visit in Paris?",
+      "retrieval_attempts": 0,
+      "retry_count": 0,
+      "status": "unsupported_destination"
+    }
+  ],
+  "request_count": 8,
+  "retry_and_context_bounds_valid": true,
+  "status_counts": {
+    "insufficient_evidence": 1,
+    "needs_clarification": 1,
+    "sufficient": 5,
+    "unsupported_destination": 1
+  },
+  "total_llm_calls": 10,
+  "total_retrieval_attempts": 8,
+  "total_rewrites": 2,
+  "unnecessary_model_calls_for_preflight_cases": 0,
+  "validated_at": "2026-11-28T23:54:13.029060+00:00"
+}

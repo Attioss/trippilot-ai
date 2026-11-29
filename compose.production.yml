@@ -1,0 +1,48 @@
+# Separate from docker-compose.yml; defaults to CPU and project-scoped named volumes.
+name: trippilot
+x-app: &app
+  image: trippilot:local
+  pull_policy: never
+  user: vscode
+  volumes:
+    - app_data:/app/data
+    - embedding_models:/app/data/models
+services:
+  ollama:
+    # Validated Ollama 0.40.18 image, immutable manifest digest.
+    image: ollama/ollama@sha256:1cabd20e1762a7a8444bf4a7110b346d923cd77ab6c97c984434140638c913ec
+    environment:
+      OLLAMA_HOST: 0.0.0.0:11434
+      OLLAMA_NO_CLOUD: "1"
+      OLLAMA_NUM_PARALLEL: "1"
+    volumes:
+      - ollama_models:/root/.ollama
+    healthcheck:
+      test: [CMD, ollama, list]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 10s
+    restart: unless-stopped
+  initialize:
+    <<: *app
+    command: [uv, run, --no-sync, python, -m, trip_pilot.deployment, initialize]
+    depends_on:
+      ollama:
+        condition: service_healthy
+    restart: "no"
+  app:
+    <<: *app
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:${TRIPPILOT_PORT:-8501}:8501"
+    depends_on:
+      initialize:
+        condition: service_completed_successfully
+    restart: unless-stopped
+volumes:
+  app_data:
+  embedding_models:
+  ollama_models:

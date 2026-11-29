@@ -1,0 +1,182 @@
+{
+  "api_url": "https://en.wikivoyage.org/w/api.php",
+  "destination": "Budapest",
+  "district_category": "Category:District articles",
+  "evidence": [
+    "raw/api/353901886d674432-f8d3cddf2d74606e910365e9743866a1fe57f991a992ca12e15d1e872baae597.json",
+    "raw/api/b385a4f8e1e6bce3-88cd30eac1913c2cd81c1cb053a25ba2dfea0ebc16b30c57d82897ec4b96d917.json"
+  ],
+  "excluded": [],
+  "pages": [
+    {
+      "kind": "destination",
+      "page_id": 4964,
+      "revision_id": 5443464,
+      "revision_timestamp": "2026-11-28T21:58:36Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+      "title": "Budapest"
+    },
+    {
+      "kind": "district",
+      "page_id": 178701,
+      "revision_id": 5396078,
+      "revision_timestamp": "2026-10-19T23:39:38Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/Angyalf%C3%B6ld",
+      "title": "Budapest/Angyalföld"
+    },
+    {
+      "kind": "district",
+      "page_id": 171893,
+      "revision_id": 5434258,
+      "revision_timestamp": "2026-11-18T19:58:37Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/Aquincum",
+      "title": "Budapest/Aquincum"
+    },
+    {
+      "kind": "district",
+      "page_id": 133863,
+      "revision_id": 5434259,
+      "revision_timestamp": "2026-11-18T20:01:39Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/Belv%C3%A1ros",
+      "title": "Budapest/Belváros"
+    },
+    {
+      "kind": "district",
+      "page_id": 132758,
+      "revision_id": 5434260,
+      "revision_timestamp": "2026-11-18T20:03:23Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/Budav%C3%A1r",
+      "title": "Budapest/Budavár"
+    },
+    {
+      "kind": "district",
+      "page_id": 177454,
+      "revision_id": 5396085,
+      "revision_timestamp": "2026-10-19T23:49:32Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/Csepel",
+      "title": "Budapest/Csepel"
+    },
+    {
+      "kind": "district",
+      "page_id": 4968,
+      "revision_id": 5434261,
+      "revision_timestamp": "2026-11-18T20:06:04Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/East_Pest",
+      "title": "Budapest/East Pest"
+    },
+    {
+      "kind": "district",
+      "page_id": 137316,
+      "revision_id": 5396087,
+      "revision_timestamp": "2026-10-19T23:55:31Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/Erzs%C3%A9betv%C3%A1ros",
+      "title": "Budapest/Erzsébetváros"
+    },
+    {
+      "kind": "district",
+      "page_id": 172292,
+      "revision_id": 5434262,
+      "revision_timestamp": "2026-11-18T20:09:20Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ferencv%C3%A1ros",
+      "title": "Budapest/Ferencváros"
+    },
+    {
+      "kind": "district",
+      "page_id": 132759,
+      "revision_id": 5434265,
+      "revision_timestamp": "2026-11-18T20:12:27Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/Hegyvid%C3%A9k",
+      "title": "Budapest/Hegyvidék"
+    },
+    {
+      "kind": "district",
+      "page_id": 172296,
+      "revision_id": 5434267,
+      "revision_timestamp": "2026-11-18T20:15:29Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/J%C3%B3zsefv%C3%A1ros",
+      "title": "Budapest/Józsefváros"
+    },
+    {
+      "kind": "district",
+      "page_id": 178471,
+      "revision_id": 5396093,
+      "revision_timestamp": "2026-10-20T00:17:29Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/K%C5%91b%C3%A1nya",
+      "title": "Budapest/Kőbánya"
+    },
+    {
+      "kind": "district",
+      "page_id": 178702,
+      "revision_id": 5434270,
+      "revision_timestamp": "2026-11-18T20:18:41Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/North_Buda",
+      "title": "Budapest/North Buda"
+    },
+    {
+      "kind": "district",
+      "page_id": 137448,
+      "revision_id": 5396095,
+      "revision_timestamp": "2026-10-20T00:24:12Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/North_Pest",
+      "title": "Budapest/North Pest"
+    },
+    {
+      "kind": "district",
+      "page_id": 134005,
+      "revision_id": 5440252,
+      "revision_timestamp": "2026-11-24T20:26:43Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/South_Buda",
+      "title": "Budapest/South Buda"
+    },
+    {
+      "kind": "district",
+      "page_id": 170383,
+      "revision_id": 5396098,
+      "revision_timestamp": "2026-10-20T00:30:39Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/South_Pest",
+      "title": "Budapest/South Pest"
+    },
+    {
+      "kind": "district",
+      "page_id": 178732,
+      "revision_id": 5396099,
+      "revision_timestamp": "2026-10-20T00:33:38Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros",
+      "title": "Budapest/Terézváros"
+    },
+    {
+      "kind": "district",
+      "page_id": 182398,
+      "revision_id": 5396100,
+      "revision_timestamp": "2026-10-20T00:35:18Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/V%C3%A1rosliget",
+      "title": "Budapest/Városliget"
+    },
+    {
+      "kind": "district",
+      "page_id": 182355,
+      "revision_id": 5434274,
+      "revision_timestamp": "2026-11-18T20:27:02Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/V%C3%ADziv%C3%A1ros",
+      "title": "Budapest/Víziváros"
+    },
+    {
+      "kind": "district",
+      "page_id": 172664,
+      "revision_id": 5434275,
+      "revision_timestamp": "2026-11-18T20:30:01Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/Zugl%C3%B3",
+      "title": "Budapest/Zugló"
+    },
+    {
+      "kind": "district",
+      "page_id": 134301,
+      "revision_id": 5434276,
+      "revision_timestamp": "2026-11-18T20:32:15Z",
+      "source_url": "https://en.wikivoyage.org/wiki/Budapest/%C3%93buda",
+      "title": "Budapest/Óbuda"
+    }
+  ],
+  "requested_destination": "Budapest",
+  "verified_at": "2026-11-28T23:08:00.887013+00:00"
+}

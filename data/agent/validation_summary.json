@@ -1,0 +1,321 @@
+{
+  "audit": "Evidence, citations, arithmetic, call counts and trace order validated",
+  "chunks_sha256": "418c2a801c597d7c3207003622bb655b7a509c8bd479074efd90d0955e57a13a",
+  "index_fingerprint": "709f521ef0598d93244e2765b0350900046b2dbc060f4da1c3c46541da7bc056",
+  "llm_calls": 33,
+  "llm_tokens": {
+    "eval_count": 5651,
+    "prompt_eval_count": 40830
+  },
+  "main_llm_decisions": {
+    "analyze_request": {
+      "count": 6,
+      "max_ms": 2712.4976249997417,
+      "median_ms": 1746.4305980001882,
+      "min_ms": 1101.3296929995704
+    },
+    "generate_response": {
+      "count": 3,
+      "max_ms": 7453.441375000693,
+      "median_ms": 5358.242021999104,
+      "min_ms": 3524.4459320001624
+    },
+    "plan_subtasks": {
+      "count": 8,
+      "max_ms": 3257.2729579987936,
+      "median_ms": 983.4634095004731,
+      "min_ms": 776.1867930003064
+    }
+  },
+  "main_nodes": {
+    "analyze_request": {
+      "count": 8,
+      "max_ms": 2712.601575000008,
+      "median_ms": 1339.720355999816,
+      "min_ms": 0.010509998901397921
+    },
+    "execute_tools": {
+      "count": 13,
+      "max_ms": 6222.660358998837,
+      "median_ms": 2491.4272940004594,
+      "min_ms": 0.1788280005712295
+    },
+    "generate_response": {
+      "count": 8,
+      "max_ms": 7453.625288999319,
+      "median_ms": 0.03999299951829016,
+      "min_ms": 0.0035079992812825367
+    },
+    "plan_subtasks": {
+      "count": 8,
+      "max_ms": 3257.324365999011,
+      "median_ms": 983.4916404997784,
+      "min_ms": 776.2305460000789
+    },
+    "validate_results": {
+      "count": 8,
+      "max_ms": 0.01352099934592843,
+      "median_ms": 0.009093500011658762,
+      "min_ms": 0.006398000550689176
+    }
+  },
+  "model_backed_latency": {
+    "count": 6,
+    "max_ms": 25895.757381000294,
+    "median_ms": 8945.983736000017,
+    "min_ms": 3060.656683999696
+  },
+  "rag_nodes": {
+    "grade_evidence": {
+      "count": 12,
+      "max_ms": 3233.5907670003508,
+      "median_ms": 2432.075763499597,
+      "min_ms": 1641.6403639996133
+    },
+    "prepare_query": {
+      "count": 8,
+      "max_ms": 1.4236669994716067,
+      "median_ms": 0.22219199945539003,
+      "min_ms": 0.14396100050362293
+    },
+    "retrieve_evidence": {
+      "count": 12,
+      "max_ms": 85.48909199998889,
+      "median_ms": 11.214084000130242,
+      "min_ms": 8.477105999190826
+    },
+    "return_evidence": {
+      "count": 8,
+      "max_ms": 0.04170099964539986,
+      "median_ms": 0.004377500772534404,
+      "min_ms": 0.003706001734826714
+    },
+    "rewrite_query": {
+      "count": 4,
+      "max_ms": 436.152721000326,
+      "median_ms": 381.7375725002421,
+      "min_ms": 280.3125259997614
+    }
+  },
+  "requests": [
+    {
+      "budget_status": null,
+      "cache_hits": 0,
+      "citations": 2,
+      "llm_calls": 4,
+      "main_llm_calls": 3,
+      "nested_llm_calls": 1,
+      "node_order": [
+        "analyze_request",
+        "plan_subtasks",
+        "execute_tools",
+        "validate_results",
+        "generate_response"
+      ],
+      "question": "Which museum in Budapest has Hungarian paintings and fine art?",
+      "replans": 0,
+      "seconds": 7.706352867000533,
+      "status": "completed",
+      "tools": [
+        "travel_knowledge"
+      ]
+    },
+    {
+      "budget_status": "within_budget",
+      "cache_hits": 0,
+      "citations": 0,
+      "llm_calls": 2,
+      "main_llm_calls": 2,
+      "nested_llm_calls": 0,
+      "node_order": [
+        "analyze_request",
+        "plan_subtasks",
+        "execute_tools",
+        "validate_results",
+        "generate_response"
+      ],
+      "question": "Calculate only these supplied costs for 2 travelers for 3 days: hotel 40 EUR per group per day; meals 10-15 EUR per person per day. The budget is 300 EUR. No travel research is needed.",
+      "replans": 0,
+      "seconds": 3.060656683999696,
+      "status": "completed",
+      "tools": [
+        "calculate_budget"
+      ]
+    },
+    {
+      "budget_status": "partially_priced",
+      "cache_hits": 0,
+      "citations": 6,
+      "llm_calls": 5,
+      "main_llm_calls": 3,
+      "nested_llm_calls": 2,
+      "node_order": [
+        "analyze_request",
+        "plan_subtasks",
+        "execute_tools",
+        "execute_tools",
+        "execute_tools",
+        "validate_results",
+        "generate_response"
+      ],
+      "question": "Suggest a 2-day Budapest itinerary for 2 travelers covering Hungarian paintings and Roman archaeology in Aquincum. Retrieve each topic separately, then calculate my supplied hotel and meal costs against my 200 EUR budget. Keep attraction admissions as unknown unless their price basis is explicit.",
+      "replans": 0,
+      "seconds": 16.979302573001405,
+      "status": "partial",
+      "tools": [
+        "travel_knowledge",
+        "travel_knowledge",
+        "calculate_budget"
+      ]
+    },
+    {
+      "budget_status": "within_budget",
+      "cache_hits": 0,
+      "citations": 0,
+      "llm_calls": 3,
+      "main_llm_calls": 3,
+      "nested_llm_calls": 0,
+      "node_order": [
+        "analyze_request",
+        "plan_subtasks",
+        "execute_tools",
+        "validate_results",
+        "plan_subtasks",
+        "execute_tools",
+        "validate_results",
+        "generate_response"
+      ],
+      "question": "Calculate all three supplied Budapest travel costs initially for 2 travelers for 2 days. My budget is 150 EUR. If the result exceeds the budget, remove the optional spa and recalculate, keeping hotel and meals. No travel research is needed.",
+      "replans": 1,
+      "seconds": 4.440593606999755,
+      "status": "completed",
+      "tools": [
+        "calculate_budget",
+        "calculate_budget"
+      ]
+    },
+    {
+      "budget_status": null,
+      "cache_hits": 0,
+      "citations": 2,
+      "llm_calls": 4,
+      "main_llm_calls": 3,
+      "nested_llm_calls": 1,
+      "node_order": [
+        "analyze_request",
+        "plan_subtasks",
+        "execute_tools",
+        "validate_results",
+        "generate_response"
+      ],
+      "question": "Suggest outdoor attractions on Margaret Island in Budapest with free admission.",
+      "replans": 0,
+      "seconds": 10.1856146049995,
+      "status": "partial",
+      "tools": [
+        "travel_knowledge"
+      ]
+    },
+    {
+      "budget_status": null,
+      "cache_hits": 1,
+      "citations": 0,
+      "llm_calls": 15,
+      "main_llm_calls": 3,
+      "nested_llm_calls": 12,
+      "node_order": [
+        "analyze_request",
+        "plan_subtasks",
+        "execute_tools",
+        "validate_results",
+        "plan_subtasks",
+        "execute_tools",
+        "execute_tools",
+        "execute_tools",
+        "execute_tools",
+        "validate_results",
+        "generate_response"
+      ],
+      "question": "Where can I enjoy city views in Budapest without paying an entrance fee?",
+      "replans": 1,
+      "seconds": 25.895757381000294,
+      "status": "needs_clarification",
+      "tools": [
+        "travel_knowledge",
+        "travel_knowledge",
+        "travel_knowledge",
+        "travel_knowledge",
+        "travel_knowledge"
+      ]
+    },
+    {
+      "budget_status": null,
+      "cache_hits": 0,
+      "citations": 0,
+      "llm_calls": 0,
+      "main_llm_calls": 0,
+      "nested_llm_calls": 0,
+      "node_order": [
+        "analyze_request",
+        "generate_response"
+      ],
+      "question": "How much does it cost?",
+      "replans": 0,
+      "seconds": 0.0008689759997650981,
+      "status": "needs_clarification",
+      "tools": []
+    },
+    {
+      "budget_status": null,
+      "cache_hits": 0,
+      "citations": 0,
+      "llm_calls": 0,
+      "main_llm_calls": 0,
+      "nested_llm_calls": 0,
+      "node_order": [
+        "analyze_request",
+        "generate_response"
+      ],
+      "question": "Which museums should I visit in Paris?",
+      "replans": 0,
+      "seconds": 0.0007639460000063991,
+      "status": "unsupported_destination",
+      "tools": []
+    }
+  ],
+  "tool_executions": {
+    "calculate_budget": {
+      "count": 4,
+      "max_ms": 0.29175300005590543,
+      "median_ms": 0.2278615002069273,
+      "min_ms": 0.17638899953453802
+    },
+    "travel_knowledge": {
+      "count": 8,
+      "max_ms": 6222.652232998371,
+      "median_ms": 3477.0926715000314,
+      "min_ms": 1960.287709000113
+    },
+    "travel_knowledge_cached": {
+      "count": 1,
+      "max_ms": 0.819369000964798,
+      "median_ms": 0.819369000964798,
+      "min_ms": 0.819369000964798
+    }
+  },
+  "tools": {
+    "calculate_budget": {
+      "count": 4,
+      "max_ms": 0.29175300005590543,
+      "median_ms": 0.2278615002069273,
+      "min_ms": 0.17638899953453802
+    },
+    "travel_knowledge": {
+      "count": 9,
+      "max_ms": 6222.652232998371,
+      "median_ms": 2916.734329999599,
+      "min_ms": 0.819369000964798
+    }
+  },
+  "vectors_sha256": "d2a4d9d6af7960e50683ca5b0d00f62cfa015c5f173294f00ec8c8e3d2cd3747"
+}

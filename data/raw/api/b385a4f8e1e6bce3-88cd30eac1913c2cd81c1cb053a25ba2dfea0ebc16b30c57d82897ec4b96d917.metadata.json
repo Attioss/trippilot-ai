@@ -1,0 +1,6 @@
+{
+  "request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&prop=info%7Crevisions%7Ccategories&inprop=url&rvprop=ids%7Ctimestamp&generator=allpages&gapprefix=Budapest%2F&gapnamespace=0&gapfilterredir=nonredirects&gaplimit=max&clcategories=Category%3ADistrict+articles&cllimit=max&maxlag=5",
+  "retrieved_at": "2026-11-28T22:56:40.630642+00:00",
+  "sha256": "88cd30eac1913c2cd81c1cb053a25ba2dfea0ebc16b30c57d82897ec4b96d917",
+  "status_code": 200
+}

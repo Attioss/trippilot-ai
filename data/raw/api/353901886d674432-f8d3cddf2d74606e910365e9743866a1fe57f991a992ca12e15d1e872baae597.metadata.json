@@ -1,0 +1,6 @@
+{
+  "request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&prop=info%7Crevisions&inprop=url&rvprop=ids%7Ctimestamp&titles=Budapest&redirects=1&maxlag=5",
+  "retrieved_at": "2026-11-28T22:56:39.373381+00:00",
+  "sha256": "f8d3cddf2d74606e910365e9743866a1fe57f991a992ca12e15d1e872baae597",
+  "status_code": 200
+}

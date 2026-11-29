@@ -1,0 +1,6 @@
+{
+  "request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5440252&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+  "retrieved_at": "2026-11-28T23:03:11.476014+00:00",
+  "sha256": "42b2aca40aa8f37121f8cdd8fe19ad496938d77878d165d8794ff78c81eda888",
+  "status_code": 200
+}

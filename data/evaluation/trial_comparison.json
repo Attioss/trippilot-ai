@@ -1,0 +1,505 @@
+{
+  "after_integrity": {
+    "checks": [
+      {
+        "integrity": "passed",
+        "records": 1,
+        "split": "warmup"
+      },
+      {
+        "integrity": "passed",
+        "records": 15,
+        "split": "functional"
+      },
+      {
+        "integrity": "passed",
+        "records": 50,
+        "split": "benchmark"
+      }
+    ],
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "note": "Integrity and arithmetic audit only; no semantic correctness claim.",
+    "raw_sha256": {
+      "benchmark.jsonl": "fd914271d50aca9e7791a52e14971ca469fce9f9a22fe6a64b6de1c7ee34a311",
+      "functional.jsonl": "649111c2314be924f36fe41a9cbce9ec3d3cc89e1c055ff3a21cd674410425b7",
+      "resources.json": "3f20f3f12290b4cc2f45accf146f2b41f6ba8cc996deef1eee7b7a2cd16686eb",
+      "run.json": "7117c8e6c6c9ccc6b51dca13db8a130318c23dbd3e0964e1dc8246379459a2d7",
+      "summary.json": "9dd69f5a640ab705287651182c02629cad7be1adb879fe17cbce902f06f29bd5",
+      "warmup.jsonl": "5375fa86349e7326cf1ef034dfda50d0a8482e1a8a68f3c3025e9ebe0b2da97b"
+    },
+    "run": "data/evaluation/optimized",
+    "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb"
+  },
+  "before_integrity": {
+    "checks": [
+      {
+        "integrity": "passed",
+        "records": 1,
+        "split": "warmup"
+      },
+      {
+        "integrity": "passed",
+        "records": 15,
+        "split": "functional"
+      },
+      {
+        "integrity": "passed",
+        "records": 50,
+        "split": "benchmark"
+      }
+    ],
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "note": "Integrity and arithmetic audit only; no semantic correctness claim.",
+    "raw_sha256": {
+      "benchmark.jsonl": "ca0b649071b7fab7b5fe2673386ecef41871c131b87e323568e3075bb69ac51c",
+      "functional.jsonl": "1aeee12b320cb3204488b7563a2de831e3a1b0770e51804addf8289ef326f24c",
+      "resources.json": "a5a8cdad8ee0e13feb2f3d7a6a525aaa2aff151c09d552a46c2ac9dc8bd86ff4",
+      "run.json": "01777f8fa4338076482590c69147b067fafe09e8003838e5ffc7075adb6ac8bb",
+      "summary.json": "b3971e8086f31ff755939d1e89344e5d050b4e6c70c2707adfcef988130456ac",
+      "warmup.jsonl": "fabab9eec744ebd38eb351e3fc3657b7867490aff29db4a04016c5f1399399a3"
+    },
+    "run": "data/evaluation/baseline",
+    "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb"
+  },
+  "causality": "Combined behavioral fixes and independently configurable performance controls; no isolated live ablation. One run per profile, sequential only; no significance or concurrency claim.",
+  "comparable_conditions": {
+    "cpu_count": true,
+    "cpu_model": true,
+    "index_fingerprint": true,
+    "model_digest": true,
+    "ollama_version": true,
+    "verified_artifact_hashes": true,
+    "versions": true
+  },
+  "metrics": {
+    "completion_rate": {
+      "absolute": -0.06,
+      "after": 0.28,
+      "before": 0.34,
+      "percentage": -17.64705882352941
+    },
+    "elapsed_seconds": {
+      "absolute": 30.590204674999768,
+      "after": 351.4195557860003,
+      "before": 320.8293511110005,
+      "percentage": 9.534727595548505
+    },
+    "error_rate": {
+      "absolute": 0.020000000000000018,
+      "after": 0.14,
+      "before": 0.12,
+      "percentage": 16.666666666666682
+    },
+    "input_tokens": {
+      "absolute": -10450,
+      "after": 190088,
+      "before": 200538,
+      "percentage": -5.210982457190158
+    },
+    "latency_max_seconds": {
+      "absolute": -17.100704857000892,
+      "after": 24.818058973000007,
+      "before": 41.9187638300009,
+      "percentage": -40.79486915776382
+    },
+    "latency_mean_seconds": {
+      "absolute": 0.6117246829400385,
+      "after": 7.027055297320257,
+      "before": 6.415330614380219,
+      "percentage": 9.535357095530404
+    },
+    "latency_median_seconds": {
+      "absolute": 1.1304696239985788,
+      "after": 5.011013097999239,
+      "before": 3.8805434740006604,
+      "percentage": 29.131734551426554
+    },
+    "latency_p95_seconds": {
+      "absolute": -8.516801330002636,
+      "after": 23.808964004998415,
+      "before": 32.32576533500105,
+      "percentage": -26.346789447181262
+    },
+    "latency_total_seconds": {
+      "absolute": 30.58623414700196,
+      "after": 351.3527648660129,
+      "before": 320.7665307190109,
+      "percentage": 9.535357095530417
+    },
+    "llm_calls_total": {
+      "absolute": -10.0,
+      "after": 158.0,
+      "before": 168.0,
+      "percentage": -5.9523809523809526
+    },
+    "main_replans": {
+      "absolute": 0,
+      "after": 7,
+      "before": 7,
+      "percentage": 0.0
+    },
+    "output_tokens": {
+      "absolute": 117,
+      "after": 29560,
+      "before": 29443,
+      "percentage": 0.39737798458037565
+    },
+    "partial_rate": {
+      "absolute": 0.1,
+      "after": 0.26,
+      "before": 0.16,
+      "percentage": 62.5
+    },
+    "retrieval_retries": {
+      "absolute": -4,
+      "after": 6,
+      "before": 10,
+      "percentage": -40.0
+    },
+    "throughput_requests_per_second": {
+      "absolute": -0.013566017369498307,
+      "after": 0.14228007285527358,
+      "before": 0.1558460902247719,
+      "percentage": -8.704753099633407
+    }
+  },
+  "per_case": {
+    "f01": {
+      "llm_calls": {
+        "absolute": 0,
+        "after": 16,
+        "before": 16,
+        "percentage": 0.0
+      },
+      "mean_seconds": {
+        "absolute": 2.1208010277496214,
+        "after": 10.808956859000318,
+        "before": 8.688155831250697,
+        "percentage": 24.410255397598263
+      },
+      "requests": 4,
+      "statuses_after": {
+        "completed": 1,
+        "partial": 3
+      },
+      "statuses_before": {
+        "model_error": 4
+      }
+    },
+    "f02": {
+      "llm_calls": {
+        "absolute": 0,
+        "after": 12,
+        "before": 12,
+        "percentage": 0.0
+      },
+      "mean_seconds": {
+        "absolute": 0.6110584020001006,
+        "after": 9.186158248000234,
+        "before": 8.575099846000134,
+        "percentage": 7.125962530746853
+      },
+      "requests": 3,
+      "statuses_after": {
+        "completed": 3
+      },
+      "statuses_before": {
+        "completed": 3
+      }
+    },
+    "f03": {
+      "llm_calls": {
+        "absolute": 0,
+        "after": 12,
+        "before": 12,
+        "percentage": 0.0
+      },
+      "mean_seconds": {
+        "absolute": 0.8786894210000655,
+        "after": 8.556195726333195,
+        "before": 7.67750630533313,
+        "percentage": 11.444984687146263
+      },
+      "requests": 3,
+      "statuses_after": {
+        "completed": 3
+      },
+      "statuses_before": {
+        "completed": 3
+      }
+    },
+    "f04": {
+      "llm_calls": {
+        "absolute": 0,
+        "after": 3,
+        "before": 3,
+        "percentage": 0.0
+      },
+      "mean_seconds": {
+        "absolute": 0.13529798700013407,
+        "after": 1.1892888280005234,
+        "before": 1.0539908410003893,
+        "percentage": 12.83673270554389
+      },
+      "requests": 3,
+      "statuses_after": {
+        "needs_clarification": 3
+      },
+      "statuses_before": {
+        "needs_clarification": 3
+      }
+    },
+    "f05": {
+      "llm_calls": {
+        "absolute": 0,
+        "after": 16,
+        "before": 16,
+        "percentage": 0.0
+      },
+      "mean_seconds": {
+        "absolute": 0.4553752562496811,
+        "after": 4.85938861249997,
+        "before": 4.404013356250289,
+        "percentage": 10.340006249150013
+      },
+      "requests": 4,
+      "statuses_after": {
+        "partial": 4
+      },
+      "statuses_before": {
+        "partial": 4
+      }
+    },
+    "f06": {
+      "llm_calls": {
+        "absolute": 9,
+        "after": 24,
+        "before": 15,
+        "percentage": 60.0
+      },
+      "mean_seconds": {
+        "absolute": 11.62230909866715,
+        "after": 24.354110844000388,
+        "before": 12.731801745333238,
+        "percentage": 91.28565878688173
+      },
+      "requests": 3,
+      "statuses_after": {
+        "partial": 3
+      },
+      "statuses_before": {
+        "needs_clarification": 3
+      }
+    },
+    "f07": {
+      "llm_calls": {
+        "absolute": 0,
+        "after": 6,
+        "before": 6,
+        "percentage": 0.0
+      },
+      "mean_seconds": {
+        "absolute": 0.2810390800004825,
+        "after": 3.1562122333343723,
+        "before": 2.87517315333389,
+        "percentage": 9.7746836455608
+      },
+      "requests": 3,
+      "statuses_after": {
+        "completed": 3
+      },
+      "statuses_before": {
+        "completed": 3
+      }
+    },
+    "f08": {
+      "llm_calls": {
+        "absolute": 4,
+        "after": 12,
+        "before": 8,
+        "percentage": 50.0
+      },
+      "mean_seconds": {
+        "absolute": 5.521595044000151,
+        "after": 8.438453573250627,
+        "before": 2.916858529250476,
+        "percentage": 189.29937769107352
+      },
+      "requests": 4,
+      "statuses_after": {
+        "model_error": 4
+      },
+      "statuses_before": {
+        "completed": 4
+      }
+    },
+    "f09": {
+      "llm_calls": {
+        "absolute": 0,
+        "after": 12,
+        "before": 12,
+        "percentage": 0.0
+      },
+      "mean_seconds": {
+        "absolute": 0.7798617352505062,
+        "after": 4.822300431750591,
+        "before": 4.042438696500085,
+        "percentage": 19.291863001551636
+      },
+      "requests": 4,
+      "statuses_after": {
+        "completed": 4
+      },
+      "statuses_before": {
+        "completed": 4
+      }
+    },
+    "f10": {
+      "llm_calls": {
+        "absolute": -21,
+        "after": 24,
+        "before": 45,
+        "percentage": -46.666666666666664
+      },
+      "mean_seconds": {
+        "absolute": -18.084102683667275,
+        "after": 19.70721738433349,
+        "before": 37.791320068000765,
+        "percentage": -47.85252976378488
+      },
+      "requests": 3,
+      "statuses_after": {
+        "partial": 3
+      },
+      "statuses_before": {
+        "model_error": 2,
+        "partial": 1
+      }
+    },
+    "f11": {
+      "llm_calls": {
+        "absolute": 0,
+        "after": 3,
+        "before": 3,
+        "percentage": 0.0
+      },
+      "mean_seconds": {
+        "absolute": -0.0025906543335925125,
+        "after": 1.0986241806664718,
+        "before": 1.1012148350000643,
+        "percentage": -0.23525421663905946
+      },
+      "requests": 3,
+      "statuses_after": {
+        "needs_clarification": 3
+      },
+      "statuses_before": {
+        "needs_clarification": 3
+      }
+    },
+    "f12": {
+      "llm_calls": {
+        "absolute": -2,
+        "after": 12,
+        "before": 14,
+        "percentage": -14.285714285714286
+      },
+      "mean_seconds": {
+        "absolute": 1.5819022057494294,
+        "after": 5.785127383999679,
+        "before": 4.20322517825025,
+        "percentage": 37.63543799497213
+      },
+      "requests": 4,
+      "statuses_after": {
+        "needs_clarification": 4
+      },
+      "statuses_before": {
+        "needs_clarification": 4
+      }
+    },
+    "f13": {
+      "llm_calls": {
+        "absolute": 0,
+        "after": 0,
+        "before": 0,
+        "percentage": null
+      },
+      "mean_seconds": {
+        "absolute": 6.771166772523429e-05,
+        "after": 0.0010862893335191377,
+        "before": 0.0010185776657939034,
+        "percentage": 6.647668606836988
+      },
+      "requests": 3,
+      "statuses_after": {
+        "needs_clarification": 3
+      },
+      "statuses_before": {
+        "needs_clarification": 3
+      }
+    },
+    "f14": {
+      "llm_calls": {
+        "absolute": 0,
+        "after": 0,
+        "before": 0,
+        "percentage": null
+      },
+      "mean_seconds": {
+        "absolute": 9.510833236466465e-05,
+        "after": 0.001053782999709559,
+        "before": 0.0009586746673448943,
+        "percentage": 9.92081418277931
+      },
+      "requests": 3,
+      "statuses_after": {
+        "unsupported_destination": 3
+      },
+      "statuses_before": {
+        "unsupported_destination": 3
+      }
+    },
+    "f15": {
+      "llm_calls": {
+        "absolute": 0,
+        "after": 6,
+        "before": 6,
+        "percentage": 0.0
+      },
+      "mean_seconds": {
+        "absolute": 0.80750088633431,
+        "after": 3.582004957667474,
+        "before": 2.774504071333164,
+        "percentage": 29.10433236258693
+      },
+      "requests": 3,
+      "statuses_after": {
+        "model_error": 3
+      },
+      "statuses_before": {
+        "partial": 3
+      }
+    }
+  },
+  "resources_after": {
+    "cgroup_memory_peak_bytes": 3854864384,
+    "interval_seconds": 469.232821,
+    "ollama_max_resident_vram_bytes": 7411114966,
+    "process_cpu_percent_one_core": 4.131942211263179,
+    "process_cpu_seconds_delta": 19.388428999999995,
+    "process_peak_rss_kib": 740492,
+    "samples": 234,
+    "scope": "Warmup + functional + benchmark; app process CPU excludes separate Ollama process. Cgroup RAM includes other app processes/cache."
+  },
+  "resources_before": {
+    "cgroup_memory_peak_bytes": 3642519552,
+    "interval_seconds": 440.83784,
+    "ollama_max_resident_vram_bytes": 7411114966,
+    "process_cpu_percent_one_core": 3.4228688263239837,
+    "process_cpu_seconds_delta": 15.089301000000003,
+    "process_peak_rss_kib": 741188,
+    "samples": 220,
+    "scope": "Warmup + functional + benchmark; app process CPU excludes separate Ollama process. Cgroup RAM includes other app processes/cache."
+  }
+}

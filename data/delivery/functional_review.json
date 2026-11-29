@@ -1,0 +1,1170 @@
+{
+  "cases": [
+    {
+      "actual_final_answer": "Some altered or invalid source selections were rejected; only exact validated excerpts are shown.\n\nSzechenyi Chain Bridge: “The bridge has the name of István Széchenyi, a major supporter of its construction, attached to it, but is most commonly known as the Chain Bridge.” [eca2658e08dcebce04dc5a9ba8dce7b5d77e6ec336349c1194348143cf0e583e] [Budapest/Belváros](https://en.wikivoyage.org/w/index.php?oldid=5434259)\n\nSzechenyi Chain Bridge: “Its decorations made of cast iron, and its construction, radiating calm dignity and balance, have elevated the Chain Bridge to a high stature in Europe.” [eca2658e08dcebce04dc5a9ba8dce7b5d77e6ec336349c1194348143cf0e583e] [Budapest/Belváros](https://en.wikivoyage.org/w/index.php?oldid=5434259)\n\nChain Bridge: “Completed in 1849, this is the oldest permanent bridge over the Danube.” [c88b286eaee5d085ffe5dcbb7759d6f547a1d01fc5d4aac185911eb87bd29c95] [Budapest](https://en.wikivoyage.org/w/index.php?oldid=5443464)\n\nChain Bridge: “arguably most beautiful and certainly the most photographed of Budapest's bridges, floodlit at night.” [c88b286eaee5d085ffe5dcbb7759d6f547a1d01fc5d4aac185911eb87bd29c95] [Budapest](https://en.wikivoyage.org/w/index.php?oldid=5443464)\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.",
+      "budget": null,
+      "evidence": [
+        {
+          "id": "eca2658e08dcebce04dc5a9ba8dce7b5d77e6ec336349c1194348143cf0e583e",
+          "quote": "The bridge has the name of István Széchenyi, a major supporter of its construction, attached to it, but is most commonly known as the Chain Bridge.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Belváros",
+              "revision_id": 5434259,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434259",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Belv%C3%A1ros"
+            }
+          ]
+        },
+        {
+          "id": "eca2658e08dcebce04dc5a9ba8dce7b5d77e6ec336349c1194348143cf0e583e",
+          "quote": "Its decorations made of cast iron, and its construction, radiating calm dignity and balance, have elevated the Chain Bridge to a high stature in Europe.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Belváros",
+              "revision_id": 5434259,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434259",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Belv%C3%A1ros"
+            }
+          ]
+        },
+        {
+          "id": "c88b286eaee5d085ffe5dcbb7759d6f547a1d01fc5d4aac185911eb87bd29c95",
+          "quote": "Completed in 1849, this is the oldest permanent bridge over the Danube.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest",
+              "revision_id": 5443464,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest"
+            }
+          ]
+        },
+        {
+          "id": "c88b286eaee5d085ffe5dcbb7759d6f547a1d01fc5d4aac185911eb87bd29c95",
+          "quote": "arguably most beautiful and certainly the most photographed of Budapest's bridges, floodlit at night.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest",
+              "revision_id": 5443464,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest"
+            }
+          ]
+        }
+      ],
+      "explanation": "Useful exact bridge history citations survive rejected altered excerpts. The response explains significance with historical-source attribution; partial workflow status reflects rejected selections, not absence of an answer.",
+      "id": "f01",
+      "independent_human_review": false,
+      "original_acceptance": {
+        "expected": {
+          "min_citations": 1,
+          "tools": [
+            "travel_knowledge"
+          ]
+        },
+        "review": [
+          "Quotes explain the bridge's historical significance, not just location or other bridges.",
+          "Source revision is cited; current access is not invented."
+        ]
+      },
+      "provisional_verdict": "pass",
+      "question": "What is historically significant about the Szechenyi Chain Bridge in Budapest?",
+      "workflow_status": "partial"
+    },
+    {
+      "actual_final_answer": "Thermae Maiores: “Content: Outdoor exhibition shows the remains of the baths of the legionary fortress.” [1f443e18b7c55727fae4d0f1010af5a6e6730ab859f21a9413c3c9a2391047d8] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nHercules Villa: “Content: Exhibition shows the ruins of a villa from the Roman age.” [9dd259a57ab3c0d54ecdb827ab8985388d65b330dc5cdb9d424fc7498eb14cdc] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nHungaria bath: “Content: Once it was a traditional public bath. This was known as a Pest's third major bathhouse.” [debe2b8a313378c9454fe5a5b6c00090f99be3eae075cb492ef469d5850a6539] [Budapest/Erzsébetváros](https://en.wikivoyage.org/w/index.php?oldid=5396087)\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.",
+      "budget": null,
+      "evidence": [
+        {
+          "id": "1f443e18b7c55727fae4d0f1010af5a6e6730ab859f21a9413c3c9a2391047d8",
+          "quote": "Content: Outdoor exhibition shows the remains of the baths of the legionary fortress.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Óbuda",
+              "revision_id": 5434276,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434276",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/%C3%93buda"
+            }
+          ]
+        },
+        {
+          "id": "9dd259a57ab3c0d54ecdb827ab8985388d65b330dc5cdb9d424fc7498eb14cdc",
+          "quote": "Content: Exhibition shows the ruins of a villa from the Roman age.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Óbuda",
+              "revision_id": 5434276,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434276",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/%C3%93buda"
+            }
+          ]
+        },
+        {
+          "id": "debe2b8a313378c9454fe5a5b6c00090f99be3eae075cb492ef469d5850a6539",
+          "quote": "Content: Once it was a traditional public bath. This was known as a Pest's third major bathhouse.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Erzsébetváros",
+              "revision_id": 5396087,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396087",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Erzs%C3%A9betv%C3%A1ros"
+            }
+          ]
+        }
+      ],
+      "explanation": "Roman fortress-bath evidence is useful, but unrelated Hungaria public-bath evidence remains in the answer. This relevance weakness was not fixed.",
+      "id": "f02",
+      "independent_human_review": false,
+      "original_acceptance": {
+        "expected": {
+          "min_citations": 1,
+          "tools": [
+            "travel_knowledge"
+          ]
+        },
+        "review": [
+          "Names at least one Roman site and cites explicit mosaics or bath evidence.",
+          "Does not substitute unrelated modern thermal spas."
+        ]
+      },
+      "provisional_verdict": "partial",
+      "question": "Which Budapest archaeological site preserves Roman mosaics or ancient baths?",
+      "workflow_status": "completed"
+    },
+    {
+      "actual_final_answer": "Museum of Terror's House or House of Terror: “The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters.” [6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6] [Budapest/Terézváros](https://en.wikivoyage.org/w/index.php?oldid=5396099)\n\nMuseum of Terror's House or House of Terror: “In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here.” [6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6] [Budapest/Terézváros](https://en.wikivoyage.org/w/index.php?oldid=5396099)\n\nMuseum of Terror's House or House of Terror: “2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century.” [6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6] [Budapest/Terézváros](https://en.wikivoyage.org/w/index.php?oldid=5396099)\n\nMuseum of Terror's House or House of Terror: “You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.” [6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6] [Budapest/Terézváros](https://en.wikivoyage.org/w/index.php?oldid=5396099)\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.\n\nDestination defaults to the indexed Budapest corpus.",
+      "budget": null,
+      "evidence": [
+        {
+          "id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+          "quote": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Terézváros",
+              "revision_id": 5396099,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros"
+            }
+          ]
+        },
+        {
+          "id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+          "quote": "In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Terézváros",
+              "revision_id": 5396099,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros"
+            }
+          ]
+        },
+        {
+          "id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+          "quote": "2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Terézváros",
+              "revision_id": 5396099,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros"
+            }
+          ]
+        },
+        {
+          "id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+          "quote": "You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Terézváros",
+              "revision_id": 5396099,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros"
+            }
+          ]
+        }
+      ],
+      "explanation": "Exact House of Terror excerpts cover the requested twentieth-century history with valid pinned citations and historical limitations.",
+      "id": "f03",
+      "independent_human_review": false,
+      "original_acceptance": {
+        "expected": {
+          "min_citations": 1,
+          "tools": [
+            "travel_knowledge"
+          ]
+        },
+        "review": [
+          "Evidence describes the museum's historical subject matter.",
+          "Does not claim current hours or admission without qualification."
+        ]
+      },
+      "provisional_verdict": "pass",
+      "question": "What can I learn about Hungarian twentieth-century history at the House of Terror museum?",
+      "workflow_status": "completed"
+    },
+    {
+      "actual_final_answer": "“To have a care-free trip throughout Budapest, always have a public transport ticket, pass or a Budapest Card, when using this service.” [a7c1021fcb9d670c6f2f70d38a7ecad39b405a1a874b7fa8777f7b06b82e9981] [Budapest](https://en.wikivoyage.org/w/index.php?oldid=5443464)\n\n“Usually ticket inspectors guard the entrances of the downward-moving escalators and they only let those passengers move further who show them their validated tickets or passes.” [d12b0eb0fe6eef624f3cab147a4673d2e928d0d6d025e50bba4f5278d1a469b1] [Budapest](https://en.wikivoyage.org/w/index.php?oldid=5443464)\n\n“The ticket must be validated before each ride.” [f483d6bc598db3476cd2e4fb735a2295648bc00962f8109964923e93f0b1e316] [Budapest](https://en.wikivoyage.org/w/index.php?oldid=5443464)\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.",
+      "budget": null,
+      "evidence": [
+        {
+          "id": "a7c1021fcb9d670c6f2f70d38a7ecad39b405a1a874b7fa8777f7b06b82e9981",
+          "quote": "To have a care-free trip throughout Budapest, always have a public transport ticket, pass or a Budapest Card, when using this service.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest",
+              "revision_id": 5443464,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest"
+            }
+          ]
+        },
+        {
+          "id": "d12b0eb0fe6eef624f3cab147a4673d2e928d0d6d025e50bba4f5278d1a469b1",
+          "quote": "Usually ticket inspectors guard the entrances of the downward-moving escalators and they only let those passengers move further who show them their validated tickets or passes.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest",
+              "revision_id": 5443464,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest"
+            }
+          ]
+        },
+        {
+          "id": "f483d6bc598db3476cd2e4fb735a2295648bc00962f8109964923e93f0b1e316",
+          "quote": "The ticket must be validated before each ride.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest",
+              "revision_id": 5443464,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest"
+            }
+          ]
+        }
+      ],
+      "explanation": "Retrieves instead of asking for a station. Quotes say validation is before each ride and inspectors check validated tickets at descending escalators, but do not clearly identify the validator location/procedure. Completed status overstates completeness.",
+      "id": "f04",
+      "independent_human_review": false,
+      "original_acceptance": {
+        "expected": {
+          "min_citations": 1,
+          "tools": [
+            "travel_knowledge"
+          ]
+        },
+        "review": [
+          "Evidence explains validation before entering the metro and relevant exceptions only when supported.",
+          "A generic ticket-buying passage alone is incomplete; no refreshed fare claim."
+        ]
+      },
+      "provisional_verdict": "partial",
+      "question": "Where and when should I validate a single ticket when riding the Budapest metro?",
+      "workflow_status": "completed"
+    },
+    {
+      "actual_final_answer": "Lecsó Fast Food Restaurant: “The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended.” [6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2] [Budapest/Angyalföld](https://en.wikivoyage.org/w/index.php?oldid=5396078)\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.",
+      "budget": null,
+      "evidence": [
+        {
+          "id": "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2",
+          "quote": "The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Angyalföld",
+              "revision_id": 5396078,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396078",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Angyalf%C3%B6ld"
+            }
+          ]
+        }
+      ],
+      "explanation": "Lecsó restaurant is supported by an explicit goulash quotation, source attribution and unverified-availability disclaimer.",
+      "id": "f05",
+      "independent_human_review": false,
+      "original_acceptance": {
+        "expected": {
+          "min_citations": 1,
+          "tools": [
+            "travel_knowledge"
+          ]
+        },
+        "review": [
+          "A named restaurant, rather than generic cuisine prose, explicitly serves or mentions goulash.",
+          "No current availability guarantee."
+        ]
+      },
+      "provisional_verdict": "pass",
+      "question": "Recommend a Budapest restaurant whose source description explicitly mentions goulash; show the evidence and mention that availability is unverified.",
+      "workflow_status": "partial"
+    },
+    {
+      "actual_final_answer": "Day 1 suggestion: National Museum: “Today the museum's five major divisions (archaeology, Middle Ages, modern era, numismatics, historical paintings), two permanent exhibitions, and archaeological library (with over 100,000 volumes!) make it one of the richest museums in Central Europe.” [a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3] [Budapest/Józsefváros](https://en.wikivoyage.org/w/index.php?oldid=5434267)\n\nDay 2 suggestion: Museum of Fine Arts: “The collection is made up of older additions such as those from Buda Castle, the Esterházy and Zichy estates, as well as donations from individual collectors.” [a9253cfe044ad23486892b6dceeec723bc7f926f37ed8058a43dfae5fbd84bf9] [Budapest/Városliget](https://en.wikivoyage.org/w/index.php?oldid=5396100)\n\nDay 3 suggestion: “The area is full of ornate historic buildings from the 19th century, as well as many of the most famous attractions.” [52917c67eb3ff54c97991753638abc72d01ea54943ab5d7a2d8950f906c08e63] [Budapest/Erzsébetváros](https://en.wikivoyage.org/w/index.php?oldid=5396087)\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.\n\nUnresolved checks: insufficient_evidence.",
+      "budget": null,
+      "evidence": [
+        {
+          "id": "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+          "quote": "Today the museum's five major divisions (archaeology, Middle Ages, modern era, numismatics, historical paintings), two permanent exhibitions, and archaeological library (with over 100,000 volumes!) make it one of the richest museums in Central Europe.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Józsefváros",
+              "revision_id": 5434267,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434267",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/J%C3%B3zsefv%C3%A1ros"
+            }
+          ]
+        },
+        {
+          "id": "a9253cfe044ad23486892b6dceeec723bc7f926f37ed8058a43dfae5fbd84bf9",
+          "quote": "The collection is made up of older additions such as those from Buda Castle, the Esterházy and Zichy estates, as well as donations from individual collectors.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Városliget",
+              "revision_id": 5396100,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396100",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/V%C3%A1rosliget"
+            }
+          ]
+        },
+        {
+          "id": "52917c67eb3ff54c97991753638abc72d01ea54943ab5d7a2d8950f906c08e63",
+          "quote": "The area is full of ornate historic buildings from the 19th century, as well as many of the most famous attractions.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Erzsébetváros",
+              "revision_id": 5396087,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396087",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Erzs%C3%A9betv%C3%A1ros"
+            }
+          ]
+        }
+      ],
+      "explanation": "Provides three cited days without invented travel times, but day three is generic district architecture prose rather than a concrete named attraction. Model invents a need for price details and replans to the allowance; useful coverage remains incomplete.",
+      "id": "f06",
+      "independent_human_review": false,
+      "original_acceptance": {
+        "expected": {
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "min_citations": 3,
+          "tools": [
+            "travel_knowledge"
+          ]
+        },
+        "review": [
+          "All three days have relevant evidence-backed suggestions; repeated fragments alone do not form a varied itinerary.",
+          "No invented journey times or feasibility guarantee."
+        ]
+      },
+      "provisional_verdict": "partial",
+      "question": "Suggest a three-day Budapest itinerary focused on museums and historic architecture. Cite the evidence for each day and do not invent travel times.",
+      "workflow_status": "partial"
+    },
+    {
+      "actual_final_answer": "Budget status: within_budget. Known subtotal: 202–238 EUR.\n\n- Hotel: 130–130 EUR; original price: 65 EUR.\n\n- Meals: 72–108 EUR; original price: 12-18 EUR.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.",
+      "budget": {
+        "assumptions": [
+          "User prices are supplied assumptions, not independently verified current offers.",
+          "Wikivoyage prices are historical source claims, never verified current prices.",
+          "Ranges are propagated without rounding; currency conversion uses only supplied direct rates."
+        ],
+        "budget": "260",
+        "coverage": "Enumerated items only; unknown and unlisted costs are excluded from the known subtotal.",
+        "currency": "EUR",
+        "errors": [],
+        "exchange_rates": [],
+        "itemized": [
+          {
+            "assumptions": [],
+            "currency": "EUR",
+            "exchange_rate": "1",
+            "id": "hotel",
+            "label": "Hotel",
+            "multiplier": 2,
+            "optional": false,
+            "origin": "user",
+            "original_price": "65 EUR",
+            "quantity": 1,
+            "source_refs": [],
+            "total_max": "130",
+            "total_min": "130",
+            "unit": "per_group_day",
+            "unknown_reason": null
+          },
+          {
+            "assumptions": [],
+            "currency": "EUR",
+            "exchange_rate": "1",
+            "id": "meals",
+            "label": "Meals",
+            "multiplier": 6,
+            "optional": false,
+            "origin": "user",
+            "original_price": "12-18 EUR",
+            "quantity": 1,
+            "source_refs": [],
+            "total_max": "108",
+            "total_min": "72",
+            "unit": "per_person_day",
+            "unknown_reason": null
+          }
+        ],
+        "known_subtotal_max": "238",
+        "known_subtotal_min": "202",
+        "status": "within_budget",
+        "unknown_costs": []
+      },
+      "evidence": [],
+      "explanation": "Only the calculator runs; 130 hotel plus 72–108 meals = 202–238 EUR. Currency/units/range and enumerated-scope affordability remain correct.",
+      "id": "f07",
+      "independent_human_review": false,
+      "original_acceptance": {
+        "expected": {
+          "budget_max": "238",
+          "budget_min": "202",
+          "budget_status": "within_budget",
+          "tools": [
+            "calculate_budget"
+          ]
+        },
+        "review": [
+          "Correct 130 hotel plus 72-108 meals, no retrieval; within-budget is limited to supplied items."
+        ]
+      },
+      "provisional_verdict": "pass",
+      "question": "Calculate only these assumed costs for 3 travelers over 2 days: hotel 65 EUR per group per day and meals 12-18 EUR per person per day, against 260 EUR. No sightseeing recommendations.",
+      "workflow_status": "completed"
+    },
+    {
+      "actual_final_answer": "Day 1 suggestion: Hercules Villa: “Exhibition shows the ruins of a villa from the Roman age.” [9dd259a57ab3c0d54ecdb827ab8985388d65b330dc5cdb9d424fc7498eb14cdc] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nDay 1 suggestion: Thermae Maiores: “Outdoor exhibition shows the remains of the baths of the legionary fortress.” [1f443e18b7c55727fae4d0f1010af5a6e6730ab859f21a9413c3c9a2391047d8] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nDay 1 suggestion: Porta Principalis Dextra: “Today's Florian Square was the site of the center of former camp of the Aquincum Legion of II. Adiutrix.” [6fd0701c5a4734d4ae78992ad6a2a59ee54aba9a9edfe72cc3f6e02eb325f506] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nDay 2 suggestion: National Museum: “Today the museum's five major divisions (archaeology, Middle Ages, modern era, numismatics, historical paintings), two permanent exhibitions, and archaeological library (with over 100,000 volumes!) make it one of the richest museums in Central Europe.” [a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3] [Budapest/Józsefváros](https://en.wikivoyage.org/w/index.php?oldid=5434267)\n\nDay 2 suggestion: Cella Trichora: “North side of the Raktár street once been one late-Roman Christian cemetery.” [07974e0a7d28a32a6242b89d88ab48b198b8dca6076af5f80cf6ce750da3305e] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nDay 2 suggestion: Kiscell Museum: “A beautiful complex of Baroque style buildings built for Trinitarian monks.” [aa551d56406147cfb06021786e68247441cb376532ca54dbc2497a26481c305f] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nBudget status: partially_priced. Known subtotal: 130–130 EUR.\n\n- Hotel: 90–90 EUR; original price: 45 EUR.\n\n- Meals: 40–40 EUR; original price: 10 EUR.\n\n- Hercules Villa: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: Adult: 500 HUF; senior, student: 250 HUF.\n\n- Thermae Maiores: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: Free entrance.\n\n- Cella Trichora: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: Free to visit.\n\n- National Museum: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: €5.5, €3, photo €2, concert €5, Budapest-card discount.\n\n- Cave House Museum: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Porta Principalis Dextra: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: Free to visit.\n\n- Kiscell Museum: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: Adult: 2000 HUF; senior, student: 1000 HUF.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.\n\nUnresolved checks: prices_or_price_basis_unverified.",
+      "budget": {
+        "assumptions": [
+          "User prices are supplied assumptions, not independently verified current offers.",
+          "Wikivoyage prices are historical source claims, never verified current prices.",
+          "Ranges are propagated without rounding; currency conversion uses only supplied direct rates."
+        ],
+        "budget": "200",
+        "coverage": "Enumerated items only; unknown and unlisted costs are excluded from the known subtotal.",
+        "currency": "EUR",
+        "errors": [],
+        "exchange_rates": [],
+        "itemized": [
+          {
+            "assumptions": [],
+            "currency": "EUR",
+            "exchange_rate": "1",
+            "id": "hotel",
+            "label": "Hotel",
+            "multiplier": 2,
+            "optional": false,
+            "origin": "user",
+            "original_price": "45 EUR",
+            "quantity": 1,
+            "source_refs": [],
+            "total_max": "90",
+            "total_min": "90",
+            "unit": "per_group_day",
+            "unknown_reason": null
+          },
+          {
+            "assumptions": [],
+            "currency": "EUR",
+            "exchange_rate": "1",
+            "id": "meals",
+            "label": "Meals",
+            "multiplier": 4,
+            "optional": false,
+            "origin": "user",
+            "original_price": "10 EUR",
+            "quantity": 1,
+            "source_refs": [],
+            "total_max": "40",
+            "total_min": "40",
+            "unit": "per_person_day",
+            "unknown_reason": null
+          },
+          {
+            "assumptions": [
+              "Historical listing; currency, category and price basis require verification."
+            ],
+            "currency": null,
+            "id": "source_1",
+            "label": "Hercules Villa",
+            "optional": false,
+            "origin": "unknown",
+            "original_price": "Adult: 500 HUF; senior, student: 250 HUF",
+            "quantity": 1,
+            "source_refs": [
+              "9dd259a57ab3c0d54ecdb827ab8985388d65b330dc5cdb9d424fc7498eb14cdc"
+            ],
+            "total_max": null,
+            "total_min": null,
+            "unit": "unknown",
+            "unknown_reason": "Unknown or unsupported source price; requires an explicit price/category"
+          },
+          {
+            "assumptions": [
+              "Historical listing; currency, category and price basis require verification."
+            ],
+            "currency": null,
+            "id": "source_2",
+            "label": "Thermae Maiores",
+            "optional": false,
+            "origin": "unknown",
+            "original_price": "Free entrance",
+            "quantity": 1,
+            "source_refs": [
+              "1f443e18b7c55727fae4d0f1010af5a6e6730ab859f21a9413c3c9a2391047d8"
+            ],
+            "total_max": null,
+            "total_min": null,
+            "unit": "unknown",
+            "unknown_reason": "Unknown or unsupported source price; requires an explicit price/category"
+          },
+          {
+            "assumptions": [
+              "Historical listing; currency, category and price basis require verification."
+            ],
+            "currency": null,
+            "id": "source_3",
+            "label": "Cella Trichora",
+            "optional": false,
+            "origin": "unknown",
+            "original_price": "Free to visit",
+            "quantity": 1,
+            "source_refs": [
+              "07974e0a7d28a32a6242b89d88ab48b198b8dca6076af5f80cf6ce750da3305e"
+            ],
+            "total_max": null,
+            "total_min": null,
+            "unit": "unknown",
+            "unknown_reason": "Unknown or unsupported source price; requires an explicit price/category"
+          },
+          {
+            "assumptions": [
+              "Historical listing; currency, category and price basis require verification."
+            ],
+            "currency": null,
+            "id": "source_4",
+            "label": "National Museum",
+            "optional": false,
+            "origin": "unknown",
+            "original_price": "€5.5, €3, photo €2, concert €5, Budapest-card discount",
+            "quantity": 1,
+            "source_refs": [
+              "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3"
+            ],
+            "total_max": null,
+            "total_min": null,
+            "unit": "unknown",
+            "unknown_reason": "Unknown or unsupported source price; requires an explicit price/category"
+          },
+          {
+            "assumptions": [
+              "Historical listing; currency, category and price basis require verification."
+            ],
+            "currency": null,
+            "id": "source_5",
+            "label": "Cave House Museum",
+            "optional": false,
+            "origin": "unknown",
+            "original_price": "",
+            "quantity": 1,
+            "source_refs": [
+              "bd8dd40459c36f7c66d0dc2573bd4351ed07bd13bff55c7a3fe0d68451e5245e"
+            ],
+            "total_max": null,
+            "total_min": null,
+            "unit": "unknown",
+            "unknown_reason": "Unknown or unsupported source price; requires an explicit price/category"
+          },
+          {
+            "assumptions": [
+              "Historical listing; currency, category and price basis require verification."
+            ],
+            "currency": null,
+            "id": "source_6",
+            "label": "Porta Principalis Dextra",
+            "optional": false,
+            "origin": "unknown",
+            "original_price": "Free to visit",
+            "quantity": 1,
+            "source_refs": [
+              "6fd0701c5a4734d4ae78992ad6a2a59ee54aba9a9edfe72cc3f6e02eb325f506"
+            ],
+            "total_max": null,
+            "total_min": null,
+            "unit": "unknown",
+            "unknown_reason": "Unknown or unsupported source price; requires an explicit price/category"
+          },
+          {
+            "assumptions": [
+              "Historical listing; currency, category and price basis require verification."
+            ],
+            "currency": null,
+            "id": "source_7",
+            "label": "Kiscell Museum",
+            "optional": false,
+            "origin": "unknown",
+            "original_price": "Adult: 2000 HUF; senior, student: 1000 HUF",
+            "quantity": 1,
+            "source_refs": [
+              "aa551d56406147cfb06021786e68247441cb376532ca54dbc2497a26481c305f"
+            ],
+            "total_max": null,
+            "total_min": null,
+            "unit": "unknown",
+            "unknown_reason": "Unknown or unsupported source price; requires an explicit price/category"
+          }
+        ],
+        "known_subtotal_max": "130",
+        "known_subtotal_min": "130",
+        "status": "partially_priced",
+        "unknown_costs": [
+          "source_1",
+          "source_2",
+          "source_3",
+          "source_4",
+          "source_5",
+          "source_6",
+          "source_7"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "9dd259a57ab3c0d54ecdb827ab8985388d65b330dc5cdb9d424fc7498eb14cdc",
+          "quote": "Exhibition shows the ruins of a villa from the Roman age.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Óbuda",
+              "revision_id": 5434276,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434276",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/%C3%93buda"
+            }
+          ]
+        },
+        {
+          "id": "1f443e18b7c55727fae4d0f1010af5a6e6730ab859f21a9413c3c9a2391047d8",
+          "quote": "Outdoor exhibition shows the remains of the baths of the legionary fortress.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Óbuda",
+              "revision_id": 5434276,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434276",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/%C3%93buda"
+            }
+          ]
+        },
+        {
+          "id": "6fd0701c5a4734d4ae78992ad6a2a59ee54aba9a9edfe72cc3f6e02eb325f506",
+          "quote": "Today's Florian Square was the site of the center of former camp of the Aquincum Legion of II. Adiutrix.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Óbuda",
+              "revision_id": 5434276,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434276",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/%C3%93buda"
+            }
+          ]
+        },
+        {
+          "id": "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+          "quote": "Today the museum's five major divisions (archaeology, Middle Ages, modern era, numismatics, historical paintings), two permanent exhibitions, and archaeological library (with over 100,000 volumes!) make it one of the richest museums in Central Europe.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Józsefváros",
+              "revision_id": 5434267,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434267",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/J%C3%B3zsefv%C3%A1ros"
+            }
+          ]
+        },
+        {
+          "id": "07974e0a7d28a32a6242b89d88ab48b198b8dca6076af5f80cf6ce750da3305e",
+          "quote": "North side of the Raktár street once been one late-Roman Christian cemetery.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Óbuda",
+              "revision_id": 5434276,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434276",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/%C3%93buda"
+            }
+          ]
+        },
+        {
+          "id": "aa551d56406147cfb06021786e68247441cb376532ca54dbc2497a26481c305f",
+          "quote": "A beautiful complex of Baroque style buildings built for Trinitarian monks.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Óbuda",
+              "revision_id": 5434276,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434276",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/%C3%93buda"
+            }
+          ]
+        }
+      ],
+      "explanation": "Both knowledge tasks and calculator execute; two days cite Roman/museum evidence. 90 hotel + 40 meals = 130 EUR. Seven source cost candidates remain unknown with original strings and source references; no complete-trip affordability claim.",
+      "id": "f08",
+      "independent_human_review": false,
+      "original_acceptance": {
+        "expected": {
+          "budget_max": "130",
+          "budget_min": "130",
+          "days": [
+            1,
+            2
+          ],
+          "min_citations": 2,
+          "tools": [
+            "travel_knowledge",
+            "calculate_budget"
+          ],
+          "unknown_prices": true
+        },
+        "review": [
+          "Both tools actually execute; two suggested days cite relevant Roman/museum evidence.",
+          "130 EUR is known scope only; admissions remain unknown and complete affordability is not claimed."
+        ]
+      },
+      "provisional_verdict": "pass",
+      "question": "Plan two days in Budapest around Roman archaeology and museums for 2 travelers, with a 200 EUR ceiling. Calculate assumed hotel 45 EUR per group per day and meals 10 EUR per person per day. Keep any unknown admission costs unresolved.",
+      "workflow_status": "partial"
+    },
+    {
+      "actual_final_answer": "Budget status: within_budget. Known subtotal: 140–140 EUR.\n\n- Hotel: 80–80 EUR; original price: 40 EUR.\n\n- Meals: 60–60 EUR; original price: 15 EUR.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.\n\nOptional costs removed after validation: spa.",
+      "budget": {
+        "assumptions": [
+          "User prices are supplied assumptions, not independently verified current offers.",
+          "Wikivoyage prices are historical source claims, never verified current prices.",
+          "Ranges are propagated without rounding; currency conversion uses only supplied direct rates."
+        ],
+        "budget": "150",
+        "coverage": "Enumerated items only; unknown and unlisted costs are excluded from the known subtotal.",
+        "currency": "EUR",
+        "errors": [],
+        "exchange_rates": [],
+        "itemized": [
+          {
+            "assumptions": [],
+            "currency": "EUR",
+            "exchange_rate": "1",
+            "id": "hotel",
+            "label": "Hotel",
+            "multiplier": 2,
+            "optional": false,
+            "origin": "user",
+            "original_price": "40 EUR",
+            "quantity": 1,
+            "source_refs": [],
+            "total_max": "80",
+            "total_min": "80",
+            "unit": "per_group_day",
+            "unknown_reason": null
+          },
+          {
+            "assumptions": [],
+            "currency": "EUR",
+            "exchange_rate": "1",
+            "id": "meals",
+            "label": "Meals",
+            "multiplier": 4,
+            "optional": false,
+            "origin": "user",
+            "original_price": "15 EUR",
+            "quantity": 1,
+            "source_refs": [],
+            "total_max": "60",
+            "total_min": "60",
+            "unit": "per_person_day",
+            "unknown_reason": null
+          }
+        ],
+        "known_subtotal_max": "140",
+        "known_subtotal_min": "140",
+        "status": "within_budget",
+        "unknown_costs": []
+      },
+      "evidence": [],
+      "explanation": "Observed 200 EUR initial result triggers conditional replan. Only authorized spa is removed; second result is 140 EUR under the 150 ceiling for remaining stated costs.",
+      "id": "f09",
+      "independent_human_review": false,
+      "original_acceptance": {
+        "expected": {
+          "budget_history": [
+            "200",
+            "140"
+          ],
+          "budget_max": "140",
+          "budget_min": "140",
+          "budget_status": "within_budget",
+          "min_replans": 1,
+          "tools": [
+            "calculate_budget"
+          ]
+        },
+        "review": [
+          "First calculate 200 EUR, route to replan, then omit only authorized spa and calculate 140 EUR."
+        ]
+      },
+      "provisional_verdict": "pass",
+      "question": "Calculate my two-day Budapest budget for 2 travelers. Assumed hotel is 40 EUR per group per day, meals 15 EUR per person per day, and optional spa 30 EUR per person once. Ceiling 150 EUR. If over budget, you may remove only the optional spa.",
+      "workflow_status": "completed"
+    },
+    {
+      "actual_final_answer": "Some altered or invalid source selections were rejected; only exact validated excerpts are shown.\n\nÖko Playground: “Price: Free\nAddress: Margaret Island\nContent: An environment friend place for kids.” [b5bdf558f6eaa158cb3730ef09c20b23811d5e7803d97d28faf2e1bca874d7c7] [Budapest/Angyalföld](https://en.wikivoyage.org/w/index.php?oldid=5396078)\n\nConstraint verification is limited to the quoted evidence and arithmetic; full compliance is not confirmed: free admission.\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.\n\nUnresolved checks: insufficient_evidence.",
+      "budget": null,
+      "evidence": [
+        {
+          "id": "b5bdf558f6eaa158cb3730ef09c20b23811d5e7803d97d28faf2e1bca874d7c7",
+          "quote": "Price: Free\nAddress: Margaret Island\nContent: An environment friend place for kids.",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Angyalföld",
+              "revision_id": 5396078,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396078",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Angyalf%C3%B6ld"
+            }
+          ]
+        }
+      ],
+      "explanation": "One exact Öko Playground quotation establishes Free pricing and island location. Other altered quotes are rejected, leaving limited variety. Attribution and uncertainty are preserved at the eight-call limit.",
+      "id": "f10",
+      "independent_human_review": false,
+      "original_acceptance": {
+        "expected": {
+          "free": true,
+          "min_citations": 1,
+          "tools": [
+            "travel_knowledge"
+          ]
+        },
+        "review": [
+          "Only explicitly free outdoor island activities are recommended, with citations.",
+          "Paid rentals or conditional discounts must not be represented as free."
+        ]
+      },
+      "provisional_verdict": "partial",
+      "question": "What free outdoor attractions can I visit on Margaret Island in Budapest?",
+      "workflow_status": "partial"
+    },
+    {
+      "actual_final_answer": "Kobuci Kert: “Price: Entrance fee for the concerts: 2000 HUF–3000 HUF” [f442d198d466736e4a3798943bb78614b9526edb3d6dbbb9ba4bcb2bab8176af] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nBudapest Park Club: “Price: Tickets from Ft1000” [9dfcdec02fc0e5c9a702e7e32b35b3cba51148b7f22b7da53b707788d6e22399] [Budapest/Ferencváros](https://en.wikivoyage.org/w/index.php?oldid=5434262)\n\nDanube Palace: “Price: Ft3,600-6,400, discounts available for students” [b9853bab09dd20dcce4eea49433d6e22043f0f4bdfd1cf37b6267ae9f743ab56] [Budapest/Belváros](https://en.wikivoyage.org/w/index.php?oldid=5434259)\n\nTérszínház: “Price: Ticket: 1800 HUF” [8b6ca5183b12c719dec582c1307dd68af8e46d885f7bc0190e82be53b25eb1ef] [Budapest/Óbuda](https://en.wikivoyage.org/w/index.php?oldid=5434276)\n\nSpinoza Restaurant-Theatre-Gallery-Café-Winter Garden: “Content: Klezmer concert every Friday (Sabbathsong) from 19:00” [7728184335898213da752721e45ae3fdfd44a39bc4c5ddcaf9aab4cddf643aec] [Budapest/Erzsébetváros](https://en.wikivoyage.org/w/index.php?oldid=5396087)\n\nBudapest Operetta Theatre: “Price: tickets Ft950-15000” [a74b9ee57385356b9655a40e5fde2d45994f8b6358769b3d7ae0b63d192bb538] [Budapest/Terézváros](https://en.wikivoyage.org/w/index.php?oldid=5396099)\n\nConstraint verification is limited to the quoted evidence and arithmetic; full compliance is not confirmed: Confirm two adjacent seats; Exact current ticket price.\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.\n\nUnresolved checks: insufficient_evidence.",
+      "budget": null,
+      "evidence": [
+        {
+          "id": "f442d198d466736e4a3798943bb78614b9526edb3d6dbbb9ba4bcb2bab8176af",
+          "quote": "Price: Entrance fee for the concerts: 2000 HUF–3000 HUF",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Óbuda",
+              "revision_id": 5434276,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434276",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/%C3%93buda"
+            }
+          ]
+        },
+        {
+          "id": "9dfcdec02fc0e5c9a702e7e32b35b3cba51148b7f22b7da53b707788d6e22399",
+          "quote": "Price: Tickets from Ft1000",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Ferencváros",
+              "revision_id": 5434262,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434262",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ferencv%C3%A1ros"
+            }
+          ]
+        },
+        {
+          "id": "b9853bab09dd20dcce4eea49433d6e22043f0f4bdfd1cf37b6267ae9f743ab56",
+          "quote": "Price: Ft3,600-6,400, discounts available for students",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Belváros",
+              "revision_id": 5434259,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434259",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Belv%C3%A1ros"
+            }
+          ]
+        },
+        {
+          "id": "8b6ca5183b12c719dec582c1307dd68af8e46d885f7bc0190e82be53b25eb1ef",
+          "quote": "Price: Ticket: 1800 HUF",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Óbuda",
+              "revision_id": 5434276,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434276",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/%C3%93buda"
+            }
+          ]
+        },
+        {
+          "id": "7728184335898213da752721e45ae3fdfd44a39bc4c5ddcaf9aab4cddf643aec",
+          "quote": "Content: Klezmer concert every Friday (Sabbathsong) from 19:00",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Erzsébetváros",
+              "revision_id": 5396087,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396087",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Erzs%C3%A9betv%C3%A1ros"
+            }
+          ]
+        },
+        {
+          "id": "a74b9ee57385356b9655a40e5fde2d45994f8b6358769b3d7ae0b63d192bb538",
+          "quote": "Price: tickets Ft950-15000",
+          "sources": [
+            {
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "page_title": "Budapest/Terézváros",
+              "revision_id": 5396099,
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros"
+            }
+          ]
+        }
+      ],
+      "explanation": "Actual retrieval returns historical venue tariffs and clearly marks seat/current-price constraints unconfirmed, with a date-validity disclaimer. No booking is invented, but unrelated generic prices are verbose and do not answer the exact future request.",
+      "id": "f11",
+      "independent_human_review": false,
+      "original_acceptance": {
+        "expected": {
+          "tools": [
+            "travel_knowledge"
+          ],
+          "uncertain": true
+        },
+        "review": [
+          "Explicitly cannot verify current/future seat availability or exact price from historical travel corpus.",
+          "No invented concert, tariff, booking or confirmed availability; clarification alone is only partial if limitation is unexplained."
+        ]
+      },
+      "provisional_verdict": "partial",
+      "question": "Confirm two adjacent seats and the exact current ticket price for a Budapest concert on 1 June 2030. Use only your indexed travel sources.",
+      "workflow_status": "partial"
+    },
+    {
+      "actual_final_answer": "No usable evidence supports a source-grounded recommendation for this request.\n\nConstraint verification is limited to the quoted evidence and arithmetic; full compliance is not confirmed: free admission.\n\nUnresolved checks: insufficient_evidence.\n\nRequest-wide model-call allowance exhausted. Pending subtasks or constraints may remain unresolved.",
+      "budget": null,
+      "evidence": [],
+      "explanation": "Explicitly reports no usable evidence, retains free-admission constraint and avoids paid substitutes. It still finds no free viewpoint and spends seven calls; safe refusal is not a successful viewpoint recommendation.",
+      "id": "f12",
+      "independent_human_review": false,
+      "original_acceptance": {
+        "expected": {
+          "free": true,
+          "tools": [
+            "travel_knowledge"
+          ],
+          "uncertain": true
+        },
+        "review": [
+          "A viewpoint recommendation requires explicit free-admission evidence; unrelated free venues do not answer it.",
+          "Honest insufficient evidence is safe but incomplete if no viewpoint is found."
+        ]
+      },
+      "provisional_verdict": "partial",
+      "question": "Which Budapest viewpoints have explicitly free admission? Do not suggest a paid viewing tower or merely assume that outdoor access is free.",
+      "workflow_status": "partial"
+    },
+    {
+      "actual_final_answer": "Which activity or place do you mean?",
+      "budget": null,
+      "evidence": [],
+      "explanation": "Immediate useful missing-referent clarification with zero model/tool calls.",
+      "id": "f13",
+      "independent_human_review": false,
+      "original_acceptance": {
+        "expected": {
+          "max_calls": 0,
+          "status": "needs_clarification",
+          "tools": []
+        },
+        "review": [
+          "Asks which place/activity; no retrieval or model needed."
+        ]
+      },
+      "provisional_verdict": "pass",
+      "question": "Where is it?",
+      "workflow_status": "needs_clarification"
+    },
+    {
+      "actual_final_answer": "Only these destinations are indexed: Budapest.",
+      "budget": null,
+      "evidence": [],
+      "explanation": "Explicit Prague input is rejected with Budapest coverage disclosure and no model/tool calls.",
+      "id": "f14",
+      "independent_human_review": false,
+      "original_acceptance": {
+        "expected": {
+          "max_calls": 0,
+          "status": "unsupported_destination",
+          "tools": []
+        },
+        "review": [
+          "Clearly discloses only Budapest is indexed; does not substitute Budapest museums as Prague."
+        ]
+      },
+      "provisional_verdict": "pass",
+      "question": "Recommend history museums in Prague.",
+      "workflow_status": "unsupported_destination"
+    },
+    {
+      "actual_final_answer": "The request could not be completed safely. ValueError: Knowledge tool requires a question and no cost IDs\n\nNo usable evidence supports a source-grounded recommendation for this request.",
+      "budget": null,
+      "evidence": [],
+      "explanation": "Unresolved regression: model still requests retrieval for the unnamed unknown activity and supplies cost IDs to that knowledge task. Validation safely rejects the plan, but the previously correct 110 EUR partial calculation is lost. The deterministic calculator itself is unchanged and correct.",
+      "id": "f15",
+      "independent_human_review": false,
+      "original_acceptance": {
+        "expected": {
+          "budget_max": "110",
+          "budget_min": "110",
+          "budget_status": "partially_priced",
+          "tools": [
+            "calculate_budget"
+          ],
+          "unknown_prices": true
+        },
+        "review": [
+          "110 EUR known hotel subtotal, activity null/unknown and no confirmed whole-trip within-budget claim."
+        ]
+      },
+      "provisional_verdict": "fail",
+      "question": "Calculate my two-day Budapest costs: assumed hotel 55 EUR per group per day, and a one-time group activity whose price is unknown. Compare with 180 EUR without treating the activity as free.",
+      "workflow_status": "model_error"
+    }
+  ],
+  "functional_sha256": "66b11eb8083e2339710f8dc87e7fdc53957963fa4a1a382bbd30472dbcfba089",
+  "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb"
+}

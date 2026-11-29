@@ -1,0 +1,25 @@
+{
+  "action": "Retained locally pending reference verification; ignored by Git, not part of delivery.",
+  "files": [
+    {
+      "bytes": 10623192,
+      "path": "data/index/generations/6e48edc1f915765da24c05f2da2c53d72d4a052b414b1d4860b4f480c9d49ab2/chunks.jsonl",
+      "sha256": "d3032f2871ce61b044771d5e17c26a971f0cc65a81a378718b607e610b8e7924"
+    },
+    {
+      "bytes": 4354605,
+      "path": "data/index/generations/6e48edc1f915765da24c05f2da2c53d72d4a052b414b1d4860b4f480c9d49ab2/index.faiss",
+      "sha256": "91a3c8d4a283aef05aa28dbbaa84e5561b2ca19207bf254c58fdffd2c8c974f7"
+    },
+    {
+      "bytes": 9788469,
+      "path": "data/index/generations/f8fa578ddaa7c2405e1c72c458ad886041dced93d9e29254a427451b04fcf5e9/chunks.jsonl",
+      "sha256": "418c2a801c597d7c3207003622bb655b7a509c8bd479074efd90d0955e57a13a"
+    },
+    {
+      "bytes": 4151853,
+      "path": "data/index/generations/f8fa578ddaa7c2405e1c72c458ad886041dced93d9e29254a427451b04fcf5e9/index.faiss",
+      "sha256": "d2a4d9d6af7960e50683ca5b0d00f62cfa015c5f173294f00ec8c8e3d2cd3747"
+    }
+  ]
+}

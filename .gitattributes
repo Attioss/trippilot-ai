@@ -1,0 +1,13 @@
+# Keep source/configuration stable across Windows and Linux checkouts.
+* text=auto eol=lf
+# These are checksummed evidence or inputs: preserve exact bytes, never convert EOLs.
+data/raw/** -text
+data/processed/** -text
+data/index/** -text
+data/evaluation/** -text
+data/agent/** -text
+data/agentic_rag/** -text
+data/ui/** -text
+data/delivery/*.json -text
+data/quality/** -text
+*.faiss binary

@@ -1,0 +1,2 @@
+﻿timestamp, name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], utilization.memory [%], power.draw [W], temperature.gpu, driver_version
+2026/11/29 06:04:12.016, NVIDIA GeForce RTX 3080, 10240 MiB, 8892 MiB, 92 %, 90 %, 318.43 W, 71.40, 621.14

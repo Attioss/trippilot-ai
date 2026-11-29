@@ -1,0 +1,23 @@
+{
+  "blocks": 2868,
+  "downloaded_on_rerun": 0,
+  "errors": [],
+  "license": {
+    "name": "Creative Commons Attribution-Share Alike 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+  },
+  "listings": 2193,
+  "priced_listings": 914,
+  "processed_bytes": 5719931,
+  "processed_checksums_and_mtimes_unchanged": true,
+  "processed_documents": 21,
+  "raw_api_bytes": 1396942,
+  "raw_api_responses": 24,
+  "raw_checksums_valid": true,
+  "reused_on_rerun": 21,
+  "revision_metadata_valid": true,
+  "sections": 661,
+  "unchanged_on_rerun": 21,
+  "verified_at": "2026-11-28T23:08:09.973481+00:00",
+  "written_on_rerun": 0
+}

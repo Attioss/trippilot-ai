@@ -1,0 +1,251 @@
+{
+  "artifacts": {
+    "chunks": {
+      "bytes": 9788469,
+      "path": "generations/709f521ef0598d93244e2765b0350900046b2dbc060f4da1c3c46541da7bc056/chunks.jsonl",
+      "sha256": "418c2a801c597d7c3207003622bb655b7a509c8bd479074efd90d0955e57a13a"
+    },
+    "vectors": {
+      "bytes": 4151853,
+      "path": "generations/709f521ef0598d93244e2765b0350900046b2dbc060f4da1c3c46541da7bc056/index.faiss",
+      "sha256": "d2a4d9d6af7960e50683ca5b0d00f62cfa015c5f173294f00ec8c8e3d2cd3747"
+    }
+  },
+  "chunk_count": 2703,
+  "configuration": {
+    "chunking": {
+      "exact_chunk_deduplication": true,
+      "exact_listing_block_deduplication": true,
+      "heading_context": true,
+      "listing_embedding_fields": [
+        "type",
+        "name",
+        "alt",
+        "price",
+        "address",
+        "hours",
+        "content",
+        "directions",
+        "checkin",
+        "checkout"
+      ],
+      "listing_metadata": "complete original Phase 1 record, including raw fields",
+      "max_tokens": 224,
+      "overlap_tokens": 0,
+      "special_tokens_in_budget": true,
+      "split_policy": "sentence-word-character",
+      "text_normalization": "trim fragment edges; preserve paragraph boundaries; prepend destination/title/section context",
+      "version": "1.1.0"
+    },
+    "corpus": [
+      {
+        "destination": "Budapest",
+        "page_id": 4964,
+        "path": "processed/en/4964.json",
+        "revision_id": 5443464,
+        "sha256": "543c3c8a1a547be39c75428c9b78d8c3216b7902bcb2287d4aca45dbe506e7d0"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 4968,
+        "path": "processed/en/4968.json",
+        "revision_id": 5434261,
+        "sha256": "af8dee4dff2dbde1fa0be5a4a92cf9d0400a0ea3969d388813b4d631a17b5e93"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 132758,
+        "path": "processed/en/132758.json",
+        "revision_id": 5434260,
+        "sha256": "776d026d4418449aea16fdac7d3e20c43164d2499f21a1be8b042a819173990f"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 132759,
+        "path": "processed/en/132759.json",
+        "revision_id": 5434265,
+        "sha256": "feb28d9a7bed7d15e6b373597bdb4d60801b7b677f651b9919ab706b687429e0"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 133863,
+        "path": "processed/en/133863.json",
+        "revision_id": 5434259,
+        "sha256": "17c0e03e272aa1ccd33dfa8398f9544bf2d5beb32fa95d03d38334c475f11559"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 134005,
+        "path": "processed/en/134005.json",
+        "revision_id": 5440252,
+        "sha256": "fbea4213fea9f66bbdefe16eca8b5ffc31474393519798187e71bd37ca0b154f"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 134301,
+        "path": "processed/en/134301.json",
+        "revision_id": 5434276,
+        "sha256": "05dc9ce55bc6d93dc03e15e3ecafd08403f3db8931b4d8876188e7ff2cccdb5a"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 137316,
+        "path": "processed/en/137316.json",
+        "revision_id": 5396087,
+        "sha256": "fd504d060bfb02874bd39a36f819296b1f3671a652010efe7c6271a0ef52272b"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 137448,
+        "path": "processed/en/137448.json",
+        "revision_id": 5396095,
+        "sha256": "9b85481a48b8c819c74997e17b0503b96ba46b8f33038aaabff97580f1d4b1c5"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 170383,
+        "path": "processed/en/170383.json",
+        "revision_id": 5396098,
+        "sha256": "758abb04fed7ba40f4568b51846e1e0d5637a2559b94c56d671f4e271cf2695c"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 171893,
+        "path": "processed/en/171893.json",
+        "revision_id": 5434258,
+        "sha256": "ca3865805ade15dad42f2ac2c794ef8f8b237ae88f61294115780906809dee08"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 172292,
+        "path": "processed/en/172292.json",
+        "revision_id": 5434262,
+        "sha256": "9c9183eca087dd4076068f8000d1c09338b53d7e88c71ff3782bf79e60a958c6"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 172296,
+        "path": "processed/en/172296.json",
+        "revision_id": 5434267,
+        "sha256": "3a05418a63876001b73a472ba9f3236faddffa354952c9810fb58be73511640e"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 172664,
+        "path": "processed/en/172664.json",
+        "revision_id": 5434275,
+        "sha256": "c95e63f780987e85f671f978137f7e7e1406bd5fca86096514aa67553342369f"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 177454,
+        "path": "processed/en/177454.json",
+        "revision_id": 5396085,
+        "sha256": "6f9715909275474a635387f9793e48aaf8c381c23ddc8d7d3061c242a973ee99"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 178471,
+        "path": "processed/en/178471.json",
+        "revision_id": 5396093,
+        "sha256": "82d229d07444050bf5b995bae6e546ce82a612b64956173082fcccb68cbbc35c"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 178701,
+        "path": "processed/en/178701.json",
+        "revision_id": 5396078,
+        "sha256": "0076f16951ad78efecd635c40177d73a76f661beccdd97f5ee172cbf14cbab71"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 178702,
+        "path": "processed/en/178702.json",
+        "revision_id": 5434270,
+        "sha256": "c1016ee1390b99c271eb0f6621ba069cbe5b8be07dd35fc25807c4ca93d82930"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 178732,
+        "path": "processed/en/178732.json",
+        "revision_id": 5396099,
+        "sha256": "03247c984550852b6513ef754585d82bdf1e34cae3165c817f5f18ffc6d81f20"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 182355,
+        "path": "processed/en/182355.json",
+        "revision_id": 5434274,
+        "sha256": "38cbbd5b2fcb937699ed3ecdaf2744e1850042cb4044d59acade87cf1aa90d6e"
+      },
+      {
+        "destination": "Budapest",
+        "page_id": 182398,
+        "path": "processed/en/182398.json",
+        "revision_id": 5396100,
+        "sha256": "55307ca94df2725c8aef3edd9ec5ec627762d3c3bcb4cfacd1b876be60b7686a"
+      }
+    ],
+    "embedding": {
+      "batch_size": 32,
+      "cpu_threads": 4,
+      "deterministic_algorithms": true,
+      "device": "cpu",
+      "dimension": 384,
+      "dtype": "float32",
+      "max_sequence_tokens": 256,
+      "model_files": {
+        "1_Pooling/config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+        "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+        "config_sentence_transformers.json": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+        "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+        "sentence_bert_config.json": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+        "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+        "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+        "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "model_files_bytes": 91567913,
+      "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "normalize": true,
+      "parameter_count": 22713216,
+      "prompt": "",
+      "resolved_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "seed": 0,
+      "versions": {
+        "numpy": "2.5.5",
+        "sentence-transformers": "6.3.0",
+        "tokenizers": "0.23.3",
+        "torch": "2.15.0+cpu",
+        "transformers": "5.24.1"
+      }
+    },
+    "index": {
+      "dtype": "float32",
+      "faiss_version": "1.16.0",
+      "normalized": true,
+      "type": "IndexFlatIP"
+    },
+    "schema_version": 1
+  },
+  "created_at": "2026-11-28T23:28:23.236117+00:00",
+  "fingerprint": "709f521ef0598d93244e2765b0350900046b2dbc060f4da1c3c46541da7bc056",
+  "max_observed_chunk_tokens": 224,
+  "schema_version": 1,
+  "source_manifests": [
+    "processed/manifests/en-142f41284e5517e5.json"
+  ],
+  "statistics": {
+    "candidate_chunks": 2708,
+    "duplicate_chunks_merged": 5,
+    "duplicate_listing_blocks_removed": 2109,
+    "indexed_chunks": 2703,
+    "listing_records": 2193
+  },
+  "timings": {
+    "build_seconds": 29.297117539999817,
+    "chunking_seconds": 2.0791960590004237,
+    "embedding_seconds": 27.04949015800048
+  }
+}

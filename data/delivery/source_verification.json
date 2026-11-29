@@ -1,0 +1,13 @@
+{
+  "measured_configuration_changes": {},
+  "missing_document_links": [],
+  "note": "Only assessment/audit.py and assessment/comparison.py differ from the source census captured before the final run; both were finalized for offline reporting during Phase 7. Existing agent/RAG/retrieval/UI source and configurations match the measured run. Phase 8 adds a separate deployment module.",
+  "offline_reporting_helpers_changed_after_measured_inference": {
+    "src/trip_pilot/assessment/audit.py": "6d8d626bd022daf76475b3116cb113e60b72198e835c91a229855eba9628d94f",
+    "src/trip_pilot/assessment/comparison.py": "b4a32fb6f3deb41f6a5d7e1a7edbcc529ab4c0788845c17d7997d8d178a01078"
+  },
+  "production_inference_source_changes": {},
+  "staging_runtime_inputs_match_checkout": true,
+  "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb",
+  "uv_lock_sha256": "a5d44666656dff739b9def34bf3563e686df9d8515064ba558f29377c184a401"
+}

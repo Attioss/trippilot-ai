@@ -1,0 +1,230 @@
+{
+  "blocks": 2868,
+  "completed_at": "2026-11-28T23:08:09.486757+00:00",
+  "destination": "Budapest",
+  "discovery_manifest": "raw/discovery/en-142f41284e5517e5.json",
+  "documents": [
+    {
+      "blocks": 442,
+      "listings": 104,
+      "page_id": 4964,
+      "path": "processed/en/4964.json",
+      "priced_listings": 10,
+      "revision_id": 5443464,
+      "sections": 74,
+      "title": "Budapest"
+    },
+    {
+      "blocks": 125,
+      "listings": 93,
+      "page_id": 178701,
+      "path": "processed/en/178701.json",
+      "priced_listings": 45,
+      "revision_id": 5396078,
+      "sections": 40,
+      "title": "Budapest/Angyalföld"
+    },
+    {
+      "blocks": 171,
+      "listings": 144,
+      "page_id": 171893,
+      "path": "processed/en/171893.json",
+      "priced_listings": 88,
+      "revision_id": 5434258,
+      "sections": 25,
+      "title": "Budapest/Aquincum"
+    },
+    {
+      "blocks": 141,
+      "listings": 122,
+      "page_id": 133863,
+      "path": "processed/en/133863.json",
+      "priced_listings": 36,
+      "revision_id": 5434259,
+      "sections": 50,
+      "title": "Budapest/Belváros"
+    },
+    {
+      "blocks": 99,
+      "listings": 85,
+      "page_id": 132758,
+      "path": "processed/en/132758.json",
+      "priced_listings": 37,
+      "revision_id": 5434260,
+      "sections": 25,
+      "title": "Budapest/Budavár"
+    },
+    {
+      "blocks": 105,
+      "listings": 97,
+      "page_id": 177454,
+      "path": "processed/en/177454.json",
+      "priced_listings": 61,
+      "revision_id": 5396085,
+      "sections": 21,
+      "title": "Budapest/Csepel"
+    },
+    {
+      "blocks": 222,
+      "listings": 189,
+      "page_id": 4968,
+      "path": "processed/en/4968.json",
+      "priced_listings": 86,
+      "revision_id": 5434261,
+      "sections": 30,
+      "title": "Budapest/East Pest"
+    },
+    {
+      "blocks": 84,
+      "listings": 68,
+      "page_id": 137316,
+      "path": "processed/en/137316.json",
+      "priced_listings": 17,
+      "revision_id": 5396087,
+      "sections": 37,
+      "title": "Budapest/Erzsébetváros"
+    },
+    {
+      "blocks": 71,
+      "listings": 67,
+      "page_id": 172292,
+      "path": "processed/en/172292.json",
+      "priced_listings": 24,
+      "revision_id": 5434262,
+      "sections": 22,
+      "title": "Budapest/Ferencváros"
+    },
+    {
+      "blocks": 86,
+      "listings": 77,
+      "page_id": 132759,
+      "path": "processed/en/132759.json",
+      "priced_listings": 25,
+      "revision_id": 5434265,
+      "sections": 30,
+      "title": "Budapest/Hegyvidék"
+    },
+    {
+      "blocks": 90,
+      "listings": 83,
+      "page_id": 172296,
+      "path": "processed/en/172296.json",
+      "priced_listings": 27,
+      "revision_id": 5434267,
+      "sections": 30,
+      "title": "Budapest/Józsefváros"
+    },
+    {
+      "blocks": 121,
+      "listings": 113,
+      "page_id": 178471,
+      "path": "processed/en/178471.json",
+      "priced_listings": 59,
+      "revision_id": 5396093,
+      "sections": 26,
+      "title": "Budapest/Kőbánya"
+    },
+    {
+      "blocks": 71,
+      "listings": 64,
+      "page_id": 178702,
+      "path": "processed/en/178702.json",
+      "priced_listings": 32,
+      "revision_id": 5434270,
+      "sections": 32,
+      "title": "Budapest/North Buda"
+    },
+    {
+      "blocks": 95,
+      "listings": 65,
+      "page_id": 137448,
+      "path": "processed/en/137448.json",
+      "priced_listings": 5,
+      "revision_id": 5396095,
+      "sections": 33,
+      "title": "Budapest/North Pest"
+    },
+    {
+      "blocks": 128,
+      "listings": 120,
+      "page_id": 134005,
+      "path": "processed/en/134005.json",
+      "priced_listings": 22,
+      "revision_id": 5440252,
+      "sections": 28,
+      "title": "Budapest/South Buda"
+    },
+    {
+      "blocks": 123,
+      "listings": 80,
+      "page_id": 170383,
+      "path": "processed/en/170383.json",
+      "priced_listings": 33,
+      "revision_id": 5396098,
+      "sections": 19,
+      "title": "Budapest/South Pest"
+    },
+    {
+      "blocks": 81,
+      "listings": 74,
+      "page_id": 178732,
+      "path": "processed/en/178732.json",
+      "priced_listings": 29,
+      "revision_id": 5396099,
+      "sections": 27,
+      "title": "Budapest/Terézváros"
+    },
+    {
+      "blocks": 106,
+      "listings": 95,
+      "page_id": 182398,
+      "path": "processed/en/182398.json",
+      "priced_listings": 59,
+      "revision_id": 5396100,
+      "sections": 27,
+      "title": "Budapest/Városliget"
+    },
+    {
+      "blocks": 199,
+      "listings": 168,
+      "page_id": 182355,
+      "path": "processed/en/182355.json",
+      "priced_listings": 66,
+      "revision_id": 5434274,
+      "sections": 32,
+      "title": "Budapest/Víziváros"
+    },
+    {
+      "blocks": 118,
+      "listings": 110,
+      "page_id": 172664,
+      "path": "processed/en/172664.json",
+      "priced_listings": 54,
+      "revision_id": 5434275,
+      "sections": 24,
+      "title": "Budapest/Zugló"
+    },
+    {
+      "blocks": 190,
+      "listings": 175,
+      "page_id": 134301,
+      "path": "processed/en/134301.json",
+      "priced_listings": 99,
+      "revision_id": 5434276,
+      "sections": 29,
+      "title": "Budapest/Óbuda"
+    }
+  ],
+  "downloaded": 0,
+  "errors": [],
+  "listings": 2193,
+  "priced_listings": 914,
+  "report_path": "processed/manifests/en-142f41284e5517e5.json",
+  "reused": 21,
+  "sections": 661,
+  "started_at": "2026-11-28T23:08:06.122742+00:00",
+  "successful_pages": 21,
+  "unchanged": 21,
+  "verified_pages": 21,
+  "written": 0
+}

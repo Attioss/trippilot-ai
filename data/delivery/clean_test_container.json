@@ -1,0 +1,14 @@
+{
+  "method": "Disposable production app container, vscode, checkout mounted read-only, separate fresh /home/vscode/check-venv",
+  "command": "docker compose -p trippilot-delivery-check -f .delivery-staging/compose.production.yml run --rm --no-deps --user vscode --volume ${PWD}:/workspace:ro --workdir /workspace --env UV_PROJECT_ENVIRONMENT=/home/vscode/check-venv app sh -c 'uv sync --locked && uv run --no-sync pytest -q -p no:cacheprovider'",
+  "exit_code": 0,
+  "python": "3.12.11",
+  "sync_resolved_packages": 111,
+  "freshly_prepared_and_installed_packages": 108,
+  "preparation_seconds": 18.17,
+  "installation_seconds": 7.42,
+  "pytest_result": "344 passed in 10.03s",
+  "pytest_seconds": 10.03,
+  "host_virtual_environment_used": false,
+  "scope": "All unit tests run with the existing mocked dependencies; no real model inference or model download. Python dependency downloads are part of fresh locked environment setup."
+}

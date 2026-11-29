@@ -1,0 +1,178 @@
+{
+  "results": [
+    {
+      "case": "f15",
+      "decision": {
+        "budget": "180",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "EUR",
+            "id": "hotel",
+            "optional": false,
+            "price": "55",
+            "statement": "Hotel",
+            "unit": "per_group_day"
+          },
+          {
+            "currency": "EUR",
+            "id": "activity",
+            "optional": false,
+            "price": "",
+            "statement": "Unpriced group activity",
+            "unit": "per_group_once"
+          }
+        ],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "budget",
+        "itinerary": false,
+        "needs_budget": true,
+        "needs_knowledge": false,
+        "preferences": [],
+        "travelers": null
+      },
+      "metrics": {
+        "done_reason": "stop",
+        "eval_count": 177,
+        "eval_duration": 2039970000,
+        "load_duration": 5929985626,
+        "model": "qwen3:8b",
+        "prompt_eval_count": 1018,
+        "prompt_eval_duration": 488321000,
+        "total_duration": 8472639959
+      },
+      "seconds": 8.493287942001189,
+      "thinking": false
+    },
+    {
+      "case": "f15",
+      "decision": {
+        "budget": "180",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "EUR",
+            "id": "hotel",
+            "optional": false,
+            "price": "55",
+            "statement": "Hotel",
+            "unit": "per_group_day"
+          },
+          {
+            "currency": "EUR",
+            "id": "activity",
+            "optional": false,
+            "price": "",
+            "statement": "Unpriced group activity",
+            "unit": "per_group_once"
+          }
+        ],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "budget",
+        "itinerary": false,
+        "needs_budget": true,
+        "needs_knowledge": false,
+        "preferences": [],
+        "travelers": null
+      },
+      "metrics": {
+        "done_reason": "stop",
+        "eval_count": 632,
+        "eval_duration": 6547936000,
+        "load_duration": 1111882,
+        "model": "qwen3:8b",
+        "prompt_eval_count": 1012,
+        "prompt_eval_duration": 908829000,
+        "total_duration": 7545619332
+      },
+      "seconds": 7.555330256000161,
+      "thinking": true
+    },
+    {
+      "case": "f06",
+      "decision": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [
+          "cite evidence",
+          "do not invent travel times"
+        ],
+        "costs": [],
+        "currency": null,
+        "dates": null,
+        "days": 3,
+        "destination": "Budapest",
+        "intent": "itinerary",
+        "itinerary": true,
+        "needs_budget": false,
+        "needs_knowledge": true,
+        "preferences": [
+          "museums",
+          "historic architecture"
+        ],
+        "travelers": null
+      },
+      "metrics": {
+        "done_reason": "stop",
+        "eval_count": 93,
+        "eval_duration": 958991000,
+        "load_duration": 848267,
+        "model": "qwen3:8b",
+        "prompt_eval_count": 934,
+        "prompt_eval_duration": 25308000,
+        "total_duration": 993876761
+      },
+      "seconds": 1.00098441800219,
+      "thinking": false
+    },
+    {
+      "case": "f06",
+      "decision": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [
+          "do not invent travel times"
+        ],
+        "costs": [],
+        "currency": null,
+        "dates": null,
+        "days": 3,
+        "destination": "Budapest",
+        "intent": "itinerary",
+        "itinerary": true,
+        "needs_budget": false,
+        "needs_knowledge": true,
+        "preferences": [
+          "museums",
+          "historic architecture"
+        ],
+        "travelers": null
+      },
+      "metrics": {
+        "done_reason": "stop",
+        "eval_count": 447,
+        "eval_duration": 4789271000,
+        "load_duration": 726005,
+        "model": "qwen3:8b",
+        "prompt_eval_count": 928,
+        "prompt_eval_duration": 14267000,
+        "total_duration": 4810683371
+      },
+      "seconds": 4.8179840259981574,
+      "thinking": true
+    }
+  ],
+  "scope": "Analysis decisions only; reasoning text was neither printed nor stored. Two difficult intent examples, no independent accuracy claim."
+}

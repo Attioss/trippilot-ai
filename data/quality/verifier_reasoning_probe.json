@@ -1,0 +1,186 @@
+{
+  "predefined_manual_expectation": {
+    "f03": [
+      0,
+      1
+    ],
+    "f12": [
+      0,
+      1,
+      2
+    ]
+  },
+  "results": [
+    {
+      "case": "f03",
+      "decision": {
+        "checks": [
+          {
+            "index": 0,
+            "relevant": true,
+            "supported": true
+          },
+          {
+            "index": 1,
+            "relevant": true,
+            "supported": true
+          },
+          {
+            "index": 2,
+            "relevant": true,
+            "supported": true
+          }
+        ],
+        "missing_constraints": []
+      },
+      "metrics": {
+        "done_reason": "stop",
+        "eval_count": 85,
+        "eval_duration": 828298000,
+        "load_duration": 896473,
+        "model": "qwen3:8b",
+        "prompt_eval_count": 1280,
+        "prompt_eval_duration": 229497000,
+        "total_duration": 1216987218
+      },
+      "seconds": 1.2496969460044056,
+      "thinking": false
+    },
+    {
+      "case": "f03",
+      "decision": {
+        "checks": [
+          {
+            "index": 0,
+            "relevant": true,
+            "supported": true
+          },
+          {
+            "index": 1,
+            "relevant": true,
+            "supported": true
+          },
+          {
+            "index": 2,
+            "relevant": true,
+            "supported": true
+          }
+        ],
+        "missing_constraints": []
+      },
+      "metrics": {
+        "done_reason": "stop",
+        "eval_count": 374,
+        "eval_duration": 3743736000,
+        "load_duration": 909337,
+        "model": "qwen3:8b",
+        "prompt_eval_count": 1274,
+        "prompt_eval_duration": 13658000,
+        "total_duration": 3841107103
+      },
+      "seconds": 3.8763193410050008,
+      "thinking": true
+    },
+    {
+      "case": "f12",
+      "decision": {
+        "checks": [
+          {
+            "index": 0,
+            "relevant": true,
+            "supported": true
+          },
+          {
+            "index": 1,
+            "relevant": true,
+            "supported": true
+          },
+          {
+            "index": 2,
+            "relevant": true,
+            "supported": true
+          },
+          {
+            "index": 3,
+            "relevant": true,
+            "supported": true
+          },
+          {
+            "index": 4,
+            "relevant": true,
+            "supported": true
+          },
+          {
+            "index": 5,
+            "relevant": true,
+            "supported": true
+          }
+        ],
+        "missing_constraints": []
+      },
+      "metrics": {
+        "done_reason": "stop",
+        "eval_count": 154,
+        "eval_duration": 1562384000,
+        "load_duration": 1029787,
+        "model": "qwen3:8b",
+        "prompt_eval_count": 2392,
+        "prompt_eval_duration": 1345089000,
+        "total_duration": 3055928572
+      },
+      "seconds": 3.0867381780044525,
+      "thinking": false
+    },
+    {
+      "case": "f12",
+      "decision": {
+        "checks": [
+          {
+            "index": 0,
+            "relevant": true,
+            "supported": true
+          },
+          {
+            "index": 1,
+            "relevant": true,
+            "supported": true
+          },
+          {
+            "index": 2,
+            "relevant": true,
+            "supported": true
+          },
+          {
+            "index": 3,
+            "relevant": false,
+            "supported": true
+          },
+          {
+            "index": 4,
+            "relevant": false,
+            "supported": true
+          },
+          {
+            "index": 5,
+            "relevant": false,
+            "supported": true
+          }
+        ],
+        "missing_constraints": []
+      },
+      "metrics": {
+        "done_reason": "stop",
+        "eval_count": 1405,
+        "eval_duration": 15656525000,
+        "load_duration": 900541,
+        "model": "qwen3:8b",
+        "prompt_eval_count": 2386,
+        "prompt_eval_duration": 15816000,
+        "total_duration": 15688140750
+      },
+      "seconds": 15.72013940299803,
+      "thinking": true
+    }
+  ],
+  "scope": "Existing diagnostic claims; judge not independent ground truth; no reasoning text stored."
+}

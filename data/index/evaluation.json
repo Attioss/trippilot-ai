@@ -1,0 +1,2439 @@
+{
+  "created_at": "2026-11-28T23:29:39.396857+00:00",
+  "duration_seconds": 0.3515410879999763,
+  "index_fingerprint": "709f521ef0598d93244e2765b0350900046b2dbc060f4da1c3c46541da7bc056",
+  "measurement_scope": "One model/index load before warmup. Query embedding includes token validation, CPU inference and normalization. FAISS time measures only index.search. No labeled ground truth or accuracy estimate.",
+  "model_load_seconds": 3.8090890880002917,
+  "queries": [
+    {
+      "matches": [
+        {
+          "chunk_id": "d3f2b179f4f6142e541d02ba35a82a479b795acaceef2b7529860e1967429758",
+          "kind": "prose",
+          "score": 0.5853252410888672,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434260&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Budavár — Wikivoyage contributors; see source history for authors.",
+              "block_indices": [
+                0
+              ],
+              "destination": "Budapest",
+              "document_path": "processed/en/132758.json",
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FBudav%C3%A1r&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "page_id": 132758,
+              "page_title": "Budapest/Budavár",
+              "raw_path": "raw/api/acfcbdebcfa70cfc-47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8.json",
+              "raw_sha256": "47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8",
+              "retrieved_at": "2026-11-28T23:02:53.582178+00:00",
+              "revision_id": 5434260,
+              "revision_timestamp": "2026-11-18T20:03:23Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434260",
+              "section_index": 0,
+              "section_path": [],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Budav%C3%A1r",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Budavár\nIntroduction\n\nBudavár, Vár or Várnegyed (Buda Castle, Castle or Castle Quarter) is in Budapest, located on Castle Hill. It is the highlight of the 1st district. You can walk around the old romantic streets of the hill or see a great view of Pest from there.",
+          "token_count": 69
+        },
+        {
+          "chunk_id": "4604cd6f68e7f7265d3d73f92a0df57bd849ffb7a979863b5115a196f1bdc4ab",
+          "kind": "listing",
+          "score": 0.5782796740531921,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434260&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Budavár — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/132758.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FBudav%C3%A1r&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "I, Szent György tér 2",
+                  "alt": "Vármúzeum",
+                  "content": "It's the Medieval Department of the Budapest History Museum. Permanent exhibitions, over four floors: ancient people, antique cultures and temporary exhibitions. The restored part of the medieval castle, including the Royal Chapel and the rib-vaulted Gothic Hall, belongs to the exhibition. The highlights of the exhibition are the Gothic statues of Buda Castle and a 14th-century silk tapestry decorated with the Angevin coats of arms. Small gardens were recreated in the medieval zwingers around the oldest parts of the building.",
+                  "directions": "Dísz tér 16",
+                  "email": "btm@btm.hu",
+                  "hours": "Tue–Sun 10:00–18:00",
+                  "lastedit": "2021-01-11",
+                  "lat": "47.49515",
+                  "long": "19.04021",
+                  "name": "Castle Museum",
+                  "phone": "+36 1 487-8800",
+                  "price": "Adult: 2400 HUF; senior, student: 1200 HUF",
+                  "tollfree": "",
+                  "url": "http://www.varmuzeum.hu/",
+                  "wikidata": "Q776086"
+                },
+                "kind": "see",
+                "price": "Adult: 2400 HUF; senior, student: 1200 HUF",
+                "raw_fields": {
+                  "address": "I, Szent György tér 2",
+                  "alt": "Vármúzeum",
+                  "content": "It's the Medieval Department of the Budapest History Museum. Permanent exhibitions, over four floors: ancient people, antique cultures and temporary exhibitions. The restored part of the medieval castle, including the Royal Chapel and the rib-vaulted Gothic Hall, belongs to the exhibition. The highlights of the exhibition are the Gothic statues of Buda Castle and a 14th-century silk tapestry decorated with the Angevin coats of arms. Small gardens were recreated in the medieval zwingers around the oldest parts of the building.",
+                  "directions": "{{station|Dísz tér|16}}",
+                  "email": "btm@btm.hu",
+                  "hours": "Tue–Sun 10:00–18:00",
+                  "lastedit": "2021-01-11",
+                  "lat": "47.49515",
+                  "long": "19.04021",
+                  "name": "Castle Museum",
+                  "phone": "+36 1 487-8800",
+                  "price": "Adult: {{HUF|2400}}; senior, student: {{HUF|1200}}",
+                  "tollfree": "",
+                  "url": "http://www.varmuzeum.hu/",
+                  "wikidata": "Q776086"
+                },
+                "section_path": [
+                  "See",
+                  "Royal Palace"
+                ],
+                "source_wikitext": "{{see\n| name=Castle Museum | alt=Vármúzeum | url=http://www.varmuzeum.hu/ | email=btm@btm.hu\n| address=I, Szent György tér 2 | lat=47.49515 | long=19.04021 | directions={{station|Dísz tér|16}}\n| phone=+36 1 487-8800 | tollfree=\n| hours=Tue–Sun 10:00–18:00 | price=Adult: {{HUF|2400}}; senior, student: {{HUF|1200}}\n| wikidata=Q776086\n| lastedit=2021-01-11\n| content=It's the Medieval Department of the Budapest History Museum. Permanent exhibitions, over four floors: ancient people, antique cultures and temporary exhibitions. The restored part of the medieval castle, including the Royal Chapel and the rib-vaulted Gothic Hall, belongs to the exhibition. The highlights of the exhibition are the Gothic statues of Buda Castle and a 14th-century silk tapestry decorated with the Angevin coats of arms. Small gardens were recreated in the medieval zwingers around the oldest parts of the building.\n}}"
+              },
+              "listing_index": 4,
+              "page_id": 132758,
+              "page_title": "Budapest/Budavár",
+              "raw_path": "raw/api/acfcbdebcfa70cfc-47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8.json",
+              "raw_sha256": "47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8",
+              "retrieved_at": "2026-11-28T23:02:53.582178+00:00",
+              "revision_id": 5434260,
+              "revision_timestamp": "2026-11-18T20:03:23Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434260",
+              "section_path": [
+                "See",
+                "Royal Palace"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Budav%C3%A1r",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Budavár\nSee > Royal Palace\nListing: Castle Museum\n\nType: see\nAlt: Vármúzeum\nPrice: Adult: 2400 HUF; senior, student: 1200 HUF\nAddress: I, Szent György tér 2\nHours: Tue–Sun 10:00–18:00\nContent: It's the Medieval Department of the Budapest History Museum. Permanent exhibitions, over four floors: ancient people, antique cultures and temporary exhibitions. The restored part of the medieval castle, including the Royal Chapel and the rib-vaulted Gothic Hall, belongs to the exhibition. The highlights of the exhibition are the Gothic statues of Buda Castle and a 14th-century silk tapestry decorated with the Angevin coats of arms. Small gardens were recreated in the medieval zwingers around the oldest parts of the building.\nDirections: Dísz tér 16",
+          "token_count": 176
+        },
+        {
+          "chunk_id": "565cde359d090b28102081ebbbe8e45142ed296fc02cb7006416c2282a7297d4",
+          "kind": "listing",
+          "score": 0.5338297486305237,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434274&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Víziváros — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/182355.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FV%C3%ADziv%C3%A1ros&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "I",
+                  "alt": "Kilátókő-szobor - Buda királyfi és Pest királykisasszony",
+                  "content": "It was created by Márta Lesenyei in 1982. It's like a 'Tactile Map'. From here there is a nice view to the Castle.",
+                  "directions": "Sánc utca 8E",
+                  "email": "",
+                  "hours": "",
+                  "image": "Buda és Pest - panoramio.jpg",
+                  "lastedit": "2021-01-10",
+                  "lat": "47.48980",
+                  "long": "19.03887",
+                  "name": "Sculpture of Prince Buda and Princess Pest",
+                  "phone": "",
+                  "price": "",
+                  "tollfree": "",
+                  "url": "",
+                  "wikidata": ""
+                },
+                "kind": "see",
+                "price": null,
+                "raw_fields": {
+                  "address": "I",
+                  "alt": "Kilátókő-szobor - Buda királyfi és Pest királykisasszony",
+                  "content": "It was created by Márta Lesenyei in 1982. It's like a 'Tactile Map'. From here there is a nice view to the Castle.",
+                  "directions": "{{station|Sánc utca|8E}}",
+                  "email": "",
+                  "hours": "",
+                  "image": "Buda és Pest - panoramio.jpg",
+                  "lastedit": "2021-01-10",
+                  "lat": "47.48980",
+                  "long": "19.03887",
+                  "name": "Sculpture of Prince Buda and Princess Pest",
+                  "phone": "",
+                  "price": "",
+                  "tollfree": "",
+                  "url": "",
+                  "wikidata": ""
+                },
+                "section_path": [
+                  "See",
+                  "Tabán"
+                ],
+                "source_wikitext": "{{see | image=Buda és Pest - panoramio.jpg\n| name=Sculpture of Prince Buda and Princess Pest | alt=Kilátókő-szobor - Buda királyfi és Pest királykisasszony | url= | email=\n| address=I | lat=47.48980 | long=19.03887 | directions={{station|Sánc utca|8E}}\n| phone= | tollfree=\n| hours= | price=\n| wikidata=\n| lastedit=2021-01-10\n| content=It was created by Márta Lesenyei in 1982. It's like a 'Tactile Map'. From here there is a nice view to the Castle.\n}}"
+              },
+              "listing_index": 43,
+              "page_id": 182355,
+              "page_title": "Budapest/Víziváros",
+              "raw_path": "raw/api/a5051d31a40c686b-f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81.json",
+              "raw_sha256": "f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81",
+              "retrieved_at": "2026-11-28T23:05:02.166669+00:00",
+              "revision_id": 5434274,
+              "revision_timestamp": "2026-11-18T20:27:02Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434274",
+              "section_path": [
+                "See",
+                "Tabán"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/V%C3%ADziv%C3%A1ros",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Víziváros\nSee > Tabán\nListing: Sculpture of Prince Buda and Princess Pest\n\nType: see\nAlt: Kilátókő-szobor - Buda királyfi és Pest királykisasszony\nAddress: I\nContent: It was created by Márta Lesenyei in 1982. It's like a 'Tactile Map'. From here there is a nice view to the Castle.\nDirections: Sánc utca 8E",
+          "token_count": 97
+        }
+      ],
+      "median_faiss_search_ms": 0.24035500064201187,
+      "median_query_embedding_ms": 5.1200950001657475,
+      "query": "Where can I explore the medieval history of Buda Castle?"
+    },
+    {
+      "matches": [
+        {
+          "chunk_id": "7aa5d57fb2d5441e6db92079391bfa9f1c98e6e8572f7cfbdfc3432951f97b7d",
+          "kind": "listing",
+          "score": 0.7520043849945068,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434259&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Belváros — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/133863.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FBelv%C3%A1ros&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "V. Kossuth Lajos tér",
+                  "alt": "Országház",
+                  "content": "The Hungarian National Parliament building is the largest in Europe, designed by architect Imre Steindl for the 1896 millennial celebrations, and built 1880-1902. It is based on England's Parliament building, and supposedly is one meter wider and longer than that building, just a little bit of architectural conceit. The building is so immense, the weak alluvial soil along the Danube had to be reinforced with a 2-m (7-foot) deep concrete foundation. Not surprising, as the building is 270 m long and 125 m wide, with 691 rooms and 20 km (12.5 miles) of corridors. The lacy white neo-Gothic froth covering the building is actually educational: 88 statues representing Hungarian rulers, princes and military commanders. These statues are small and cannot be readily distinguished from the ground, but they are there.",
+                  "directions": "Kossuth tér or tram: 2, 2B, 23 to 'Kossuth tér'",
+                  "email": "",
+                  "fax": "",
+                  "hours": "On specific times during the day, and you have to get your ticket in advance for a timed slot. Tickets are sold out by about 11:00. At the visistor centre you can only buy tickets for the same day, but you can purchase tickets online in advance",
+                  "image": "Parlament a budai oldalrol.jpg",
+                  "lat": "47.50713",
+                  "long": "19.04585",
+                  "name": "Parliament",
+                  "phone": "",
+                  "price": "For EU citizens: Ft2200, non-EU: Ft5200 adults, free for children under 6 years",
+                  "tollfree": "",
+                  "url": "http://www.parlament.hu/en/web/house-of-the-national-assembly"
+                },
+                "kind": "see",
+                "price": "For EU citizens: Ft2200, non-EU: Ft5200 adults, free for children under 6 years",
+                "raw_fields": {
+                  "address": "V. Kossuth Lajos tér",
+                  "alt": "Országház",
+                  "content": "The Hungarian National Parliament building is the largest in Europe, designed by architect Imre Steindl for the 1896 millennial celebrations, and built 1880-1902. It is based on England's Parliament building, and supposedly is one meter wider and longer than that building, just a little bit of architectural conceit. The building is so immense, the weak alluvial soil along the Danube had to be reinforced with a 2-m (7-foot) deep concrete foundation. Not surprising, as the building is 270 m long and 125 m wide, with 691 rooms and 20 km (12.5 miles) of corridors. The lacy white neo-[[Gothic architecture|Gothic]] froth covering the building is actually educational: 88 statues representing Hungarian rulers, princes and military commanders. These statues are small and cannot be readily distinguished from the ground, but they are there.",
+                  "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 2 jms.svg|15px]] Kossuth tér or tram: 2, 2B, 23 to 'Kossuth tér'",
+                  "email": "",
+                  "fax": "",
+                  "hours": "On specific times during the day, and you have to get your ticket in advance for a timed slot. Tickets are sold out by about 11:00. At the visistor centre you can only buy tickets for the same day, but you can purchase tickets online in advance",
+                  "image": "Parlament a budai oldalrol.jpg",
+                  "lat": "47.50713",
+                  "long": "19.04585",
+                  "name": "Parliament",
+                  "phone": "",
+                  "price": "For EU citizens: Ft2200, non-EU: Ft5200 adults, free for children under 6 years",
+                  "tollfree": "",
+                  "url": "http://www.parlament.hu/en/web/house-of-the-national-assembly"
+                },
+                "section_path": [
+                  "See",
+                  "The Parliament"
+                ],
+                "source_wikitext": "{{see\n| name=Parliament | alt=Országház | url=http://www.parlament.hu/en/web/house-of-the-national-assembly | email=\n| address=V. Kossuth Lajos tér | lat=47.50713 | long=19.04585 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 2 jms.svg|15px]] Kossuth tér or tram: 2, 2B, 23 to 'Kossuth tér'\n| phone= | tollfree= | fax=\n| hours=On specific times during the day, and you have to get your ticket in advance for a timed slot. Tickets are sold out by about 11:00. At the visistor centre you can only buy tickets for the same day, but you can purchase tickets online in advance | price=For EU citizens: Ft2200, non-EU: Ft5200 adults, free for children under 6 years\n| image=Parlament a budai oldalrol.jpg\n| content=The Hungarian National Parliament building is the largest in Europe, designed by architect Imre Steindl for the 1896 millennial celebrations, and built 1880-1902. It is based on England's Parliament building, and supposedly is one meter wider and longer than that building, just a little bit of architectural conceit. The building is so immense, the weak alluvial soil along the Danube had to be reinforced with a 2-m (7-foot) deep concrete foundation. Not surprising, as the building is 270 m long and 125 m wide, with 691 rooms and 20 km (12.5 miles) of corridors. The lacy white neo-[[Gothic architecture|Gothic]] froth covering the building is actually educational: 88 statues representing Hungarian rulers, princes and military commanders. These statues are small and cannot be readily distinguished from the ground, but they are there.\n}}"
+              },
+              "listing_index": 5,
+              "page_id": 133863,
+              "page_title": "Budapest/Belváros",
+              "raw_path": "raw/api/9bd588a5fcce88e3-d7cec858ffcab5c06e65fa66147fe7c2cf7ea1698ad3e2d5b8a4966a41b20438.json",
+              "raw_sha256": "d7cec858ffcab5c06e65fa66147fe7c2cf7ea1698ad3e2d5b8a4966a41b20438",
+              "retrieved_at": "2026-11-28T23:02:51.862474+00:00",
+              "revision_id": 5434259,
+              "revision_timestamp": "2026-11-18T20:01:39Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434259",
+              "section_path": [
+                "See",
+                "The Parliament"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Belv%C3%A1ros",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Belváros\nSee > The Parliament\nListing: Parliament\n\nType: see\nAlt: Országház\nPrice: For EU citizens: Ft2200, non-EU: Ft5200 adults, free for children under 6 years\nAddress: V. Kossuth Lajos tér\nHours: On specific times during the day, and you have to get your ticket in advance for a timed slot. Tickets are sold out by about 11:00. At the visistor centre you can only buy tickets for the same day, but you can purchase tickets online in advance\nContent: The Hungarian National Parliament building is the largest in Europe, designed by architect Imre Steindl for the 1896 millennial celebrations, and built 1880-1902. It is based on England's Parliament building, and supposedly is one meter wider and longer than that building, just a little bit of architectural conceit. The building is so immense, the weak alluvial soil along the Danube had to be reinforced with a 2-m (7-foot) deep concrete foundation.",
+          "token_count": 215
+        },
+        {
+          "chunk_id": "beaa6e24d39facc36a04f6826bee7982f4b29d78ce7d35e6b0f41c43925e5f3a",
+          "kind": "prose",
+          "score": 0.7011846899986267,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+              "block_indices": [
+                3
+              ],
+              "destination": "Budapest",
+              "document_path": "processed/en/4964.json",
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "page_id": 4964,
+              "page_title": "Budapest",
+              "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+              "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+              "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+              "revision_id": 5443464,
+              "revision_timestamp": "2026-11-28T21:58:36Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+              "section_index": 39,
+              "section_path": [
+                "See"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest\nSee\n\nCentral (Belváros) of Pest is the administrative and business centre of Budapest and the whole of Hungary. Visiting first the Parliament Building (Országház) is good choice. A Neo-Gothic jewel, it is beautifully situated overlooking the Danube. It is very much worth going inside. Opposite the Parliament, the Museum of Ethnography is located, and just couple hundred metres is St Stephen's Basilica, the main church of Budapest and an important example of Neo-Classical architecture. Take 2 stops by M3 to Astoria station and visit the Jewish quarter (part of Unesco World Heritage), the main Hungarian Jewish holy place the Dohány Street Synagogue and Jewish Museum (Dohány utcai Zsinagóga), the largest and certainly among the most beautiful ones in Europe. Take the underpass toward National Museum, on the way admire the Eötvös Loránd University on Múzeum körút. It is worth dropping by for a short visit.",
+          "token_count": 199
+        },
+        {
+          "chunk_id": "f80f4911e1f9ee1a88ebbb5f592547318a070be0ec48aae723fdbc1ab7f417cf",
+          "kind": "listing",
+          "score": 0.7009371519088745,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434276&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Óbuda — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/134301.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2F%C3%93buda&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "III, Korona tér 1",
+                  "alt": "Magyar Kereskedelmi és Vendéglátóipari Múzeum",
+                  "content": "Commercial posters, trade history photos, approximately 9,000 pieces a large amount of Hungarian coins and bills, menus, menu cards, price lists and program guides, certificates archive materials, a fine art collection related to both the trade and the catering industry. Around Korona tér, neoclassical, eclectic, and baroque residential buildings built in 19th and 20th centuries.",
+                  "directions": "Szentlélek tér H5",
+                  "email": "mkvm@iif.hu",
+                  "hours": "Tue–Sun 10:00–18:00",
+                  "lastedit": "2019-03-26",
+                  "lat": "47.53860",
+                  "long": "19.04315",
+                  "name": "Hungarian Museum of Trade and Tourism",
+                  "phone": "+36 1 375-6249",
+                  "price": "Adult: 1000 HUF; senior, student: 500 HUF",
+                  "tollfree": "",
+                  "url": "http://mkvm.hu/en/",
+                  "wikidata": "Q16521652",
+                  "wikipedia": ""
+                },
+                "kind": "see",
+                "price": "Adult: 1000 HUF; senior, student: 500 HUF",
+                "raw_fields": {
+                  "address": "III, Korona tér 1",
+                  "alt": "Magyar Kereskedelmi és Vendéglátóipari Múzeum",
+                  "content": "Commercial posters, trade history photos, approximately 9,000 pieces a large amount of Hungarian coins and bills, menus, menu cards, price lists and program guides, certificates archive materials, a fine art collection related to both the trade and the catering industry. Around Korona tér, neoclassical, eclectic, and baroque residential buildings built in 19th and 20th centuries.",
+                  "directions": "{{station|Szentlélek tér|H5}}",
+                  "email": "mkvm@iif.hu",
+                  "hours": "Tue–Sun 10:00–18:00",
+                  "lastedit": "2019-03-26",
+                  "lat": "47.53860",
+                  "long": "19.04315",
+                  "name": "Hungarian Museum of Trade and Tourism",
+                  "phone": "+36 1 375-6249",
+                  "price": "Adult: {{HUF|1000}}; senior, student: {{HUF|500}}",
+                  "tollfree": "",
+                  "url": "http://mkvm.hu/en/",
+                  "wikidata": "Q16521652",
+                  "wikipedia": ""
+                },
+                "section_path": [
+                  "See",
+                  "Exhibitions"
+                ],
+                "source_wikitext": "{{see\n| name=Hungarian Museum of Trade and Tourism | alt=Magyar Kereskedelmi és Vendéglátóipari Múzeum | url=http://mkvm.hu/en/ | email=mkvm@iif.hu\n| address=III, Korona tér 1 | lat=47.53860 | long=19.04315 | directions={{station|Szentlélek tér|H5}}\n| phone=+36 1 375-6249 | tollfree=\n| hours=Tue–Sun 10:00–18:00 | price=Adult: {{HUF|1000}}; senior, student: {{HUF|500}}\n| wikipedia= | wikidata=Q16521652\n| lastedit=2019-03-26\n| content=Commercial posters, trade history photos, approximately 9,000 pieces a large amount of Hungarian coins and bills, menus, menu cards, price lists and program guides, certificates archive materials, a fine art collection related to both the trade and the catering industry. Around Korona tér, neoclassical, eclectic, and baroque residential buildings built in 19th and 20th centuries.\n}}"
+              },
+              "listing_index": 14,
+              "page_id": 134301,
+              "page_title": "Budapest/Óbuda",
+              "raw_path": "raw/api/ea087818dea40400-634f1bbc1d27834ec56aa9ea27ca7ba11b54d20d53d3e1b6fd943590937cd509.json",
+              "raw_sha256": "634f1bbc1d27834ec56aa9ea27ca7ba11b54d20d53d3e1b6fd943590937cd509",
+              "retrieved_at": "2026-11-28T23:05:13.514690+00:00",
+              "revision_id": 5434276,
+              "revision_timestamp": "2026-11-18T20:32:15Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434276",
+              "section_path": [
+                "See",
+                "Exhibitions"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/%C3%93buda",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Óbuda\nSee > Exhibitions\nListing: Hungarian Museum of Trade and Tourism\n\nType: see\nAlt: Magyar Kereskedelmi és Vendéglátóipari Múzeum\nPrice: Adult: 1000 HUF; senior, student: 500 HUF\nAddress: III, Korona tér 1\nHours: Tue–Sun 10:00–18:00\nContent: Commercial posters, trade history photos, approximately 9,000 pieces a large amount of Hungarian coins and bills, menus, menu cards, price lists and program guides, certificates archive materials, a fine art collection related to both the trade and the catering industry. Around Korona tér, neoclassical, eclectic, and baroque residential buildings built in 19th and 20th centuries.\nDirections: Szentlélek tér H5",
+          "token_count": 160
+        }
+      ],
+      "median_faiss_search_ms": 0.25396000000910135,
+      "median_query_embedding_ms": 5.187062999539194,
+      "query": "Which historic buildings can I visit near the Hungarian Parliament and the Danube?"
+    },
+    {
+      "matches": [
+        {
+          "chunk_id": "66c21f9722a62710af6561fafef24501eec7e1d0fd6887a5db65282ae7e8f073",
+          "kind": "prose",
+          "score": 0.722703218460083,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+              "block_indices": [
+                6,
+                7
+              ],
+              "destination": "Budapest",
+              "document_path": "processed/en/4964.json",
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "page_id": 4964,
+              "page_title": "Budapest",
+              "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+              "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+              "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+              "revision_id": 5443464,
+              "revision_timestamp": "2026-11-28T21:58:36Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+              "section_index": 16,
+              "section_path": [
+                "Get in",
+                "By plane"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest\nGet in > By plane\n\nThis runs from city centre to Airport Terminal 2 arrivals level 24 hours a day, every 7-15 minutes most of the day, and every 30 minutes between midnight and 5AM. The ride takes 30-40 minutes depending on traffic. The city centre bus stop is by Deák ferenc tér at Károly krt in front of Városháza Park; look for a blue articulated bus with an airplane sign. The only stops on the way are called \"Kálvin tér\" and \"Astoria tér\" (city bound only). The fare is 2500Ft. You can buy the ticket by tapping your bank card on the machine inside the bus, or from the vending machines outside. Be careful not to buy the 450Ft tickets, these are not valid and if you stamp them in the bus, they will be wasted.\n\nMetro + Bus line 200E",
+          "token_count": 186
+        },
+        {
+          "chunk_id": "1831bbee47863e107311b4b8e48789f0bac641aaa958b27f34709f0fae56d06b",
+          "kind": "prose",
+          "score": 0.7126034498214722,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+              "block_indices": [
+                0
+              ],
+              "destination": "Budapest",
+              "document_path": "processed/en/4964.json",
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "page_id": 4964,
+              "page_title": "Budapest",
+              "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+              "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+              "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+              "revision_id": 5443464,
+              "revision_timestamp": "2026-11-28T21:58:36Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+              "section_index": 32,
+              "section_path": [
+                "Get around",
+                "Public transport",
+                "Other"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest\nGet around > Public transport > Other\n\nSome other means of public transport can be useful if you get tired of regular buses and trams, or if you want to escape from the hustle and bustle to the lush green hills surrounding Budapest.",
+          "token_count": 52
+        },
+        {
+          "chunk_id": "9fc528c7857b65800f252c45709b834180812f2fb0a30b4bbde33ecdf59481de",
+          "kind": "prose",
+          "score": 0.7046495676040649,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+              "block_indices": [
+                0,
+                1
+              ],
+              "destination": "Budapest",
+              "document_path": "processed/en/4964.json",
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "page_id": 4964,
+              "page_title": "Budapest",
+              "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+              "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+              "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+              "revision_id": 5443464,
+              "revision_timestamp": "2026-11-28T21:58:36Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+              "section_index": 25,
+              "section_path": [
+                "Get around",
+                "Public transport"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest\nGet around > Public transport\n\nA number of places (streets, squares, parks) were renamed mid-2011, which resulted in the renaming of a number of stops of public transport. If unsure - ask! Most people are well aware of the changes and will be happy to help you. Also many schedules were modified, some buses circulate less frequently, while other means of transport may have their operating time extended. Schedules are shown in every stop unless vandalised.\n\nYou'll find several points of interest within walking distance, but Budapest is a sizeable city, so unless you drive your own car (or bicycle), you will inevitably use some form of public transport. The good news is that the urban area is well covered by four metro lines, blue urban buses, yellow trams and red trolley-buses, and the whole system is fairly easy to understand. On the other hand, schedules are not quite as reliable as in, say, Vienna, vehicles are not always the cleanest, and tickets have become increasingly expensive.",
+          "token_count": 212
+        }
+      ],
+      "median_faiss_search_ms": 0.28250200011825655,
+      "median_query_embedding_ms": 6.236323999473825,
+      "query": "How can I get from Budapest airport to the city center using public transportation?"
+    },
+    {
+      "matches": [
+        {
+          "chunk_id": "a7c1021fcb9d670c6f2f70d38a7ecad39b405a1a874b7fa8777f7b06b82e9981",
+          "kind": "prose",
+          "score": 0.6530208587646484,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+              "block_indices": [
+                16
+              ],
+              "destination": "Budapest",
+              "document_path": "processed/en/4964.json",
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "page_id": 4964,
+              "page_title": "Budapest",
+              "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+              "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+              "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+              "revision_id": 5443464,
+              "revision_timestamp": "2026-11-28T21:58:36Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+              "section_index": 26,
+              "section_path": [
+                "Get around",
+                "Public transport",
+                "Tickets and passes"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest\nGet around > Public transport > Tickets and passes\n\nTo have a care-free trip throughout Budapest, always have a public transport ticket, pass or a Budapest Card, when using this service. The fine is 25,000 Ft, or 12,000 Ft if paid on the spot. You may run into ticket inspectors, especially in trams and buses on Sunday, but mostly they are busy guarding the entrance and exit to some of the metro stations. They hardly speak English and some were reported to be extremely keen on checking tourists. Ticket control inspectors can ask for your ID, however they are indeed not considered police officers under Hungarian law.",
+          "token_count": 130
+        },
+        {
+          "chunk_id": "de5c404b659ff7f5092ced6598b1014e38c2aa131e13d13e72c39319670c0718",
+          "kind": "prose",
+          "score": 0.6296088695526123,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+              "block_indices": [
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "destination": "Budapest",
+              "document_path": "processed/en/4964.json",
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "page_id": 4964,
+              "page_title": "Budapest",
+              "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+              "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+              "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+              "revision_id": 5443464,
+              "revision_timestamp": "2026-11-28T21:58:36Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+              "section_index": 26,
+              "section_path": [
+                "Get around",
+                "Public transport",
+                "Tickets and passes"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest\nGet around > Public transport > Tickets and passes\n\nQuarterly passes (Negyedéves bérletek)\n\nSemester passes (Szemeszterre szóló bérletek)\n\nFerry tickets (Révjegyek): valid for a single trip on ferry line D14. 200 Ft (130 Ft for pupils under 15 and pensioners with pensioner certificate)\n\nHungary Pass, Hungary24: also valid for local (BKK) services. At 18900HUF and 4999HUF, buying these mostly makes sense if you plan to visit more regions outside Budapest.\n\nBudapest Pay&Go: on many lines, you can also buy up to 5 single-ride single and validate them just by touching your credit card at a mounted Pay&GO device. The website and underlying service www.token.switchio.com allows you to see your purchases and getting an invoice.",
+          "token_count": 185
+        },
+        {
+          "chunk_id": "d12b0eb0fe6eef624f3cab147a4673d2e928d0d6d025e50bba4f5278d1a469b1",
+          "kind": "prose",
+          "score": 0.6121640801429749,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+              "block_indices": [
+                0,
+                1
+              ],
+              "destination": "Budapest",
+              "document_path": "processed/en/4964.json",
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "page_id": 4964,
+              "page_title": "Budapest",
+              "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+              "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+              "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+              "revision_id": 5443464,
+              "revision_timestamp": "2026-11-28T21:58:36Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+              "section_index": 27,
+              "section_path": [
+                "Get around",
+                "Public transport",
+                "Metro"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest\nGet around > Public transport > Metro\n\nBudapest's underground network is an excellent way to get around, it connects the suburbs with railway and autobus stations, several centrally located hotels, museums and sights. The system consists of four lines. Line 1, 2 and 3 cross at Deák tér station (Deák square, in Pest centre), while Line 2 and 4 cross at Keleti pályaudvar (Eastern Railway Station) and Line 3 and 4 cross at Kálvin tér (Kálvin square). Metro lines are well represented on maps scattered on platforms.\n\nUsually ticket inspectors guard the entrances of the downward-moving escalators and they only let those passengers move further who show them their validated tickets or passes. Passengers pass by the ticket validation machines before they reach the guards and the downward-moving escalators. It is best to purchase a discount booklet of 10 tickets. Do not separate the tickets and punch one ticket prior to each boarding of a subway train.",
+          "token_count": 205
+        }
+      ],
+      "median_faiss_search_ms": 0.2663199993548915,
+      "median_query_embedding_ms": 5.218209999839019,
+      "query": "How do I buy and validate tickets for the Budapest metro?"
+    },
+    {
+      "matches": [
+        {
+          "chunk_id": "518ba442d43d8cc845361c1e19348905afa0e056ffd1ce64144f53ee6169855e",
+          "kind": "prose",
+          "score": 0.744194746017456,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+              "block_indices": [
+                0,
+                1
+              ],
+              "destination": "Budapest",
+              "document_path": "processed/en/4964.json",
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "page_id": 4964,
+              "page_title": "Budapest",
+              "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+              "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+              "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+              "revision_id": 5443464,
+              "revision_timestamp": "2026-11-28T21:58:36Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+              "section_index": 52,
+              "section_path": [
+                "Eat"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest\nEat\n\nHungarian food deserves to be (and often is) mentioned among the country's main sites. As in other cultures, the Hungarian approach to food combines pride in their own traditions with a readiness to accept outside influences. The result is a vibrant restaurant scene where an Asian-Hungarian fusion restaurant may well be of genuine interest. Luckily, prices are significantly below western Europe's with around €4 for a budget lunch, and around €8-14 for a nice evening meal in a mid-range restaurant, depending on place and appetite. Above €20 per person is definitely considered expensive, but there are enough lavish places above this price range for those looking for something special.\n\nLocal specialities often revolve around meat (pork, beef, veal, or poultry), often involve liberal use of paprika, however not necessary of the hot kind. Due to a historical translation error, \"goulash soup\" is indeed a soup, not the \"goulash\" that visitors may be familiar with from home which is known as \"pörkölt\".",
+          "token_count": 220
+        },
+        {
+          "chunk_id": "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2",
+          "kind": "listing",
+          "score": 0.6991879343986511,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396078&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Angyalföld — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/178701.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FAngyalf%C3%B6ld&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "XIII. Szent István körút 10",
+                  "alt": "Lecsó Gyorsétterem",
+                  "content": "Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an à la carte menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.",
+                  "directions": "tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from : Nyugati",
+                  "email": "info@lecsogyorsetterem.hu",
+                  "fax": "",
+                  "hours": "Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00",
+                  "lastedit": "2017-02-22",
+                  "lat": "47.51267",
+                  "long": "19.05019",
+                  "name": "Lecsó Fast Food Restaurant",
+                  "phone": "+36 1 349 3580",
+                  "price": "",
+                  "tollfree": "",
+                  "url": "http://www.lecsogyorsetterem.hu"
+                },
+                "kind": "eat",
+                "price": null,
+                "raw_fields": {
+                  "address": "XIII. Szent István körút 10",
+                  "alt": "Lecsó Gyorsétterem",
+                  "content": "Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an ''à la carte'' menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.",
+                  "directions": "tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from [[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati",
+                  "email": "info@lecsogyorsetterem.hu",
+                  "fax": "",
+                  "hours": "Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00",
+                  "lastedit": "2017-02-22",
+                  "lat": "47.51267",
+                  "long": "19.05019",
+                  "name": "Lecsó Fast Food Restaurant",
+                  "phone": "+36 1 349 3580",
+                  "price": "",
+                  "tollfree": "",
+                  "url": "http://www.lecsogyorsetterem.hu"
+                },
+                "section_path": [
+                  "Eat",
+                  "Confectionaries",
+                  "Fast food"
+                ],
+                "source_wikitext": "{{eat\n| name=Lecsó Fast Food Restaurant| alt=Lecsó Gyorsétterem | url=http://www.lecsogyorsetterem.hu | email=info@lecsogyorsetterem.hu\n| address=XIII. Szent István körút 10 | lat=47.51267 | long=19.05019 | directions=tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from [[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati | phone=+36 1 349 3580|tollfree=| fax= | hours=Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00| price= |lastedit=2017-02-22| content=  Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an ''à la carte'' menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.}}"
+              },
+              "listing_index": 75,
+              "page_id": 178701,
+              "page_title": "Budapest/Angyalföld",
+              "raw_path": "raw/api/99cb539a0e580d94-19c5d6a4204bb3ff1b3d485b1f7797b07a1a88c492ac93cb8321eebf11620e53.json",
+              "raw_sha256": "19c5d6a4204bb3ff1b3d485b1f7797b07a1a88c492ac93cb8321eebf11620e53",
+              "retrieved_at": "2026-11-28T23:02:48.592410+00:00",
+              "revision_id": 5396078,
+              "revision_timestamp": "2026-10-19T23:39:38Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396078",
+              "section_path": [
+                "Eat",
+                "Confectionaries",
+                "Fast food"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Angyalf%C3%B6ld",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Angyalföld\nEat > Confectionaries > Fast food\nListing: Lecsó Fast Food Restaurant\n\nType: eat\nAlt: Lecsó Gyorsétterem\nAddress: XIII. Szent István körút 10\nHours: Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00\nContent: Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an à la carte menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.\nDirections: tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from : Nyugati",
+          "token_count": 203
+        },
+        {
+          "chunk_id": "7a3ec0f0b5411ad344aadae8a02d198951f25891c38b05f4ba1f5cbb8a2677c0",
+          "kind": "prose",
+          "score": 0.6806507110595703,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+              "block_indices": [
+                15
+              ],
+              "destination": "Budapest",
+              "document_path": "processed/en/4964.json",
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "page_id": 4964,
+              "page_title": "Budapest",
+              "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+              "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+              "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+              "revision_id": 5443464,
+              "revision_timestamp": "2026-11-28T21:58:36Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+              "section_index": 52,
+              "section_path": [
+                "Eat"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest\nEat\n\nIn addition to traditional Hungarian fare, which is recommended, there are numerous other cuisines available in Budapest. The adventurous gourmand can enjoy a different cuisine each meal for a week. Restaurant prices in Budapest are very reasonable by American and Western European standards with a general rule being that you would pay twice as much for a similar meal in New York, London or Paris.",
+          "token_count": 81
+        }
+      ],
+      "median_faiss_search_ms": 0.1918380003189668,
+      "median_query_embedding_ms": 4.415029000483628,
+      "query": "Where can I eat traditional Hungarian goulash in a restaurant?"
+    },
+    {
+      "matches": [
+        {
+          "chunk_id": "8b3d868663b5a9b18c6dbb56c488705f003ed05d2d4c7b55ee17d3a46bcd4e1b",
+          "kind": "listing",
+          "score": 0.7829090356826782,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434274&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Víziváros — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/182355.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FV%C3%ADziv%C3%A1ros&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "Iskola utca 31",
+                  "alt": "",
+                  "content": "Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.",
+                  "directions": "1 block from Batthyány tér metro station",
+                  "email": "",
+                  "fax": "",
+                  "hours": "Daily 08:00-20:00 (temporarily closed as of June 2025)",
+                  "lastedit": "2025-06-08",
+                  "lat": "47.5060",
+                  "long": "19.0371",
+                  "name": "Edeni Vegan",
+                  "phone": "+36 6203 0775 75",
+                  "price": "",
+                  "tollfree": "",
+                  "url": "http://www.edenivegan.hu/"
+                },
+                "kind": "eat",
+                "price": null,
+                "raw_fields": {
+                  "address": "Iskola utca 31",
+                  "alt": "",
+                  "content": "Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.",
+                  "directions": "1 block from Batthyány tér metro station",
+                  "email": "",
+                  "fax": "",
+                  "hours": "Daily 08:00-20:00 (temporarily closed as of June 2025)",
+                  "lastedit": "2025-06-08",
+                  "lat": "47.5060",
+                  "long": "19.0371",
+                  "name": "Edeni Vegan",
+                  "phone": "+36 6203 0775 75",
+                  "price": "",
+                  "tollfree": "",
+                  "url": "http://www.edenivegan.hu/"
+                },
+                "section_path": [
+                  "Eat",
+                  "Mid-range"
+                ],
+                "source_wikitext": "{{eat\n| name=Edeni Vegan | alt= | url=http://www.edenivegan.hu/ | email=\n| address=Iskola utca 31 | lat=47.5060 | long= 19.0371 | directions=1 block from Batthyány tér metro station\n| phone=+36 6203 0775 75 | tollfree= | fax=\n| hours=Daily 08:00-20:00 (temporarily closed as of June 2025) | price=\n|lastedit=2025-06-08| content=Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.}}"
+              },
+              "listing_index": 97,
+              "page_id": 182355,
+              "page_title": "Budapest/Víziváros",
+              "raw_path": "raw/api/a5051d31a40c686b-f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81.json",
+              "raw_sha256": "f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81",
+              "retrieved_at": "2026-11-28T23:05:02.166669+00:00",
+              "revision_id": 5434274,
+              "revision_timestamp": "2026-11-18T20:27:02Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434274",
+              "section_path": [
+                "Eat",
+                "Mid-range"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/V%C3%ADziv%C3%A1ros",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Víziváros\nEat > Mid-range\nListing: Edeni Vegan\n\nType: eat\nAddress: Iskola utca 31\nHours: Daily 08:00-20:00 (temporarily closed as of June 2025)\nContent: Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.\nDirections: 1 block from Batthyány tér metro station",
+          "token_count": 117
+        },
+        {
+          "chunk_id": "37f8efa4d43eab285a411c29f45f073d0612ac769a6dbf3e9c1e012f25229a96",
+          "kind": "prose",
+          "score": 0.7814810276031494,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+              "block_indices": [
+                0,
+                1
+              ],
+              "destination": "Budapest",
+              "document_path": "processed/en/4964.json",
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "page_id": 4964,
+              "page_title": "Budapest",
+              "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+              "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+              "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+              "revision_id": 5443464,
+              "revision_timestamp": "2026-11-28T21:58:36Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+              "section_index": 56,
+              "section_path": [
+                "Eat",
+                "Vegetarian/vegan"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest\nEat > Vegetarian/vegan\n\nGovinda (M–F 11:30–20:00, Sa 12:00–21:00) is a great vegan/vegetarian restaurant in Budapest. You can choose from different menus every day or just order separate dishes; moderately priced. The Govinda chain has three restaurants in Budapest. The main restaurant is at Vigyázó Ferenc utca 4, Govinda Vega Corner is at Papnövelde utca 1, and the Govinda-Buda is at Árpád fejedelem utca 33.\n\nEdeni Vegan in Víziváros is a cafeteria-style vegan restaurant, with large portions that are relatively cheap.",
+          "token_count": 148
+        },
+        {
+          "chunk_id": "4f1e14523b005594dce961e0beecd1da7d83fc77cc4d893a5ba78582103d0fb2",
+          "kind": "listing",
+          "score": 0.7692586183547974,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434274&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Víziváros — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/182355.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FV%C3%ADziv%C3%A1ros&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "I, Iskola utca 31",
+                  "alt": "",
+                  "content": "Vegan food bar.",
+                  "directions": "Batthyány tér M2",
+                  "email": "edeniveganetterem@gmail.com",
+                  "hours": "Mon–Fri 11:00–20:00",
+                  "image": "Édeni vegán étterem (2).jpg",
+                  "lastedit": "2020-12-30",
+                  "lat": "47.50590",
+                  "long": "19.03704",
+                  "name": "Édeni Vegán Restaurant",
+                  "phone": "+36 20 921-5276",
+                  "price": "1790 HUF, vegan burger: 1590 HUF, lunch menu: 1990 HUF",
+                  "tollfree": "",
+                  "url": "http://edenivegan.com/",
+                  "wikidata": ""
+                },
+                "kind": "eat",
+                "price": "1790 HUF, vegan burger: 1590 HUF, lunch menu: 1990 HUF",
+                "raw_fields": {
+                  "address": "I, Iskola utca 31",
+                  "alt": "",
+                  "content": "Vegan food bar.",
+                  "directions": "{{station|Batthyány tér|M2}}",
+                  "email": "edeniveganetterem@gmail.com",
+                  "hours": "Mon–Fri 11:00–20:00",
+                  "image": "Édeni vegán étterem (2).jpg",
+                  "lastedit": "2020-12-30",
+                  "lat": "47.50590",
+                  "long": "19.03704",
+                  "name": "Édeni Vegán Restaurant",
+                  "phone": "+36 20 921-5276",
+                  "price": "{{HUF|1790}}, vegan burger: {{HUF|1590}}, lunch menu: {{HUF|1990}}",
+                  "tollfree": "",
+                  "url": "http://edenivegan.com/",
+                  "wikidata": ""
+                },
+                "section_path": [
+                  "Eat",
+                  "Mid-range"
+                ],
+                "source_wikitext": "{{eat | image=Édeni vegán étterem (2).jpg\n| name=Édeni Vegán Restaurant | alt= | url=http://edenivegan.com/ | email=edeniveganetterem@gmail.com\n| address=I, Iskola utca 31 | lat=47.50590 | long=19.03704 | directions={{station|Batthyány tér|M2}}\n| phone=+36 20 921-5276 | tollfree=\n| hours=Mon–Fri 11:00–20:00 | price={{HUF|1790}}, vegan burger: {{HUF|1590}}, lunch menu: {{HUF|1990}}\n| wikidata=\n| lastedit=2020-12-30\n| content=Vegan food bar.\n}}"
+              },
+              "listing_index": 91,
+              "page_id": 182355,
+              "page_title": "Budapest/Víziváros",
+              "raw_path": "raw/api/a5051d31a40c686b-f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81.json",
+              "raw_sha256": "f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81",
+              "retrieved_at": "2026-11-28T23:05:02.166669+00:00",
+              "revision_id": 5434274,
+              "revision_timestamp": "2026-11-18T20:27:02Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434274",
+              "section_path": [
+                "Eat",
+                "Mid-range"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/V%C3%ADziv%C3%A1ros",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Víziváros\nEat > Mid-range\nListing: Édeni Vegán Restaurant\n\nType: eat\nPrice: 1790 HUF, vegan burger: 1590 HUF, lunch menu: 1990 HUF\nAddress: I, Iskola utca 31\nHours: Mon–Fri 11:00–20:00\nContent: Vegan food bar.\nDirections: Batthyány tér M2",
+          "token_count": 82
+        }
+      ],
+      "median_faiss_search_ms": 0.17740099974616896,
+      "median_query_embedding_ms": 4.290163999939978,
+      "query": "Are there vegetarian or vegan restaurants in Budapest?"
+    },
+    {
+      "matches": [
+        {
+          "chunk_id": "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10",
+          "kind": "listing",
+          "score": 0.8199222087860107,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434260&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Budavár — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/132758.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FBudav%C3%A1r&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "I, Szent György tér 2",
+                  "alt": "Magyar Nemzeti Galéria",
+                  "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                  "directions": "Dísz tér 16",
+                  "email": "info@mng.hu",
+                  "hours": "Tue-Sun 10:00–18:00",
+                  "lastedit": "2021-01-11",
+                  "lat": "47.49623",
+                  "long": "19.03977",
+                  "name": "Hungarian National Gallery",
+                  "phone": "+36 1 201-9082",
+                  "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                  "tollfree": "",
+                  "url": "https://en.mng.hu/",
+                  "wikidata": "Q252071"
+                },
+                "kind": "see",
+                "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                "raw_fields": {
+                  "address": "I, Szent György tér 2",
+                  "alt": "Magyar Nemzeti Galéria",
+                  "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                  "directions": "{{station|Dísz tér|16}}",
+                  "email": "info@mng.hu",
+                  "hours": "Tue-Sun 10:00–18:00",
+                  "lastedit": "2021-01-11",
+                  "lat": "47.49623",
+                  "long": "19.03977",
+                  "name": "Hungarian National Gallery",
+                  "phone": "+36 1 201-9082",
+                  "price": "Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}}",
+                  "tollfree": "",
+                  "url": "https://en.mng.hu/",
+                  "wikidata": "Q252071"
+                },
+                "section_path": [
+                  "See",
+                  "Royal Palace"
+                ],
+                "source_wikitext": "{{see | name=Hungarian National Gallery | alt=Magyar Nemzeti Galéria | url=https://en.mng.hu/ | email=info@mng.hu | address=I, Szent György tér 2 | lat=47.49623 | long=19.03977 | directions={{station|Dísz tér|16}} | phone=+36 1 201-9082 | tollfree= | hours=Tue-Sun 10:00–18:00 | price=Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}} | wikidata=Q252071 | lastedit=2021-01-11 | content=Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy. \n}}"
+              },
+              "listing_index": 2,
+              "page_id": 132758,
+              "page_title": "Budapest/Budavár",
+              "raw_path": "raw/api/acfcbdebcfa70cfc-47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8.json",
+              "raw_sha256": "47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8",
+              "retrieved_at": "2026-11-28T23:02:53.582178+00:00",
+              "revision_id": 5434260,
+              "revision_timestamp": "2026-11-18T20:03:23Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434260",
+              "section_path": [
+                "See",
+                "Royal Palace"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Budav%C3%A1r",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Budavár\nSee > Royal Palace\nListing: Hungarian National Gallery\n\nType: see\nAlt: Magyar Nemzeti Galéria\nPrice: Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF\nAddress: I, Szent György tér 2\nHours: Tue-Sun 10:00–18:00\nContent: Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West.",
+          "token_count": 164
+        },
+        {
+          "chunk_id": "fa7d569a31613df8879dd700602bf8e740e677e6c4ae36a6c378212f6b6769c5",
+          "kind": "listing",
+          "score": 0.8042405843734741,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434260&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Budavár — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/132758.json",
+              "fragment_index": 1,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FBudav%C3%A1r&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "I, Szent György tér 2",
+                  "alt": "Magyar Nemzeti Galéria",
+                  "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                  "directions": "Dísz tér 16",
+                  "email": "info@mng.hu",
+                  "hours": "Tue-Sun 10:00–18:00",
+                  "lastedit": "2021-01-11",
+                  "lat": "47.49623",
+                  "long": "19.03977",
+                  "name": "Hungarian National Gallery",
+                  "phone": "+36 1 201-9082",
+                  "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                  "tollfree": "",
+                  "url": "https://en.mng.hu/",
+                  "wikidata": "Q252071"
+                },
+                "kind": "see",
+                "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                "raw_fields": {
+                  "address": "I, Szent György tér 2",
+                  "alt": "Magyar Nemzeti Galéria",
+                  "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                  "directions": "{{station|Dísz tér|16}}",
+                  "email": "info@mng.hu",
+                  "hours": "Tue-Sun 10:00–18:00",
+                  "lastedit": "2021-01-11",
+                  "lat": "47.49623",
+                  "long": "19.03977",
+                  "name": "Hungarian National Gallery",
+                  "phone": "+36 1 201-9082",
+                  "price": "Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}}",
+                  "tollfree": "",
+                  "url": "https://en.mng.hu/",
+                  "wikidata": "Q252071"
+                },
+                "section_path": [
+                  "See",
+                  "Royal Palace"
+                ],
+                "source_wikitext": "{{see | name=Hungarian National Gallery | alt=Magyar Nemzeti Galéria | url=https://en.mng.hu/ | email=info@mng.hu | address=I, Szent György tér 2 | lat=47.49623 | long=19.03977 | directions={{station|Dísz tér|16}} | phone=+36 1 201-9082 | tollfree= | hours=Tue-Sun 10:00–18:00 | price=Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}} | wikidata=Q252071 | lastedit=2021-01-11 | content=Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy. \n}}"
+              },
+              "listing_index": 2,
+              "page_id": 132758,
+              "page_title": "Budapest/Budavár",
+              "raw_path": "raw/api/acfcbdebcfa70cfc-47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8.json",
+              "raw_sha256": "47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8",
+              "retrieved_at": "2026-11-28T23:02:53.582178+00:00",
+              "revision_id": 5434260,
+              "revision_timestamp": "2026-11-18T20:03:23Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434260",
+              "section_path": [
+                "See",
+                "Royal Palace"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Budav%C3%A1r",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Budavár\nSee > Royal Palace\nListing: Hungarian National Gallery\n\nThe museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.\nDirections: Dísz tér 16",
+          "token_count": 220
+        },
+        {
+          "chunk_id": "a9253cfe044ad23486892b6dceeec723bc7f926f37ed8058a43dfae5fbd84bf9",
+          "kind": "listing",
+          "score": 0.7394531965255737,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396100&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Városliget — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/182398.json",
+              "fragment_index": 1,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FV%C3%A1rosliget&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "XIV, Dózsa György út 41",
+                  "alt": "Szépművészeti Múzeum",
+                  "content": "It was built by the plans of Albert Schickedanz and Fülöp Herzog in an eclectic-neoclassical style, between 1900 and 1906. The museum's collection is made up of international art (other than Hungarian), including all periods of European art, and comprises more than 100,000 pieces. It has an incredible range of European artwork from Greek and Roman times to the present. It is best known for its Spanish collection, the largest accumulation of Spanish paintings outside Spain. There is a large Greek and Roman collection, an Egyptian collection, much Italian (also French, German and Dutch) sculpture, including a statue of a man on horseback by da Vinci. The collection is made up of older additions such as those from Buda Castle, the Esterházy and Zichy estates, as well as donations from individual collectors. The museum's collection is made up of six departments: Egyptian, Antique, Old sculpture gallery, Old master paintings gallery, Modern collection, Graphics collection.",
+                  "directions": "Hősök tere M1",
+                  "email": "info@szepmuveszeti.hu",
+                  "hours": "Tue–Sun 10:00–18:00",
+                  "lastedit": "2019-06-11",
+                  "lat": "47.51577",
+                  "long": "19.07687",
+                  "name": "Museum of Fine Arts",
+                  "phone": "+36 1 469-7100",
+                  "price": "Adult: 2800 HUF; senior, student: 1400 HUF",
+                  "tollfree": "",
+                  "url": "https://www.mfab.hu/",
+                  "wikidata": "Q840886",
+                  "wikipedia": "Museum of Fine Arts (Budapest)"
+                },
+                "kind": "see",
+                "price": "Adult: 2800 HUF; senior, student: 1400 HUF",
+                "raw_fields": {
+                  "address": "XIV, Dózsa György út 41",
+                  "alt": "Szépművészeti Múzeum",
+                  "content": "It was built by the plans of Albert Schickedanz and Fülöp Herzog in an eclectic-neoclassical style, between 1900 and 1906. The museum's collection is made up of international art (other than Hungarian), including all periods of European art, and comprises more than 100,000 pieces. It has an incredible range of European artwork from Greek and Roman times to the present. It is best known for its Spanish collection, the largest accumulation of Spanish paintings outside Spain. There is a large Greek and Roman collection, an Egyptian collection, much Italian (also French, German and Dutch) sculpture, including a statue of a man on horseback by da Vinci. The collection is made up of older additions such as those from Buda Castle, the Esterházy and Zichy estates, as well as donations from individual collectors. The museum's collection is made up of six departments: Egyptian, Antique, Old sculpture gallery, Old master paintings gallery, Modern collection, Graphics collection.",
+                  "directions": "{{station|Hősök tere|M1}}",
+                  "email": "info@szepmuveszeti.hu",
+                  "hours": "Tue–Sun 10:00–18:00",
+                  "lastedit": "2019-06-11",
+                  "lat": "47.51577",
+                  "long": "19.07687",
+                  "name": "Museum of Fine Arts",
+                  "phone": "+36 1 469-7100",
+                  "price": "Adult: {{HUF|2800}}; senior, student: {{HUF|1400}}",
+                  "tollfree": "",
+                  "url": "https://www.mfab.hu/",
+                  "wikidata": "Q840886",
+                  "wikipedia": "Museum of Fine Arts (Budapest)"
+                },
+                "section_path": [
+                  "See",
+                  "Exhibitions"
+                ],
+                "source_wikitext": "{{see\n| name=Museum of Fine Arts | alt=Szépművészeti Múzeum | url=https://www.mfab.hu/ | email=info@szepmuveszeti.hu\n| address=XIV, Dózsa György út 41 | lat=47.51577 | long=19.07687 | directions={{station|Hősök tere|M1}}\n| phone=+36 1 469-7100 | tollfree=\n| hours=Tue–Sun 10:00–18:00 | price=Adult: {{HUF|2800}}; senior, student: {{HUF|1400}}\n| wikipedia=Museum of Fine Arts (Budapest) | wikidata=Q840886\n| lastedit=2019-06-11\n| content=It was built by the plans of Albert Schickedanz and Fülöp Herzog in an eclectic-neoclassical style, between 1900 and 1906. The museum's collection is made up of international art (other than Hungarian), including all periods of European art, and comprises more than 100,000 pieces. It has an incredible range of European artwork from Greek and Roman times to the present. It is best known for its Spanish collection, the largest accumulation of Spanish paintings outside Spain. There is a large Greek and Roman collection, an Egyptian collection, much Italian (also French, German and Dutch) sculpture, including a statue of a man on horseback by da Vinci. The collection is made up of older additions such as those from Buda Castle, the Esterházy and Zichy estates, as well as donations from individual collectors. The museum's collection is made up of six departments: Egyptian, Antique, Old sculpture gallery, Old master paintings gallery, Modern collection, Graphics collection.\n}}"
+              },
+              "listing_index": 13,
+              "page_id": 182398,
+              "page_title": "Budapest/Városliget",
+              "raw_path": "raw/api/eab6f10c6b107a84-703c9bb37aed395ce820e8dbae4f98ea8320dbf7881500cb859ec6264b863a76.json",
+              "raw_sha256": "703c9bb37aed395ce820e8dbae4f98ea8320dbf7881500cb859ec6264b863a76",
+              "retrieved_at": "2026-11-28T23:04:56.520239+00:00",
+              "revision_id": 5396100,
+              "revision_timestamp": "2026-10-20T00:35:18Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396100",
+              "section_path": [
+                "See",
+                "Exhibitions"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/V%C3%A1rosliget",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Városliget\nSee > Exhibitions\nListing: Museum of Fine Arts\n\nThe collection is made up of older additions such as those from Buda Castle, the Esterházy and Zichy estates, as well as donations from individual collectors. The museum's collection is made up of six departments: Egyptian, Antique, Old sculpture gallery, Old master paintings gallery, Modern collection, Graphics collection.\nDirections: Hősök tere M1",
+          "token_count": 93
+        }
+      ],
+      "median_faiss_search_ms": 0.2120930003002286,
+      "median_query_embedding_ms": 4.936415999509336,
+      "query": "Which museum has Hungarian paintings and fine art?"
+    },
+    {
+      "matches": [
+        {
+          "chunk_id": "26dd4c3d0df498e9a7717c754b3af1a1efdd114b505d9e5ab59e8b5682b8d8cc",
+          "kind": "listing",
+          "score": 0.648447573184967,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434258&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Aquincum — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/171893.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FAquincum&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "III, Szentendrei út 135",
+                  "alt": "Aquincumi Múzeum és Régészeti Park",
+                  "content": "The remains of Aquincum the former capitol of Pannonia Inferior, built by the Romans. Exhibitions, archaeological park and Painter's House. Guiding available only if booked in advance (English, German, French, Hungarian).",
+                  "directions": "Záhony utca 106 / Aquincum H5",
+                  "email": "aquincum@aquincum.hu",
+                  "hours": "Exhibitions: Apr–Oct: Tue–Sun 10:00–18:00, Nov–Mar: Tue–Sun 10:00–16:00. Archaeological Park: Apr–Oct: Tue–Sun 09:00–18:00, Nov–Mar: Tue–Sun only when the weather is dry and surfaces are not slippery",
+                  "lastedit": "2019-03-24",
+                  "lat": "47.56281",
+                  "long": "19.04849",
+                  "name": "Aquincum Museum and Archaeological Park",
+                  "phone": "+36 1 430-1081",
+                  "price": "Apr–Oct: adult: 1600 HUF; senior, student: 800 HUF. Nov–Mar: adult: 1000 HUF; senior, student: 500 HUF",
+                  "tollfree": "",
+                  "url": "http://www.aquincum.hu/en/",
+                  "wikidata": "Q722554",
+                  "wikipedia": "Aquincum Museum"
+                },
+                "kind": "see",
+                "price": "Apr–Oct: adult: 1600 HUF; senior, student: 800 HUF. Nov–Mar: adult: 1000 HUF; senior, student: 500 HUF",
+                "raw_fields": {
+                  "address": "III, Szentendrei út 135",
+                  "alt": "Aquincumi Múzeum és Régészeti Park",
+                  "content": "The remains of Aquincum the former capitol of Pannonia Inferior, built by the Romans. Exhibitions, archaeological park and Painter's House. Guiding available only if booked in advance (English, German, French, Hungarian).",
+                  "directions": "{{station|Záhony utca|106}} / {{station|Aquincum|H5}}",
+                  "email": "aquincum@aquincum.hu",
+                  "hours": "Exhibitions: Apr–Oct: Tue–Sun 10:00–18:00, Nov–Mar: Tue–Sun 10:00–16:00. Archaeological Park: Apr–Oct: Tue–Sun 09:00–18:00, Nov–Mar: Tue–Sun only when the weather is dry and surfaces are not slippery",
+                  "lastedit": "2019-03-24",
+                  "lat": "47.56281",
+                  "long": "19.04849",
+                  "name": "Aquincum Museum and Archaeological Park",
+                  "phone": "+36 1 430-1081",
+                  "price": "Apr–Oct: adult: {{HUF|1600}}; senior, student: {{HUF|800}}. Nov–Mar: adult: {{HUF|1000}}; senior, student: {{HUF|500}}",
+                  "tollfree": "",
+                  "url": "http://www.aquincum.hu/en/",
+                  "wikidata": "Q722554",
+                  "wikipedia": "Aquincum Museum"
+                },
+                "section_path": [
+                  "See"
+                ],
+                "source_wikitext": "{{see\n| name=Aquincum Museum and Archaeological Park | alt=Aquincumi Múzeum és Régészeti Park | url=http://www.aquincum.hu/en/ | email=aquincum@aquincum.hu\n| address=III, Szentendrei út 135 | lat=47.56281 | long=19.04849 | directions={{station|Záhony utca|106}} / {{station|Aquincum|H5}}\n| phone=+36 1 430-1081 | tollfree=\n| hours=Exhibitions: Apr–Oct: Tue–Sun 10:00–18:00, Nov–Mar: Tue–Sun 10:00–16:00. Archaeological Park: Apr–Oct: Tue–Sun 09:00–18:00, Nov–Mar: Tue–Sun only when the weather is dry and surfaces are not slippery | price=Apr–Oct: adult: {{HUF|1600}}; senior, student: {{HUF|800}}. Nov–Mar: adult: {{HUF|1000}}; senior, student: {{HUF|500}} | wikipedia=Aquincum Museum | wikidata=Q722554\n| lastedit=2019-03-24\n| content=The remains of Aquincum the former capitol of Pannonia Inferior, built by the Romans. Exhibitions, archaeological park and Painter's House. Guiding available only if booked in advance (English, German, French, Hungarian).\n}}"
+              },
+              "listing_index": 7,
+              "page_id": 171893,
+              "page_title": "Budapest/Aquincum",
+              "raw_path": "raw/api/4dcecb93b2407d94-3701798d8facb26a34125bc0368db93321a65b1d76d1c7444afa44a5f6461277.json",
+              "raw_sha256": "3701798d8facb26a34125bc0368db93321a65b1d76d1c7444afa44a5f6461277",
+              "retrieved_at": "2026-11-28T23:02:50.188215+00:00",
+              "revision_id": 5434258,
+              "revision_timestamp": "2026-11-18T19:58:37Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434258",
+              "section_path": [
+                "See"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Aquincum",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Aquincum\nSee\nListing: Aquincum Museum and Archaeological Park\n\nType: see\nAlt: Aquincumi Múzeum és Régészeti Park\nPrice: Apr–Oct: adult: 1600 HUF; senior, student: 800 HUF. Nov–Mar: adult: 1000 HUF; senior, student: 500 HUF\nAddress: III, Szentendrei út 135\nHours: Exhibitions: Apr–Oct: Tue–Sun 10:00–18:00, Nov–Mar: Tue–Sun 10:00–16:00. Archaeological Park: Apr–Oct: Tue–Sun 09:00–18:00, Nov–Mar: Tue–Sun only when the weather is dry and surfaces are not slippery\nContent: The remains of Aquincum the former capitol of Pannonia Inferior, built by the Romans. Exhibitions, archaeological park and Painter's House. Guiding available only if booked in advance (English, German, French, Hungarian).\nDirections: Záhony utca 106 / Aquincum H5",
+          "token_count": 221
+        },
+        {
+          "chunk_id": "9dd259a57ab3c0d54ecdb827ab8985388d65b330dc5cdb9d424fc7498eb14cdc",
+          "kind": "listing",
+          "score": 0.5301377177238464,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434276&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Óbuda — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/134301.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2F%C3%93buda&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "III, Meggyfa utca 19-21",
+                  "alt": "Hercules-villa",
+                  "content": "Exhibition shows the ruins of a villa from the Roman age.",
+                  "directions": "Óbuda, Bogdáni út 9",
+                  "email": "aquincum@aquincum.hu",
+                  "hours": "Apr–Oct: Wed–Sun 10:00–18:00",
+                  "lastedit": "2019-03-24",
+                  "lat": "47.54902",
+                  "long": "19.03955",
+                  "name": "Hercules Villa",
+                  "phone": "+36 1 430-1081",
+                  "price": "Adult: 500 HUF; senior, student: 250 HUF",
+                  "tollfree": "",
+                  "url": "http://www.aquincum.hu/en/a-muzeumrol/budapest-romai-emlekei/hercules-villa/",
+                  "wikidata": "Q1035447",
+                  "wikipedia": ""
+                },
+                "kind": "see",
+                "price": "Adult: 500 HUF; senior, student: 250 HUF",
+                "raw_fields": {
+                  "address": "III, Meggyfa utca 19-21",
+                  "alt": "Hercules-villa",
+                  "content": "Exhibition shows the ruins of a villa from the Roman age.",
+                  "directions": "{{station|Óbuda, Bogdáni út|9}}",
+                  "email": "aquincum@aquincum.hu",
+                  "hours": "Apr–Oct: Wed–Sun 10:00–18:00",
+                  "lastedit": "2019-03-24",
+                  "lat": "47.54902",
+                  "long": "19.03955",
+                  "name": "Hercules Villa",
+                  "phone": "+36 1 430-1081",
+                  "price": "Adult: {{HUF|500}}; senior, student: {{HUF|250}}",
+                  "tollfree": "",
+                  "url": "http://www.aquincum.hu/en/a-muzeumrol/budapest-romai-emlekei/hercules-villa/",
+                  "wikidata": "Q1035447",
+                  "wikipedia": ""
+                },
+                "section_path": [
+                  "See",
+                  "Memories of the Roman Empire"
+                ],
+                "source_wikitext": "{{see\n| name=Hercules Villa | alt=Hercules-villa | url=http://www.aquincum.hu/en/a-muzeumrol/budapest-romai-emlekei/hercules-villa/ | email=aquincum@aquincum.hu\n| address=III, Meggyfa utca 19-21 | lat=47.54902 | long=19.03955 | directions={{station|Óbuda, Bogdáni út|9}}\n| phone=+36 1 430-1081 | tollfree=\n| hours=Apr–Oct: Wed–Sun 10:00–18:00 | price=Adult: {{HUF|500}}; senior, student: {{HUF|250}}\n| wikipedia= | wikidata=Q1035447\n| lastedit=2019-03-24\n| content=Exhibition shows the ruins of a villa from the Roman age.\n}}"
+              },
+              "listing_index": 22,
+              "page_id": 134301,
+              "page_title": "Budapest/Óbuda",
+              "raw_path": "raw/api/ea087818dea40400-634f1bbc1d27834ec56aa9ea27ca7ba11b54d20d53d3e1b6fd943590937cd509.json",
+              "raw_sha256": "634f1bbc1d27834ec56aa9ea27ca7ba11b54d20d53d3e1b6fd943590937cd509",
+              "retrieved_at": "2026-11-28T23:05:13.514690+00:00",
+              "revision_id": 5434276,
+              "revision_timestamp": "2026-11-18T20:32:15Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434276",
+              "section_path": [
+                "See",
+                "Memories of the Roman Empire"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/%C3%93buda",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Óbuda\nSee > Memories of the Roman Empire\nListing: Hercules Villa\n\nType: see\nAlt: Hercules-villa\nPrice: Adult: 500 HUF; senior, student: 250 HUF\nAddress: III, Meggyfa utca 19-21\nHours: Apr–Oct: Wed–Sun 10:00–18:00\nContent: Exhibition shows the ruins of a villa from the Roman age.\nDirections: Óbuda, Bogdáni út 9",
+          "token_count": 94
+        },
+        {
+          "chunk_id": "758315a4391094a4ccbf875775d33d8b80c08915c120470d663bef74c7d8278e",
+          "kind": "prose",
+          "score": 0.5276089906692505,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434258&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Aquincum — Wikivoyage contributors; see source history for authors.",
+              "block_indices": [
+                0
+              ],
+              "destination": "Budapest",
+              "document_path": "processed/en/171893.json",
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FAquincum&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "page_id": 171893,
+              "page_title": "Budapest/Aquincum",
+              "raw_path": "raw/api/4dcecb93b2407d94-3701798d8facb26a34125bc0368db93321a65b1d76d1c7444afa44a5f6461277.json",
+              "raw_sha256": "3701798d8facb26a34125bc0368db93321a65b1d76d1c7444afa44a5f6461277",
+              "retrieved_at": "2026-11-28T23:02:50.188215+00:00",
+              "revision_id": 5434258,
+              "revision_timestamp": "2026-11-18T19:58:37Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434258",
+              "section_index": 0,
+              "section_path": [],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Aquincum",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Aquincum\nIntroduction\n\nAquincum is the former Roman city which stood in Budapest. This article describes the northern part of District III (Óbuda–Békásmegyer).",
+          "token_count": 43
+        }
+      ],
+      "median_faiss_search_ms": 0.25022800036822446,
+      "median_query_embedding_ms": 5.231262999586761,
+      "query": "Where can I see Roman ruins and archaeological exhibits in Aquincum?"
+    },
+    {
+      "matches": [
+        {
+          "chunk_id": "0f743d0c09db85786c4baec990c39b84d58eb872e0aefdf875fde64faafefadb",
+          "kind": "listing",
+          "score": 0.34692084789276123,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434276&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Óbuda — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/134301.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2F%C3%93buda&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "III, Bécsi út 154",
+                  "alt": "",
+                  "content": "Shopping center. Services: hypermarket, cinema, theatre, pet food, food bar, jewelery shop, drugstore, bank, travel agency, shoe store, cafe, beauty salon, indoor playground, casino, bookstore, post office, clothes store, fitness studio, pharmacy.",
+                  "directions": "Bécsi út / Vörösvári út 1",
+                  "email": "info@eurocenterobuda.hu",
+                  "hours": "07:00–22:00; Interspar Hypermarket: Mon–Sat 07:00–22:00, Sun 08:30–19:30; MiMozink Cinema: Mon–Fri 13:00–21:45, Sat Sun 11:00–21:45; Vidám Színpad Theatre: Mon–Fri 10:00–16:00",
+                  "lastedit": "2019-02-27",
+                  "lat": "47.5465",
+                  "long": "19.0279",
+                  "name": "EuroCenter",
+                  "phone": "+36 1 437-4600",
+                  "price": "Ticket to the cinema: 1550 HUF for adult, 1200 HUF for senior, student; ticket to the theatre: 3000 HUF–4500 HUF",
+                  "tollfree": "",
+                  "url": "https://eurocenterobuda.hu/",
+                  "wikidata": "",
+                  "wikipedia": ""
+                },
+                "kind": "buy",
+                "price": "Ticket to the cinema: 1550 HUF for adult, 1200 HUF for senior, student; ticket to the theatre: 3000 HUF–4500 HUF",
+                "raw_fields": {
+                  "address": "III, Bécsi út 154",
+                  "alt": "",
+                  "content": "Shopping center. Services: hypermarket, cinema, theatre, pet food, food bar, jewelery shop, drugstore, bank, travel agency, shoe store, cafe, beauty salon, indoor playground, casino, bookstore, post office, clothes store, fitness studio, pharmacy.",
+                  "directions": "{{station|Bécsi út / Vörösvári út|1}}",
+                  "email": "info@eurocenterobuda.hu",
+                  "hours": "07:00–22:00; [https://www.spar.hu/uzletek/interspar-hipermarket-budapest-iii-1032-becsi-ut-154- Interspar Hypermarket]: Mon–Sat 07:00–22:00, Sun 08:30–19:30; [https://eurocenter.mimozink.hu/ MiMozink Cinema]: Mon–Fri 13:00–21:45, Sat Sun 11:00–21:45; [http://vidamszinpad.hu/ Vidám Színpad Theatre]: Mon–Fri 10:00–16:00",
+                  "lastedit": "2019-02-27",
+                  "lat": "47.5465",
+                  "long": "19.0279",
+                  "name": "EuroCenter",
+                  "phone": "+36 1 437-4600",
+                  "price": "Ticket to the cinema: {{HUF|1550}} for adult, {{HUF|1200}} for senior, student; ticket to the theatre: {{HUF|3000}}–{{HUF|4500}}",
+                  "tollfree": "",
+                  "url": "https://eurocenterobuda.hu/",
+                  "wikidata": "",
+                  "wikipedia": ""
+                },
+                "section_path": [
+                  "Buy"
+                ],
+                "source_wikitext": "{{buy\n| name=EuroCenter | alt= | url=https://eurocenterobuda.hu/ | email=info@eurocenterobuda.hu\n| address=III, Bécsi út 154 | lat=47.5465 | long=19.0279 | directions={{station|Bécsi út / Vörösvári út|1}}\n| phone=+36 1 437-4600 | tollfree=\n| hours=07:00–22:00; [https://www.spar.hu/uzletek/interspar-hipermarket-budapest-iii-1032-becsi-ut-154- Interspar Hypermarket]: Mon–Sat 07:00–22:00, Sun 08:30–19:30; [https://eurocenter.mimozink.hu/ MiMozink Cinema]: Mon–Fri 13:00–21:45, Sat Sun 11:00–21:45; [http://vidamszinpad.hu/ Vidám Színpad Theatre]: Mon–Fri 10:00–16:00 | price=Ticket to the cinema: {{HUF|1550}} for adult, {{HUF|1200}} for senior, student; ticket to the theatre: {{HUF|3000}}–{{HUF|4500}}\n| wikipedia= | wikidata=\n| lastedit=2019-02-27\n| content=Shopping center. Services: hypermarket, cinema, theatre, pet food, food bar, jewelery shop, drugstore, bank, travel agency, shoe store, cafe, beauty salon, indoor playground, casino, bookstore, post office, clothes store, fitness studio, pharmacy.\n}}"
+              },
+              "listing_index": 68,
+              "page_id": 134301,
+              "page_title": "Budapest/Óbuda",
+              "raw_path": "raw/api/ea087818dea40400-634f1bbc1d27834ec56aa9ea27ca7ba11b54d20d53d3e1b6fd943590937cd509.json",
+              "raw_sha256": "634f1bbc1d27834ec56aa9ea27ca7ba11b54d20d53d3e1b6fd943590937cd509",
+              "retrieved_at": "2026-11-28T23:05:13.514690+00:00",
+              "revision_id": 5434276,
+              "revision_timestamp": "2026-11-18T20:32:15Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434276",
+              "section_path": [
+                "Buy"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/%C3%93buda",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Óbuda\nBuy\nListing: EuroCenter\n\nType: buy\nPrice: Ticket to the cinema: 1550 HUF for adult, 1200 HUF for senior, student; ticket to the theatre: 3000 HUF–4500 HUF\nAddress: III, Bécsi út 154\nHours: 07:00–22:00; Interspar Hypermarket: Mon–Sat 07:00–22:00, Sun 08:30–19:30; MiMozink Cinema: Mon–Fri 13:00–21:45, Sat Sun 11:00–21:45; Vidám Színpad Theatre: Mon–Fri 10:00–16:00\nContent: Shopping center. Services: hypermarket, cinema, theatre, pet food, food bar, jewelery shop, drugstore, bank, travel agency, shoe store, cafe, beauty salon, indoor playground, casino, bookstore, post office, clothes store, fitness studio, pharmacy.\nDirections: Bécsi út / Vörösvári út 1",
+          "token_count": 212
+        },
+        {
+          "chunk_id": "77809c13e1bb4544c970061a8932837c2fe17cf0f76a342f89e3fd1028cf45aa",
+          "kind": "listing",
+          "score": 0.34609144926071167,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396093&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Kőbánya — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/178471.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FK%C5%91b%C3%A1nya&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "X, Fehér út 10",
+                  "alt": "Kalózbarlang",
+                  "content": "Escape game.",
+                  "directions": "Fehér úti ipari park 3",
+                  "email": "escapepirateroom@gmail.com",
+                  "hours": "Mon–Thu 13:15–21:30, Fri–Sun 09:45–21:30",
+                  "lastedit": "2020-05-13",
+                  "lat": "47.50040",
+                  "long": "19.14228",
+                  "name": "Pirate Cave",
+                  "phone": "+36 70 226-4236",
+                  "price": "6000 HUF per person",
+                  "tollfree": "",
+                  "url": "http://escapepirateroom.com/",
+                  "wikidata": "",
+                  "wikipedia": ""
+                },
+                "kind": "do",
+                "price": "6000 HUF per person",
+                "raw_fields": {
+                  "address": "X, Fehér út 10",
+                  "alt": "Kalózbarlang",
+                  "content": "Escape game.",
+                  "directions": "{{station|Fehér úti ipari park|3}}",
+                  "email": "escapepirateroom@gmail.com",
+                  "hours": "Mon–Thu 13:15–21:30, Fri–Sun 09:45–21:30",
+                  "lastedit": "2020-05-13",
+                  "lat": "47.50040",
+                  "long": "19.14228",
+                  "name": "Pirate Cave",
+                  "phone": "+36 70 226-4236",
+                  "price": "{{HUF|6000}} per person",
+                  "tollfree": "",
+                  "url": "http://escapepirateroom.com/",
+                  "wikidata": "",
+                  "wikipedia": ""
+                },
+                "section_path": [
+                  "Do",
+                  "Leisure"
+                ],
+                "source_wikitext": "{{do\n| name=Pirate Cave | alt=Kalózbarlang | url=http://escapepirateroom.com/ | email=escapepirateroom@gmail.com\n| address=X, Fehér út 10 | lat=47.50040 | long=19.14228 | directions={{station|Fehér úti ipari park|3}}\n| phone=+36 70 226-4236 | tollfree=\n| hours=Mon–Thu 13:15–21:30, Fri–Sun 09:45–21:30 | price={{HUF|6000}} per person\n| wikipedia= | wikidata=\n| lastedit=2020-05-13\n| content=Escape game.\n}}"
+              },
+              "listing_index": 29,
+              "page_id": 178471,
+              "page_title": "Budapest/Kőbánya",
+              "raw_path": "raw/api/c87354501a47c698-d107fab7fe6bbd7c2b640198321747cd666cf90660b8f8abdc536d865e5bcd1f.json",
+              "raw_sha256": "d107fab7fe6bbd7c2b640198321747cd666cf90660b8f8abdc536d865e5bcd1f",
+              "retrieved_at": "2026-11-28T23:03:06.742117+00:00",
+              "revision_id": 5396093,
+              "revision_timestamp": "2026-10-20T00:17:29Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396093",
+              "section_path": [
+                "Do",
+                "Leisure"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/K%C5%91b%C3%A1nya",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Kőbánya\nDo > Leisure\nListing: Pirate Cave\n\nType: do\nAlt: Kalózbarlang\nPrice: 6000 HUF per person\nAddress: X, Fehér út 10\nHours: Mon–Thu 13:15–21:30, Fri–Sun 09:45–21:30\nContent: Escape game.\nDirections: Fehér úti ipari park 3",
+          "token_count": 81
+        },
+        {
+          "chunk_id": "407d97cbe9744d65a5e0623161e887acc8d498e69e17d98710d0a27ceebe15b0",
+          "kind": "prose",
+          "score": 0.34295812249183655,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+              "block_indices": [
+                0
+              ],
+              "destination": "Budapest",
+              "document_path": "processed/en/4964.json",
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "page_id": 4964,
+              "page_title": "Budapest",
+              "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+              "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+              "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+              "revision_id": 5443464,
+              "revision_timestamp": "2026-11-28T21:58:36Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+              "section_index": 40,
+              "section_path": [
+                "Do"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest\nDo\n\nThe simplest, and perhaps best of all: get a map, circle the things you want to see, divide up your time and stroll around in the city. Spend time in charming cafés or restaurants, preferably not right at the main tourist sites, look at the market stands, walk on a bridge in the evening. The lively atmosphere of this jewel of a city both by day and by night cannot be experienced via guided tours, locked into a tourist bus/boat. Locals are usually happy to help, also to tell you what they think is best to see, what is better to stay away from or for a little chat just to keep up their English or German. Don't hesitate to ask questions.",
+          "token_count": 148
+        }
+      ],
+      "median_faiss_search_ms": 0.20552800015138928,
+      "median_query_embedding_ms": 4.948466999849188,
+      "query": "Where can I enjoy city views without paying an entrance fee?"
+    },
+    {
+      "matches": [
+        {
+          "chunk_id": "669fbcb6d5bb0b2be8dd9143df42d289d5fd96245f23479de8316c92ff8d2ad4",
+          "kind": "listing",
+          "score": 0.4670659899711609,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396078&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Angyalföld — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/178701.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FAngyalf%C3%B6ld&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "Margaret Island",
+                  "alt": "Rózsakert",
+                  "content": "A nice place for sitting, sunbathing, relaxing.",
+                  "directions": "bus 26 to stop Palatinus strand",
+                  "email": "",
+                  "hours": "24/7",
+                  "image": "Margaret IslandDSCN0313.JPG",
+                  "lat": "47.52662",
+                  "long": "19.04911",
+                  "name": "Rose Garden",
+                  "phone": "",
+                  "price": "Free",
+                  "url": ""
+                },
+                "kind": "see",
+                "price": "Free",
+                "raw_fields": {
+                  "address": "Margaret Island",
+                  "alt": "Rózsakert",
+                  "content": "A nice place for sitting, sunbathing, relaxing.",
+                  "directions": "bus 26 to stop Palatinus strand",
+                  "email": "",
+                  "hours": "24/7",
+                  "image": "Margaret IslandDSCN0313.JPG",
+                  "lat": "47.52662",
+                  "long": "19.04911",
+                  "name": "Rose Garden",
+                  "phone": "",
+                  "price": "Free",
+                  "url": ""
+                },
+                "section_path": [
+                  "See",
+                  "Margaret Island (Margitsziget)"
+                ],
+                "source_wikitext": "{{see | image=Margaret IslandDSCN0313.JPG\n| name=Rose Garden | alt=Rózsakert | url= | email= | address=Margaret Island\n| lat=47.52662 | long=19.04911 | directions=bus 26 to stop Palatinus strand | phone= | hours=24/7\n| price=Free | content=A nice place for sitting, sunbathing, relaxing.\n}}"
+              },
+              "listing_index": 40,
+              "page_id": 178701,
+              "page_title": "Budapest/Angyalföld",
+              "raw_path": "raw/api/99cb539a0e580d94-19c5d6a4204bb3ff1b3d485b1f7797b07a1a88c492ac93cb8321eebf11620e53.json",
+              "raw_sha256": "19c5d6a4204bb3ff1b3d485b1f7797b07a1a88c492ac93cb8321eebf11620e53",
+              "retrieved_at": "2026-11-28T23:02:48.592410+00:00",
+              "revision_id": 5396078,
+              "revision_timestamp": "2026-10-19T23:39:38Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396078",
+              "section_path": [
+                "See",
+                "Margaret Island (Margitsziget)"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Angyalf%C3%B6ld",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Angyalföld\nSee > Margaret Island (Margitsziget)\nListing: Rose Garden\n\nType: see\nAlt: Rózsakert\nPrice: Free\nAddress: Margaret Island\nHours: 24/7\nContent: A nice place for sitting, sunbathing, relaxing.\nDirections: bus 26 to stop Palatinus strand",
+          "token_count": 70
+        },
+        {
+          "chunk_id": "ed74b2e408ca4c26ea2e523393a5458c7f8bfedbc884e1dbc67df60da48b3621",
+          "kind": "listing",
+          "score": 0.4490334093570709,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396078&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Angyalföld — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/178701.json",
+              "fragment_index": 1,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FAngyalf%C3%B6ld&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "Margitsziget, Pest?",
+                  "alt": "Margitsziget, ancient latein: Insula leporum (Island of Rabbits)., mediaval: Ujvalvijifche, Nagyboldogasszony-sziget, Úr-sziget, Budai-sziget, Dunai-sziget, Nádor-sziget,Palatinus-sziget",
+                  "content": "Margaret Island is connected to the city by Árpád Bridge to the north and Margaret Bridge to the south. The island is mostly covered by landscape parks, and is a popular recreational area. Its medieval ruins are reminders of its importance in the Middle Ages as a religious centre. You can stroll for hours in its large parks. There are Sportcomplex, Outdoor 'Palatinus' bath, minizoo, flower garden, two hotels, pubs. and several clubs and restaurants. For exploration and pastime, four-person cycle cars or small electric cars can be rented for use on the area of the island. Sights on a map.",
+                  "directions": "From 'Széll Kálmán tér' tram: 4 or 6 to 'Margaret Island' stop and walk in across the two lanes wide bridge consol, or from Metro Nyugati tér take bus 26 which stops several times on the Island",
+                  "hours": "24/7",
+                  "image": "Budapest by air.jpg",
+                  "lat": "47.52607",
+                  "long": "19.04682",
+                  "name": "Margaret Island",
+                  "price": "Free",
+                  "url": ""
+                },
+                "kind": "see",
+                "price": "Free",
+                "raw_fields": {
+                  "address": "Margitsziget, Pest?",
+                  "alt": "Margitsziget, ancient latein: Insula leporum (Island of Rabbits)., mediaval: Ujvalvijifche, Nagyboldogasszony-sziget, Úr-sziget, Budai-sziget, Dunai-sziget, Nádor-sziget,Palatinus-sziget",
+                  "content": "Margaret Island is connected to the city by Árpád Bridge to the north and Margaret Bridge to the south. The island is mostly covered by landscape parks, and is a popular recreational area. Its medieval ruins are reminders of its importance in the Middle Ages as a religious centre. You can stroll for hours in its large parks. There are Sportcomplex, Outdoor 'Palatinus' bath, minizoo, flower garden, two hotels, pubs. and several clubs and restaurants. For exploration and pastime, four-person cycle cars or small electric cars can be rented for use on the area of the island. Sights on a [http://www.futas.net/hungary/Budapest/Margitsziget/margitsziget-terkep.php map].",
+                  "directions": "From [[File:BKV metro 2014.svg|15px]] [[File:BKV m 2 jms.svg|15px]] 'Széll Kálmán tér' tram: 4 or 6 to 'Margaret Island' stop and walk in across the two lanes wide bridge consol, or from Metro Nyugati tér take bus 26 which stops several times on the Island",
+                  "hours": "24/7",
+                  "image": "Budapest by air.jpg",
+                  "lat": "47.52607",
+                  "long": "19.04682",
+                  "name": "Margaret Island",
+                  "price": "Free",
+                  "url": ""
+                },
+                "section_path": [
+                  "See",
+                  "Margaret Island (Margitsziget)"
+                ],
+                "source_wikitext": "{{see | image=Budapest by air.jpg\n| name=Margaret Island | alt=Margitsziget, ancient latein: Insula leporum (Island of Rabbits)., mediaval: Ujvalvijifche, Nagyboldogasszony-sziget, Úr-sziget, Budai-sziget, Dunai-sziget, Nádor-sziget,Palatinus-sziget\n| url= |address=Margitsziget, Pest? | lat=47.52607 | long=19.04682\n| directions=From [[File:BKV metro 2014.svg|15px]] [[File:BKV m 2 jms.svg|15px]] 'Széll Kálmán tér' tram: 4 or 6 to 'Margaret Island' stop and walk in across the two lanes wide bridge consol, or from Metro Nyugati tér take bus 26 which stops several times on the Island | hours=24/7 | price=Free | content=Margaret Island is connected to the city by Árpád Bridge to the north and Margaret Bridge to the south. The island is mostly covered by landscape parks, and is a popular recreational area. Its medieval ruins are reminders of its importance in the Middle Ages as a religious centre. You can stroll for hours in its large parks. There are Sportcomplex, Outdoor 'Palatinus' bath, minizoo, flower garden, two hotels, pubs. and several clubs and restaurants. For exploration and pastime, four-person cycle cars or small electric cars can be rented for use on the area of the island. Sights on a [http://www.futas.net/hungary/Budapest/Margitsziget/margitsziget-terkep.php map].\n}}"
+              },
+              "listing_index": 30,
+              "page_id": 178701,
+              "page_title": "Budapest/Angyalföld",
+              "raw_path": "raw/api/99cb539a0e580d94-19c5d6a4204bb3ff1b3d485b1f7797b07a1a88c492ac93cb8321eebf11620e53.json",
+              "raw_sha256": "19c5d6a4204bb3ff1b3d485b1f7797b07a1a88c492ac93cb8321eebf11620e53",
+              "retrieved_at": "2026-11-28T23:02:48.592410+00:00",
+              "revision_id": 5396078,
+              "revision_timestamp": "2026-10-19T23:39:38Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396078",
+              "section_path": [
+                "See",
+                "Margaret Island (Margitsziget)"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Angyalf%C3%B6ld",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Angyalföld\nSee > Margaret Island (Margitsziget)\nListing: Margaret Island\n\nand several clubs and restaurants. For exploration and pastime, four-person cycle cars or small electric cars can be rented for use on the area of the island. Sights on a map.\nDirections: From 'Széll Kálmán tér' tram: 4 or 6 to 'Margaret Island' stop and walk in across the two lanes wide bridge consol, or from Metro Nyugati tér take bus 26 which stops several times on the Island",
+          "token_count": 112
+        },
+        {
+          "chunk_id": "b5bdf558f6eaa158cb3730ef09c20b23811d5e7803d97d28faf2e1bca874d7c7",
+          "kind": "listing",
+          "score": 0.4408203959465027,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396078&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Angyalföld — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/178701.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FAngyalf%C3%B6ld&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "Margaret Island",
+                  "alt": "Margitszigeti Öko Játszótér",
+                  "content": "An environment friend place for kids.",
+                  "directions": "Northern tip",
+                  "email": "",
+                  "hours": "",
+                  "image": "Margaret IslandDSCN0355.JPG",
+                  "lat": "47.53662",
+                  "long": "19.05388",
+                  "name": "Öko Playground",
+                  "phone": "",
+                  "price": "Free",
+                  "url": ""
+                },
+                "kind": "do",
+                "price": "Free",
+                "raw_fields": {
+                  "address": "Margaret Island",
+                  "alt": "Margitszigeti Öko Játszótér",
+                  "content": "An environment friend place for kids.",
+                  "directions": "Northern tip",
+                  "email": "",
+                  "hours": "",
+                  "image": "Margaret IslandDSCN0355.JPG",
+                  "lat": "47.53662",
+                  "long": "19.05388",
+                  "name": "Öko Playground",
+                  "phone": "",
+                  "price": "Free",
+                  "url": ""
+                },
+                "section_path": [
+                  "Do",
+                  "Parks"
+                ],
+                "source_wikitext": "{{do | image=Margaret IslandDSCN0355.JPG\n|name=Öko Playground |alt=Margitszigeti Öko Játszótér |url= |email=|address=Margaret Island |lat=47.53662 | long=19.05388 | directions=Northern tip |phone= |hours= |price=Free\n|content=An environment friend place for kids.\n}}"
+              },
+              "listing_index": 56,
+              "page_id": 178701,
+              "page_title": "Budapest/Angyalföld",
+              "raw_path": "raw/api/99cb539a0e580d94-19c5d6a4204bb3ff1b3d485b1f7797b07a1a88c492ac93cb8321eebf11620e53.json",
+              "raw_sha256": "19c5d6a4204bb3ff1b3d485b1f7797b07a1a88c492ac93cb8321eebf11620e53",
+              "retrieved_at": "2026-11-28T23:02:48.592410+00:00",
+              "revision_id": 5396078,
+              "revision_timestamp": "2026-10-19T23:39:38Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396078",
+              "section_path": [
+                "Do",
+                "Parks"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Angyalf%C3%B6ld",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Angyalföld\nDo > Parks\nListing: Öko Playground\n\nType: do\nAlt: Margitszigeti Öko Játszótér\nPrice: Free\nAddress: Margaret Island\nContent: An environment friend place for kids.\nDirections: Northern tip",
+          "token_count": 53
+        }
+      ],
+      "median_faiss_search_ms": 0.22298800013231812,
+      "median_query_embedding_ms": 5.100315000163391,
+      "query": "What free outdoor activities are available on Margaret Island?"
+    },
+    {
+      "matches": [
+        {
+          "chunk_id": "2808e0e2610af51ebb0ce63ec16f391ae44a5e711f5c3dcdd507c88c7512fc03",
+          "kind": "prose",
+          "score": 0.37511536478996277,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+              "block_indices": [
+                2,
+                3
+              ],
+              "destination": "Budapest",
+              "document_path": "processed/en/4964.json",
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "page_id": 4964,
+              "page_title": "Budapest",
+              "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+              "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+              "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+              "revision_id": 5443464,
+              "revision_timestamp": "2026-11-28T21:58:36Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+              "section_index": 65,
+              "section_path": [
+                "Stay safe",
+                "By night"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest\nStay safe > By night\n\nBeautiful during the day, bigger public parks like Városliget, are better avoided at night. Don't take a healthy walk at Népliget after dark. The famous 'chill-out' place at Római part (3rd district) can be deserted especially after 01:00 and in winter, although it's usually safe. Don't go to the dark paths alone around Citadella at night.\n\nNight buses and the tram no.6 passing through the city centre can be very crowded at peak socialising times on Friday and Saturday nights. You may come across aggressive drunk youngsters on the vehicles or at the stops. Keep a low profile or avoid the public transportation system on weekend nights. Major night lines are now guarded by security staff.",
+          "token_count": 163
+        },
+        {
+          "chunk_id": "71adf5dcdacd2a65e4d88462e6d59ec57bbfddd8a76dc34aa910724fd597529f",
+          "kind": "listing",
+          "score": 0.34465473890304565,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434262&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Ferencváros — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/172292.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FFerencv%C3%A1ros&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "Imre utca 4.",
+                  "alt": "",
+                  "checkin": "",
+                  "checkout": "",
+                  "content": "Very good hostel near the Great Market Hall with kitchen, tv room, washer/dryer, lockers, wi-fi and good customer service.",
+                  "directions": "",
+                  "email": "contact@suite-hostel.com",
+                  "lastedit": "2019-09-25",
+                  "lat": "",
+                  "long": "",
+                  "name": "Suite Hostel",
+                  "phone": "+36 12495529",
+                  "price": "",
+                  "tollfree": "",
+                  "url": "https://www.suite-hostel.com/"
+                },
+                "kind": "sleep",
+                "price": null,
+                "raw_fields": {
+                  "address": "Imre utca 4.",
+                  "alt": "",
+                  "checkin": "",
+                  "checkout": "",
+                  "content": "Very good hostel near the Great Market Hall with kitchen, tv room, washer/dryer, lockers, wi-fi and good customer service.",
+                  "directions": "",
+                  "email": "contact@suite-hostel.com",
+                  "lastedit": "2019-09-25",
+                  "lat": "",
+                  "long": "",
+                  "name": "Suite Hostel",
+                  "phone": "+36 12495529",
+                  "price": "",
+                  "tollfree": "",
+                  "url": "https://www.suite-hostel.com/"
+                },
+                "section_path": [
+                  "Sleep",
+                  "Budget"
+                ],
+                "source_wikitext": "{{sleep | name=Suite Hostel | alt= | url=https://www.suite-hostel.com/ | email=contact@suite-hostel.com | address=Imre utca 4. | lat= | long= | directions= | phone=+36 12495529 | tollfree= | checkin= | checkout= | price= | lastedit=2019-09-25 | content=Very good hostel near the Great Market Hall with kitchen, tv room, washer/dryer, lockers, wi-fi and good customer service.\n}}"
+              },
+              "listing_index": 64,
+              "page_id": 172292,
+              "page_title": "Budapest/Ferencváros",
+              "raw_path": "raw/api/c3ccdad0ff9f9937-0642d8b656b5af097ae1d0fa47615c4f64babc85a90cef47616bb7cf41d37d08.json",
+              "raw_sha256": "0642d8b656b5af097ae1d0fa47615c4f64babc85a90cef47616bb7cf41d37d08",
+              "retrieved_at": "2026-11-28T23:03:02.060430+00:00",
+              "revision_id": 5434262,
+              "revision_timestamp": "2026-11-18T20:09:20Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434262",
+              "section_path": [
+                "Sleep",
+                "Budget"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ferencv%C3%A1ros",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Ferencváros\nSleep > Budget\nListing: Suite Hostel\n\nType: sleep\nAddress: Imre utca 4.\nContent: Very good hostel near the Great Market Hall with kitchen, tv room, washer/dryer, lockers, wi-fi and good customer service.",
+          "token_count": 62
+        },
+        {
+          "chunk_id": "f7e7c094d7118fde1a7646af38ef10a295d3e5cb21550ff519dd1d1d1b2f9257",
+          "kind": "prose",
+          "score": 0.3408164381980896,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434258&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Aquincum — Wikivoyage contributors; see source history for authors.",
+              "block_indices": [
+                0,
+                4
+              ],
+              "destination": "Budapest",
+              "document_path": "processed/en/171893.json",
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FAquincum&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "page_id": 171893,
+              "page_title": "Budapest/Aquincum",
+              "raw_path": "raw/api/4dcecb93b2407d94-3701798d8facb26a34125bc0368db93321a65b1d76d1c7444afa44a5f6461277.json",
+              "raw_sha256": "3701798d8facb26a34125bc0368db93321a65b1d76d1c7444afa44a5f6461277",
+              "retrieved_at": "2026-11-28T23:02:50.188215+00:00",
+              "revision_id": 5434258,
+              "revision_timestamp": "2026-11-18T19:58:37Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434258",
+              "section_index": 19,
+              "section_path": [
+                "Drink",
+                "Bars and nightclubs"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Aquincum",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Aquincum\nDrink > Bars and nightclubs\n\nIn Aquincum:\n\nIn Békásmegyer:",
+          "token_count": 27
+        }
+      ],
+      "median_faiss_search_ms": 0.21219300015218323,
+      "median_query_embedding_ms": 5.068131000371068,
+      "query": "Where should I go in the evening?"
+    },
+    {
+      "matches": [
+        {
+          "chunk_id": "492aabb6f92f1784e5eff66442e2b802f24cc77a93b662bb727ae26abac127e0",
+          "kind": "listing",
+          "score": 0.2304132729768753,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434262&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Ferencváros — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/172292.json",
+              "fragment_index": 1,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FFerencv%C3%A1ros&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "IX. Vámház körút 1-3.",
+                  "alt": "Nagy Vásárcsarnok",
+                  "content": "A grand old three-level market hall, with a modern supermarket in the basement, small stalls selling mostly gourmet food items on the ground floor (more paprika and goose liver than you can shake a stick at) and handicrafts on the second floor. It is very touristy these days but still worth a visit. Bargaining and comparison-shopping are recommended. The Langos stand is a tourist scam, serving up a deep-fried snack called \"lángos\". Base prices are listed prominently, but the server will pile on additional condiments and it is not made clear that these cost extortionately extra. Before you know it, you will end up with a US$30 or $40 pancake, charged in Hungarian forint.",
+                  "directions": "'Fővám tér'; tram 2, 2B, 23, 47, 48, 49; bus 15; trolleybus 83",
+                  "email": "",
+                  "fax": "",
+                  "hours": "Mon 06:00-17:00, Tue-Fri 06:00-18:00, Sat 06:00-15:00",
+                  "lat": "47.48696",
+                  "long": "19.05874",
+                  "name": "Great Market Hall",
+                  "phone": "+36 1 366 3300",
+                  "price": "",
+                  "tollfree": "",
+                  "url": "http://www.piaconline.hu/new/index.php?pageLang=angol"
+                },
+                "kind": "buy",
+                "price": null,
+                "raw_fields": {
+                  "address": "IX. Vámház körút 1-3.",
+                  "alt": "Nagy Vásárcsarnok",
+                  "content": "A grand old three-level market hall, with a modern supermarket in the basement, small stalls selling mostly gourmet food items on the ground floor (more paprika and goose liver than you can shake a stick at) and handicrafts on the second floor. It is very touristy these days but still worth a visit. [[Bargaining]] and comparison-shopping are recommended.<br />The Langos stand is a tourist scam, serving up a deep-fried snack called \"lángos\". Base prices are listed prominently, but the server will pile on additional condiments and it is not made clear that these cost extortionately extra. Before you know it, you will end up with a US$30 or $40 pancake, charged in Hungarian forint.",
+                  "directions": "[[File:Budapest M4 Metro.svg|30px]] 'Fővám tér'; tram 2, 2B, 23, 47, 48, 49; bus 15; trolleybus 83",
+                  "email": "",
+                  "fax": "",
+                  "hours": "Mon 06:00-17:00, Tue-Fri 06:00-18:00, Sat 06:00-15:00",
+                  "lat": "47.48696",
+                  "long": "19.05874",
+                  "name": "Great Market Hall",
+                  "phone": "+36 1 366 3300",
+                  "price": "",
+                  "tollfree": "",
+                  "url": "http://www.piaconline.hu/new/index.php?pageLang=angol"
+                },
+                "section_path": [
+                  "Buy",
+                  "Markets"
+                ],
+                "source_wikitext": "{{buy | name=Great Market Hall | alt=Nagy Vásárcsarnok | url=http://www.piaconline.hu/new/index.php?pageLang=angol | email= | address=IX. Vámház körút 1-3. | lat=47.48696 | long=19.05874 | directions=[[File:Budapest M4 Metro.svg|30px]] 'Fővám tér'; tram 2, 2B, 23, 47, 48, 49; bus 15; trolleybus 83 | phone=+36 1 366 3300 | tollfree= | fax= | hours=Mon 06:00-17:00, Tue-Fri 06:00-18:00, Sat 06:00-15:00 | price= | content=A grand old three-level market hall, with a modern supermarket in the basement, small stalls selling mostly gourmet food items on the ground floor (more paprika and goose liver than you can shake a stick at) and handicrafts on the second floor. It is very touristy these days but still worth a visit. [[Bargaining]] and comparison-shopping are recommended.<br />The Langos stand is a tourist scam, serving up a deep-fried snack called \"lángos\". Base prices are listed prominently, but the server will pile on additional condiments and it is not made clear that these cost extortionately extra. Before you know it, you will end up with a US$30 or $40 pancake, charged in Hungarian forint.\n}}"
+              },
+              "listing_index": 43,
+              "page_id": 172292,
+              "page_title": "Budapest/Ferencváros",
+              "raw_path": "raw/api/c3ccdad0ff9f9937-0642d8b656b5af097ae1d0fa47615c4f64babc85a90cef47616bb7cf41d37d08.json",
+              "raw_sha256": "0642d8b656b5af097ae1d0fa47615c4f64babc85a90cef47616bb7cf41d37d08",
+              "retrieved_at": "2026-11-28T23:03:02.060430+00:00",
+              "revision_id": 5434262,
+              "revision_timestamp": "2026-11-18T20:09:20Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434262",
+              "section_path": [
+                "Buy",
+                "Markets"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ferencv%C3%A1ros",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Ferencváros\nBuy > Markets\nListing: Great Market Hall\n\nBefore you know it, you will end up with a US$30 or $40 pancake, charged in Hungarian forint.\nDirections: 'Fővám tér'; tram 2, 2B, 23, 47, 48, 49; bus 15; trolleybus 83",
+          "token_count": 74
+        },
+        {
+          "chunk_id": "18992afbcf5c33a4cce8e3490ab322aff61d36a96ea9f0bf7ba5c16c833967df",
+          "kind": "listing",
+          "score": 0.2177610695362091,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434275&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Zugló — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/172664.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FZugl%C3%B3&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "XIV, Telepes utca 51",
+                  "alt": "",
+                  "content": "",
+                  "directions": "Rákospatak utca / Csömöri út 7",
+                  "email": "info@paintballakademia.hu",
+                  "hours": "",
+                  "lastedit": "2020-05-11",
+                  "lat": "47.52476",
+                  "long": "19.11529",
+                  "name": "Paintball Academy",
+                  "phone": "+36 30 262-2091",
+                  "price": "5500 HUF per person for two hours",
+                  "tollfree": "",
+                  "url": "https://paintballakademia.hu/",
+                  "wikidata": "",
+                  "wikipedia": ""
+                },
+                "kind": "do",
+                "price": "5500 HUF per person for two hours",
+                "raw_fields": {
+                  "address": "XIV, Telepes utca 51",
+                  "alt": "",
+                  "content": "",
+                  "directions": "{{station|Rákospatak utca / Csömöri út|7}}",
+                  "email": "info@paintballakademia.hu",
+                  "hours": "",
+                  "lastedit": "2020-05-11",
+                  "lat": "47.52476",
+                  "long": "19.11529",
+                  "name": "Paintball Academy",
+                  "phone": "+36 30 262-2091",
+                  "price": "{{HUF|5500}} per person for two hours",
+                  "tollfree": "",
+                  "url": "https://paintballakademia.hu/",
+                  "wikidata": "",
+                  "wikipedia": ""
+                },
+                "section_path": [
+                  "Do",
+                  "Leisure"
+                ],
+                "source_wikitext": "{{do\n| name=Paintball Academy | alt= | url=https://paintballakademia.hu/ | email=info@paintballakademia.hu\n| address=XIV, Telepes utca 51 | lat=47.52476 | long=19.11529 | directions={{station|Rákospatak utca / Csömöri út|7}}\n| phone=+36 30 262-2091 | tollfree=\n| hours= | price={{HUF|5500}} per person for two hours\n| wikipedia= | wikidata=\n| lastedit=2020-05-11\n| content=\n}}"
+              },
+              "listing_index": 14,
+              "page_id": 172664,
+              "page_title": "Budapest/Zugló",
+              "raw_path": "raw/api/da4decc3109589d3-310dd013ba53c48d4b5c62d8d5eadfd5fcc27cb20e410bcb4cb2829091a83d64.json",
+              "raw_sha256": "310dd013ba53c48d4b5c62d8d5eadfd5fcc27cb20e410bcb4cb2829091a83d64",
+              "retrieved_at": "2026-11-28T23:05:07.855873+00:00",
+              "revision_id": 5434275,
+              "revision_timestamp": "2026-11-18T20:30:01Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434275",
+              "section_path": [
+                "Do",
+                "Leisure"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Zugl%C3%B3",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/Zugló\nDo > Leisure\nListing: Paintball Academy\n\nType: do\nPrice: 5500 HUF per person for two hours\nAddress: XIV, Telepes utca 51\nDirections: Rákospatak utca / Csömöri út 7",
+          "token_count": 56
+        },
+        {
+          "chunk_id": "20554569ac71b9c1d2aaaba4f0afd4385e07f5ce0fa1999aa01b78d506433eda",
+          "kind": "listing",
+          "score": 0.2152310609817505,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396098&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/South Pest — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/170383.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FSouth+Pest&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "Vas Gereben utca 2-4",
+                  "alt": "Kispesti Szálló",
+                  "checkin": "",
+                  "checkout": "",
+                  "content": "141 rooms.",
+                  "directions": "Villanytelep 50",
+                  "email": "",
+                  "lastedit": "2024-08-07",
+                  "lat": "47.45025",
+                  "long": "19.15699",
+                  "name": "Kispest Red Star Hostel",
+                  "phone": "+36 70 514-1102",
+                  "price": "8000 Ft per person",
+                  "tollfree": "",
+                  "url": "https://szallo.hu/kispesti-red-star/"
+                },
+                "kind": "sleep",
+                "price": "8000 Ft per person",
+                "raw_fields": {
+                  "address": "Vas Gereben utca 2-4",
+                  "alt": "Kispesti Szálló",
+                  "checkin": "",
+                  "checkout": "",
+                  "content": "141 rooms.",
+                  "directions": "{{station|Villanytelep|50}}",
+                  "email": "",
+                  "lastedit": "2024-08-07",
+                  "lat": "47.45025",
+                  "long": "19.15699",
+                  "name": "Kispest Red Star Hostel",
+                  "phone": "+36 70 514-1102",
+                  "price": "8000&nbsp;Ft per person",
+                  "tollfree": "",
+                  "url": "https://szallo.hu/kispesti-red-star/"
+                },
+                "section_path": [
+                  "Sleep",
+                  "Budget"
+                ],
+                "source_wikitext": "{{sleep\n| name=Kispest Red Star Hostel | alt=Kispesti Szálló | url=https://szallo.hu/kispesti-red-star/ | email=\n| address=Vas Gereben utca 2-4 | lat=47.45025 | long=19.15699 | directions={{station|Villanytelep|50}}\n| phone=+36 70 514-1102 | tollfree=\n| checkin= | checkout= | price=8000&nbsp;Ft per person\n| lastedit=2024-08-07\n| content=141 rooms.\n}}"
+              },
+              "listing_index": 59,
+              "page_id": 170383,
+              "page_title": "Budapest/South Pest",
+              "raw_path": "raw/api/df94e15c4dda7894-90fdb2c321de84974d7b639418e98f82b36a85d2ac0df9f43a82a07f5785cf05.json",
+              "raw_sha256": "90fdb2c321de84974d7b639418e98f82b36a85d2ac0df9f43a82a07f5785cf05",
+              "retrieved_at": "2026-11-28T23:03:12.985989+00:00",
+              "revision_id": 5396098,
+              "revision_timestamp": "2026-10-20T00:30:39Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396098",
+              "section_path": [
+                "Sleep",
+                "Budget"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/South_Pest",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ],
+          "text": "Budapest | Budapest/South Pest\nSleep > Budget\nListing: Kispest Red Star Hostel\n\nType: sleep\nAlt: Kispesti Szálló\nPrice: 8000 Ft per person\nAddress: Vas Gereben utca 2-4\nContent: 141 rooms.\nDirections: Villanytelep 50",
+          "token_count": 62
+        }
+      ],
+      "median_faiss_search_ms": 0.22537299992109183,
+      "median_query_embedding_ms": 5.027309999604768,
+      "query": "How much does it cost?"
+    }
+  ],
+  "query_count": 12,
+  "repeats": 5,
+  "samples": 60,
+  "warm_median_faiss_search_ms": 0.2247319998787134,
+  "warm_median_query_embedding_ms": 5.0665365001805185,
+  "warmup_calls_excluded": 1
+}

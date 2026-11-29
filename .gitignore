@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.streamlit/secrets.toml
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+data/models/
+.delivery-staging/
+data/production/
+# Keep the active measured generation only; regenerate obsolete generations.
+data/index/generations/*/
+!data/index/generations/709f521ef0598d93244e2765b0350900046b2dbc060f4da1c3c46541da7bc056/

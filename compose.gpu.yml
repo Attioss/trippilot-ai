@@ -1,0 +1,4 @@
+# Add to compose.production.yml only on NVIDIA-capable Docker hosts.
+services:
+  ollama:
+    gpus: all

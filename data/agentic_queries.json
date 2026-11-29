@@ -1,0 +1,12 @@
+{
+  "requests": [
+    {"question": "Which museum has Hungarian paintings and fine art?", "destination": "Budapest"},
+    {"question": "Where can I see Roman ruins and archaeological exhibits in Aquincum?", "destination": "Budapest"},
+    {"question": "How do I buy and validate tickets for the Budapest metro?", "destination": "Budapest"},
+    {"question": "Which attractions on Margaret Island have free admission?", "destination": "Budapest"},
+    {"question": "Where can I enjoy city views without paying an entrance fee?", "destination": "Budapest"},
+    {"question": "Where should I go in the evening?", "destination": "Budapest"},
+    {"question": "How much does it cost?", "destination": "Budapest"},
+    {"question": "Which museums can I visit in Paris?", "destination": "Paris"}
+  ]
+}

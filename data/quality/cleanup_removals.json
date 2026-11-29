@@ -1,0 +1,23 @@
+{
+    "removed":  [
+                    {
+                        "path":  ".delivery-staging",
+                        "file_count":  224,
+                        "bytes":  22399246,
+                        "reason":  "Superseded staging copy, rejected experiment cache or temporary test output; historical reports/raw results retained"
+                    },
+                    {
+                        "path":  "data/models/models--cross-encoder--ms-marco-MiniLM-L6-v2",
+                        "file_count":  13,
+                        "bytes":  950458,
+                        "reason":  "Superseded staging copy, rejected experiment cache or temporary test output; historical reports/raw results retained"
+                    },
+                    {
+                        "path":  "data/quality/test_iteration.txt",
+                        "file_count":  1,
+                        "bytes":  2556,
+                        "reason":  "Superseded staging copy, rejected experiment cache or temporary test output; historical reports/raw results retained"
+                    }
+                ],
+    "scope":  "Verified absolute targets inside this repository; source data, active index, runtime models and Docker volumes unchanged"
+}

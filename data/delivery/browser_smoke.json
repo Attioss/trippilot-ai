@@ -1,0 +1,19 @@
+{
+  "method": "Observed integrated-browser accessibility snapshots and clicks",
+  "url": "http://127.0.0.1:18501/",
+  "page_title": "TripPilot AI · Your local travel companion",
+  "landing_rendered": true,
+  "example_clicked": "Ask an ambiguous question",
+  "actual_question": "How much does it cost?",
+  "observed_answer": "Which activity or place do you mean?",
+  "observed_status_label": "More detail needed",
+  "observed_processing_seconds_rounded": 12.569,
+  "observed_backend_seconds_rounded": 0.004,
+  "observed_llm_calls": 0,
+  "observed_main_replans": 0,
+  "observed_nested_retries": 0,
+  "execution_expander_opened": true,
+  "static_graph_and_actual_events_distinguished": true,
+  "console_observation": "Streamlit chart worker fallback warning; graph rendered successfully",
+  "scope": "Browser landing, clickable clarification example, answer and execution-details rendering. Model-backed knowledge response was separately tested with real Streamlit AppTest; no browser model-backed request was added."
+}

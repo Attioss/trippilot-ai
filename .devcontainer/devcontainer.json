@@ -1,0 +1,22 @@
+{
+    "name": "Agentic Travel Planning Chatbot",
+    "dockerComposeFile": "../docker-compose.yml",
+    "service": "app",
+    "workspaceFolder": "/workspace",
+    "remoteUser": "vscode",
+    "shutdownAction": "stopCompose",
+    "forwardPorts": [8501],
+    "postCreateCommand": "uv sync --locked",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.python",
+                "ms-python.vscode-pylance",
+                "charliermarsh.ruff"
+            ],
+            "settings": {
+                "python.defaultInterpreterPath": "/home/vscode/.venvs/pwc-chatbot/bin/python"
+            }
+        }
+    }
+}

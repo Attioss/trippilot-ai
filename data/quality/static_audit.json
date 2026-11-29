@@ -1,0 +1,535 @@
+{
+  "files": 77,
+  "imports": {
+    "argparse": [
+      "src/trip_pilot/__main__.py",
+      "src/trip_pilot/agent/evaluation.py",
+      "src/trip_pilot/assessment/audit.py",
+      "src/trip_pilot/assessment/comparison.py",
+      "src/trip_pilot/assessment/review.py",
+      "src/trip_pilot/assessment/runner.py",
+      "src/trip_pilot/deployment.py"
+    ],
+    "bs4": [
+      "src/trip_pilot/parser.py"
+    ],
+    "collections": [
+      "src/trip_pilot/agent/evaluation.py",
+      "src/trip_pilot/agentic_rag/graph.py",
+      "src/trip_pilot/agentic_rag/limits.py",
+      "src/trip_pilot/api.py",
+      "src/trip_pilot/assessment/comparison.py",
+      "src/trip_pilot/assessment/metrics.py",
+      "src/trip_pilot/assessment/review.py",
+      "src/trip_pilot/assessment/runner.py",
+      "src/trip_pilot/rag/embeddings.py",
+      "src/trip_pilot/ui/components.py",
+      "tests/test_rag.py"
+    ],
+    "concurrent": [
+      "tests/test_execution_limits.py"
+    ],
+    "conftest": [
+      "tests/test_additional_cases.py",
+      "tests/test_api.py",
+      "tests/test_discovery.py",
+      "tests/test_ingestion.py",
+      "tests/test_parser.py"
+    ],
+    "contextlib": [
+      "src/trip_pilot/agentic_rag/limits.py"
+    ],
+    "contextvars": [
+      "src/trip_pilot/agentic_rag/limits.py"
+    ],
+    "copy": [
+      "src/trip_pilot/agent/graph.py",
+      "src/trip_pilot/ui/resources.py",
+      "src/trip_pilot/ui/state.py",
+      "tests/test_agentic_rag.py",
+      "tests/test_assessment.py",
+      "tests/test_rag.py",
+      "tests/test_streamlit_ui.py",
+      "tests/test_travel_agent.py",
+      "tests/test_ui_presentation.py"
+    ],
+    "dataclasses": [
+      "src/trip_pilot/__main__.py",
+      "src/trip_pilot/agent/cli.py",
+      "src/trip_pilot/agent/config.py",
+      "src/trip_pilot/agent/service.py",
+      "src/trip_pilot/agentic_rag/cli.py",
+      "src/trip_pilot/agentic_rag/config.py",
+      "src/trip_pilot/agentic_rag/limits.py",
+      "src/trip_pilot/agentic_rag/llm.py",
+      "src/trip_pilot/api.py",
+      "src/trip_pilot/assessment/runner.py",
+      "src/trip_pilot/config.py",
+      "src/trip_pilot/discovery.py",
+      "src/trip_pilot/parser.py",
+      "src/trip_pilot/rag/chunking.py",
+      "src/trip_pilot/rag/config.py",
+      "src/trip_pilot/rag/corpus.py",
+      "tests/conftest.py",
+      "tests/test_additional_cases.py",
+      "tests/test_agentic_rag.py",
+      "tests/test_api.py",
+      "tests/test_discovery.py",
+      "tests/test_rag.py",
+      "tests/test_travel_agent.py"
+    ],
+    "datetime": [
+      "src/trip_pilot/api.py",
+      "src/trip_pilot/assessment/comparison.py",
+      "src/trip_pilot/storage.py"
+    ],
+    "decimal": [
+      "src/trip_pilot/agent/budget.py",
+      "src/trip_pilot/assessment/checks.py",
+      "src/trip_pilot/ui/presentation.py",
+      "tests/test_budget.py"
+    ],
+    "email": [
+      "src/trip_pilot/api.py"
+    ],
+    "faiss": [
+      "src/trip_pilot/rag/index.py"
+    ],
+    "gzip": [
+      "src/trip_pilot/api.py"
+    ],
+    "hashlib": [
+      "src/trip_pilot/agent/graph.py",
+      "src/trip_pilot/storage.py"
+    ],
+    "html": [
+      "src/trip_pilot/parser.py"
+    ],
+    "httpx": [
+      "scripts/cpu_smoke.py",
+      "scripts/production_smoke.py",
+      "src/trip_pilot/agentic_rag/llm.py",
+      "src/trip_pilot/assessment/runtime.py",
+      "src/trip_pilot/deployment.py",
+      "tests/test_agentic_rag.py",
+      "tests/test_deployment.py"
+    ],
+    "huggingface_hub": [
+      "src/trip_pilot/rag/embeddings.py"
+    ],
+    "importlib": [
+      "src/trip_pilot/agentic_rag/cli.py",
+      "src/trip_pilot/assessment/runtime.py",
+      "src/trip_pilot/rag/embeddings.py",
+      "src/trip_pilot/rag/index.py"
+    ],
+    "json": [
+      "scripts/cpu_smoke.py",
+      "scripts/delivery_review.py",
+      "scripts/production_smoke.py",
+      "src/trip_pilot/__main__.py",
+      "src/trip_pilot/agent/cli.py",
+      "src/trip_pilot/agent/evaluation.py",
+      "src/trip_pilot/agent/grounding.py",
+      "src/trip_pilot/agentic_rag/cli.py",
+      "src/trip_pilot/agentic_rag/evidence.py",
+      "src/trip_pilot/agentic_rag/llm.py",
+      "src/trip_pilot/api.py",
+      "src/trip_pilot/assessment/audit.py",
+      "src/trip_pilot/assessment/comparison.py",
+      "src/trip_pilot/assessment/runner.py",
+      "src/trip_pilot/assessment/runtime.py",
+      "src/trip_pilot/deployment.py",
+      "src/trip_pilot/rag/chunking.py",
+      "src/trip_pilot/rag/cli.py",
+      "src/trip_pilot/rag/index.py",
+      "src/trip_pilot/storage.py",
+      "tests/conftest.py",
+      "tests/test_api.py",
+      "tests/test_assessment.py",
+      "tests/test_deployment.py"
+    ],
+    "langchain_ollama": [
+      "src/trip_pilot/agentic_rag/llm.py"
+    ],
+    "langgraph": [
+      "src/trip_pilot/agent/graph.py",
+      "src/trip_pilot/agentic_rag/graph.py"
+    ],
+    "langsmith": [
+      "src/trip_pilot/agent/graph.py",
+      "src/trip_pilot/agentic_rag/graph.py",
+      "src/trip_pilot/agentic_rag/llm.py"
+    ],
+    "logging": [
+      "src/trip_pilot/__main__.py",
+      "src/trip_pilot/agent/cli.py",
+      "src/trip_pilot/agentic_rag/cli.py",
+      "src/trip_pilot/api.py",
+      "src/trip_pilot/ingestion.py",
+      "src/trip_pilot/rag/cli.py",
+      "src/trip_pilot/rag/index.py"
+    ],
+    "math": [
+      "src/trip_pilot/agentic_rag/config.py",
+      "src/trip_pilot/assessment/audit.py",
+      "src/trip_pilot/assessment/metrics.py",
+      "src/trip_pilot/config.py"
+    ],
+    "mwparserfromhell": [
+      "src/trip_pilot/parser.py"
+    ],
+    "numpy": [
+      "src/trip_pilot/rag/embeddings.py",
+      "src/trip_pilot/rag/index.py",
+      "tests/test_rag.py"
+    ],
+    "ollama": [
+      "src/trip_pilot/agentic_rag/llm.py"
+    ],
+    "os": [
+      "scripts/delivery_review.py",
+      "src/trip_pilot/agent/service.py",
+      "src/trip_pilot/assessment/runtime.py",
+      "src/trip_pilot/deployment.py",
+      "src/trip_pilot/storage.py",
+      "src/trip_pilot/ui/resources.py",
+      "tests/test_travel_agent.py"
+    ],
+    "pathlib": [
+      "scripts/cpu_smoke.py",
+      "scripts/delivery_review.py",
+      "scripts/production_smoke.py",
+      "src/trip_pilot/__main__.py",
+      "src/trip_pilot/agent/cli.py",
+      "src/trip_pilot/agent/config.py",
+      "src/trip_pilot/agent/evaluation.py",
+      "src/trip_pilot/agent/service.py",
+      "src/trip_pilot/agentic_rag/cli.py",
+      "src/trip_pilot/agentic_rag/config.py",
+      "src/trip_pilot/agentic_rag/service.py",
+      "src/trip_pilot/api.py",
+      "src/trip_pilot/assessment/audit.py",
+      "src/trip_pilot/assessment/comparison.py",
+      "src/trip_pilot/assessment/review.py",
+      "src/trip_pilot/assessment/runner.py",
+      "src/trip_pilot/assessment/runtime.py",
+      "src/trip_pilot/config.py",
+      "src/trip_pilot/deployment.py",
+      "src/trip_pilot/downloader.py",
+      "src/trip_pilot/rag/cli.py",
+      "src/trip_pilot/rag/config.py",
+      "src/trip_pilot/rag/corpus.py",
+      "src/trip_pilot/rag/embeddings.py",
+      "src/trip_pilot/rag/index.py",
+      "src/trip_pilot/storage.py",
+      "src/trip_pilot/ui/app.py",
+      "src/trip_pilot/ui/resources.py",
+      "tests/conftest.py",
+      "tests/test_agentic_rag.py",
+      "tests/test_assessment.py",
+      "tests/test_config.py",
+      "tests/test_deployment.py",
+      "tests/test_parser.py",
+      "tests/test_rag.py",
+      "tests/test_streamlit_ui.py",
+      "tests/test_travel_agent.py"
+    ],
+    "platform": [
+      "src/trip_pilot/assessment/runtime.py"
+    ],
+    "pydantic": [
+      "src/trip_pilot/agent/budget.py",
+      "src/trip_pilot/agent/schemas.py",
+      "src/trip_pilot/agentic_rag/graph.py",
+      "src/trip_pilot/agentic_rag/llm.py",
+      "src/trip_pilot/agentic_rag/schemas.py",
+      "tests/test_agentic_rag.py",
+      "tests/test_budget.py",
+      "tests/test_travel_agent.py"
+    ],
+    "pytest": [
+      "tests/conftest.py",
+      "tests/test_additional_cases.py",
+      "tests/test_agentic_rag.py",
+      "tests/test_api.py",
+      "tests/test_assessment.py",
+      "tests/test_budget.py",
+      "tests/test_config.py",
+      "tests/test_deployment.py",
+      "tests/test_discovery.py",
+      "tests/test_execution_limits.py",
+      "tests/test_ingestion.py",
+      "tests/test_rag.py",
+      "tests/test_streamlit_ui.py",
+      "tests/test_travel_agent.py",
+      "tests/test_ui_presentation.py"
+    ],
+    "re": [
+      "scripts/delivery_review.py",
+      "src/trip_pilot/agent/budget.py",
+      "src/trip_pilot/agent/graph.py",
+      "src/trip_pilot/agent/planning.py",
+      "src/trip_pilot/agentic_rag/evidence.py",
+      "src/trip_pilot/agentic_rag/graph.py",
+      "src/trip_pilot/config.py",
+      "src/trip_pilot/parser.py",
+      "src/trip_pilot/rag/chunking.py",
+      "src/trip_pilot/rag/config.py",
+      "src/trip_pilot/ui/presentation.py"
+    ],
+    "resource": [
+      "src/trip_pilot/assessment/runtime.py"
+    ],
+    "sentence_transformers": [
+      "src/trip_pilot/rag/embeddings.py"
+    ],
+    "shutil": [
+      "src/trip_pilot/assessment/runtime.py",
+      "src/trip_pilot/deployment.py"
+    ],
+    "socket": [
+      "tests/test_agentic_rag.py",
+      "tests/test_assessment.py",
+      "tests/test_execution_limits.py",
+      "tests/test_streamlit_ui.py",
+      "tests/test_travel_agent.py"
+    ],
+    "statistics": [
+      "src/trip_pilot/agent/evaluation.py",
+      "src/trip_pilot/assessment/comparison.py",
+      "src/trip_pilot/assessment/metrics.py",
+      "src/trip_pilot/rag/evaluation.py"
+    ],
+    "streamlit": [
+      "scripts/production_smoke.py",
+      "src/trip_pilot/ui/app.py",
+      "src/trip_pilot/ui/components.py",
+      "src/trip_pilot/ui/execution.py",
+      "src/trip_pilot/ui/resources.py",
+      "tests/test_streamlit_ui.py"
+    ],
+    "subprocess": [
+      "src/trip_pilot/assessment/runtime.py"
+    ],
+    "sys": [
+      "src/trip_pilot/deployment.py"
+    ],
+    "tempfile": [
+      "src/trip_pilot/storage.py"
+    ],
+    "test_agentic_rag": [
+      "tests/test_execution_limits.py"
+    ],
+    "test_travel_agent": [
+      "tests/test_assessment.py",
+      "tests/test_execution_limits.py"
+    ],
+    "threading": [
+      "src/trip_pilot/assessment/runner.py",
+      "src/trip_pilot/ui/resources.py"
+    ],
+    "time": [
+      "scripts/cpu_smoke.py",
+      "scripts/production_smoke.py",
+      "src/trip_pilot/agent/cli.py",
+      "src/trip_pilot/agent/graph.py",
+      "src/trip_pilot/agentic_rag/cli.py",
+      "src/trip_pilot/agentic_rag/graph.py",
+      "src/trip_pilot/api.py",
+      "src/trip_pilot/assessment/runner.py",
+      "src/trip_pilot/deployment.py",
+      "src/trip_pilot/rag/cli.py",
+      "src/trip_pilot/rag/evaluation.py",
+      "src/trip_pilot/rag/index.py",
+      "src/trip_pilot/rag/retrieval.py",
+      "src/trip_pilot/ui/app.py",
+      "src/trip_pilot/ui/state.py"
+    ],
+    "tomllib": [
+      "src/trip_pilot/__main__.py",
+      "src/trip_pilot/agent/config.py",
+      "src/trip_pilot/agentic_rag/config.py",
+      "src/trip_pilot/config.py",
+      "src/trip_pilot/rag/config.py"
+    ],
+    "torch": [
+      "src/trip_pilot/rag/embeddings.py"
+    ],
+    "trip_pilot": [
+      "scripts/cpu_smoke.py",
+      "scripts/delivery_review.py",
+      "scripts/production_smoke.py",
+      "src/trip_pilot/__main__.py",
+      "src/trip_pilot/agent/cli.py",
+      "src/trip_pilot/agent/config.py",
+      "src/trip_pilot/agent/evaluation.py",
+      "src/trip_pilot/agent/graph.py",
+      "src/trip_pilot/agent/grounding.py",
+      "src/trip_pilot/agent/planning.py",
+      "src/trip_pilot/agent/schemas.py",
+      "src/trip_pilot/agent/service.py",
+      "src/trip_pilot/agent/tools.py",
+      "src/trip_pilot/agentic_rag/cli.py",
+      "src/trip_pilot/agentic_rag/evidence.py",
+      "src/trip_pilot/agentic_rag/graph.py",
+      "src/trip_pilot/agentic_rag/llm.py",
+      "src/trip_pilot/agentic_rag/service.py",
+      "src/trip_pilot/api.py",
+      "src/trip_pilot/assessment/audit.py",
+      "src/trip_pilot/assessment/checks.py",
+      "src/trip_pilot/assessment/comparison.py",
+      "src/trip_pilot/assessment/review.py",
+      "src/trip_pilot/assessment/runner.py",
+      "src/trip_pilot/assessment/runtime.py",
+      "src/trip_pilot/deployment.py",
+      "src/trip_pilot/discovery.py",
+      "src/trip_pilot/downloader.py",
+      "src/trip_pilot/ingestion.py",
+      "src/trip_pilot/parser.py",
+      "src/trip_pilot/rag/chunking.py",
+      "src/trip_pilot/rag/cli.py",
+      "src/trip_pilot/rag/corpus.py",
+      "src/trip_pilot/rag/embeddings.py",
+      "src/trip_pilot/rag/evaluation.py",
+      "src/trip_pilot/rag/index.py",
+      "src/trip_pilot/rag/retrieval.py",
+      "src/trip_pilot/ui/app.py",
+      "src/trip_pilot/ui/components.py",
+      "src/trip_pilot/ui/execution.py",
+      "src/trip_pilot/ui/resources.py",
+      "src/trip_pilot/ui/state.py",
+      "streamlit_app.py",
+      "tests/conftest.py",
+      "tests/test_additional_cases.py",
+      "tests/test_agentic_rag.py",
+      "tests/test_api.py",
+      "tests/test_assessment.py",
+      "tests/test_budget.py",
+      "tests/test_config.py",
+      "tests/test_deployment.py",
+      "tests/test_discovery.py",
+      "tests/test_execution_limits.py",
+      "tests/test_ingestion.py",
+      "tests/test_parser.py",
+      "tests/test_rag.py",
+      "tests/test_streamlit_ui.py",
+      "tests/test_travel_agent.py",
+      "tests/test_ui_presentation.py"
+    ],
+    "types": [
+      "tests/test_agentic_rag.py",
+      "tests/test_execution_limits.py",
+      "tests/test_rag.py"
+    ],
+    "typing": [
+      "scripts/delivery_review.py",
+      "src/trip_pilot/agent/budget.py",
+      "src/trip_pilot/agent/cli.py",
+      "src/trip_pilot/agent/evaluation.py",
+      "src/trip_pilot/agent/graph.py",
+      "src/trip_pilot/agent/grounding.py",
+      "src/trip_pilot/agent/planning.py",
+      "src/trip_pilot/agent/schemas.py",
+      "src/trip_pilot/agent/tools.py",
+      "src/trip_pilot/agentic_rag/cli.py",
+      "src/trip_pilot/agentic_rag/evidence.py",
+      "src/trip_pilot/agentic_rag/graph.py",
+      "src/trip_pilot/agentic_rag/limits.py",
+      "src/trip_pilot/agentic_rag/llm.py",
+      "src/trip_pilot/agentic_rag/schemas.py",
+      "src/trip_pilot/api.py",
+      "src/trip_pilot/assessment/audit.py",
+      "src/trip_pilot/assessment/checks.py",
+      "src/trip_pilot/assessment/comparison.py",
+      "src/trip_pilot/assessment/metrics.py",
+      "src/trip_pilot/assessment/review.py",
+      "src/trip_pilot/assessment/runner.py",
+      "src/trip_pilot/assessment/runtime.py",
+      "src/trip_pilot/deployment.py",
+      "src/trip_pilot/discovery.py",
+      "src/trip_pilot/downloader.py",
+      "src/trip_pilot/ingestion.py",
+      "src/trip_pilot/parser.py",
+      "src/trip_pilot/rag/chunking.py",
+      "src/trip_pilot/rag/corpus.py",
+      "src/trip_pilot/rag/embeddings.py",
+      "src/trip_pilot/rag/evaluation.py",
+      "src/trip_pilot/rag/index.py",
+      "src/trip_pilot/rag/retrieval.py",
+      "src/trip_pilot/storage.py",
+      "src/trip_pilot/ui/app.py",
+      "src/trip_pilot/ui/components.py",
+      "src/trip_pilot/ui/examples.py",
+      "src/trip_pilot/ui/execution.py",
+      "src/trip_pilot/ui/presentation.py",
+      "src/trip_pilot/ui/resources.py",
+      "src/trip_pilot/ui/state.py",
+      "tests/conftest.py",
+      "tests/test_agentic_rag.py",
+      "tests/test_api.py",
+      "tests/test_assessment.py",
+      "tests/test_budget.py",
+      "tests/test_discovery.py",
+      "tests/test_execution_limits.py",
+      "tests/test_rag.py",
+      "tests/test_streamlit_ui.py",
+      "tests/test_travel_agent.py",
+      "tests/test_ui_presentation.py"
+    ],
+    "urllib": [
+      "src/trip_pilot/agentic_rag/config.py",
+      "src/trip_pilot/api.py",
+      "src/trip_pilot/parser.py",
+      "src/trip_pilot/ui/presentation.py",
+      "tests/conftest.py",
+      "tests/test_api.py",
+      "tests/test_discovery.py"
+    ],
+    "uuid": [
+      "src/trip_pilot/ui/state.py"
+    ]
+  },
+  "unreferenced_candidates": [
+    {
+      "decorators": [
+        "pytest.fixture(autouse=True)"
+      ],
+      "file": "tests/test_agentic_rag.py",
+      "line": 34,
+      "symbol": "forbid_network"
+    },
+    {
+      "decorators": [
+        "pytest.fixture(autouse=True)"
+      ],
+      "file": "tests/test_assessment.py",
+      "line": 16,
+      "symbol": "no_network"
+    },
+    {
+      "decorators": [
+        "pytest.fixture(autouse=True)"
+      ],
+      "file": "tests/test_execution_limits.py",
+      "line": 21,
+      "symbol": "no_network"
+    },
+    {
+      "decorators": [
+        "pytest.fixture(autouse=True)"
+      ],
+      "file": "tests/test_streamlit_ui.py",
+      "line": 18,
+      "symbol": "forbid_network"
+    },
+    {
+      "decorators": [
+        "pytest.fixture(autouse=True)"
+      ],
+      "file": "tests/test_travel_agent.py",
+      "line": 21,
+      "symbol": "no_network"
+    }
+  ]
+}

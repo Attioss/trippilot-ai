@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-29",
+  "method": "Actual integrated-browser interaction and DOM inspection against the running container application",
+  "url": "http://localhost:8501",
+  "initial_browser_cases": [
+    {"request": "Calculate my travel costs example", "status": "completed", "known_minimum": "180 EUR", "known_maximum": "210 EUR", "budget_ceiling": "300 EUR", "llm_calls": 2, "backend_seconds": 8.963},
+    {"request": "Which museum in Budapest has Hungarian paintings and fine art?", "status": "completed", "llm_calls": 4, "backend_seconds": 9.146, "citations": 2}
+  ],
+  "final_browser_case": {
+    "request": "Find Hungarian masterpieces example",
+    "status": "completed",
+    "llm_calls": 4,
+    "processing_seconds_displayed": 13.205,
+    "backend_seconds_displayed": 7.414,
+    "reported_prompt_tokens": 4692,
+    "reported_output_tokens": 664,
+    "citations": 2,
+    "source_revision": 5434260,
+    "native_text_blocks_observed": 20,
+    "malformed_escaped_links": 0,
+    "observed_revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434260"
+  },
+  "observed_ui": ["loading status", "chat transcript", "budget minimum/maximum/ceiling", "source and revision links", "source license and attribution", "static workflow graph labelled as reference", "actual node-events section", "LLM-call and token metrics"],
+  "layout_checks": {"dark_background": "rgb(11, 17, 32)", "horizontal_overflow_1024x768": false, "horizontal_overflow_390x844": false, "horizontal_overflow_1440x1000": false},
+  "observed_warning": "Streamlit data-grid web worker unavailable; frontend fell back to main-thread operation.",
+  "development_issue": "Escaped Markdown body URLs were auto-linked incorrectly. Native text rendering fixed the issue; final browser DOM showed zero malformed links.",
+  "connection_note": "The old browser connection refused requests after the server restart. A fresh browser connection restored access without Docker changes.",
+  "scope": "Functional browser/DOM smoke checks, not pixel-diff, cross-browser, accessibility certification or load testing. Displayed latency values are rounded UI observations."
+}

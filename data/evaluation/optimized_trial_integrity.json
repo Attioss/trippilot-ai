@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "integrity": "passed",
+      "records": 1,
+      "split": "warmup"
+    },
+    {
+      "integrity": "passed",
+      "records": 15,
+      "split": "functional"
+    },
+    {
+      "integrity": "passed",
+      "records": 50,
+      "split": "benchmark"
+    }
+  ],
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "note": "Integrity and arithmetic audit only; no semantic correctness claim.",
+  "raw_sha256": {
+    "benchmark.jsonl": "fd914271d50aca9e7791a52e14971ca469fce9f9a22fe6a64b6de1c7ee34a311",
+    "functional.jsonl": "649111c2314be924f36fe41a9cbce9ec3d3cc89e1c055ff3a21cd674410425b7",
+    "resources.json": "3f20f3f12290b4cc2f45accf146f2b41f6ba8cc996deef1eee7b7a2cd16686eb",
+    "run.json": "7117c8e6c6c9ccc6b51dca13db8a130318c23dbd3e0964e1dc8246379459a2d7",
+    "summary.json": "9dd69f5a640ab705287651182c02629cad7be1adb879fe17cbce902f06f29bd5",
+    "warmup.jsonl": "5375fa86349e7326cf1ef034dfda50d0a8482e1a8a68f3c3025e9ebe0b2da97b"
+  },
+  "run": "data/evaluation/optimized",
+  "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb"
+}

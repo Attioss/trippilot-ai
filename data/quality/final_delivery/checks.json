@@ -1,0 +1,101 @@
+{
+  "checks": [
+    {
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "check",
+        "--fix",
+        "tests",
+        "scripts"
+      ],
+      "exit_code": 0,
+      "seconds": 0.1868963300003088,
+      "stderr": "",
+      "stdout": "Found 9 errors (9 fixed, 0 remaining).\n"
+    },
+    {
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "format",
+        "tests",
+        "scripts"
+      ],
+      "exit_code": 0,
+      "seconds": 0.07201401399652241,
+      "stderr": "",
+      "stdout": "2 files reformatted, 18 files left unchanged\n"
+    },
+    {
+      "command": [
+        "uv",
+        "run",
+        "pytest",
+        "-q",
+        "--tb=short"
+      ],
+      "exit_code": 0,
+      "seconds": 10.319714785000542,
+      "stderr": "",
+      "stdout": "........................................................................ [ 19%]\n........................................................................ [ 38%]\n........................................................................ [ 58%]\n........................................................................ [ 77%]\n........................................................................ [ 97%]\n...........                                                              [100%]\n371 passed in 8.67s\n"
+    },
+    {
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "check",
+        "."
+      ],
+      "exit_code": 0,
+      "seconds": 0.1293163270020159,
+      "stderr": "",
+      "stdout": "All checks passed!\n"
+    },
+    {
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "format",
+        "--check",
+        "src",
+        "tests",
+        "scripts",
+        "streamlit_app.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.07145783899613889,
+      "stderr": "",
+      "stdout": "82 files already formatted\n"
+    },
+    {
+      "command": [
+        "uv",
+        "run",
+        "mypy",
+        "src",
+        "streamlit_app.py"
+      ],
+      "exit_code": 0,
+      "seconds": 3.321522198995808,
+      "stderr": "",
+      "stdout": "Success: no issues found in 62 source files\n"
+    },
+    {
+      "command": [
+        "uv",
+        "sync",
+        "--locked"
+      ],
+      "exit_code": 0,
+      "seconds": 0.026395524997496977,
+      "stderr": "Resolved 111 packages in 2ms\nChecked 108 packages in 3ms\n",
+      "stdout": ""
+    }
+  ],
+  "uid": 1000
+}

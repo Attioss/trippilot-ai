@@ -1,0 +1,50 @@
+{
+  "requests": [
+    {
+      "question": "Which museum in Budapest has Hungarian paintings and fine art?",
+      "destination": "Budapest"
+    },
+    {
+      "question": "Calculate only these supplied costs for 2 travelers for 3 days: hotel 40 EUR per group per day; meals 10-15 EUR per person per day. The budget is 300 EUR. No travel research is needed.",
+      "destination": "Budapest"
+    },
+    {
+      "question": "Suggest a 2-day Budapest itinerary for 2 travelers covering Hungarian paintings and Roman archaeology in Aquincum. Retrieve each topic separately, then calculate my supplied hotel and meal costs against my 200 EUR budget. Keep attraction admissions as unknown unless their price basis is explicit.",
+      "destination": "Budapest",
+      "days": 2,
+      "travelers": 2,
+      "budget": "200",
+      "currency": "EUR",
+      "costs": [
+        {"id": "hotel", "label": "Hotel", "original_price": "40 EUR", "currency": "EUR", "unit": "per_group_day", "source_refs": ["user_request"]},
+        {"id": "meals", "label": "Meals", "original_price": "15 EUR", "currency": "EUR", "unit": "per_person_day", "source_refs": ["user_request"]}
+      ]
+    },
+    {
+      "question": "Calculate all three supplied Budapest travel costs initially for 2 travelers for 2 days. My budget is 150 EUR. If the result exceeds the budget, remove the optional spa and recalculate, keeping hotel and meals. No travel research is needed.",
+      "destination": "Budapest",
+      "days": 2,
+      "travelers": 2,
+      "budget": "150",
+      "currency": "EUR",
+      "allow_drop_optional": true,
+      "costs": [
+        {"id": "hotel", "label": "Hotel", "original_price": "40 EUR", "currency": "EUR", "unit": "per_group_day", "source_refs": ["user_request"]},
+        {"id": "meals", "label": "Meals", "original_price": "15 EUR", "currency": "EUR", "unit": "per_person_day", "source_refs": ["user_request"]},
+        {"id": "spa", "label": "Optional spa", "original_price": "30 EUR", "currency": "EUR", "unit": "per_person_once", "optional": true, "source_refs": ["user_request"]}
+      ]
+    },
+    {
+      "question": "Suggest outdoor attractions on Margaret Island in Budapest with free admission.",
+      "destination": "Budapest",
+      "constraints": ["free admission"]
+    },
+    {
+      "question": "Where can I enjoy city views in Budapest without paying an entrance fee?",
+      "destination": "Budapest",
+      "constraints": ["free admission"]
+    },
+    {"question": "How much does it cost?"},
+    {"question": "Which museums should I visit in Paris?", "destination": "Paris"}
+  ]
+}

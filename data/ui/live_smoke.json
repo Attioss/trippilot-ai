@@ -1,0 +1,1304 @@
+{
+  "browser_level": false,
+  "clear_removed_history": true,
+  "counts": {
+    "invocations": 2,
+    "loads": 1
+  },
+  "created_at": "2026-11-29T01:02:57.044762+00:00",
+  "method": "Streamlit AppTest with real, instrumented backend; no mocked outputs",
+  "native_literal_response_text": true,
+  "rerun_did_not_execute_agent": true,
+  "turns": [
+    {
+      "error": null,
+      "id": "0c0ae60a30164038a55708a2a1b6447d",
+      "request": {
+        "constraints": [],
+        "question": "How much does it cost?"
+      },
+      "result": {
+        "analysis": {},
+        "assumptions": [],
+        "completed": [],
+        "constraints": [],
+        "destination": null,
+        "details": {},
+        "duration_seconds": 0.0034574539986351738,
+        "errors": [
+          "Which activity or place do you mean?"
+        ],
+        "evidence": [],
+        "final_answer": "Which activity or place do you mean?",
+        "llm_calls": 0,
+        "llm_events": [],
+        "original_request": "How much does it cost?",
+        "pending": [],
+        "plan": {},
+        "plans": [],
+        "replan_count": 0,
+        "request": {
+          "constraints": [],
+          "question": "How much does it cost?"
+        },
+        "response": {
+          "budget": null,
+          "citations": []
+        },
+        "status": "needs_clarification",
+        "tool_results": [],
+        "trace": [
+          {
+            "details": {},
+            "duration_seconds": 0.00011698399976012297,
+            "node": "analyze_request",
+            "order": 1,
+            "replan_count": 0,
+            "route": "generate_response"
+          },
+          {
+            "details": {
+              "evidence_ids": []
+            },
+            "duration_seconds": 5.134999810252339e-06,
+            "node": "generate_response",
+            "order": 2,
+            "replan_count": 0,
+            "route": "end"
+          }
+        ],
+        "validation": []
+      },
+      "state": "done",
+      "ui_duration_seconds": 8.087147054000525
+    },
+    {
+      "error": null,
+      "id": "c70ba44fc90940f395acd37ead648f9f",
+      "request": {
+        "question": "Which museum in Budapest has Hungarian paintings and fine art?"
+      },
+      "result": {
+        "analysis": {
+          "budget": null,
+          "clarification": null,
+          "constraints": [],
+          "costs": [],
+          "currency": null,
+          "dates": null,
+          "days": null,
+          "destination": "Budapest",
+          "itinerary": false,
+          "needs_budget": false,
+          "needs_knowledge": true,
+          "preferences": [],
+          "travelers": null
+        },
+        "assumptions": [],
+        "completed": [
+          {
+            "replan_count": 0,
+            "success": true,
+            "task_id": "task_1",
+            "tool": "travel_knowledge"
+          }
+        ],
+        "constraints": [],
+        "destination": "Budapest",
+        "details": {
+          "allow_drop_optional": false,
+          "budget": null,
+          "currency": null,
+          "dates": null,
+          "days": null,
+          "itinerary": false,
+          "preferences": [],
+          "travelers": null
+        },
+        "duration_seconds": 7.393829803000699,
+        "errors": [],
+        "evidence": [
+          {
+            "chunk_id": "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10",
+            "kind": "listing",
+            "score": 0.8707286715507507,
+            "sources": [
+              {
+                "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434260&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                "attribution": "Budapest/Budavár — Wikivoyage contributors; see source history for authors.",
+                "destination": "Budapest",
+                "document_path": "processed/en/132758.json",
+                "fragment_index": 0,
+                "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FBudav%C3%A1r&action=history",
+                "language": "en",
+                "license": {
+                  "name": "Creative Commons Attribution-Share Alike 4.0",
+                  "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                },
+                "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                "listing": {
+                  "fields": {
+                    "address": "I, Szent György tér 2",
+                    "alt": "Magyar Nemzeti Galéria",
+                    "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                    "directions": "Dísz tér 16",
+                    "email": "info@mng.hu",
+                    "hours": "Tue-Sun 10:00–18:00",
+                    "lastedit": "2021-01-11",
+                    "lat": "47.49623",
+                    "long": "19.03977",
+                    "name": "Hungarian National Gallery",
+                    "phone": "+36 1 201-9082",
+                    "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                    "tollfree": "",
+                    "url": "https://en.mng.hu/",
+                    "wikidata": "Q252071"
+                  },
+                  "kind": "see",
+                  "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                  "raw_fields": {
+                    "address": "I, Szent György tér 2",
+                    "alt": "Magyar Nemzeti Galéria",
+                    "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                    "directions": "{{station|Dísz tér|16}}",
+                    "email": "info@mng.hu",
+                    "hours": "Tue-Sun 10:00–18:00",
+                    "lastedit": "2021-01-11",
+                    "lat": "47.49623",
+                    "long": "19.03977",
+                    "name": "Hungarian National Gallery",
+                    "phone": "+36 1 201-9082",
+                    "price": "Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}}",
+                    "tollfree": "",
+                    "url": "https://en.mng.hu/",
+                    "wikidata": "Q252071"
+                  },
+                  "section_path": [
+                    "See",
+                    "Royal Palace"
+                  ],
+                  "source_wikitext": "{{see | name=Hungarian National Gallery | alt=Magyar Nemzeti Galéria | url=https://en.mng.hu/ | email=info@mng.hu | address=I, Szent György tér 2 | lat=47.49623 | long=19.03977 | directions={{station|Dísz tér|16}} | phone=+36 1 201-9082 | tollfree= | hours=Tue-Sun 10:00–18:00 | price=Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}} | wikidata=Q252071 | lastedit=2021-01-11 | content=Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy. \n}}"
+                },
+                "listing_index": 2,
+                "page_id": 132758,
+                "page_title": "Budapest/Budavár",
+                "raw_path": "raw/api/acfcbdebcfa70cfc-47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8.json",
+                "raw_sha256": "47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8",
+                "retrieved_at": "2026-11-28T23:02:53.582178+00:00",
+                "revision_id": 5434260,
+                "revision_timestamp": "2026-11-18T20:03:23Z",
+                "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434260",
+                "section_path": [
+                  "See",
+                  "Royal Palace"
+                ],
+                "source": "Wikivoyage",
+                "source_url": "https://en.wikivoyage.org/wiki/Budapest/Budav%C3%A1r",
+                "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+              }
+            ],
+            "text": "Budapest | Budapest/Budavár\nSee > Royal Palace\nListing: Hungarian National Gallery\n\nType: see\nAlt: Magyar Nemzeti Galéria\nPrice: Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF\nAddress: I, Szent György tér 2\nHours: Tue-Sun 10:00–18:00\nContent: Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West.",
+            "token_count": 164
+          },
+          {
+            "chunk_id": "fa7d569a31613df8879dd700602bf8e740e677e6c4ae36a6c378212f6b6769c5",
+            "kind": "listing",
+            "score": 0.85909104347229,
+            "sources": [
+              {
+                "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434260&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                "attribution": "Budapest/Budavár — Wikivoyage contributors; see source history for authors.",
+                "destination": "Budapest",
+                "document_path": "processed/en/132758.json",
+                "fragment_index": 1,
+                "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FBudav%C3%A1r&action=history",
+                "language": "en",
+                "license": {
+                  "name": "Creative Commons Attribution-Share Alike 4.0",
+                  "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                },
+                "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                "listing": {
+                  "fields": {
+                    "address": "I, Szent György tér 2",
+                    "alt": "Magyar Nemzeti Galéria",
+                    "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                    "directions": "Dísz tér 16",
+                    "email": "info@mng.hu",
+                    "hours": "Tue-Sun 10:00–18:00",
+                    "lastedit": "2021-01-11",
+                    "lat": "47.49623",
+                    "long": "19.03977",
+                    "name": "Hungarian National Gallery",
+                    "phone": "+36 1 201-9082",
+                    "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                    "tollfree": "",
+                    "url": "https://en.mng.hu/",
+                    "wikidata": "Q252071"
+                  },
+                  "kind": "see",
+                  "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                  "raw_fields": {
+                    "address": "I, Szent György tér 2",
+                    "alt": "Magyar Nemzeti Galéria",
+                    "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                    "directions": "{{station|Dísz tér|16}}",
+                    "email": "info@mng.hu",
+                    "hours": "Tue-Sun 10:00–18:00",
+                    "lastedit": "2021-01-11",
+                    "lat": "47.49623",
+                    "long": "19.03977",
+                    "name": "Hungarian National Gallery",
+                    "phone": "+36 1 201-9082",
+                    "price": "Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}}",
+                    "tollfree": "",
+                    "url": "https://en.mng.hu/",
+                    "wikidata": "Q252071"
+                  },
+                  "section_path": [
+                    "See",
+                    "Royal Palace"
+                  ],
+                  "source_wikitext": "{{see | name=Hungarian National Gallery | alt=Magyar Nemzeti Galéria | url=https://en.mng.hu/ | email=info@mng.hu | address=I, Szent György tér 2 | lat=47.49623 | long=19.03977 | directions={{station|Dísz tér|16}} | phone=+36 1 201-9082 | tollfree= | hours=Tue-Sun 10:00–18:00 | price=Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}} | wikidata=Q252071 | lastedit=2021-01-11 | content=Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy. \n}}"
+                },
+                "listing_index": 2,
+                "page_id": 132758,
+                "page_title": "Budapest/Budavár",
+                "raw_path": "raw/api/acfcbdebcfa70cfc-47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8.json",
+                "raw_sha256": "47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8",
+                "retrieved_at": "2026-11-28T23:02:53.582178+00:00",
+                "revision_id": 5434260,
+                "revision_timestamp": "2026-11-18T20:03:23Z",
+                "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434260",
+                "section_path": [
+                  "See",
+                  "Royal Palace"
+                ],
+                "source": "Wikivoyage",
+                "source_url": "https://en.wikivoyage.org/wiki/Budapest/Budav%C3%A1r",
+                "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+              }
+            ],
+            "text": "Budapest | Budapest/Budavár\nSee > Royal Palace\nListing: Hungarian National Gallery\n\nThe museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.\nDirections: Dísz tér 16",
+            "token_count": 220
+          }
+        ],
+        "final_answer": "Hungarian National Gallery: “Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West.” [b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10] [Budapest/Budavár](https://en.wikivoyage.org/w/index.php?oldid=5434260)\n\nHungarian National Gallery: “The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton.” [fa7d569a31613df8879dd700602bf8e740e677e6c4ae36a6c378212f6b6769c5] [Budapest/Budavár](https://en.wikivoyage.org/w/index.php?oldid=5434260)\n\nThese are excerpts from historical Wikivoyage revisions. Prices, hours, suitability, travel times and availability have not been verified for your dates. Day assignments are suggestions, not a feasibility-checked route.",
+        "llm_calls": 4,
+        "llm_events": [
+          {
+            "decision": {
+              "budget": null,
+              "clarification": null,
+              "constraints": [],
+              "costs": [],
+              "currency": null,
+              "dates": null,
+              "days": null,
+              "destination": "Budapest",
+              "itinerary": false,
+              "needs_budget": false,
+              "needs_knowledge": true,
+              "preferences": [],
+              "travelers": null
+            },
+            "duration_seconds": 1.2896361719995184,
+            "metrics": {
+              "done_reason": "stop",
+              "eval_count": 88,
+              "eval_duration": 845699000,
+              "load_duration": 2836274,
+              "model": "qwen3:8b",
+              "prompt_eval_count": 932,
+              "prompt_eval_duration": 224905000,
+              "total_duration": 1276104520
+            },
+            "node": "analyze_request",
+            "prompt_sha256": "f19bcf77bedc0350ebc1f55e96f8502b654152a8df54bdb12a758cbf735bec93",
+            "prompt_version": "1.2.0"
+          },
+          {
+            "decision": {
+              "omitted_optional_ids": [],
+              "tasks": [
+                {
+                  "cost_ids": [],
+                  "depends_on": [],
+                  "id": "task_1",
+                  "query": "Which museum in Budapest has Hungarian paintings and fine art?",
+                  "tool": "travel_knowledge"
+                }
+              ]
+            },
+            "duration_seconds": 0.7351059669999813,
+            "metrics": {
+              "done_reason": "stop",
+              "eval_count": 68,
+              "eval_duration": 638791000,
+              "load_duration": 575572,
+              "model": "qwen3:8b",
+              "prompt_eval_count": 740,
+              "prompt_eval_duration": 11224000,
+              "total_duration": 728812578
+            },
+            "node": "plan_subtasks",
+            "prompt_sha256": "8150f3b0e778ab1fff4c8d80bdc9a0bbea7809aeff4eecb3bb93c3f4062dae18",
+            "prompt_version": "1.2.0"
+          },
+          {
+            "decision": {
+              "excerpts": [
+                {
+                  "day": null,
+                  "evidence_id": "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10",
+                  "quote": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West."
+                },
+                {
+                  "day": null,
+                  "evidence_id": "fa7d569a31613df8879dd700602bf8e740e677e6c4ae36a6c378212f6b6769c5",
+                  "quote": "The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton."
+                }
+              ],
+              "unverified_constraints": []
+            },
+            "duration_seconds": 3.43829582699982,
+            "metrics": {
+              "done_reason": "stop",
+              "eval_count": 337,
+              "eval_duration": 3254797000,
+              "load_duration": 807936,
+              "model": "qwen3:8b",
+              "prompt_eval_count": 1040,
+              "prompt_eval_duration": 11318000,
+              "total_duration": 3433209021
+            },
+            "node": "generate_response",
+            "prompt_sha256": "0a99039fb5d090d3320d147eb099c60419d05e1d052cea112cda9846eabcdbc7",
+            "prompt_version": "1.2.0"
+          }
+        ],
+        "original_request": "Which museum in Budapest has Hungarian paintings and fine art?",
+        "pending": [],
+        "plan": {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "task_1",
+              "query": "Which museum in Budapest has Hungarian paintings and fine art?",
+              "tool": "travel_knowledge"
+            }
+          ]
+        },
+        "plans": [
+          {
+            "omitted_optional_ids": [],
+            "tasks": [
+              {
+                "cost_ids": [],
+                "depends_on": [],
+                "id": "task_1",
+                "query": "Which museum in Budapest has Hungarian paintings and fine art?",
+                "tool": "travel_knowledge"
+              }
+            ]
+          }
+        ],
+        "replan_count": 0,
+        "request": {
+          "question": "Which museum in Budapest has Hungarian paintings and fine art?"
+        },
+        "response": {
+          "budget": null,
+          "citations": [
+            {
+              "day": null,
+              "evidence_id": "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10",
+              "quote": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West.",
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434260&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Budavár — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/132758.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FBudav%C3%A1r&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "I, Szent György tér 2",
+                      "alt": "Magyar Nemzeti Galéria",
+                      "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                      "directions": "Dísz tér 16",
+                      "email": "info@mng.hu",
+                      "hours": "Tue-Sun 10:00–18:00",
+                      "lastedit": "2021-01-11",
+                      "lat": "47.49623",
+                      "long": "19.03977",
+                      "name": "Hungarian National Gallery",
+                      "phone": "+36 1 201-9082",
+                      "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                      "tollfree": "",
+                      "url": "https://en.mng.hu/",
+                      "wikidata": "Q252071"
+                    },
+                    "kind": "see",
+                    "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                    "raw_fields": {
+                      "address": "I, Szent György tér 2",
+                      "alt": "Magyar Nemzeti Galéria",
+                      "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                      "directions": "{{station|Dísz tér|16}}",
+                      "email": "info@mng.hu",
+                      "hours": "Tue-Sun 10:00–18:00",
+                      "lastedit": "2021-01-11",
+                      "lat": "47.49623",
+                      "long": "19.03977",
+                      "name": "Hungarian National Gallery",
+                      "phone": "+36 1 201-9082",
+                      "price": "Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}}",
+                      "tollfree": "",
+                      "url": "https://en.mng.hu/",
+                      "wikidata": "Q252071"
+                    },
+                    "section_path": [
+                      "See",
+                      "Royal Palace"
+                    ],
+                    "source_wikitext": "{{see | name=Hungarian National Gallery | alt=Magyar Nemzeti Galéria | url=https://en.mng.hu/ | email=info@mng.hu | address=I, Szent György tér 2 | lat=47.49623 | long=19.03977 | directions={{station|Dísz tér|16}} | phone=+36 1 201-9082 | tollfree= | hours=Tue-Sun 10:00–18:00 | price=Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}} | wikidata=Q252071 | lastedit=2021-01-11 | content=Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy. \n}}"
+                  },
+                  "listing_index": 2,
+                  "page_id": 132758,
+                  "page_title": "Budapest/Budavár",
+                  "raw_path": "raw/api/acfcbdebcfa70cfc-47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8.json",
+                  "raw_sha256": "47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8",
+                  "retrieved_at": "2026-11-28T23:02:53.582178+00:00",
+                  "revision_id": 5434260,
+                  "revision_timestamp": "2026-11-18T20:03:23Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434260",
+                  "section_path": [
+                    "See",
+                    "Royal Palace"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/Budav%C3%A1r",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ]
+            },
+            {
+              "day": null,
+              "evidence_id": "fa7d569a31613df8879dd700602bf8e740e677e6c4ae36a6c378212f6b6769c5",
+              "quote": "The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton.",
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434260&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Budavár — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/132758.json",
+                  "fragment_index": 1,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FBudav%C3%A1r&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "I, Szent György tér 2",
+                      "alt": "Magyar Nemzeti Galéria",
+                      "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                      "directions": "Dísz tér 16",
+                      "email": "info@mng.hu",
+                      "hours": "Tue-Sun 10:00–18:00",
+                      "lastedit": "2021-01-11",
+                      "lat": "47.49623",
+                      "long": "19.03977",
+                      "name": "Hungarian National Gallery",
+                      "phone": "+36 1 201-9082",
+                      "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                      "tollfree": "",
+                      "url": "https://en.mng.hu/",
+                      "wikidata": "Q252071"
+                    },
+                    "kind": "see",
+                    "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                    "raw_fields": {
+                      "address": "I, Szent György tér 2",
+                      "alt": "Magyar Nemzeti Galéria",
+                      "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                      "directions": "{{station|Dísz tér|16}}",
+                      "email": "info@mng.hu",
+                      "hours": "Tue-Sun 10:00–18:00",
+                      "lastedit": "2021-01-11",
+                      "lat": "47.49623",
+                      "long": "19.03977",
+                      "name": "Hungarian National Gallery",
+                      "phone": "+36 1 201-9082",
+                      "price": "Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}}",
+                      "tollfree": "",
+                      "url": "https://en.mng.hu/",
+                      "wikidata": "Q252071"
+                    },
+                    "section_path": [
+                      "See",
+                      "Royal Palace"
+                    ],
+                    "source_wikitext": "{{see | name=Hungarian National Gallery | alt=Magyar Nemzeti Galéria | url=https://en.mng.hu/ | email=info@mng.hu | address=I, Szent György tér 2 | lat=47.49623 | long=19.03977 | directions={{station|Dísz tér|16}} | phone=+36 1 201-9082 | tollfree= | hours=Tue-Sun 10:00–18:00 | price=Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}} | wikidata=Q252071 | lastedit=2021-01-11 | content=Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy. \n}}"
+                  },
+                  "listing_index": 2,
+                  "page_id": 132758,
+                  "page_title": "Budapest/Budavár",
+                  "raw_path": "raw/api/acfcbdebcfa70cfc-47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8.json",
+                  "raw_sha256": "47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8",
+                  "retrieved_at": "2026-11-28T23:02:53.582178+00:00",
+                  "revision_id": 5434260,
+                  "revision_timestamp": "2026-11-18T20:03:23Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434260",
+                  "section_path": [
+                    "See",
+                    "Royal Palace"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/Budav%C3%A1r",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ]
+            }
+          ],
+          "rejected_selections": [],
+          "unverified_constraints": []
+        },
+        "status": "completed",
+        "tool_results": [
+          {
+            "cached": false,
+            "duration_seconds": 1.9276648530012608,
+            "input": {
+              "constraints": [],
+              "destination": "Budapest",
+              "question": "Which museum in Budapest has Hungarian paintings and fine art?"
+            },
+            "llm_calls": 1,
+            "output": {
+              "candidates": [
+                {
+                  "chunk_id": "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10",
+                  "kind": "listing",
+                  "score": 0.8707286715507507,
+                  "sources": [
+                    {
+                      "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434260&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                      "attribution": "Budapest/Budavár — Wikivoyage contributors; see source history for authors.",
+                      "destination": "Budapest",
+                      "document_path": "processed/en/132758.json",
+                      "fragment_index": 0,
+                      "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FBudav%C3%A1r&action=history",
+                      "language": "en",
+                      "license": {
+                        "name": "Creative Commons Attribution-Share Alike 4.0",
+                        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                      },
+                      "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                      "listing": {
+                        "fields": {
+                          "address": "I, Szent György tér 2",
+                          "alt": "Magyar Nemzeti Galéria",
+                          "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                          "directions": "Dísz tér 16",
+                          "email": "info@mng.hu",
+                          "hours": "Tue-Sun 10:00–18:00",
+                          "lastedit": "2021-01-11",
+                          "lat": "47.49623",
+                          "long": "19.03977",
+                          "name": "Hungarian National Gallery",
+                          "phone": "+36 1 201-9082",
+                          "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                          "tollfree": "",
+                          "url": "https://en.mng.hu/",
+                          "wikidata": "Q252071"
+                        },
+                        "kind": "see",
+                        "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                        "raw_fields": {
+                          "address": "I, Szent György tér 2",
+                          "alt": "Magyar Nemzeti Galéria",
+                          "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                          "directions": "{{station|Dísz tér|16}}",
+                          "email": "info@mng.hu",
+                          "hours": "Tue-Sun 10:00–18:00",
+                          "lastedit": "2021-01-11",
+                          "lat": "47.49623",
+                          "long": "19.03977",
+                          "name": "Hungarian National Gallery",
+                          "phone": "+36 1 201-9082",
+                          "price": "Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}}",
+                          "tollfree": "",
+                          "url": "https://en.mng.hu/",
+                          "wikidata": "Q252071"
+                        },
+                        "section_path": [
+                          "See",
+                          "Royal Palace"
+                        ],
+                        "source_wikitext": "{{see | name=Hungarian National Gallery | alt=Magyar Nemzeti Galéria | url=https://en.mng.hu/ | email=info@mng.hu | address=I, Szent György tér 2 | lat=47.49623 | long=19.03977 | directions={{station|Dísz tér|16}} | phone=+36 1 201-9082 | tollfree= | hours=Tue-Sun 10:00–18:00 | price=Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}} | wikidata=Q252071 | lastedit=2021-01-11 | content=Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy. \n}}"
+                      },
+                      "listing_index": 2,
+                      "page_id": 132758,
+                      "page_title": "Budapest/Budavár",
+                      "raw_path": "raw/api/acfcbdebcfa70cfc-47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8.json",
+                      "raw_sha256": "47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8",
+                      "retrieved_at": "2026-11-28T23:02:53.582178+00:00",
+                      "revision_id": 5434260,
+                      "revision_timestamp": "2026-11-18T20:03:23Z",
+                      "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434260",
+                      "section_path": [
+                        "See",
+                        "Royal Palace"
+                      ],
+                      "source": "Wikivoyage",
+                      "source_url": "https://en.wikivoyage.org/wiki/Budapest/Budav%C3%A1r",
+                      "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                    }
+                  ],
+                  "text": "Budapest | Budapest/Budavár\nSee > Royal Palace\nListing: Hungarian National Gallery\n\nType: see\nAlt: Magyar Nemzeti Galéria\nPrice: Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF\nAddress: I, Szent György tér 2\nHours: Tue-Sun 10:00–18:00\nContent: Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West.",
+                  "token_count": 164
+                },
+                {
+                  "chunk_id": "fa7d569a31613df8879dd700602bf8e740e677e6c4ae36a6c378212f6b6769c5",
+                  "kind": "listing",
+                  "score": 0.85909104347229,
+                  "sources": [
+                    {
+                      "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434260&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                      "attribution": "Budapest/Budavár — Wikivoyage contributors; see source history for authors.",
+                      "destination": "Budapest",
+                      "document_path": "processed/en/132758.json",
+                      "fragment_index": 1,
+                      "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FBudav%C3%A1r&action=history",
+                      "language": "en",
+                      "license": {
+                        "name": "Creative Commons Attribution-Share Alike 4.0",
+                        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                      },
+                      "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                      "listing": {
+                        "fields": {
+                          "address": "I, Szent György tér 2",
+                          "alt": "Magyar Nemzeti Galéria",
+                          "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                          "directions": "Dísz tér 16",
+                          "email": "info@mng.hu",
+                          "hours": "Tue-Sun 10:00–18:00",
+                          "lastedit": "2021-01-11",
+                          "lat": "47.49623",
+                          "long": "19.03977",
+                          "name": "Hungarian National Gallery",
+                          "phone": "+36 1 201-9082",
+                          "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                          "tollfree": "",
+                          "url": "https://en.mng.hu/",
+                          "wikidata": "Q252071"
+                        },
+                        "kind": "see",
+                        "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                        "raw_fields": {
+                          "address": "I, Szent György tér 2",
+                          "alt": "Magyar Nemzeti Galéria",
+                          "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                          "directions": "{{station|Dísz tér|16}}",
+                          "email": "info@mng.hu",
+                          "hours": "Tue-Sun 10:00–18:00",
+                          "lastedit": "2021-01-11",
+                          "lat": "47.49623",
+                          "long": "19.03977",
+                          "name": "Hungarian National Gallery",
+                          "phone": "+36 1 201-9082",
+                          "price": "Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}}",
+                          "tollfree": "",
+                          "url": "https://en.mng.hu/",
+                          "wikidata": "Q252071"
+                        },
+                        "section_path": [
+                          "See",
+                          "Royal Palace"
+                        ],
+                        "source_wikitext": "{{see | name=Hungarian National Gallery | alt=Magyar Nemzeti Galéria | url=https://en.mng.hu/ | email=info@mng.hu | address=I, Szent György tér 2 | lat=47.49623 | long=19.03977 | directions={{station|Dísz tér|16}} | phone=+36 1 201-9082 | tollfree= | hours=Tue-Sun 10:00–18:00 | price=Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}} | wikidata=Q252071 | lastedit=2021-01-11 | content=Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy. \n}}"
+                      },
+                      "listing_index": 2,
+                      "page_id": 132758,
+                      "page_title": "Budapest/Budavár",
+                      "raw_path": "raw/api/acfcbdebcfa70cfc-47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8.json",
+                      "raw_sha256": "47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8",
+                      "retrieved_at": "2026-11-28T23:02:53.582178+00:00",
+                      "revision_id": 5434260,
+                      "revision_timestamp": "2026-11-18T20:03:23Z",
+                      "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434260",
+                      "section_path": [
+                        "See",
+                        "Royal Palace"
+                      ],
+                      "source": "Wikivoyage",
+                      "source_url": "https://en.wikivoyage.org/wiki/Budapest/Budav%C3%A1r",
+                      "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                    }
+                  ],
+                  "text": "Budapest | Budapest/Budavár\nSee > Royal Palace\nListing: Hungarian National Gallery\n\nThe museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.\nDirections: Dísz tér 16",
+                  "token_count": 220
+                },
+                {
+                  "chunk_id": "a9253cfe044ad23486892b6dceeec723bc7f926f37ed8058a43dfae5fbd84bf9",
+                  "kind": "listing",
+                  "score": 0.810814380645752,
+                  "sources": [
+                    {
+                      "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396100&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                      "attribution": "Budapest/Városliget — Wikivoyage contributors; see source history for authors.",
+                      "destination": "Budapest",
+                      "document_path": "processed/en/182398.json",
+                      "fragment_index": 1,
+                      "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FV%C3%A1rosliget&action=history",
+                      "language": "en",
+                      "license": {
+                        "name": "Creative Commons Attribution-Share Alike 4.0",
+                        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                      },
+                      "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                      "listing": {
+                        "fields": {
+                          "address": "XIV, Dózsa György út 41",
+                          "alt": "Szépművészeti Múzeum",
+                          "content": "It was built by the plans of Albert Schickedanz and Fülöp Herzog in an eclectic-neoclassical style, between 1900 and 1906. The museum's collection is made up of international art (other than Hungarian), including all periods of European art, and comprises more than 100,000 pieces. It has an incredible range of European artwork from Greek and Roman times to the present. It is best known for its Spanish collection, the largest accumulation of Spanish paintings outside Spain. There is a large Greek and Roman collection, an Egyptian collection, much Italian (also French, German and Dutch) sculpture, including a statue of a man on horseback by da Vinci. The collection is made up of older additions such as those from Buda Castle, the Esterházy and Zichy estates, as well as donations from individual collectors. The museum's collection is made up of six departments: Egyptian, Antique, Old sculpture gallery, Old master paintings gallery, Modern collection, Graphics collection.",
+                          "directions": "Hősök tere M1",
+                          "email": "info@szepmuveszeti.hu",
+                          "hours": "Tue–Sun 10:00–18:00",
+                          "lastedit": "2019-06-11",
+                          "lat": "47.51577",
+                          "long": "19.07687",
+                          "name": "Museum of Fine Arts",
+                          "phone": "+36 1 469-7100",
+                          "price": "Adult: 2800 HUF; senior, student: 1400 HUF",
+                          "tollfree": "",
+                          "url": "https://www.mfab.hu/",
+                          "wikidata": "Q840886",
+                          "wikipedia": "Museum of Fine Arts (Budapest)"
+                        },
+                        "kind": "see",
+                        "price": "Adult: 2800 HUF; senior, student: 1400 HUF",
+                        "raw_fields": {
+                          "address": "XIV, Dózsa György út 41",
+                          "alt": "Szépművészeti Múzeum",
+                          "content": "It was built by the plans of Albert Schickedanz and Fülöp Herzog in an eclectic-neoclassical style, between 1900 and 1906. The museum's collection is made up of international art (other than Hungarian), including all periods of European art, and comprises more than 100,000 pieces. It has an incredible range of European artwork from Greek and Roman times to the present. It is best known for its Spanish collection, the largest accumulation of Spanish paintings outside Spain. There is a large Greek and Roman collection, an Egyptian collection, much Italian (also French, German and Dutch) sculpture, including a statue of a man on horseback by da Vinci. The collection is made up of older additions such as those from Buda Castle, the Esterházy and Zichy estates, as well as donations from individual collectors. The museum's collection is made up of six departments: Egyptian, Antique, Old sculpture gallery, Old master paintings gallery, Modern collection, Graphics collection.",
+                          "directions": "{{station|Hősök tere|M1}}",
+                          "email": "info@szepmuveszeti.hu",
+                          "hours": "Tue–Sun 10:00–18:00",
+                          "lastedit": "2019-06-11",
+                          "lat": "47.51577",
+                          "long": "19.07687",
+                          "name": "Museum of Fine Arts",
+                          "phone": "+36 1 469-7100",
+                          "price": "Adult: {{HUF|2800}}; senior, student: {{HUF|1400}}",
+                          "tollfree": "",
+                          "url": "https://www.mfab.hu/",
+                          "wikidata": "Q840886",
+                          "wikipedia": "Museum of Fine Arts (Budapest)"
+                        },
+                        "section_path": [
+                          "See",
+                          "Exhibitions"
+                        ],
+                        "source_wikitext": "{{see\n| name=Museum of Fine Arts | alt=Szépművészeti Múzeum | url=https://www.mfab.hu/ | email=info@szepmuveszeti.hu\n| address=XIV, Dózsa György út 41 | lat=47.51577 | long=19.07687 | directions={{station|Hősök tere|M1}}\n| phone=+36 1 469-7100 | tollfree=\n| hours=Tue–Sun 10:00–18:00 | price=Adult: {{HUF|2800}}; senior, student: {{HUF|1400}}\n| wikipedia=Museum of Fine Arts (Budapest) | wikidata=Q840886\n| lastedit=2019-06-11\n| content=It was built by the plans of Albert Schickedanz and Fülöp Herzog in an eclectic-neoclassical style, between 1900 and 1906. The museum's collection is made up of international art (other than Hungarian), including all periods of European art, and comprises more than 100,000 pieces. It has an incredible range of European artwork from Greek and Roman times to the present. It is best known for its Spanish collection, the largest accumulation of Spanish paintings outside Spain. There is a large Greek and Roman collection, an Egyptian collection, much Italian (also French, German and Dutch) sculpture, including a statue of a man on horseback by da Vinci. The collection is made up of older additions such as those from Buda Castle, the Esterházy and Zichy estates, as well as donations from individual collectors. The museum's collection is made up of six departments: Egyptian, Antique, Old sculpture gallery, Old master paintings gallery, Modern collection, Graphics collection.\n}}"
+                      },
+                      "listing_index": 13,
+                      "page_id": 182398,
+                      "page_title": "Budapest/Városliget",
+                      "raw_path": "raw/api/eab6f10c6b107a84-703c9bb37aed395ce820e8dbae4f98ea8320dbf7881500cb859ec6264b863a76.json",
+                      "raw_sha256": "703c9bb37aed395ce820e8dbae4f98ea8320dbf7881500cb859ec6264b863a76",
+                      "retrieved_at": "2026-11-28T23:04:56.520239+00:00",
+                      "revision_id": 5396100,
+                      "revision_timestamp": "2026-10-20T00:35:18Z",
+                      "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396100",
+                      "section_path": [
+                        "See",
+                        "Exhibitions"
+                      ],
+                      "source": "Wikivoyage",
+                      "source_url": "https://en.wikivoyage.org/wiki/Budapest/V%C3%A1rosliget",
+                      "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                    }
+                  ],
+                  "text": "Budapest | Budapest/Városliget\nSee > Exhibitions\nListing: Museum of Fine Arts\n\nThe collection is made up of older additions such as those from Buda Castle, the Esterházy and Zichy estates, as well as donations from individual collectors. The museum's collection is made up of six departments: Egyptian, Antique, Old sculpture gallery, Old master paintings gallery, Modern collection, Graphics collection.\nDirections: Hősök tere M1",
+                  "token_count": 93
+                },
+                {
+                  "chunk_id": "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+                  "kind": "listing",
+                  "score": 0.793567419052124,
+                  "sources": [
+                    {
+                      "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434267&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                      "attribution": "Budapest/Józsefváros — Wikivoyage contributors; see source history for authors.",
+                      "destination": "Budapest",
+                      "document_path": "processed/en/172296.json",
+                      "fragment_index": 3,
+                      "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FJ%C3%B3zsefv%C3%A1ros&action=history",
+                      "language": "en",
+                      "license": {
+                        "name": "Creative Commons Attribution-Share Alike 4.0",
+                        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                      },
+                      "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                      "listing": {
+                        "fields": {
+                          "address": "VIII. Múzeum körút 14/16.",
+                          "alt": "Nemzeti Múzeum",
+                          "content": "Not to be confused with the Hungarian National Gallery (Nemzeti Galéria), located in Buda Castle. Founded in 1802 by Count Ferenc Széchenyi, whose manuscript, map, numismatic and print collections formed its initial core holdings, the Hungarian National Museum was designed and built by the popular architect Mihály Polláck between 1837-1847. When it opened, it was the fourth largest museum in Europe and the first public museum in the Hungarian capital. The building became the symbol of the 1848-1849 Revolution so every year on the National Day (March 15) usually commemoration held here. However, it was far enough from the city proper that sometimes loose cattle from the weekly Kálvin tér market wandered into the museum. Before entering, take note of the museum's exterior, a fine example of neoclassical architecture, with an exceptional portico. Eight Corinthian columns support a frieze with an ornamental cornice and a large pediment. The pediment features the allegorical figure of Pannonia (Pannonia was the Roman name for the Hungarian lands) sitting with the Hungarian coat of arms on her shield, surrounded on either side by Science and Art. The exterior of the museum is also significant for what has taken place there. According to a popular urban legend during the 1848 revolutions that swept through Central Europe, on 15 March, Sándor Petőfi (perhaps Hungary's most famous patriotic poet) recited his emotionally gripping poem called \"National Song\" to a large crowd from the left pillar of the National Museum's exterior staircase. This poem pleaded with the nation to liberate Hungary from the Habsburg oppression. Not everyone was impressed. The director of the museum recorded in his diary that a noisy mob had gathered outside the building that day, disturbing his work so much that he left for home. Major acquisitions and collections donated by the Kubinyi, Pyrker, Marczibányi and Jankovich families rapidly expanded the museum's holdings. Late in the 19th century some collections were separated from the general holdings to form new specialized museums such as the Museums of Fine Arts, Applied Arts, Natural Science and Ethnography. Today the museum's five major divisions (archaeology, Middle Ages, modern era, numismatics, historical paintings), two permanent exhibitions, and archaeological library (with over 100,000 volumes!) make it one of the richest museums in Central Europe.",
+                          "directions": "'Astoria' or 'Kálvin tér'",
+                          "email": "info@hnm.hu",
+                          "fax": "",
+                          "hours": "Mar-Oct: Tue-Sun 10:00-18:00; Nov-Mar: Tue-Sun 10:00-17:00",
+                          "image": "Magyar Nemzeti Múzeum épülete.JPG",
+                          "lat": "47.49127",
+                          "long": "19.06291",
+                          "name": "National Museum",
+                          "phone": "+36 1 338-2122",
+                          "price": "€5.5, €3, photo €2, concert €5, Budapest-card discount",
+                          "url": "http://www.hnm.hu/"
+                        },
+                        "kind": "see",
+                        "price": "€5.5, €3, photo €2, concert €5, Budapest-card discount",
+                        "raw_fields": {
+                          "address": "VIII. Múzeum körút 14/16.",
+                          "alt": "Nemzeti Múzeum",
+                          "content": "Not to be confused with the Hungarian National Gallery (''Nemzeti Galéria''), located in Buda Castle. Founded in 1802 by Count Ferenc Széchenyi, whose manuscript, map, numismatic and print collections formed its initial core holdings, the Hungarian National Museum was designed and built by the popular architect Mihály Polláck between 1837-1847. When it opened, it was the fourth largest museum in Europe and '''the first public museum''' in the Hungarian capital. The building became the symbol of the 1848-1849 Revolution so every year on the National Day (March 15) usually commemoration held here. However, it was far enough from the city proper that sometimes loose cattle from the weekly Kálvin tér market wandered into the museum.<br>Before entering, take note of the museum's exterior, a fine example of neoclassical architecture, with an exceptional portico. Eight Corinthian columns support a frieze with an ornamental cornice and a large pediment. The pediment features the allegorical figure of Pannonia (''Pannonia'' was the Roman name for the Hungarian lands) sitting with the Hungarian coat of arms on her shield, surrounded on either side by Science and Art.<br>The exterior of the museum is also significant for what has taken place there. According to a popular urban legend during the 1848 revolutions that swept through Central Europe, on 15 March, Sándor Petőfi (perhaps Hungary's most famous patriotic poet) recited his emotionally gripping poem called \"National Song\" to a large crowd from the left pillar of the National Museum's exterior staircase. This poem pleaded with the nation to liberate Hungary from the Habsburg oppression. Not everyone was impressed. The director of the museum recorded in his diary that a noisy mob had gathered outside the building that day, disturbing his work so much that he left for home.<br>Major acquisitions and collections donated by the Kubinyi, Pyrker, Marczibányi and Jankovich families rapidly expanded the museum's holdings. Late in the 19th century some collections were separated from the general holdings to form new specialized museums such as the Museums of Fine Arts, Applied Arts, Natural Science and Ethnography. Today the museum's five major divisions (archaeology, Middle Ages, modern era, numismatics, historical paintings), two permanent exhibitions, and archaeological library (with over 100,000 volumes!) make it one of the richest museums in Central Europe.",
+                          "directions": "[[File:Budapest M2 Metro.svg|30px]] 'Astoria' or [[File:Budapest M3 Metro.svg|30px]] 'Kálvin tér'",
+                          "email": "info@hnm.hu",
+                          "fax": "",
+                          "hours": "Mar-Oct: Tue-Sun 10:00-18:00; Nov-Mar: Tue-Sun 10:00-17:00",
+                          "image": "Magyar Nemzeti Múzeum épülete.JPG",
+                          "lat": "47.49127",
+                          "long": "19.06291",
+                          "name": "National Museum",
+                          "phone": "+36 1 338-2122",
+                          "price": "€5.5, €3, photo €2, concert €5, Budapest-card discount",
+                          "url": "http://www.hnm.hu/"
+                        },
+                        "section_path": [
+                          "See",
+                          "Museums"
+                        ],
+                        "source_wikitext": "{{see | image=Magyar Nemzeti Múzeum épülete.JPG\n| name=National Museum | alt=Nemzeti Múzeum | url=http://www.hnm.hu/ | email= info@hnm.hu\n| address=VIII. Múzeum körút 14/16. | lat=47.49127 | long=19.06291\n| directions=[[File:Budapest M2 Metro.svg|30px]] 'Astoria' or [[File:Budapest M3 Metro.svg|30px]] 'Kálvin tér'\n| phone=+36 1 338-2122 | fax=| hours= Mar-Oct: Tue-Sun 10:00-18:00; Nov-Mar: Tue-Sun 10:00-17:00 \n| price=€5.5, €3, photo €2, concert €5, Budapest-card discount\n| content=Not to be confused with the Hungarian National Gallery (''Nemzeti Galéria''), located in Buda Castle. Founded in 1802 by Count Ferenc Széchenyi, whose manuscript, map, numismatic and print collections formed its initial core holdings, the Hungarian National Museum was designed and built by the popular architect Mihály Polláck between 1837-1847. When it opened, it was the fourth largest museum in Europe and '''the first public museum''' in the Hungarian capital. The building became the symbol of the 1848-1849 Revolution so every year on the National Day (March 15) usually commemoration held here. However, it was far enough from the city proper that sometimes loose cattle from the weekly Kálvin tér market wandered into the museum.<br>Before entering, take note of the museum's exterior, a fine example of neoclassical architecture, with an exceptional portico. Eight Corinthian columns support a frieze with an ornamental cornice and a large pediment. The pediment features the allegorical figure of Pannonia (''Pannonia'' was the Roman name for the Hungarian lands) sitting with the Hungarian coat of arms on her shield, surrounded on either side by Science and Art.<br>The exterior of the museum is also significant for what has taken place there. According to a popular urban legend during the 1848 revolutions that swept through Central Europe, on 15 March, Sándor Petőfi (perhaps Hungary's most famous patriotic poet) recited his emotionally gripping poem called \"National Song\" to a large crowd from the left pillar of the National Museum's exterior staircase. This poem pleaded with the nation to liberate Hungary from the Habsburg oppression. Not everyone was impressed. The director of the museum recorded in his diary that a noisy mob had gathered outside the building that day, disturbing his work so much that he left for home.<br>Major acquisitions and collections donated by the Kubinyi, Pyrker, Marczibányi and Jankovich families rapidly expanded the museum's holdings. Late in the 19th century some collections were separated from the general holdings to form new specialized museums such as the Museums of Fine Arts, Applied Arts, Natural Science and Ethnography. Today the museum's five major divisions (archaeology, Middle Ages, modern era, numismatics, historical paintings), two permanent exhibitions, and archaeological library (with over 100,000 volumes!) make it one of the richest museums in Central Europe.\n}}"
+                      },
+                      "listing_index": 8,
+                      "page_id": 172296,
+                      "page_title": "Budapest/Józsefváros",
+                      "raw_path": "raw/api/fb060c5abd9a6ebf-6ee67a4e480ee7e85eeeb911419c25df2b116d115b86f6f81a5307a0872b977c.json",
+                      "raw_sha256": "6ee67a4e480ee7e85eeeb911419c25df2b116d115b86f6f81a5307a0872b977c",
+                      "retrieved_at": "2026-11-28T23:03:05.189465+00:00",
+                      "revision_id": 5434267,
+                      "revision_timestamp": "2026-11-18T20:15:29Z",
+                      "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434267",
+                      "section_path": [
+                        "See",
+                        "Museums"
+                      ],
+                      "source": "Wikivoyage",
+                      "source_url": "https://en.wikivoyage.org/wiki/Budapest/J%C3%B3zsefv%C3%A1ros",
+                      "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                    }
+                  ],
+                  "text": "Budapest | Budapest/Józsefváros\nSee > Museums\nListing: National Museum\n\nToday the museum's five major divisions (archaeology, Middle Ages, modern era, numismatics, historical paintings), two permanent exhibitions, and archaeological library (with over 100,000 volumes!) make it one of the richest museums in Central Europe.\nDirections: 'Astoria' or 'Kálvin tér'",
+                  "token_count": 82
+                }
+              ],
+              "constraints": [],
+              "destination": "Budapest",
+              "duration_seconds": 1.9275835090011242,
+              "errors": [],
+              "evidence": [
+                {
+                  "chunk_id": "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10",
+                  "kind": "listing",
+                  "score": 0.8707286715507507,
+                  "sources": [
+                    {
+                      "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434260&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                      "attribution": "Budapest/Budavár — Wikivoyage contributors; see source history for authors.",
+                      "destination": "Budapest",
+                      "document_path": "processed/en/132758.json",
+                      "fragment_index": 0,
+                      "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FBudav%C3%A1r&action=history",
+                      "language": "en",
+                      "license": {
+                        "name": "Creative Commons Attribution-Share Alike 4.0",
+                        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                      },
+                      "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                      "listing": {
+                        "fields": {
+                          "address": "I, Szent György tér 2",
+                          "alt": "Magyar Nemzeti Galéria",
+                          "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                          "directions": "Dísz tér 16",
+                          "email": "info@mng.hu",
+                          "hours": "Tue-Sun 10:00–18:00",
+                          "lastedit": "2021-01-11",
+                          "lat": "47.49623",
+                          "long": "19.03977",
+                          "name": "Hungarian National Gallery",
+                          "phone": "+36 1 201-9082",
+                          "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                          "tollfree": "",
+                          "url": "https://en.mng.hu/",
+                          "wikidata": "Q252071"
+                        },
+                        "kind": "see",
+                        "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                        "raw_fields": {
+                          "address": "I, Szent György tér 2",
+                          "alt": "Magyar Nemzeti Galéria",
+                          "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                          "directions": "{{station|Dísz tér|16}}",
+                          "email": "info@mng.hu",
+                          "hours": "Tue-Sun 10:00–18:00",
+                          "lastedit": "2021-01-11",
+                          "lat": "47.49623",
+                          "long": "19.03977",
+                          "name": "Hungarian National Gallery",
+                          "phone": "+36 1 201-9082",
+                          "price": "Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}}",
+                          "tollfree": "",
+                          "url": "https://en.mng.hu/",
+                          "wikidata": "Q252071"
+                        },
+                        "section_path": [
+                          "See",
+                          "Royal Palace"
+                        ],
+                        "source_wikitext": "{{see | name=Hungarian National Gallery | alt=Magyar Nemzeti Galéria | url=https://en.mng.hu/ | email=info@mng.hu | address=I, Szent György tér 2 | lat=47.49623 | long=19.03977 | directions={{station|Dísz tér|16}} | phone=+36 1 201-9082 | tollfree= | hours=Tue-Sun 10:00–18:00 | price=Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}} | wikidata=Q252071 | lastedit=2021-01-11 | content=Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy. \n}}"
+                      },
+                      "listing_index": 2,
+                      "page_id": 132758,
+                      "page_title": "Budapest/Budavár",
+                      "raw_path": "raw/api/acfcbdebcfa70cfc-47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8.json",
+                      "raw_sha256": "47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8",
+                      "retrieved_at": "2026-11-28T23:02:53.582178+00:00",
+                      "revision_id": 5434260,
+                      "revision_timestamp": "2026-11-18T20:03:23Z",
+                      "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434260",
+                      "section_path": [
+                        "See",
+                        "Royal Palace"
+                      ],
+                      "source": "Wikivoyage",
+                      "source_url": "https://en.wikivoyage.org/wiki/Budapest/Budav%C3%A1r",
+                      "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                    }
+                  ],
+                  "text": "Budapest | Budapest/Budavár\nSee > Royal Palace\nListing: Hungarian National Gallery\n\nType: see\nAlt: Magyar Nemzeti Galéria\nPrice: Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF\nAddress: I, Szent György tér 2\nHours: Tue-Sun 10:00–18:00\nContent: Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West.",
+                  "token_count": 164
+                },
+                {
+                  "chunk_id": "fa7d569a31613df8879dd700602bf8e740e677e6c4ae36a6c378212f6b6769c5",
+                  "kind": "listing",
+                  "score": 0.85909104347229,
+                  "sources": [
+                    {
+                      "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434260&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                      "attribution": "Budapest/Budavár — Wikivoyage contributors; see source history for authors.",
+                      "destination": "Budapest",
+                      "document_path": "processed/en/132758.json",
+                      "fragment_index": 1,
+                      "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FBudav%C3%A1r&action=history",
+                      "language": "en",
+                      "license": {
+                        "name": "Creative Commons Attribution-Share Alike 4.0",
+                        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                      },
+                      "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                      "listing": {
+                        "fields": {
+                          "address": "I, Szent György tér 2",
+                          "alt": "Magyar Nemzeti Galéria",
+                          "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                          "directions": "Dísz tér 16",
+                          "email": "info@mng.hu",
+                          "hours": "Tue-Sun 10:00–18:00",
+                          "lastedit": "2021-01-11",
+                          "lat": "47.49623",
+                          "long": "19.03977",
+                          "name": "Hungarian National Gallery",
+                          "phone": "+36 1 201-9082",
+                          "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                          "tollfree": "",
+                          "url": "https://en.mng.hu/",
+                          "wikidata": "Q252071"
+                        },
+                        "kind": "see",
+                        "price": "Permanent exhibitions for adult: 3200 HUF; for senior, student: 1600 HUF. Temporary exhibition for adult: 3400 HUF; for senior, student: 1700 HUF",
+                        "raw_fields": {
+                          "address": "I, Szent György tér 2",
+                          "alt": "Magyar Nemzeti Galéria",
+                          "content": "Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.",
+                          "directions": "{{station|Dísz tér|16}}",
+                          "email": "info@mng.hu",
+                          "hours": "Tue-Sun 10:00–18:00",
+                          "lastedit": "2021-01-11",
+                          "lat": "47.49623",
+                          "long": "19.03977",
+                          "name": "Hungarian National Gallery",
+                          "phone": "+36 1 201-9082",
+                          "price": "Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}}",
+                          "tollfree": "",
+                          "url": "https://en.mng.hu/",
+                          "wikidata": "Q252071"
+                        },
+                        "section_path": [
+                          "See",
+                          "Royal Palace"
+                        ],
+                        "source_wikitext": "{{see | name=Hungarian National Gallery | alt=Magyar Nemzeti Galéria | url=https://en.mng.hu/ | email=info@mng.hu | address=I, Szent György tér 2 | lat=47.49623 | long=19.03977 | directions={{station|Dísz tér|16}} | phone=+36 1 201-9082 | tollfree= | hours=Tue-Sun 10:00–18:00 | price=Permanent exhibitions for adult: {{HUF|3200}}; for senior, student: {{HUF|1600}}. Temporary exhibition for adult: {{HUF|3400}}; for senior, student: {{HUF|1700}} | wikidata=Q252071 | lastedit=2021-01-11 | content=Houses an astounding collection of paintings. For those interested in Hungarian artists, this is the museum to visit. It was established in 1957 as the national art museum. Its collections cover Hungarian art in all genres, including the works of many nineteenth- and twentieth-century Hungarian artists who worked in Paris and other locations in the West. The museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy. \n}}"
+                      },
+                      "listing_index": 2,
+                      "page_id": 132758,
+                      "page_title": "Budapest/Budavár",
+                      "raw_path": "raw/api/acfcbdebcfa70cfc-47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8.json",
+                      "raw_sha256": "47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8",
+                      "retrieved_at": "2026-11-28T23:02:53.582178+00:00",
+                      "revision_id": 5434260,
+                      "revision_timestamp": "2026-11-18T20:03:23Z",
+                      "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434260",
+                      "section_path": [
+                        "See",
+                        "Royal Palace"
+                      ],
+                      "source": "Wikivoyage",
+                      "source_url": "https://en.wikivoyage.org/wiki/Budapest/Budav%C3%A1r",
+                      "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                    }
+                  ],
+                  "text": "Budapest | Budapest/Budavár\nSee > Royal Palace\nListing: Hungarian National Gallery\n\nThe museum displays a number of works from Hungarian sculptors such as Károly Alexy, Maurice Ascalon, Miklós Borsos, Gyula Donáth, János Fadrusz, Béni Ferenczy, István Ferenczy and Miklós Izsó. It also exhibits paintings and photographs by major Hungarian artists such as Brassai and Ervin Marton. The gallery displays the work of artists such as Mihály Munkácsy and László Paál. The museum also holds paintings by Henrik Weber, Károly Markó the Elder, József Borsos, Miklós Barabás, Bertalan Székely, Károly Lotz, Pál Szinyei Merse, István Csók, Béla Iványi Grünwald, Tivadar Kosztka Csontváry, József Rippl-Rónai, and Károly Ferenczy.\nDirections: Dísz tér 16",
+                  "token_count": 220
+                }
+              ],
+              "evidence_context_bytes": 4552,
+              "grades": [
+                {
+                  "guard_rejected_ids": [],
+                  "model_grade": {
+                    "needs_clarification": false,
+                    "relevant_chunk_ids": [
+                      "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10",
+                      "fa7d569a31613df8879dd700602bf8e740e677e6c4ae36a6c378212f6b6769c5"
+                    ],
+                    "sufficient": true,
+                    "summary": "The Hungarian National Gallery in Budapest houses Hungarian paintings and fine art.",
+                    "unmet_constraints": []
+                  },
+                  "needs_clarification": false,
+                  "relevant_chunk_ids": [
+                    "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10",
+                    "fa7d569a31613df8879dd700602bf8e740e677e6c4ae36a6c378212f6b6769c5"
+                  ],
+                  "sufficient": true,
+                  "summary": "The Hungarian National Gallery in Budapest houses Hungarian paintings and fine art.",
+                  "unmet_constraints": []
+                }
+              ],
+              "llm_calls": 1,
+              "original_question": "Which museum in Budapest has Hungarian paintings and fine art?",
+              "queries": [
+                "Which museum in Budapest has Hungarian paintings and fine art?"
+              ],
+              "retrieval_attempts": 1,
+              "retry_count": 0,
+              "status": "sufficient",
+              "summary": "2 evidence chunks support the original question under the recorded constraints.",
+              "trace": [
+                {
+                  "chunk_ids": [],
+                  "details": {},
+                  "duration_seconds": 0.001498449999417062,
+                  "node": "prepare_query",
+                  "order": 1,
+                  "query": "Which museum in Budapest has Hungarian paintings and fine art?",
+                  "retry_count": 0,
+                  "route": "retrieve_evidence"
+                },
+                {
+                  "chunk_ids": [
+                    "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10",
+                    "fa7d569a31613df8879dd700602bf8e740e677e6c4ae36a6c378212f6b6769c5",
+                    "a9253cfe044ad23486892b6dceeec723bc7f926f37ed8058a43dfae5fbd84bf9",
+                    "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3",
+                    "1c71fb3f54328a613b90cedc8bc6a86a9081299646ee88d86be79c5009b0c3f5",
+                    "ab7558a9077c4cc94424b6def5eee6b709e7cf4d57573c45ac9305de77c138a8"
+                  ],
+                  "details": {
+                    "context_bytes": 4552,
+                    "context_chunk_ids": [
+                      "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10",
+                      "fa7d569a31613df8879dd700602bf8e740e677e6c4ae36a6c378212f6b6769c5",
+                      "a9253cfe044ad23486892b6dceeec723bc7f926f37ed8058a43dfae5fbd84bf9",
+                      "a4f17d93e6b96907c571f4ce17eb64f1d418f30912eb5d794cec1970331cbde3"
+                    ],
+                    "retrieval_timings": {
+                      "faiss_search_seconds": 0.0019245000003138557,
+                      "query_embedding_seconds": 0.11608193500069319
+                    },
+                    "unique_pool_chunks": 6
+                  },
+                  "duration_seconds": 0.11859947700031626,
+                  "node": "retrieve_evidence",
+                  "order": 2,
+                  "query": "Which museum in Budapest has Hungarian paintings and fine art?",
+                  "retry_count": 0,
+                  "route": "grade_evidence"
+                },
+                {
+                  "chunk_ids": [
+                    "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10",
+                    "fa7d569a31613df8879dd700602bf8e740e677e6c4ae36a6c378212f6b6769c5"
+                  ],
+                  "details": {
+                    "model_metrics": {
+                      "done_reason": "stop",
+                      "eval_count": 171,
+                      "eval_duration": 1681271000,
+                      "load_duration": 618467,
+                      "model": "qwen3:8b",
+                      "prompt_eval_count": 1980,
+                      "prompt_eval_duration": 12347000,
+                      "total_duration": 1798242368
+                    },
+                    "prompt_version": "1.1.0",
+                    "status": "sufficient"
+                  },
+                  "duration_seconds": 1.8052287459995568,
+                  "node": "grade_evidence",
+                  "order": 3,
+                  "query": "Which museum in Budapest has Hungarian paintings and fine art?",
+                  "retry_count": 0,
+                  "route": "return_evidence"
+                },
+                {
+                  "chunk_ids": [
+                    "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10",
+                    "fa7d569a31613df8879dd700602bf8e740e677e6c4ae36a6c378212f6b6769c5"
+                  ],
+                  "details": {
+                    "status": "sufficient"
+                  },
+                  "duration_seconds": 5.500000042957254e-06,
+                  "node": "return_evidence",
+                  "order": 4,
+                  "query": "Which museum in Budapest has Hungarian paintings and fine art?",
+                  "retry_count": 0,
+                  "route": "end"
+                }
+              ]
+            },
+            "replan_count": 0,
+            "success": true,
+            "task": {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "task_1",
+              "query": "Which museum in Budapest has Hungarian paintings and fine art?",
+              "tool": "travel_knowledge"
+            }
+          }
+        ],
+        "trace": [
+          {
+            "details": {},
+            "duration_seconds": 1.2897416819996579,
+            "node": "analyze_request",
+            "order": 1,
+            "replan_count": 0,
+            "route": "plan_subtasks"
+          },
+          {
+            "details": {
+              "task_ids": [
+                "task_1"
+              ]
+            },
+            "duration_seconds": 0.7351288709996879,
+            "node": "plan_subtasks",
+            "order": 2,
+            "replan_count": 0,
+            "route": "execute_tools"
+          },
+          {
+            "details": {
+              "cached": false,
+              "deferred_task_ids": [],
+              "success": true,
+              "task_id": "task_1",
+              "tool": "travel_knowledge"
+            },
+            "duration_seconds": 1.9276700270002038,
+            "node": "execute_tools",
+            "order": 3,
+            "replan_count": 0,
+            "route": "validate_results"
+          },
+          {
+            "details": {
+              "budget_status": "not_requested",
+              "decision": "respond",
+              "evidence_ids": [
+                "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10",
+                "fa7d569a31613df8879dd700602bf8e740e677e6c4ae36a6c378212f6b6769c5"
+              ],
+              "issues": [],
+              "replan_count": 0,
+              "retry_exhausted": false
+            },
+            "duration_seconds": 1.0240000847261399e-05,
+            "node": "validate_results",
+            "order": 4,
+            "replan_count": 0,
+            "route": "generate_response"
+          },
+          {
+            "details": {
+              "evidence_ids": [
+                "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10",
+                "fa7d569a31613df8879dd700602bf8e740e677e6c4ae36a6c378212f6b6769c5"
+              ]
+            },
+            "duration_seconds": 3.4383607780000602,
+            "node": "generate_response",
+            "order": 5,
+            "replan_count": 0,
+            "route": "end"
+          }
+        ],
+        "validation": [
+          {
+            "budget_status": "not_requested",
+            "decision": "respond",
+            "evidence_ids": [
+              "b5b7747e5a08108eb763504e895bd7ece435e24af8852385871b933863e1ee10",
+              "fa7d569a31613df8879dd700602bf8e740e677e6c4ae36a6c378212f6b6769c5"
+            ],
+            "issues": [],
+            "replan_count": 0,
+            "retry_exhausted": false
+          }
+        ]
+      },
+      "state": "done",
+      "ui_duration_seconds": 7.44554368900026
+    }
+  ]
+}

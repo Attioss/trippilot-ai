@@ -1,0 +1,44 @@
+{
+    "exact_byte_attributes":  [
+                                  "data/raw: text: auto",
+                                  "data/processed/en/4964.json: text: unset",
+                                  "data/evaluation/baseline/benchmark.jsonl: text: unset",
+                                  "data/index/generations/709f521ef0598d93244e2765b0350900046b2dbc060f4da1c3c46541da7bc056/index.faiss: text: unset"
+                              ],
+    "ignored_required_files":  [
+
+                               ],
+    "checked_paths":  270,
+    "note":  "Required files are Git-eligible. Owner must review/stage them; no staging, commit, push or remote creation performed.",
+    "staged_changes":  [
+
+                       ],
+    "git_status":  [
+                       " M README.md",
+                       "?? .devcontainer/",
+                       "?? .dockerignore",
+                       "?? .gitattributes",
+                       "?? .gitignore",
+                       "?? .python-version",
+                       "?? .streamlit/",
+                       "?? AGENTS.md",
+                       "?? Dockerfile",
+                       "?? PROJECT_SPEC.md",
+                       "?? THIRD_PARTY_NOTICES.md",
+                       "?? agentic_rag.toml",
+                       "?? compose.gpu.yml",
+                       "?? compose.production.yml",
+                       "?? data/",
+                       "?? docker-compose.yml",
+                       "?? docs/",
+                       "?? ingestion.toml",
+                       "?? pyproject.toml",
+                       "?? retrieval.toml",
+                       "?? scripts/",
+                       "?? src/",
+                       "?? streamlit_app.py",
+                       "?? tests/",
+                       "?? travel_agent.toml",
+                       "?? uv.lock"
+                   ]
+}

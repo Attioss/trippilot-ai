@@ -1,0 +1,54 @@
+{
+  "cuda_packages": [],
+  "development_artifacts_present": {
+    ".git": false,
+    ".venv": false,
+    "data/evaluation": false,
+    "tests": false
+  },
+  "expected_model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "ollama_tags": {
+    "models": [
+      {
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ],
+        "details": {
+          "context_length": 40960,
+          "embedding_length": 4096,
+          "families": [
+            "qwen3"
+          ],
+          "family": "qwen3",
+          "format": "gguf",
+          "parameter_size": "8.2B",
+          "parent_model": "",
+          "quantization_level": "Q4_K_M",
+          "runner": "ggml"
+        },
+        "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "model": "qwen3:8b",
+        "modified_at": "2026-11-29T06:42:25.872902084Z",
+        "name": "qwen3:8b",
+        "size": 5225388164
+      }
+    ]
+  },
+  "ollama_version": {
+    "version": "0.40.18"
+  },
+  "packages": {
+    "faiss-cpu": "1.16.0",
+    "langchain-ollama": "1.2.0",
+    "langgraph": "1.2.24",
+    "sentence-transformers": "6.3.0",
+    "streamlit": "1.67.0",
+    "torch": "2.15.0+cpu"
+  },
+  "python": "3.12.11",
+  "torch_cuda": null,
+  "uid": 1000,
+  "user": null
+}

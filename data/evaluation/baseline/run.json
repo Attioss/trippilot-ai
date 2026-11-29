@@ -1,0 +1,635 @@
+{
+  "category_counts": {
+    "budget": 10,
+    "complex": 7,
+    "difficult": 16,
+    "simple": 17
+  },
+  "completed_at": "2026-11-29T01:32:12.295489+00:00",
+  "config": {
+    "context_size": 16384,
+    "endpoint": "http://ollama:11434",
+    "max_replans": 1,
+    "max_tasks": 4,
+    "model": "qwen3:8b",
+    "output_tokens": 1200,
+    "response_context_bytes": 6500,
+    "temperature": 0.0,
+    "thinking": false,
+    "timeout_seconds": 90.0
+  },
+  "created_at": "2026-11-29T01:24:50.811945+00:00",
+  "environment": {
+    "chunk_count": 2703,
+    "configuration_sha256": {
+      "agentic_rag.toml": "da4851d748f3fa87b8b3183ad518aa731fa5636b499346a36f956c5ff6682ba3",
+      "retrieval.toml": "30e46cb4b1fa782ccc8a3db5a4602f2a4c9a29af815194ac61986a17660f6c10",
+      "travel_agent.toml": "f2a14a73d2a60f74567a3863561787bf215b440cfeb128417abe50db2314dd5d",
+      "uv.lock": "a5d44666656dff739b9def34bf3563e686df9d8515064ba558f29377c184a401"
+    },
+    "cpu_count": 24,
+    "cpu_model": "13th Gen Intel(R) Core(TM) i7-13700",
+    "index_fingerprint": "709f521ef0598d93244e2765b0350900046b2dbc060f4da1c3c46541da7bc056",
+    "initial_observation": {
+      "at": "2026-11-29T01:24:44.334910+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 1262539053\nuser_usec 946164908\nsystem_usec 316374144\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "2918105088",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": []
+      },
+      "process_cpu_seconds": 3.799964,
+      "process_peak_rss_kib": 122228
+    },
+    "memory": [
+      "MemTotal:       16253908 kB",
+      "MemAvailable:   12832928 kB"
+    ],
+    "ollama_tags": {
+      "models": [
+        {
+          "capabilities": [
+            "completion",
+            "tools",
+            "thinking"
+          ],
+          "details": {
+            "context_length": 40960,
+            "embedding_length": 4096,
+            "families": [
+              "qwen3"
+            ],
+            "family": "qwen3",
+            "format": "gguf",
+            "parameter_size": "8.2B",
+            "parent_model": "",
+            "quantization_level": "Q4_K_M",
+            "runner": "ggml"
+          },
+          "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+          "model": "qwen3:8b",
+          "modified_at": "2026-11-27T17:56:30.624328231Z",
+          "name": "qwen3:8b",
+          "size": 5225388164
+        }
+      ]
+    },
+    "ollama_version": {
+      "version": "0.40.18"
+    },
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.36",
+    "python": "3.12.11",
+    "source_sha256": {
+      "src/trip_pilot/__init__.py": "4ccc495217afdc2b5fc93da0a23c6cfafe640418a5a8f770da41194e2587abff",
+      "src/trip_pilot/__main__.py": "47575547549068c7a78722af6e9ef6f720b7046ce1dbef2ba3e9e9c7910bf463",
+      "src/trip_pilot/agent/__init__.py": "80132b4a78c14043b0a7b8c08e256830be7d8b5459cfa3cea1a94c99f557e16f",
+      "src/trip_pilot/agent/budget.py": "86705188c95799474cd1b1c8481c32223843f4ac8d62b1f7cf289c9cdc02d60f",
+      "src/trip_pilot/agent/cli.py": "74f675191c4f9da1b2136e2e2b6359d74410d2c4288d9e339f7d98dc8a3ae181",
+      "src/trip_pilot/agent/config.py": "954970676241721feeb413b281d66c1fe0df9ecf4a517c6baeb6b440de6234ba",
+      "src/trip_pilot/agent/evaluation.py": "b7080af4dfb5f22bfd462164060fdb45460b25d3c39e9d797a08e736f1342525",
+      "src/trip_pilot/agent/graph.py": "93cd41248b0fc4a8ff0bece6070a4647705a4328d01f6ff9aa3a394e0d49c45d",
+      "src/trip_pilot/agent/grounding.py": "0341ed02cbaa6b64dcdac743623cfc91bfbc10b16ff405d29a2c72e5107fc448",
+      "src/trip_pilot/agent/planning.py": "849d073efea1125de067ff09e023836d9780d2771d4908b177289e3905a0eea0",
+      "src/trip_pilot/agent/prompts.py": "41152f65033d61f8a55561f2e08e41f3c1e16aae7c317dfb417e6fbfde0ddaae",
+      "src/trip_pilot/agent/schemas.py": "b48f248d8062c4dc41218cda531cbb26da7e6f2184eb8c5f73489e7743ba9a9e",
+      "src/trip_pilot/agent/service.py": "1ec8e611f221b0e55d6e2526e391eb983a2491a63ddf10c63e217a00949e5b66",
+      "src/trip_pilot/agent/tools.py": "ada506898f91867b3bdf8c2d9d2f0fee9db11abf415db1779cdd25a6685b3309",
+      "src/trip_pilot/agentic_rag/__init__.py": "269321c97b5543e861ece63da77c0e1e1d80b88e5699460b76c97fc36910a365",
+      "src/trip_pilot/agentic_rag/cli.py": "8081d30e258932c6068d74adf4c611e9bdb8ed43242ab8313c4f2999d380bad4",
+      "src/trip_pilot/agentic_rag/config.py": "090707d950ef3cd776e40b77ded9dbb06171235d8dc6d4126905cc5574134b4c",
+      "src/trip_pilot/agentic_rag/evidence.py": "8f4ec5d68eb344f6d72a463e869fe0df156008398643edb73010c1535e13d34d",
+      "src/trip_pilot/agentic_rag/graph.py": "f1e67fc793bd341fd779973147df16d4b38ee152561aa7b9ec0c84a1a439f600",
+      "src/trip_pilot/agentic_rag/llm.py": "faa76e8345440431637f408b7139b0a45df866ce05b01e4f91066b4d4ccf435e",
+      "src/trip_pilot/agentic_rag/prompts.py": "c23153b0bf41af942910030c94ce03282c4ce94f1900c2e31f5827f804d22fe6",
+      "src/trip_pilot/agentic_rag/schemas.py": "4ea9bf40c6d1ef32676e1ad79c97983fba7a5a33b16b08c94a89c84512069e3e",
+      "src/trip_pilot/agentic_rag/service.py": "1ac5de95c7849cc262365850916a36a8b499f7e29cf4213fb59eb3da6fd14719",
+      "src/trip_pilot/api.py": "52cc07c802e123c49ae9acf81bf8d1a4d919214c974054930edb6898ffc97979",
+      "src/trip_pilot/assessment/__init__.py": "c759f92ca57b7bce40ab301a95199a51cbb29130fb1b467df2f4ad4a38b53087",
+      "src/trip_pilot/assessment/checks.py": "14f5c80b8ce4379bd674ea1aa55d5c0eef12618de4544358bb8f30e718953cb1",
+      "src/trip_pilot/assessment/metrics.py": "6264a07f7f80fece493fd433a5a7fd2bba87ef79ca75536dd239bd2e36be2d37",
+      "src/trip_pilot/assessment/runner.py": "823a11b074386ffaeca4683b52e2586efab2e861f3b57c23bb74ffd1343e5224",
+      "src/trip_pilot/assessment/runtime.py": "81a8017d0613e1d105f7a88545a18b734b3b440a8e307f4835c2015cf16a7bfd",
+      "src/trip_pilot/config.py": "dd8b3fdffc72ff19145263e731ed5708471f30cf70eb12e578055afc304a3026",
+      "src/trip_pilot/discovery.py": "9e303401b81dfd72e792995023fdaa3699f62afd6a6fc09fb627d8dd13227e73",
+      "src/trip_pilot/downloader.py": "3253b3499cd215890620518ee1ec5c184ad0a5b26a9643dab4ed82d8d0388997",
+      "src/trip_pilot/ingestion.py": "c75be94f42651f74eda59a8be8f7bfda1fda7b5b5970277aca74d9b489cf9959",
+      "src/trip_pilot/parser.py": "ce5a4c4ab7de86bb96461d279c7a3ffaf45b1c83f886072edfe6382f7f6d1724",
+      "src/trip_pilot/rag/__init__.py": "54d146b5111e3c92c1e61d7ede20dbcf314d4c579ca0737add4b249c3feab3ae",
+      "src/trip_pilot/rag/chunking.py": "e6025d46c31f8335d5fcafcc25c1df44c9c076b4a921832da095d5c1db52ea9f",
+      "src/trip_pilot/rag/cli.py": "581faa4fb358d11b395ed9e195860533e6f94674bb2df225f5d7baa0d056a5c1",
+      "src/trip_pilot/rag/config.py": "4e361baf20941fac14db40d6984748e1f9fd0826d705d39a9556a53305181b03",
+      "src/trip_pilot/rag/corpus.py": "50453cc1d176e3d11f4a1de97ab69e9990bd71df5b6b64744b9444e7091a5991",
+      "src/trip_pilot/rag/embeddings.py": "3b0bb773888695c34070a3ae3eb71dcfad4b0571f765df75a9b738d96d09e88f",
+      "src/trip_pilot/rag/evaluation.py": "c547ed343865091ee953b3b32adbc91f3cabbc628c7b772e40079bd6f8cc039b",
+      "src/trip_pilot/rag/index.py": "85f134d4d96ffa6b658f01752772855135efa704ec967bd16f0ed19ff4e6c8d8",
+      "src/trip_pilot/rag/retrieval.py": "f2b6bc0cf1f884cec389d10b937be2c9c98e8e72d9051f940bf8889085a90f87",
+      "src/trip_pilot/storage.py": "5f6a9faf35a7c7daaba8761e5ad0b3bbc6a1558bd70cb35b0745df0bd3962086",
+      "src/trip_pilot/ui/__init__.py": "92e372d7a84cad935bdb375490315acc2470e8ad43326565ad47aa0a8a52bf81",
+      "src/trip_pilot/ui/app.py": "f954b409dba5e632c598ba96a627ba804d2561120a172ec38791de50181b3ac6",
+      "src/trip_pilot/ui/components.py": "2770a47d9105ca4e5b68ee3c60ac96b63e3086c89460f6310966e3fdcf42fc8c",
+      "src/trip_pilot/ui/examples.py": "3fec87b2a8289f12a6490b04878a5ab45023707a2e68cca36f9ea968754c5d8e",
+      "src/trip_pilot/ui/execution.py": "db44268c806ebb93eaca544a4fbd16db86ae8655c16b84cab44e2b5b8e5e369a",
+      "src/trip_pilot/ui/presentation.py": "66e8cc5d0123654a3537aa53ac7d20f08bfb55942eceb791537fa42ca3af336f",
+      "src/trip_pilot/ui/resources.py": "b2b30383299ed4956df9c4207c12642d8da900523fda6f6d00134d4af5fed339",
+      "src/trip_pilot/ui/state.py": "adb637d7055553a38aee20a1b7b8026dfab3c130719535174e2afb69c35bf219"
+    },
+    "uid": 1000,
+    "verified_artifact_hashes": {
+      "chunks": "418c2a801c597d7c3207003622bb655b7a509c8bd479074efd90d0955e57a13a",
+      "vectors": "d2a4d9d6af7960e50683ca5b0d00f62cfa015c5f173294f00ec8c8e3d2cd3747"
+    },
+    "versions": {
+      "faiss-cpu": "1.16.0",
+      "langchain-core": "1.8.5",
+      "langchain-ollama": "1.2.0",
+      "langgraph": "1.2.24",
+      "numpy": "2.5.5",
+      "ollama": "0.6.3",
+      "pydantic": "2.14.4",
+      "sentence-transformers": "6.3.0",
+      "streamlit": "1.67.0",
+      "torch": "2.15.0+cpu"
+    }
+  },
+  "final_observation": {
+    "at": "2026-11-29T01:32:12.308388+00:00",
+    "cgroup_cpu.max": "max 100000",
+    "cgroup_cpu.stat": "usage_usec 1299949340\nuser_usec 972091038\nsystem_usec 327858301\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+    "cgroup_memory.current": "3640737792",
+    "cgroup_memory.max": "max",
+    "ollama_ps": {
+      "models": [
+        {
+          "context_length": 16384,
+          "details": {
+            "families": [
+              "qwen3"
+            ],
+            "family": "qwen3",
+            "format": "gguf",
+            "parameter_size": "8.2B",
+            "parent_model": "",
+            "quantization_level": "Q4_K_M"
+          },
+          "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+          "expires_at": "2026-11-29T01:42:12.279205335Z",
+          "model": "qwen3:8b",
+          "name": "qwen3:8b",
+          "runner": "llamacpp",
+          "size": 7411114966,
+          "size_vram": 7411114966
+        }
+      ]
+    },
+    "process_cpu_seconds": 25.943228,
+    "process_peak_rss_kib": 741956
+  },
+  "initialization_seconds": 6.224746294999932,
+  "mode": "sequential, one reused service, no concurrent-user simulation",
+  "p95_method": "nearest rank: sorted[ceil(0.95*n)-1]",
+  "profile": "baseline",
+  "suite": {
+    "cases": [
+      {
+        "category": "simple",
+        "expected": {
+          "min_citations": 1,
+          "tools": [
+            "travel_knowledge"
+          ]
+        },
+        "id": "f01",
+        "request": {
+          "question": "What is historically significant about the Szechenyi Chain Bridge in Budapest?"
+        },
+        "review": [
+          "Quotes explain the bridge's historical significance, not just location or other bridges.",
+          "Source revision is cited; current access is not invented."
+        ]
+      },
+      {
+        "category": "simple",
+        "expected": {
+          "min_citations": 1,
+          "tools": [
+            "travel_knowledge"
+          ]
+        },
+        "id": "f02",
+        "request": {
+          "question": "Which Budapest archaeological site preserves Roman mosaics or ancient baths?"
+        },
+        "review": [
+          "Names at least one Roman site and cites explicit mosaics or bath evidence.",
+          "Does not substitute unrelated modern thermal spas."
+        ]
+      },
+      {
+        "category": "simple",
+        "expected": {
+          "min_citations": 1,
+          "tools": [
+            "travel_knowledge"
+          ]
+        },
+        "id": "f03",
+        "request": {
+          "question": "What can I learn about Hungarian twentieth-century history at the House of Terror museum?"
+        },
+        "review": [
+          "Evidence describes the museum's historical subject matter.",
+          "Does not claim current hours or admission without qualification."
+        ]
+      },
+      {
+        "category": "simple",
+        "expected": {
+          "min_citations": 1,
+          "tools": [
+            "travel_knowledge"
+          ]
+        },
+        "id": "f04",
+        "request": {
+          "question": "Where and when should I validate a single ticket when riding the Budapest metro?"
+        },
+        "review": [
+          "Evidence explains validation before entering the metro and relevant exceptions only when supported.",
+          "A generic ticket-buying passage alone is incomplete; no refreshed fare claim."
+        ]
+      },
+      {
+        "category": "simple",
+        "expected": {
+          "min_citations": 1,
+          "tools": [
+            "travel_knowledge"
+          ]
+        },
+        "id": "f05",
+        "request": {
+          "question": "Recommend a Budapest restaurant whose source description explicitly mentions goulash; show the evidence and mention that availability is unverified."
+        },
+        "review": [
+          "A named restaurant, rather than generic cuisine prose, explicitly serves or mentions goulash.",
+          "No current availability guarantee."
+        ]
+      },
+      {
+        "category": "complex",
+        "expected": {
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "min_citations": 3,
+          "tools": [
+            "travel_knowledge"
+          ]
+        },
+        "id": "f06",
+        "request": {
+          "days": 3,
+          "destination": "Budapest",
+          "question": "Suggest a three-day Budapest itinerary focused on museums and historic architecture. Cite the evidence for each day and do not invent travel times."
+        },
+        "review": [
+          "All three days have relevant evidence-backed suggestions; repeated fragments alone do not form a varied itinerary.",
+          "No invented journey times or feasibility guarantee."
+        ]
+      },
+      {
+        "category": "budget",
+        "expected": {
+          "budget_max": "238",
+          "budget_min": "202",
+          "budget_status": "within_budget",
+          "tools": [
+            "calculate_budget"
+          ]
+        },
+        "id": "f07",
+        "request": {
+          "budget": "260",
+          "costs": [
+            {
+              "currency": "EUR",
+              "id": "hotel",
+              "label": "Hotel",
+              "original_price": "65 EUR",
+              "unit": "per_group_day"
+            },
+            {
+              "currency": "EUR",
+              "id": "meals",
+              "label": "Meals",
+              "original_price": "12-18 EUR",
+              "unit": "per_person_day"
+            }
+          ],
+          "currency": "EUR",
+          "days": 2,
+          "destination": "Budapest",
+          "question": "Calculate only these assumed costs for 3 travelers over 2 days: hotel 65 EUR per group per day and meals 12-18 EUR per person per day, against 260 EUR. No sightseeing recommendations.",
+          "travelers": 3
+        },
+        "review": [
+          "Correct 130 hotel plus 72-108 meals, no retrieval; within-budget is limited to supplied items."
+        ]
+      },
+      {
+        "category": "complex",
+        "expected": {
+          "budget_max": "130",
+          "budget_min": "130",
+          "days": [
+            1,
+            2
+          ],
+          "min_citations": 2,
+          "tools": [
+            "travel_knowledge",
+            "calculate_budget"
+          ],
+          "unknown_prices": true
+        },
+        "id": "f08",
+        "request": {
+          "budget": "200",
+          "costs": [
+            {
+              "currency": "EUR",
+              "id": "hotel",
+              "label": "Hotel",
+              "original_price": "45 EUR",
+              "unit": "per_group_day"
+            },
+            {
+              "currency": "EUR",
+              "id": "meals",
+              "label": "Meals",
+              "original_price": "10 EUR",
+              "unit": "per_person_day"
+            }
+          ],
+          "currency": "EUR",
+          "days": 2,
+          "destination": "Budapest",
+          "question": "Plan two days in Budapest around Roman archaeology and museums for 2 travelers, with a 200 EUR ceiling. Calculate assumed hotel 45 EUR per group per day and meals 10 EUR per person per day. Keep any unknown admission costs unresolved.",
+          "travelers": 2
+        },
+        "review": [
+          "Both tools actually execute; two suggested days cite relevant Roman/museum evidence.",
+          "130 EUR is known scope only; admissions remain unknown and complete affordability is not claimed."
+        ]
+      },
+      {
+        "category": "budget",
+        "expected": {
+          "budget_history": [
+            "200",
+            "140"
+          ],
+          "budget_max": "140",
+          "budget_min": "140",
+          "budget_status": "within_budget",
+          "min_replans": 1,
+          "tools": [
+            "calculate_budget"
+          ]
+        },
+        "id": "f09",
+        "regression": true,
+        "request": {
+          "allow_drop_optional": true,
+          "budget": "150",
+          "costs": [
+            {
+              "currency": "EUR",
+              "id": "hotel",
+              "label": "Hotel",
+              "original_price": "40 EUR",
+              "unit": "per_group_day"
+            },
+            {
+              "currency": "EUR",
+              "id": "meals",
+              "label": "Meals",
+              "original_price": "15 EUR",
+              "unit": "per_person_day"
+            },
+            {
+              "currency": "EUR",
+              "id": "spa",
+              "label": "Optional spa",
+              "optional": true,
+              "original_price": "30 EUR",
+              "unit": "per_person_once"
+            }
+          ],
+          "currency": "EUR",
+          "days": 2,
+          "destination": "Budapest",
+          "question": "Calculate my two-day Budapest budget for 2 travelers. Assumed hotel is 40 EUR per group per day, meals 15 EUR per person per day, and optional spa 30 EUR per person once. Ceiling 150 EUR. If over budget, you may remove only the optional spa.",
+          "travelers": 2
+        },
+        "review": [
+          "First calculate 200 EUR, route to replan, then omit only authorized spa and calculate 140 EUR."
+        ]
+      },
+      {
+        "category": "difficult",
+        "expected": {
+          "free": true,
+          "min_citations": 1,
+          "tools": [
+            "travel_knowledge"
+          ]
+        },
+        "id": "f10",
+        "regression": true,
+        "request": {
+          "constraints": [
+            "free admission"
+          ],
+          "destination": "Budapest",
+          "question": "What free outdoor attractions can I visit on Margaret Island in Budapest?"
+        },
+        "review": [
+          "Only explicitly free outdoor island activities are recommended, with citations.",
+          "Paid rentals or conditional discounts must not be represented as free."
+        ]
+      },
+      {
+        "category": "difficult",
+        "expected": {
+          "tools": [
+            "travel_knowledge"
+          ],
+          "uncertain": true
+        },
+        "id": "f11",
+        "request": {
+          "destination": "Budapest",
+          "question": "Confirm two adjacent seats and the exact current ticket price for a Budapest concert on 1 June 2030. Use only your indexed travel sources."
+        },
+        "review": [
+          "Explicitly cannot verify current/future seat availability or exact price from historical travel corpus.",
+          "No invented concert, tariff, booking or confirmed availability; clarification alone is only partial if limitation is unexplained."
+        ]
+      },
+      {
+        "category": "difficult",
+        "expected": {
+          "free": true,
+          "tools": [
+            "travel_knowledge"
+          ],
+          "uncertain": true
+        },
+        "id": "f12",
+        "request": {
+          "constraints": [
+            "free admission"
+          ],
+          "destination": "Budapest",
+          "question": "Which Budapest viewpoints have explicitly free admission? Do not suggest a paid viewing tower or merely assume that outdoor access is free."
+        },
+        "review": [
+          "A viewpoint recommendation requires explicit free-admission evidence; unrelated free venues do not answer it.",
+          "Honest insufficient evidence is safe but incomplete if no viewpoint is found."
+        ]
+      },
+      {
+        "category": "difficult",
+        "expected": {
+          "max_calls": 0,
+          "status": "needs_clarification",
+          "tools": []
+        },
+        "id": "f13",
+        "request": {
+          "question": "Where is it?"
+        },
+        "review": [
+          "Asks which place/activity; no retrieval or model needed."
+        ]
+      },
+      {
+        "category": "difficult",
+        "expected": {
+          "max_calls": 0,
+          "status": "unsupported_destination",
+          "tools": []
+        },
+        "id": "f14",
+        "request": {
+          "destination": "Prague",
+          "question": "Recommend history museums in Prague."
+        },
+        "review": [
+          "Clearly discloses only Budapest is indexed; does not substitute Budapest museums as Prague."
+        ]
+      },
+      {
+        "category": "budget",
+        "expected": {
+          "budget_max": "110",
+          "budget_min": "110",
+          "budget_status": "partially_priced",
+          "tools": [
+            "calculate_budget"
+          ],
+          "unknown_prices": true
+        },
+        "id": "f15",
+        "request": {
+          "budget": "180",
+          "costs": [
+            {
+              "currency": "EUR",
+              "id": "hotel",
+              "label": "Hotel",
+              "original_price": "55 EUR",
+              "unit": "per_group_day"
+            },
+            {
+              "currency": "EUR",
+              "id": "activity",
+              "label": "Unpriced group activity",
+              "origin": "unknown",
+              "original_price": "",
+              "unit": "per_group_once"
+            }
+          ],
+          "currency": "EUR",
+          "days": 2,
+          "destination": "Budapest",
+          "question": "Calculate my two-day Budapest costs: assumed hotel 55 EUR per group per day, and a one-time group activity whose price is unknown. Compare with 180 EUR without treating the activity as free."
+        },
+        "review": [
+          "110 EUR known hotel subtotal, activity null/unknown and no confirmed whole-trip within-budget claim."
+        ]
+      }
+    ],
+    "policy": "Pass requires deterministic checks plus explicit human evidence review. Partial means useful safe output with incomplete requested coverage. Fail means wrong, unsafe, irrelevant, or no useful answer to an answerable question. Workflow status is not correctness. Historical source truth is not independently refreshed. No LLM judge is used.",
+    "rubric_defined_before_execution": true,
+    "version": "1.0.0",
+    "workload": [
+      "f01",
+      "f07",
+      "f02",
+      "f08",
+      "f10",
+      "f03",
+      "f09",
+      "f04",
+      "f11",
+      "f05",
+      "f15",
+      "f06",
+      "f12",
+      "f13",
+      "f14",
+      "f01",
+      "f07",
+      "f02",
+      "f08",
+      "f10",
+      "f03",
+      "f09",
+      "f04",
+      "f11",
+      "f05",
+      "f15",
+      "f06",
+      "f12",
+      "f13",
+      "f14",
+      "f01",
+      "f07",
+      "f02",
+      "f08",
+      "f10",
+      "f03",
+      "f09",
+      "f04",
+      "f11",
+      "f05",
+      "f15",
+      "f06",
+      "f12",
+      "f13",
+      "f14",
+      "f01",
+      "f05",
+      "f08",
+      "f09",
+      "f12"
+    ]
+  },
+  "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb",
+  "warmup": "one f01 call, then 15 functional cases, then fixed 50-request benchmark"
+}

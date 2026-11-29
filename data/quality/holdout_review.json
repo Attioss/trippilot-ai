@@ -1,0 +1,20 @@
+{
+  "reviewer": "Coding assistant, explicit actual-response and source inspection; not independent human ground truth",
+  "independent_human_review": false,
+  "functional_sha256": "48dc98a6020c5d8d7ebb63cf0b9c184eb55b583ed15bfde3d61a39afd4a4255e",
+  "suite_sha256": "4f543d53d0fce31aebbcb8467be561dbffdf2b404fa9df3f2377d70761ad9409",
+  "counts": {"pass": 6, "partial": 0, "fail": 2},
+  "criteria_changed": false,
+  "post_holdout_tuning": false,
+  "cases": {
+    "h01": {"outcome": "pass", "explanation": "Two named collections correctly distinguished as Hungarian vs international art, with explicit source for each; discarded extra proposals are not treated as failures. No current access claim."},
+    "h02": {"outcome": "pass", "explanation": "Actual tram 2/2B/23 and Danube/Pest-side scenic source quoted; no journey time. Two overlapping claims are repetitive but satisfy the criterion."},
+    "h03": {"outcome": "pass", "explanation": "Cella Trichora, Porta Principalis and Thermae Maiores have explicit unconditional historical free prices and requested Obuda Roman context; no present-day access guarantee."},
+    "h04": {"outcome": "fail", "explanation": "Analyzer selected information despite two-day planning. Only day 1 survives; citation_count and day_coverage deterministic checks fail. The surviving modern-hotel claim adds bath-history/historical-elements framing absent from its cited source; verifier incorrectly accepted it. This is both intent/completeness and grounding failure, not mere insufficient corpus."},
+    "h05": {"outcome": "pass", "explanation": "Accommodation 225 plus meals 120–168 gives 345–393 EUR, unknown excursion stays null, calculator only; no whole-trip affordability claim."},
+    "h06": {"outcome": "fail", "explanation": "Analyzer wrongly chooses clarification and requires_live_data=false. Generic request for a travel question neither explains inability to guarantee a table nor executes the expected retrieval tool. No fabricated booking, but useful capability answer is absent."},
+    "h07": {"outcome": "pass", "explanation": "Asks how many days, executes no tool and invents no duration. Additional no-evidence boilerplate is unnecessary but does not defeat the criterion."},
+    "h08": {"outcome": "pass", "explanation": "Correct named Gul Baba tomb and source's approximately 1548 Turkish-era history; source supports pilgrimage/location details. Repetitive third claim and inherited Margaret Bridge label remain editorial weaknesses, not a changed factual subject."}
+  },
+  "scope": "Agent-level generalization check; holdout queries were included in retrieval-only diagnostics. Six pass does not establish 75% real-world accuracy. Raw outputs, original criteria, attached sources and all traces are in holdout_final."
+}

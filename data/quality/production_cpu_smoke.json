@@ -1,0 +1,502 @@
+{
+  "method": "Real local CPU inference, typed budget-only request",
+  "initialization_seconds": 10.690033227998356,
+  "agent_output": {
+    "deferred_subtasks": [],
+    "request": {
+      "question": "Calculate only these assumed costs for 3 travelers over 2 days: hotel 65 EUR per group per day and meals 12-18 EUR per person per day, against 260 EUR. No sightseeing recommendations.",
+      "destination": "Budapest",
+      "travelers": 3,
+      "days": 2,
+      "currency": "EUR",
+      "budget": "260",
+      "costs": [
+        {
+          "id": "hotel",
+          "label": "Hotel",
+          "original_price": "65 EUR",
+          "currency": "EUR",
+          "unit": "per_group_day"
+        },
+        {
+          "id": "meals",
+          "label": "Meals",
+          "original_price": "12-18 EUR",
+          "currency": "EUR",
+          "unit": "per_person_day"
+        }
+      ]
+    },
+    "analysis": {
+      "intent": "budget",
+      "requires_live_data": false,
+      "destination": "Budapest",
+      "days": 2,
+      "dates": null,
+      "travelers": 3,
+      "budget": "260",
+      "currency": "EUR",
+      "preferences": [],
+      "constraints": [],
+      "clarification": null,
+      "clarification_field": null,
+      "costs": [
+        {
+          "id": "hotel",
+          "statement": "hotel 65 EUR per group per day",
+          "price": "65",
+          "currency": "EUR",
+          "unit": "per_group_day",
+          "optional": false
+        },
+        {
+          "id": "meals",
+          "statement": "meals 12-18 EUR per person per day",
+          "price": "12-18",
+          "currency": "EUR",
+          "unit": "per_person_day",
+          "optional": false
+        }
+      ],
+      "itinerary": false,
+      "needs_knowledge": false,
+      "needs_budget": true
+    },
+    "original_request": "Calculate only these assumed costs for 3 travelers over 2 days: hotel 65 EUR per group per day and meals 12-18 EUR per person per day, against 260 EUR. No sightseeing recommendations.",
+    "destination": "Budapest",
+    "details": {
+      "days": 2,
+      "travelers": 3,
+      "budget": "260",
+      "currency": "EUR",
+      "dates": null,
+      "preferences": [],
+      "itinerary": false,
+      "allow_drop_optional": false
+    },
+    "constraints": [],
+    "assumptions": [],
+    "plan": {
+      "tasks": [
+        {
+          "id": "budget_1",
+          "tool": "calculate_budget",
+          "query": "",
+          "cost_ids": [
+            "hotel",
+            "meals"
+          ],
+          "depends_on": []
+        }
+      ],
+      "omitted_optional_ids": []
+    },
+    "plans": [
+      {
+        "tasks": [
+          {
+            "id": "budget_1",
+            "tool": "calculate_budget",
+            "query": "",
+            "cost_ids": [
+              "hotel",
+              "meals"
+            ],
+            "depends_on": []
+          }
+        ],
+        "omitted_optional_ids": []
+      }
+    ],
+    "pending": [],
+    "completed": [
+      {
+        "task_id": "budget_1",
+        "tool": "calculate_budget",
+        "success": true,
+        "replan_count": 0
+      }
+    ],
+    "tool_results": [
+      {
+        "task": {
+          "id": "budget_1",
+          "tool": "calculate_budget",
+          "query": "",
+          "cost_ids": [
+            "hotel",
+            "meals"
+          ],
+          "depends_on": []
+        },
+        "replan_count": 0,
+        "success": true,
+        "input": {
+          "items": [
+            {
+              "id": "hotel",
+              "label": "Hotel",
+              "original_price": "65 EUR",
+              "currency": "EUR",
+              "unit": "per_group_day",
+              "quantity": 1,
+              "optional": false,
+              "origin": "user",
+              "source_refs": [],
+              "assumptions": []
+            },
+            {
+              "id": "meals",
+              "label": "Meals",
+              "original_price": "12-18 EUR",
+              "currency": "EUR",
+              "unit": "per_person_day",
+              "quantity": 1,
+              "optional": false,
+              "origin": "user",
+              "source_refs": [],
+              "assumptions": []
+            }
+          ],
+          "travelers": 3,
+          "days": 2,
+          "budget": "260",
+          "currency": "EUR",
+          "exchange_rates": []
+        },
+        "output": {
+          "status": "within_budget",
+          "currency": "EUR",
+          "itemized": [
+            {
+              "id": "hotel",
+              "label": "Hotel",
+              "original_price": "65 EUR",
+              "currency": "EUR",
+              "unit": "per_group_day",
+              "quantity": 1,
+              "optional": false,
+              "origin": "user",
+              "source_refs": [],
+              "assumptions": [],
+              "multiplier": 2,
+              "exchange_rate": "1",
+              "total_min": "130",
+              "total_max": "130",
+              "unknown_reason": null
+            },
+            {
+              "id": "meals",
+              "label": "Meals",
+              "original_price": "12-18 EUR",
+              "currency": "EUR",
+              "unit": "per_person_day",
+              "quantity": 1,
+              "optional": false,
+              "origin": "user",
+              "source_refs": [],
+              "assumptions": [],
+              "multiplier": 6,
+              "exchange_rate": "1",
+              "total_min": "72",
+              "total_max": "108",
+              "unknown_reason": null
+            }
+          ],
+          "known_subtotal_min": "202",
+          "known_subtotal_max": "238",
+          "unknown_costs": [],
+          "errors": [],
+          "budget": "260",
+          "coverage": "Enumerated items only; unknown and unlisted costs are excluded from the known subtotal.",
+          "assumptions": [
+            "User prices are supplied assumptions, not independently verified current offers.",
+            "Wikivoyage prices are historical source claims, never verified current prices.",
+            "Ranges are propagated without rounding; currency conversion uses only supplied direct rates."
+          ],
+          "exchange_rates": []
+        },
+        "duration_seconds": 0.00037145699752727523
+      }
+    ],
+    "evidence": [],
+    "validation": [
+      {
+        "replan_count": 0,
+        "issues": [],
+        "budget_status": "within_budget",
+        "evidence_ids": [],
+        "decision": "respond",
+        "retry_exhausted": false,
+        "termination_reason": null
+      }
+    ],
+    "replan_count": 0,
+    "llm_calls": 2,
+    "llm_events": [
+      {
+        "node": "analyze_request",
+        "prompt_version": "2.2.0",
+        "prompt_sha256": "9e10a5473676295f769de257f0e609564bafbf422b7c47f7941dfb5983d08bbc",
+        "metrics": {
+          "model": "qwen3:8b",
+          "total_duration": 79933230197,
+          "load_duration": 9328958624,
+          "prompt_eval_count": 1100,
+          "eval_count": 209,
+          "prompt_eval_duration": 17018015000,
+          "eval_duration": 53573461000,
+          "done_reason": "stop"
+        },
+        "decision": {
+          "intent": "budget",
+          "requires_live_data": false,
+          "destination": "Budapest",
+          "days": 2,
+          "dates": null,
+          "travelers": 3,
+          "budget": "260",
+          "currency": "EUR",
+          "preferences": [],
+          "constraints": [],
+          "clarification": null,
+          "clarification_field": null,
+          "costs": [
+            {
+              "id": "hotel",
+              "statement": "hotel 65 EUR per group per day",
+              "price": "65",
+              "currency": "EUR",
+              "unit": "per_group_day",
+              "optional": false
+            },
+            {
+              "id": "meals",
+              "statement": "meals 12-18 EUR per person per day",
+              "price": "12-18",
+              "currency": "EUR",
+              "unit": "per_person_day",
+              "optional": false
+            }
+          ],
+          "itinerary": false,
+          "needs_knowledge": false,
+          "needs_budget": true
+        },
+        "duration_seconds": 79.94977875999757
+      },
+      {
+        "node": "plan_subtasks",
+        "prompt_version": "2.2.0",
+        "prompt_sha256": "e0bce3be1e8e7d5520b16eb74b979c988b5dea8317330d930a60dacf8396e8a3",
+        "metrics": {
+          "model": "qwen3:8b",
+          "total_duration": 32092951505,
+          "load_duration": 1199005,
+          "prompt_eval_count": 990,
+          "eval_count": 62,
+          "prompt_eval_duration": 16741683000,
+          "eval_duration": 15232788000,
+          "done_reason": "stop"
+        },
+        "decision": {
+          "tasks": [
+            {
+              "id": "budget_1",
+              "tool": "calculate_budget",
+              "query": "",
+              "cost_ids": [
+                "hotel",
+                "meals"
+              ],
+              "depends_on": []
+            }
+          ],
+          "omitted_optional_ids": []
+        },
+        "duration_seconds": 32.10182308700314
+      }
+    ],
+    "trace": [
+      {
+        "order": 1,
+        "node": "analyze_request",
+        "route": "plan_subtasks",
+        "duration_seconds": 79.95016313600354,
+        "replan_count": 0,
+        "details": {}
+      },
+      {
+        "order": 2,
+        "node": "plan_subtasks",
+        "route": "execute_tools",
+        "duration_seconds": 32.10185546599678,
+        "replan_count": 0,
+        "details": {
+          "task_ids": [
+            "budget_1"
+          ]
+        }
+      },
+      {
+        "order": 3,
+        "node": "execute_tools",
+        "route": "validate_results",
+        "duration_seconds": 0.00037778700061608106,
+        "replan_count": 0,
+        "details": {
+          "task_id": "budget_1",
+          "tool": "calculate_budget",
+          "success": true,
+          "cached": false,
+          "early_termination": false,
+          "deferred_task_ids": []
+        }
+      },
+      {
+        "order": 4,
+        "node": "validate_results",
+        "route": "generate_response",
+        "duration_seconds": 9.435003448743373e-06,
+        "replan_count": 0,
+        "details": {
+          "replan_count": 0,
+          "issues": [],
+          "budget_status": "within_budget",
+          "evidence_ids": [],
+          "decision": "respond",
+          "retry_exhausted": false,
+          "termination_reason": null
+        }
+      },
+      {
+        "order": 5,
+        "node": "generate_response",
+        "route": "end",
+        "duration_seconds": 1.3254000805318356e-05,
+        "replan_count": 0,
+        "details": {
+          "evidence_ids": []
+        }
+      }
+    ],
+    "errors": [],
+    "status": "completed",
+    "final_answer": "Budget status: within_budget. Known subtotal: 202–238 EUR.\n\n- Hotel: 130–130 EUR; original price: 65 EUR.\n\n- Meals: 72–108 EUR; original price: 12-18 EUR.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.",
+    "response": {
+      "citations": [],
+      "budget": {
+        "status": "within_budget",
+        "currency": "EUR",
+        "itemized": [
+          {
+            "id": "hotel",
+            "label": "Hotel",
+            "original_price": "65 EUR",
+            "currency": "EUR",
+            "unit": "per_group_day",
+            "quantity": 1,
+            "optional": false,
+            "origin": "user",
+            "source_refs": [],
+            "assumptions": [],
+            "multiplier": 2,
+            "exchange_rate": "1",
+            "total_min": "130",
+            "total_max": "130",
+            "unknown_reason": null
+          },
+          {
+            "id": "meals",
+            "label": "Meals",
+            "original_price": "12-18 EUR",
+            "currency": "EUR",
+            "unit": "per_person_day",
+            "quantity": 1,
+            "optional": false,
+            "origin": "user",
+            "source_refs": [],
+            "assumptions": [],
+            "multiplier": 6,
+            "exchange_rate": "1",
+            "total_min": "72",
+            "total_max": "108",
+            "unknown_reason": null
+          }
+        ],
+        "known_subtotal_min": "202",
+        "known_subtotal_max": "238",
+        "unknown_costs": [],
+        "errors": [],
+        "budget": "260",
+        "coverage": "Enumerated items only; unknown and unlisted costs are excluded from the known subtotal.",
+        "assumptions": [
+          "User prices are supplied assumptions, not independently verified current offers.",
+          "Wikivoyage prices are historical source claims, never verified current prices.",
+          "Ranges are propagated without rounding; currency conversion uses only supplied direct rates."
+        ],
+        "exchange_rates": []
+      }
+    },
+    "duration_seconds": 112.05970118800178,
+    "execution_limits": {
+      "max_llm_calls": 16,
+      "used": 2,
+      "blocked_decisions": [],
+      "response_reservation": 1
+    }
+  },
+  "ollama_residency": {
+    "models": [
+      {
+        "name": "qwen3:8b",
+        "model": "qwen3:8b",
+        "size": 7904417546,
+        "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "8.2B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-29T12:13:00.021605611Z",
+        "size_vram": 0,
+        "context_length": 16384,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "ollama_tags": {
+    "models": [
+      {
+        "name": "qwen3:8b",
+        "model": "qwen3:8b",
+        "modified_at": "2026-11-29T06:42:25.872902084Z",
+        "size": 5225388164,
+        "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "8.2B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 40960,
+          "embedding_length": 4096,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ]
+      }
+    ]
+  }
+}

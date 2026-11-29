@@ -1,0 +1,4053 @@
+{
+  "destination": "Budapest",
+  "language": "en",
+  "listings": [
+    {
+      "fields": {
+        "lat": "47.46561",
+        "long": "19.12643",
+        "name": "Határ út",
+        "type": "go",
+        "wikidata": "Q2635030"
+      },
+      "kind": "marker",
+      "price": null,
+      "raw_fields": {
+        "lat": "47.46561",
+        "long": "19.12643",
+        "name": "Határ út",
+        "type": "go",
+        "wikidata": "Q2635030"
+      },
+      "section_path": [
+        "Get in"
+      ],
+      "source_wikitext": "{{marker | type=go | name=Határ út | lat=47.46561 | long=19.12643 | wikidata=Q2635030}}"
+    },
+    {
+      "fields": {
+        "lat": "47.4402",
+        "long": "19.1857",
+        "name": "Szarvas csárda tér",
+        "type": "go"
+      },
+      "kind": "marker",
+      "price": null,
+      "raw_fields": {
+        "lat": "47.4402",
+        "long": "19.1857",
+        "name": "Szarvas csárda tér",
+        "type": "go"
+      },
+      "section_path": [
+        "Get in"
+      ],
+      "source_wikitext": "{{marker | type=go | name=Szarvas csárda tér | lat=47.4402 | long=19.1857}}"
+    },
+    {
+      "fields": {
+        "lat": "47.4548",
+        "long": "19.1829",
+        "name": "Pestszentlőrinc Train Station",
+        "type": "go",
+        "wikidata": "Q18005416"
+      },
+      "kind": "marker",
+      "price": null,
+      "raw_fields": {
+        "lat": "47.4548",
+        "long": "19.1829",
+        "name": "Pestszentlőrinc Train Station",
+        "type": "go",
+        "wikidata": "Q18005416"
+      },
+      "section_path": [
+        "Get in"
+      ],
+      "source_wikitext": "{{marker | type=go | name=Pestszentlőrinc Train Station | lat=47.4548 | long=19.1829 | wikidata=Q18005416}}"
+    },
+    {
+      "fields": {
+        "lat": "47.4027",
+        "long": "19.1880",
+        "name": "Pestszentimre Train Station",
+        "type": "go",
+        "wikidata": "Q18005412"
+      },
+      "kind": "marker",
+      "price": null,
+      "raw_fields": {
+        "lat": "47.4027",
+        "long": "19.1880",
+        "name": "Pestszentimre Train Station",
+        "type": "go",
+        "wikidata": "Q18005412"
+      },
+      "section_path": [
+        "Get in"
+      ],
+      "source_wikitext": "{{marker | type=go | name=Pestszentimre Train Station | lat=47.4027 | long=19.1880 | wikidata=Q18005412}}"
+    },
+    {
+      "fields": {
+        "lat": "47.4039",
+        "long": "19.1861",
+        "name": "Pestszentimre vasútállomás",
+        "type": "go"
+      },
+      "kind": "marker",
+      "price": null,
+      "raw_fields": {
+        "lat": "47.4039",
+        "long": "19.1861",
+        "name": "Pestszentimre vasútállomás",
+        "type": "go"
+      },
+      "section_path": [
+        "Get in"
+      ],
+      "source_wikitext": "{{marker | type=go | name=Pestszentimre vasútállomás | lat=47.4039 | long=19.1861}}"
+    },
+    {
+      "fields": {
+        "lat": "47.4387",
+        "long": "19.0935",
+        "name": "Pesterzsébet felső",
+        "type": "go",
+        "wikidata": "Q25834674"
+      },
+      "kind": "marker",
+      "price": null,
+      "raw_fields": {
+        "lat": "47.4387",
+        "long": "19.0935",
+        "name": "Pesterzsébet felső",
+        "type": "go",
+        "wikidata": "Q25834674"
+      },
+      "section_path": [
+        "Get in"
+      ],
+      "source_wikitext": "{{marker | type=go | name=Pesterzsébet felső | lat=47.4387 | long=19.0935 | wikidata=Q25834674}}"
+    },
+    {
+      "fields": {
+        "lat": "47.43943",
+        "long": "19.10556",
+        "name": "Kossuth Lajos utca",
+        "type": "go"
+      },
+      "kind": "marker",
+      "price": null,
+      "raw_fields": {
+        "lat": "47.43943",
+        "long": "19.10556",
+        "name": "Kossuth Lajos utca",
+        "type": "go"
+      },
+      "section_path": [
+        "Get in"
+      ],
+      "source_wikitext": "{{marker | type=go | name=Kossuth Lajos utca | lat=47.43943 | long=19.10556}}"
+    },
+    {
+      "fields": {
+        "lat": "47.4328",
+        "long": "19.0980",
+        "name": "Pesterzsébet Train Station",
+        "type": "go",
+        "wikidata": "Q18005409"
+      },
+      "kind": "marker",
+      "price": null,
+      "raw_fields": {
+        "lat": "47.4328",
+        "long": "19.0980",
+        "name": "Pesterzsébet Train Station",
+        "type": "go",
+        "wikidata": "Q18005409"
+      },
+      "section_path": [
+        "Get in"
+      ],
+      "source_wikitext": "{{marker | type=go | name=Pesterzsébet Train Station | lat=47.4328 | long=19.0980 | wikidata=Q18005409}}"
+    },
+    {
+      "fields": {
+        "lat": "47.4377",
+        "long": "19.1012",
+        "name": "Pesterzsébet, városközpont",
+        "type": "go"
+      },
+      "kind": "marker",
+      "price": null,
+      "raw_fields": {
+        "lat": "47.4377",
+        "long": "19.1012",
+        "name": "Pesterzsébet, városközpont",
+        "type": "go"
+      },
+      "section_path": [
+        "Get in"
+      ],
+      "source_wikitext": "{{marker | type=go | name=Pesterzsébet, városközpont | lat=47.4377 | long=19.1012}}"
+    },
+    {
+      "fields": {
+        "lat": "47.39931",
+        "long": "19.11482",
+        "name": "Soroksár, Hősök tere",
+        "type": "go",
+        "wikidata": "Q25834701"
+      },
+      "kind": "marker",
+      "price": null,
+      "raw_fields": {
+        "lat": "47.39931",
+        "long": "19.11482",
+        "name": "Soroksár, Hősök tere",
+        "type": "go",
+        "wikidata": "Q25834701"
+      },
+      "section_path": [
+        "Get in"
+      ],
+      "source_wikitext": "{{marker | type=go | name=Soroksár, Hősök tere | lat=47.39931 | long=19.11482 | wikidata=Q25834701}}"
+    },
+    {
+      "fields": {
+        "lat": "47.40236",
+        "long": "19.12311",
+        "name": "Soroksár Train Station",
+        "type": "go",
+        "wikidata": "Q18005425"
+      },
+      "kind": "marker",
+      "price": null,
+      "raw_fields": {
+        "lat": "47.40236",
+        "long": "19.12311",
+        "name": "Soroksár Train Station",
+        "type": "go",
+        "wikidata": "Q18005425"
+      },
+      "section_path": [
+        "Get in"
+      ],
+      "source_wikitext": "{{marker | type=go | name=Soroksár Train Station | lat=47.40236 | long=19.12311 | wikidata=Q18005425}}"
+    },
+    {
+      "fields": {
+        "lat": "47.39929",
+        "long": "19.11454",
+        "name": "Soroksár, Hősök tere",
+        "type": "go"
+      },
+      "kind": "marker",
+      "price": null,
+      "raw_fields": {
+        "lat": "47.39929",
+        "long": "19.11454",
+        "name": "Soroksár, Hősök tere",
+        "type": "go"
+      },
+      "section_path": [
+        "Get in"
+      ],
+      "source_wikitext": "{{marker | type=go | name=Soroksár, Hősök tere | lat=47.39929 | long=19.11454}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Túri István út",
+        "alt": "Soroksári Botanikus Kert",
+        "content": "",
+        "directions": "Kertészeti Egyetem 166",
+        "email": "botkert@kertk.szie.hu",
+        "hours": "Mar 24–Nov 23 Mon–Fri 08:00–16:00, Sat 09:00–16:00; Nov 24–Mar 23 Mon–Fri 08:00–16:00",
+        "lastedit": "2019-02-10",
+        "lat": "47.3989",
+        "long": "19.1495",
+        "name": "Botanical Garden of Soroksár",
+        "phone": "+36 1 287-2432",
+        "price": "Adult: 500 Ft; senior, student: 300 Ft",
+        "tollfree": "",
+        "url": "http://sorbotkert.hu/",
+        "wikidata": "Q848413",
+        "wikipedia": ""
+      },
+      "kind": "see",
+      "price": "Adult: 500 Ft; senior, student: 300 Ft",
+      "raw_fields": {
+        "address": "XXIII, Túri István út",
+        "alt": "Soroksári Botanikus Kert",
+        "content": "",
+        "directions": "{{station|Kertészeti Egyetem|166}}",
+        "email": "botkert@kertk.szie.hu",
+        "hours": "Mar 24–Nov 23 Mon–Fri 08:00–16:00, Sat 09:00–16:00; Nov 24–Mar 23 Mon–Fri 08:00–16:00",
+        "lastedit": "2019-02-10",
+        "lat": "47.3989",
+        "long": "19.1495",
+        "name": "Botanical Garden of Soroksár",
+        "phone": "+36 1 287-2432",
+        "price": "Adult: 500&nbsp;Ft; senior, student: 300&nbsp;Ft",
+        "tollfree": "",
+        "url": "http://sorbotkert.hu/",
+        "wikidata": "Q848413",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see\n| name=Botanical Garden of Soroksár | alt=Soroksári Botanikus Kert | url=http://sorbotkert.hu/ | email=botkert@kertk.szie.hu\n| address=XXIII, Túri István út | lat=47.3989 | long=19.1495 | directions={{station|Kertészeti Egyetem|166}}\n| phone=+36 1 287-2432 | tollfree=\n| hours=Mar 24–Nov 23 Mon–Fri 08:00–16:00, Sat 09:00–16:00; Nov 24–Mar 23 Mon–Fri 08:00–16:00 | price=Adult: 500&nbsp;Ft; senior, student: 300&nbsp;Ft\n| wikipedia= | wikidata=Q848413\n| lastedit=2019-02-10\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Hősök tere 13",
+        "alt": "",
+        "content": "Art gallery.",
+        "directions": "Soroksár, Hősök tere H6",
+        "email": "iroda@galeria13.hu",
+        "hours": "Thu Fri 14:00–18:00",
+        "image": "Listed building, 13 Hősök Square, 2017 Soroksár.jpg",
+        "lastedit": "2019-02-10",
+        "lat": "47.39962",
+        "long": "19.11591",
+        "name": "Galéria '13",
+        "phone": "+36 1 287-3057",
+        "price": "",
+        "tollfree": "",
+        "url": "https://galeria13.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Hősök tere 13",
+        "alt": "",
+        "content": "Art gallery.",
+        "directions": "{{station|Soroksár, Hősök tere|H6}}",
+        "email": "iroda@galeria13.hu",
+        "hours": "Thu Fri 14:00–18:00",
+        "image": "Listed building, 13 Hősök Square, 2017 Soroksár.jpg",
+        "lastedit": "2019-02-10",
+        "lat": "47.39962",
+        "long": "19.11591",
+        "name": "Galéria '13",
+        "phone": "+36 1 287-3057",
+        "price": "",
+        "tollfree": "",
+        "url": "https://galeria13.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see | image=Listed building, 13 Hősök Square, 2017 Soroksár.jpg\n| name=Galéria '13 | alt= | url=https://galeria13.hu/ | email=iroda@galeria13.hu\n| address=XXIII, Hősök tere 13 | lat=47.39962 | long=19.11591 | directions={{station|Soroksár, Hősök tere|H6}}\n| phone=+36 1 287-3057 | tollfree=\n| hours=Thu Fri 14:00–18:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-02-10\n| content=Art gallery.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Szitás utca 105",
+        "alt": "Soroksári Helytörténeti Gyűjtemény",
+        "content": "Exhibition about the history of lifestyle and industry, wildlife of South Pest, agricultural tools.",
+        "directions": "Soroksár, Hősök tere H6",
+        "email": "iroda@galeria13.hu",
+        "hours": "Only by appointment",
+        "lastedit": "2019-02-10",
+        "lat": "47.40052",
+        "long": "19.1182",
+        "name": "Local History Museum of Soroksár",
+        "phone": "+36 1 287-3057",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.galeria13.hu/muzeum.html December 2020"
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Szitás utca 105",
+        "alt": "Soroksári Helytörténeti Gyűjtemény",
+        "content": "Exhibition about the history of lifestyle and industry, wildlife of South Pest, agricultural tools.",
+        "directions": "{{station|Soroksár, Hősök tere|H6}}",
+        "email": "iroda@galeria13.hu",
+        "hours": "Only by appointment",
+        "lastedit": "2019-02-10",
+        "lat": "47.40052",
+        "long": "19.1182",
+        "name": "Local History Museum of Soroksár",
+        "phone": "+36 1 287-3057",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.galeria13.hu/muzeum.html {{dead link|December 2020}}"
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see | name=Local History Museum of Soroksár | alt=Soroksári Helytörténeti Gyűjtemény | url=https://www.galeria13.hu/muzeum.html {{dead link|December 2020}} | email=iroda@galeria13.hu | address=XXIII, Szitás utca 105 | lat=47.40052 | long=19.1182 | directions={{station|Soroksár, Hősök tere|H6}} | phone=+36 1 287-3057 | tollfree= | hours=Only by appointment | price= | lastedit=2019-02-10 | content=Exhibition about the history of lifestyle and industry, wildlife of South Pest, agricultural tools.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Hősök tere",
+        "alt": "Nagyboldogasszony római katolikus templom",
+        "content": "",
+        "directions": "Soroksár, Hősök tere H6",
+        "email": "",
+        "hours": "",
+        "lastedit": "2019-02-10",
+        "lat": "47.39951",
+        "long": "19.11706",
+        "name": "Our Lady Roman Catholic Church",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "Q12354116",
+        "wikipedia": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Hősök tere",
+        "alt": "Nagyboldogasszony római katolikus templom",
+        "content": "",
+        "directions": "{{station|Soroksár, Hősök tere|H6}}",
+        "email": "",
+        "hours": "",
+        "lastedit": "2019-02-10",
+        "lat": "47.39951",
+        "long": "19.11706",
+        "name": "Our Lady Roman Catholic Church",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "Q12354116",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see\n| name=Our Lady Roman Catholic Church | alt=Nagyboldogasszony római katolikus templom | url= | email=\n| address=XXIII, Hősök tere | lat=47.39951 | long=19.11706 | directions={{station|Soroksár, Hősök tere|H6}}\n| phone= | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=Q12354116\n| lastedit=2019-02-10\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Szikes utca 6",
+        "alt": "Soroksári Sváb Tájház",
+        "content": "Exhibition about the lifestyle of Swabian people.",
+        "directions": "Soroksár, Hősök tere H6",
+        "email": "snno@ph.soroksar.hu",
+        "hours": "Wed 14:00–18:00, Sun 10:00–12:00",
+        "lastedit": "2019-02-10",
+        "lat": "47.39902",
+        "long": "19.11791",
+        "name": "Swabian Heritage Museum of Soroksár",
+        "phone": "+36 30 606-2514",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.facebook.com/SoroksariNemetNemzetisegiTajhaz/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "see",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Szikes utca 6",
+        "alt": "Soroksári Sváb Tájház",
+        "content": "Exhibition about the lifestyle of Swabian people.",
+        "directions": "{{station|Soroksár, Hősök tere|H6}}",
+        "email": "snno@ph.soroksar.hu",
+        "hours": "Wed 14:00–18:00, Sun 10:00–12:00",
+        "lastedit": "2019-02-10",
+        "lat": "47.39902",
+        "long": "19.11791",
+        "name": "Swabian Heritage Museum of Soroksár",
+        "phone": "+36 30 606-2514",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.facebook.com/SoroksariNemetNemzetisegiTajhaz/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "See"
+      ],
+      "source_wikitext": "{{see\n| name=Swabian Heritage Museum of Soroksár | alt=Soroksári Sváb Tájház | url=https://www.facebook.com/SoroksariNemetNemzetisegiTajhaz/ | email=snno@ph.soroksar.hu\n| address=XXIII, Szikes utca 6 | lat=47.39902 | long=19.11791 | directions={{station|Soroksár, Hősök tere|H6}}\n| phone=+36 30 606-2514 | tollfree=\n| hours=Wed 14:00–18:00, Sun 10:00–12:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-02-10\n| content=Exhibition about the lifestyle of Swabian people.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XIX. Simonyi Zsigmond utca 31",
+        "alt": "Kispesti Uszoda",
+        "content": "Swimming lessons.",
+        "directions": ": Kőbánya-Kispest station and walk 300 m",
+        "email": "uszoda@kispest.hu",
+        "fax": "+36 1 2806095",
+        "hours": "",
+        "lat": "47.46046",
+        "long": "19.15109",
+        "name": "Kispest Swimming Pool",
+        "phone": "+36 1 2806095",
+        "price": "Adults with sauna ticket Ft1430, Adult weekdays after 19:00 or after 17:00 on weekends with Sauna ticket Ft1120, Children/3-14 years/Ft760, Youth (with student card) with sauna ticket Ft970, Senior (retired ID card) with sauna ticket Ft970",
+        "tollfree": "",
+        "url": "http://kispestiuszoda.hu/"
+      },
+      "kind": "do",
+      "price": "Adults with sauna ticket Ft1430, Adult weekdays after 19:00 or after 17:00 on weekends with Sauna ticket Ft1120, Children/3-14 years/Ft760, Youth (with student card) with sauna ticket Ft970, Senior (retired ID card) with sauna ticket Ft970",
+      "raw_fields": {
+        "address": "XIX. Simonyi Zsigmond utca 31",
+        "alt": "Kispesti Uszoda",
+        "content": "Swimming lessons.",
+        "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Kőbánya-Kispest station and walk 300 m",
+        "email": "uszoda@kispest.hu",
+        "fax": "+36 1 2806095",
+        "hours": "",
+        "lat": "47.46046",
+        "long": "19.15109",
+        "name": "Kispest Swimming Pool",
+        "phone": "+36 1 2806095",
+        "price": "Adults with sauna ticket Ft1430, Adult weekdays after 19:00 or after 17:00 on weekends with Sauna ticket Ft1120, Children/3-14 years/Ft760, Youth (with student card) with sauna ticket Ft970, Senior (retired ID card) with sauna ticket Ft970",
+        "tollfree": "",
+        "url": "http://kispestiuszoda.hu/"
+      },
+      "section_path": [
+        "Do"
+      ],
+      "source_wikitext": "{{do\n| name=Kispest Swimming Pool | alt=Kispesti Uszoda | url=http://kispestiuszoda.hu/ | email=uszoda@kispest.hu\n| address=XIX. Simonyi Zsigmond utca 31 | lat=47.46046 | long=19.15109 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Kőbánya-Kispest station and walk 300 m\n| phone=+36 1 2806095 | tollfree= | fax=+36 1 2806095\n| hours= | price=Adults with sauna ticket Ft1430, Adult weekdays after 19:00 or after 17:00 on weekends with Sauna ticket Ft1120, Children/3-14 years/Ft760, Youth (with student card) with sauna ticket Ft970, Senior (retired ID card) with sauna ticket Ft970\n| content=Swimming lessons.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Ócsai út",
+        "alt": "",
+        "content": "",
+        "directions": "1.5 km walk from Polimer 66",
+        "email": "aranycsitko@gmail.com",
+        "hours": "",
+        "lastedit": "2019-02-11",
+        "lat": "47.3801",
+        "long": "19.1420",
+        "name": "Aranycsitkó Horse Farm",
+        "phone": "+36 20 969-8555",
+        "price": "",
+        "tollfree": "",
+        "url": "https://soroksarilovastanya.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "do",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Ócsai út",
+        "alt": "",
+        "content": "",
+        "directions": "1.5 km walk from {{station|Polimer|66}}",
+        "email": "aranycsitko@gmail.com",
+        "hours": "",
+        "lastedit": "2019-02-11",
+        "lat": "47.3801",
+        "long": "19.1420",
+        "name": "Aranycsitkó Horse Farm",
+        "phone": "+36 20 969-8555",
+        "price": "",
+        "tollfree": "",
+        "url": "https://soroksarilovastanya.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Do"
+      ],
+      "source_wikitext": "{{do\n| name=Aranycsitkó Horse Farm | alt= | url=https://soroksarilovastanya.hu/ | email=aranycsitko@gmail.com\n| address=XXIII, Ócsai út | lat=47.3801 | long=19.1420 | directions=1.5 km walk from {{station|Polimer|66}}\n| phone=+36 20 969-8555 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=2019-02-11\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Grassalkovich út 294",
+        "alt": "",
+        "content": "",
+        "directions": "Zsellér dűlő 66",
+        "email": "booking@celeritas-sch.com",
+        "hours": "Mon Tue Thu Fri 11:30–15:00",
+        "lastedit": "2019-02-20",
+        "lat": "47.38789",
+        "long": "19.12107",
+        "name": "Celeritas Shooting Club",
+        "phone": "",
+        "price": "16000 Ft per person",
+        "tollfree": "",
+        "url": "http://www.celeritas-sch.com/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "do",
+      "price": "16000 Ft per person",
+      "raw_fields": {
+        "address": "XXIII, Grassalkovich út 294",
+        "alt": "",
+        "content": "",
+        "directions": "{{station|Zsellér dűlő|66}}",
+        "email": "booking@celeritas-sch.com",
+        "hours": "Mon Tue Thu Fri 11:30–15:00",
+        "lastedit": "2019-02-20",
+        "lat": "47.38789",
+        "long": "19.12107",
+        "name": "Celeritas Shooting Club",
+        "phone": "",
+        "price": "16000 Ft per person",
+        "tollfree": "",
+        "url": "http://www.celeritas-sch.com/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Do"
+      ],
+      "source_wikitext": "{{do\n| name=Celeritas Shooting Club | alt= | url=http://www.celeritas-sch.com/ | email=booking@celeritas-sch.com\n| address=XXIII, Grassalkovich út 294 | lat=47.38789 | long=19.12107 | directions={{station|Zsellér dűlő|66}}\n| phone= | tollfree=\n| hours=Mon Tue Thu Fri 11:30–15:00 | price=16000 Ft per person\n| wikipedia= | wikidata=\n| lastedit=2019-02-20\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Vecsés út",
+        "alt": "",
+        "content": "",
+        "directions": "Telefondűlő út 166",
+        "email": "blero.horgaszto@gmail.com",
+        "hours": "Tue–Sun 06:00–18:00",
+        "lastedit": "2019-02-11",
+        "lat": "47.4023",
+        "long": "19.1396",
+        "name": "Kis Blero Fishing Lake",
+        "phone": "+36 70 420-5832",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.blero-horgaszto.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "do",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Vecsés út",
+        "alt": "",
+        "content": "",
+        "directions": "{{station|Telefondűlő út|166}}",
+        "email": "blero.horgaszto@gmail.com",
+        "hours": "Tue–Sun 06:00–18:00",
+        "lastedit": "2019-02-11",
+        "lat": "47.4023",
+        "long": "19.1396",
+        "name": "Kis Blero Fishing Lake",
+        "phone": "+36 70 420-5832",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.blero-horgaszto.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Do"
+      ],
+      "source_wikitext": "{{do\n| name=Kis Blero Fishing Lake | alt= | url=http://www.blero-horgaszto.hu/ | email=blero.horgaszto@gmail.com\n| address=XXIII, Vecsés út | lat=47.4023 | long=19.1396 | directions={{station|Telefondűlő út|166}}\n| phone=+36 70 420-5832 | tollfree=\n| hours=Tue–Sun 06:00–18:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-02-11\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Grassalkovich út 122-124",
+        "alt": "Táncsics Mihály Művelődési Ház",
+        "content": "",
+        "directions": "Soroksár, Hősök tere H6",
+        "email": "info@tmh.hu",
+        "hours": "Ticket office: Mon Tue Thu 14:00–20:00, Wed 14:00–17:00, Fri 14:00–18:00",
+        "image": "Tancsics Mihaly Muvelodesi Haz 0217a.jpg",
+        "lastedit": "2019-02-10",
+        "lat": "47.40236",
+        "long": "19.11335",
+        "name": "Mihály Táncsics Community Center",
+        "phone": "+36 1 286-0262",
+        "price": "",
+        "tollfree": "",
+        "url": "http://tmh.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "do",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Grassalkovich út 122-124",
+        "alt": "Táncsics Mihály Művelődési Ház",
+        "content": "",
+        "directions": "{{station|Soroksár, Hősök tere|H6}}",
+        "email": "info@tmh.hu",
+        "hours": "Ticket office: Mon Tue Thu 14:00–20:00, Wed 14:00–17:00, Fri 14:00–18:00",
+        "image": "Tancsics Mihaly Muvelodesi Haz 0217a.jpg",
+        "lastedit": "2019-02-10",
+        "lat": "47.40236",
+        "long": "19.11335",
+        "name": "Mihály Táncsics Community Center",
+        "phone": "+36 1 286-0262",
+        "price": "",
+        "tollfree": "",
+        "url": "http://tmh.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Do"
+      ],
+      "source_wikitext": "{{do | image=Tancsics Mihaly Muvelodesi Haz 0217a.jpg\n| name=Mihály Táncsics Community Center | alt=Táncsics Mihály Művelődési Ház | url=http://tmh.hu/ | email=info@tmh.hu\n| address=XXIII, Grassalkovich út 122-124 | lat=47.40236 | long=19.11335 | directions={{station|Soroksár, Hősök tere|H6}}\n| phone=+36 1 286-0262 | tollfree=\n| hours=Ticket office: Mon Tue Thu 14:00–20:00, Wed 14:00–17:00, Fri 14:00–18:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-02-10\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Szigetdûlõ 2",
+        "alt": "",
+        "content": "",
+        "directions": "Hold utca 66",
+        "email": "nyiharda.lske@gmail.com",
+        "hours": "",
+        "lastedit": "2019-02-11",
+        "lat": "47.4196",
+        "long": "19.1055",
+        "name": "Nyiharda Horse Farm",
+        "phone": "+36 30 768-5198",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.nyiharda.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "do",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Szigetdûlõ 2",
+        "alt": "",
+        "content": "",
+        "directions": "{{station|Hold utca|66}}",
+        "email": "nyiharda.lske@gmail.com",
+        "hours": "",
+        "lastedit": "2019-02-11",
+        "lat": "47.4196",
+        "long": "19.1055",
+        "name": "Nyiharda Horse Farm",
+        "phone": "+36 30 768-5198",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.nyiharda.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Do"
+      ],
+      "source_wikitext": "{{do\n| name=Nyiharda Horse Farm | alt= | url=http://www.nyiharda.hu/ | email=nyiharda.lske@gmail.com\n| address=XXIII, Szigetdûlõ 2 | lat=47.4196 | long=19.1055 | directions={{station|Hold utca|66}}\n| phone=+36 30 768-5198  | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=2019-02-11\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Hősök tere 21",
+        "alt": "Fedák Sári Színház",
+        "content": "",
+        "directions": "Soroksár, Hősök tere H6",
+        "email": "szervezes@fedakszinhaz.hu",
+        "hours": "Ticket office: Mon–Fri 10:00–21:00",
+        "image": "Otthon Community House, Szitás Street, 2017 Soroksár.jpg",
+        "lastedit": "2019-02-10",
+        "lat": "47.40006",
+        "long": "19.11819",
+        "name": "Sári Fedák Theatre",
+        "phone": "+36 1 409-7249",
+        "price": "1900–3300 Ft",
+        "tollfree": "",
+        "url": "https://fedakszinhaz.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "do",
+      "price": "1900–3300 Ft",
+      "raw_fields": {
+        "address": "XXIII, Hősök tere 21",
+        "alt": "Fedák Sári Színház",
+        "content": "",
+        "directions": "{{station|Soroksár, Hősök tere|H6}}",
+        "email": "szervezes@fedakszinhaz.hu",
+        "hours": "Ticket office: Mon–Fri 10:00–21:00",
+        "image": "Otthon Community House, Szitás Street, 2017 Soroksár.jpg",
+        "lastedit": "2019-02-10",
+        "lat": "47.40006",
+        "long": "19.11819",
+        "name": "Sári Fedák Theatre",
+        "phone": "+36 1 409-7249",
+        "price": "1900–3300&nbsp;Ft",
+        "tollfree": "",
+        "url": "https://fedakszinhaz.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Do"
+      ],
+      "source_wikitext": "{{do | image=Otthon Community House, Szitás Street, 2017 Soroksár.jpg\n| name=Sári Fedák Theatre | alt=Fedák Sári Színház | url=https://fedakszinhaz.hu/ | email=szervezes@fedakszinhaz.hu\n| address=XXIII, Hősök tere 21 | lat=47.40006 | long=19.11819 | directions={{station|Soroksár, Hősök tere|H6}}\n| phone=+36 1 409-7249 | tollfree=\n| hours=Ticket office: Mon–Fri 10:00–21:00 | price=1900–3300&nbsp;Ft\n| wikipedia= | wikidata=\n| lastedit=2019-02-10\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Szentlőrinci út 19-21",
+        "alt": "",
+        "content": "",
+        "directions": "Dinnyehegyi út 123",
+        "email": "stlorincgolfclub@gmail.com",
+        "hours": "",
+        "lastedit": "2019-02-11",
+        "lat": "47.41347",
+        "long": "19.14375",
+        "name": "St. Lőrinc Golf Club",
+        "phone": "+36 1 951-3152",
+        "price": "",
+        "tollfree": "",
+        "url": "http://lorincgolf.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "do",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Szentlőrinci út 19-21",
+        "alt": "",
+        "content": "",
+        "directions": "{{station|Dinnyehegyi út|123}}",
+        "email": "stlorincgolfclub@gmail.com",
+        "hours": "",
+        "lastedit": "2019-02-11",
+        "lat": "47.41347",
+        "long": "19.14375",
+        "name": "St. Lőrinc Golf Club",
+        "phone": "+36 1 951-3152",
+        "price": "",
+        "tollfree": "",
+        "url": "http://lorincgolf.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Do"
+      ],
+      "source_wikitext": "{{do\n| name=St. Lőrinc Golf Club | alt= | url=http://lorincgolf.hu/ | email=stlorincgolfclub@gmail.com\n| address=XXIII, Szentlőrinci út 19-21 | lat=47.41347 | long=19.14375 | directions={{station|Dinnyehegyi út|123}}\n| phone=+36 1 951-3152 | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=2019-02-11\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Molnár utca 113",
+        "alt": "",
+        "content": "Leisure park.",
+        "directions": "Soroksár, Hősök tere H6 / Soroksár, Molnár-sziget D14",
+        "email": "info@tmh.hu",
+        "hours": "07:00–18:00",
+        "lastedit": "2019-02-10",
+        "lat": "47.3995",
+        "long": "19.1091",
+        "name": "Tündérkert",
+        "phone": "+36 1 286-0262",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.facebook.com/tunderkerthivatalos/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "do",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Molnár utca 113",
+        "alt": "",
+        "content": "Leisure park.",
+        "directions": "{{station|Soroksár, Hősök tere|H6}} / {{station|Soroksár, Molnár-sziget|D14}}",
+        "email": "info@tmh.hu",
+        "hours": "07:00–18:00",
+        "lastedit": "2019-02-10",
+        "lat": "47.3995",
+        "long": "19.1091",
+        "name": "Tündérkert",
+        "phone": "+36 1 286-0262",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.facebook.com/tunderkerthivatalos/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Do"
+      ],
+      "source_wikitext": "{{do\n| name=Tündérkert | alt= | url=https://www.facebook.com/tunderkerthivatalos/ | email=info@tmh.hu\n| address=XXIII, Molnár utca 113 | lat=47.3995 | long=19.1091 | directions={{station|Soroksár, Hősök tere|H6}} / {{station|Soroksár, Molnár-sziget|D14}}\n| phone=+36 1 286-0262 | tollfree=\n| hours=07:00–18:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-02-10\n| content=Leisure park.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XVIII, Üllői út 661",
+        "alt": "",
+        "content": "Shopping center. Services: supermarket, food bar, clothes store, drug store, bank.",
+        "directions": "Honvéd utca 50",
+        "email": "office@mark-consulting.hu",
+        "hours": "Mon–Sat 09:00–20:00, Sun 10:00–18:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.43334",
+        "long": "19.20171",
+        "name": "Lőrinc Center",
+        "phone": "+36 1 428-8020",
+        "price": "",
+        "tollfree": "",
+        "url": "http://lorinccenter.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XVIII, Üllői út 661",
+        "alt": "",
+        "content": "Shopping center. Services: supermarket, food bar, clothes store, drug store, bank.",
+        "directions": "{{station|Honvéd utca|50}}",
+        "email": "office@mark-consulting.hu",
+        "hours": "Mon–Sat 09:00–20:00, Sun 10:00–18:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.43334",
+        "long": "19.20171",
+        "name": "Lőrinc Center",
+        "phone": "+36 1 428-8020",
+        "price": "",
+        "tollfree": "",
+        "url": "http://lorinccenter.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy"
+      ],
+      "source_wikitext": "{{buy\n| name=Lőrinc Center | alt= | url=http://lorinccenter.hu/ | email=office@mark-consulting.hu\n| address=XVIII, Üllői út 661 | lat=47.43334 | long=19.20171 | directions={{station|Honvéd utca|50}}\n| phone=+36 1 428-8020 | tollfree=\n| hours=Mon–Sat 09:00–20:00, Sun 10:00–18:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-05-11\n| content=Shopping center. Services: supermarket, food bar, clothes store, drug store, bank.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XVIII, Balassa utca 2-10",
+        "alt": "",
+        "content": "Services: grocery store, butcher, bakery.",
+        "directions": "Szarvas csárda tér 50",
+        "email": "info@lorincpiac.hu",
+        "hours": "Mon Sat 06:00–14:00, Tue–Fri 06:00–17:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.44202",
+        "long": "19.18423",
+        "name": "Lőrinc Market",
+        "phone": "+36 1 297-5225",
+        "price": "",
+        "tollfree": "",
+        "url": "http://lorincpiac.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XVIII, Balassa utca 2-10",
+        "alt": "",
+        "content": "Services: grocery store, butcher, bakery.",
+        "directions": "{{station|Szarvas csárda tér|50}}",
+        "email": "info@lorincpiac.hu",
+        "hours": "Mon Sat 06:00–14:00, Tue–Fri 06:00–17:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.44202",
+        "long": "19.18423",
+        "name": "Lőrinc Market",
+        "phone": "+36 1 297-5225",
+        "price": "",
+        "tollfree": "",
+        "url": "http://lorincpiac.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy"
+      ],
+      "source_wikitext": "{{buy\n| name=Lőrinc Market | alt= | url=http://lorincpiac.hu/ | email=info@lorincpiac.hu\n| address=XVIII, Balassa utca 2-10 | lat=47.44202 | long=19.18423 | directions={{station|Szarvas csárda tér|50}}\n| phone=+36 1 297-5225 | tollfree=\n| hours=Mon Sat 06:00–14:00, Tue–Fri 06:00–17:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-05-11\n| content=Services: grocery store, butcher, bakery.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XVIII, Cziffra György utca 15",
+        "alt": "",
+        "content": "Shopping center.",
+        "directions": "Margó Tivadar utca 198",
+        "email": "",
+        "hours": "Spar Supermarket: Mon–Fri 07:00–21:00, Sat 07:00–20:00, Sun 08:00–16:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.43287",
+        "long": "19.17825",
+        "name": "Sallai Center",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XVIII, Cziffra György utca 15",
+        "alt": "",
+        "content": "Shopping center.",
+        "directions": "{{station|Margó Tivadar utca|198}}",
+        "email": "",
+        "hours": "Spar Supermarket: Mon–Fri 07:00–21:00, Sat 07:00–20:00, Sun 08:00–16:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.43287",
+        "long": "19.17825",
+        "name": "Sallai Center",
+        "phone": "",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy"
+      ],
+      "source_wikitext": "{{buy\n| name=Sallai Center | alt= | url= | email=\n| address=XVIII, Cziffra György utca 15 | lat=47.43287 | long=19.17825 | directions={{station|Margó Tivadar utca|198}}\n| phone= | tollfree=\n| hours=Spar Supermarket: Mon–Fri 07:00–21:00, Sat 07:00–20:00, Sun 08:00–16:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-05-11\n| content=Shopping center.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XVIII, Gyömrői út 79-83",
+        "alt": "",
+        "content": "Shopping center. Services: clothes store, shoe store, Asian food, furniture store, indoor playground.",
+        "directions": "Felsőcsatári út 200E",
+        "email": "info@sarkany-center.hu",
+        "hours": "09:00–18:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.45741",
+        "long": "19.17635",
+        "name": "Sárkány Center",
+        "phone": "+36 30 999-8888",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.sarkanycenter.com/hu/"
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XVIII, Gyömrői út 79-83",
+        "alt": "",
+        "content": "Shopping center. Services: clothes store, shoe store, Asian food, furniture store, indoor playground.",
+        "directions": "{{station|Felsőcsatári út|200E}}",
+        "email": "info@sarkany-center.hu",
+        "hours": "09:00–18:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.45741",
+        "long": "19.17635",
+        "name": "Sárkány Center",
+        "phone": "+36 30 999-8888",
+        "price": "",
+        "tollfree": "",
+        "url": "http://www.sarkanycenter.com/hu/"
+      },
+      "section_path": [
+        "Buy"
+      ],
+      "source_wikitext": "{{buy\n| name=Sárkány Center | alt= | url=http://www.sarkanycenter.com/hu/ | email=info@sarkany-center.hu\n| address=XVIII, Gyömrői út 79-83 | lat=47.45741 | long=19.17635 | directions={{station|Felsőcsatári út|200E}}\n| phone=+36 30 999-8888 | tollfree=\n| hours=09:00–18:00 | price=\n| lastedit=2019-05-11\n| content=Shopping center. Services: clothes store, shoe store, Asian food, furniture store, indoor playground.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XVIII, Nemes utca 7",
+        "alt": "",
+        "content": "Supermarket.",
+        "directions": "Pestszentimre vasútállomás S21",
+        "email": "info@spar.hu",
+        "hours": "Mon–Fri 06:30–20:00, Sat 06:30–18:00",
+        "lastedit": "2019-05-12",
+        "lat": "47.40459",
+        "long": "19.18747",
+        "name": "Spar",
+        "phone": "+36 20 823-9560",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XVIII, Nemes utca 7",
+        "alt": "",
+        "content": "Supermarket.",
+        "directions": "{{station|Pestszentimre vasútállomás|S21}}",
+        "email": "info@spar.hu",
+        "hours": "Mon–Fri 06:30–20:00, Sat 06:30–18:00",
+        "lastedit": "2019-05-12",
+        "lat": "47.40459",
+        "long": "19.18747",
+        "name": "Spar",
+        "phone": "+36 20 823-9560",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy"
+      ],
+      "source_wikitext": "{{buy\n| name=Spar | alt= | url= | email=info@spar.hu\n| address=XVIII, Nemes utca 7 | lat=47.40459 | long=19.18747 | directions={{station|Pestszentimre vasútállomás|S21}}\n| phone=+36 20 823-9560 | tollfree=\n| hours=Mon–Fri 06:30–20:00, Sat 06:30–18:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-05-12\n| content=Supermarket.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XIX, Vak Bottyán utca 75",
+        "alt": "",
+        "content": "Shopping center. Services: hypermarket, DIY store, food bar, cafe, technical store, drug store, clothes store, shoe store, book store, optics, hair salon, pharmacy, bank.",
+        "directions": "Kőbánya–Kispest M3",
+        "email": "info@kokiterminal.hu",
+        "hours": "06:00–22:00; Tesco Hypermarket: Mon–Sat 06:00–22:00, Sun 07:00–20:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.46283",
+        "long": "19.14771",
+        "name": "KÖKI Terminál",
+        "phone": "+36 1 919-1333",
+        "price": "",
+        "tollfree": "",
+        "url": "http://kokiterminal.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XIX, Vak Bottyán utca 75",
+        "alt": "",
+        "content": "Shopping center. Services: hypermarket, DIY store, food bar, cafe, technical store, drug store, clothes store, shoe store, book store, optics, hair salon, pharmacy, bank.",
+        "directions": "{{station|Kőbánya–Kispest|M3}}",
+        "email": "info@kokiterminal.hu",
+        "hours": "06:00–22:00; [https://tesco.hu/aruhazak/aruhaz/tesco-koki-terminal-hipermarket/ Tesco Hypermarket]: Mon–Sat 06:00–22:00, Sun 07:00–20:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.46283",
+        "long": "19.14771",
+        "name": "KÖKI Terminál",
+        "phone": "+36 1 919-1333",
+        "price": "",
+        "tollfree": "",
+        "url": "http://kokiterminal.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy"
+      ],
+      "source_wikitext": "{{buy\n| name=KÖKI Terminál | alt= | url=http://kokiterminal.hu/ | email=info@kokiterminal.hu\n| address=XIX, Vak Bottyán utca 75 | lat=47.46283 | long=19.14771 | directions={{station|Kőbánya–Kispest|M3}}\n| phone=+36 1 919-1333 | tollfree=\n| hours=06:00–22:00; [https://tesco.hu/aruhazak/aruhaz/tesco-koki-terminal-hipermarket/ Tesco Hypermarket]: Mon–Sat 06:00–22:00, Sun 07:00–20:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-05-11\n| content=Shopping center. Services: hypermarket, DIY store, food bar, cafe, technical store, drug store, clothes store, shoe store, book store, optics, hair salon, pharmacy, bank.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XIX, Kossuth tér 10",
+        "alt": "",
+        "content": "Services: grocery store, butcher, bakery.",
+        "directions": "Kossuth tér 50",
+        "email": "piac@kispest.hu",
+        "hours": "Mon 07:00–17:00, Tue–Fri 06:00–18:00, Sat 06:00–14:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.45861",
+        "long": "19.14509",
+        "name": "Market of Kispest",
+        "phone": "+36 1 282-9486",
+        "price": "",
+        "tollfree": "",
+        "url": "http://kispestipiac.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XIX, Kossuth tér 10",
+        "alt": "",
+        "content": "Services: grocery store, butcher, bakery.",
+        "directions": "{{station|Kossuth tér|50}}",
+        "email": "piac@kispest.hu",
+        "hours": "Mon 07:00–17:00, Tue–Fri 06:00–18:00, Sat 06:00–14:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.45861",
+        "long": "19.14509",
+        "name": "Market of Kispest",
+        "phone": "+36 1 282-9486",
+        "price": "",
+        "tollfree": "",
+        "url": "http://kispestipiac.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy"
+      ],
+      "source_wikitext": "{{buy | name=Market of Kispest | alt= | url=http://kispestipiac.hu/ | email=piac@kispest.hu | address=XIX, Kossuth tér 10 | lat=47.45861 | long=19.14509 | directions={{station|Kossuth tér|50}} | phone=+36 1 282-9486 | tollfree= | hours=Mon 07:00–17:00, Tue–Fri 06:00–18:00, Sat 06:00–14:00 | price= | wikipedia= | wikidata= | lastedit=2019-05-11 | content=Services: grocery store, butcher, bakery.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XIX, Nagykőrösi út 156",
+        "alt": "Ecseri Market",
+        "content": "Budapest's largest flea market.",
+        "directions": "Naszód utca (Használtcikk piac) 294E",
+        "email": "csapi.ig@csapi.hu",
+        "hours": "Mon–Fri 08:00–16:00, Sat 05:00–15:00, Sun 08:00–13:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.43601",
+        "long": "19.14589",
+        "name": "Nagykőrösi Street Flea Market",
+        "phone": "+36 1 348-3200",
+        "price": "",
+        "tollfree": "",
+        "url": "http://piaconline.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XIX, Nagykőrösi út 156",
+        "alt": "Ecseri Market",
+        "content": "Budapest's largest flea market.",
+        "directions": "{{station|Naszód utca (Használtcikk piac)|294E}}",
+        "email": "csapi.ig@csapi.hu",
+        "hours": "Mon–Fri 08:00–16:00, Sat 05:00–15:00, Sun 08:00–13:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.43601",
+        "long": "19.14589",
+        "name": "Nagykőrösi Street Flea Market",
+        "phone": "+36 1 348-3200",
+        "price": "",
+        "tollfree": "",
+        "url": "http://piaconline.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy"
+      ],
+      "source_wikitext": "{{buy\n| name=Nagykőrösi Street Flea Market | alt=Ecseri Market | url=http://piaconline.hu/ | email=csapi.ig@csapi.hu\n| address=XIX, Nagykőrösi út 156 | lat=47.43601 | long=19.14589 | directions={{station|Naszód utca (Használtcikk piac)|294E}}\n| phone=+36 1 348-3200 | tollfree=\n| hours=Mon–Fri 08:00–16:00, Sat 05:00–15:00, Sun 08:00–13:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-05-11\n| content=Budapest's largest flea market.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XIX, Üllői út 201",
+        "alt": "",
+        "content": "Shopping center. Services: hypermarket, technical store, food bar, cafe, drug store, clothes store, shoe store, optics, pharmacy, bank, post office.",
+        "directions": "Határ út M3",
+        "email": "info@shopmark.hu",
+        "hours": "Mon–Sat 09:00–20:00, Sun 09:00–18:00; Interspar Hypermarket: Mon–Sat 07:00–21:00, Sun 08:30–19:30",
+        "lastedit": "2019-05-11",
+        "lat": "47.46358",
+        "long": "19.12847",
+        "name": "Shopmark",
+        "phone": "+36 20 823-8645",
+        "price": "",
+        "tollfree": "",
+        "url": "http://shopmark.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XIX, Üllői út 201",
+        "alt": "",
+        "content": "Shopping center. Services: hypermarket, technical store, food bar, cafe, drug store, clothes store, shoe store, optics, pharmacy, bank, post office.",
+        "directions": "{{station|Határ út|M3}}",
+        "email": "info@shopmark.hu",
+        "hours": "Mon–Sat 09:00–20:00, Sun 09:00–18:00; Interspar Hypermarket: Mon–Sat 07:00–21:00, Sun 08:30–19:30",
+        "lastedit": "2019-05-11",
+        "lat": "47.46358",
+        "long": "19.12847",
+        "name": "Shopmark",
+        "phone": "+36 20 823-8645",
+        "price": "",
+        "tollfree": "",
+        "url": "http://shopmark.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy"
+      ],
+      "source_wikitext": "{{buy\n| name=Shopmark | alt= | url=http://shopmark.hu/ | email=info@shopmark.hu\n| address=XIX, Üllői út 201 | lat=47.46358 | long=19.12847 | directions={{station|Határ út|M3}}\n| phone=+36 20 823-8645 | tollfree=\n| hours=Mon–Sat 09:00–20:00, Sun 09:00–18:00; Interspar Hypermarket: Mon–Sat 07:00–21:00, Sun 08:30–19:30 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-05-11\n| content=Shopping center. Services: hypermarket, technical store, food bar, cafe, drug store, clothes store, shoe store, optics, pharmacy, bank, post office.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XX, Széchenyi utca 1",
+        "alt": "",
+        "content": "Hypermarket.",
+        "directions": "Pesterzsébet, városközpont 223E 224 / János tér 52",
+        "email": "info@spar.hu",
+        "hours": "Mon–Sat 06:00–22:00, Sun 08:30–19:30",
+        "lastedit": "2019-05-11",
+        "lat": "47.4395",
+        "long": "19.1004",
+        "name": "Interspar",
+        "phone": "+36 20 823-8076",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XX, Széchenyi utca 1",
+        "alt": "",
+        "content": "Hypermarket.",
+        "directions": "{{station|Pesterzsébet, városközpont|223E|224}} / {{station|János tér|52}}",
+        "email": "info@spar.hu",
+        "hours": "Mon–Sat 06:00–22:00, Sun 08:30–19:30",
+        "lastedit": "2019-05-11",
+        "lat": "47.4395",
+        "long": "19.1004",
+        "name": "Interspar",
+        "phone": "+36 20 823-8076",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy"
+      ],
+      "source_wikitext": "{{buy\n| name=Interspar | alt= | url= | email=info@spar.hu\n| address=XX, Széchenyi utca 1 | lat=47.4395 | long=19.1004 | directions={{station|Pesterzsébet, városközpont|223E|224}} / {{station|János tér|52}}\n| phone=+36 20 823-8076 | tollfree=\n| hours=Mon–Sat 06:00–22:00, Sun 08:30–19:30 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-05-11\n| content=Hypermarket.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XX, Kossuth Lajos utca 82",
+        "alt": "",
+        "content": "Services: grocery store, butcher, bakery.",
+        "directions": "Tátra tér 224 / Kossuth Lajos utca 52",
+        "email": "piac@integritxx.hu",
+        "hours": "Mon 07:00–16:00, Tue–Thu 06:00–17:00, Fri 06:00–18:00, Sat 06:00–14:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.44235",
+        "long": "19.11152",
+        "name": "Market of Pesterzsébet",
+        "phone": "+36 1 284-2137",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.erzsebetipiac.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XX, Kossuth Lajos utca 82",
+        "alt": "",
+        "content": "Services: grocery store, butcher, bakery.",
+        "directions": "{{station|Tátra tér|224}} / {{station|Kossuth Lajos utca|52}}",
+        "email": "piac@integritxx.hu",
+        "hours": "Mon 07:00–16:00, Tue–Thu 06:00–17:00, Fri 06:00–18:00, Sat 06:00–14:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.44235",
+        "long": "19.11152",
+        "name": "Market of Pesterzsébet",
+        "phone": "+36 1 284-2137",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.erzsebetipiac.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy"
+      ],
+      "source_wikitext": "{{buy\n| name=Market of Pesterzsébet | alt= | url=https://www.erzsebetipiac.hu/ | email=piac@integritxx.hu\n| address=XX, Kossuth Lajos utca 82 | lat=47.44235 | long=19.11152 | directions={{station|Tátra tér|224}} / {{station|Kossuth Lajos utca|52}}\n| phone=+36 1 284-2137 | tollfree=\n| hours=Mon 07:00–16:00, Tue–Thu 06:00–17:00, Fri 06:00–18:00, Sat 06:00–14:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-05-11\n| content=Services: grocery store, butcher, bakery.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XX, Kossuth Lajos utca 33",
+        "alt": "",
+        "content": "Supermarket.",
+        "directions": "Pesterzsébet, városközpont 223E 224",
+        "email": "cbaerzsebet@remizker.hu",
+        "hours": "Mon–Fri 06:30–21:00, Sat 06:30–17:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.43773",
+        "long": "19.10169",
+        "name": "Príma",
+        "phone": "+36 1 289-1090",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XX, Kossuth Lajos utca 33",
+        "alt": "",
+        "content": "Supermarket.",
+        "directions": "{{station|Pesterzsébet, városközpont|223E|224}}",
+        "email": "cbaerzsebet@remizker.hu",
+        "hours": "Mon–Fri 06:30–21:00, Sat 06:30–17:00",
+        "lastedit": "2019-05-11",
+        "lat": "47.43773",
+        "long": "19.10169",
+        "name": "Príma",
+        "phone": "+36 1 289-1090",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy"
+      ],
+      "source_wikitext": "{{buy\n| name=Príma | alt= | url= | email=cbaerzsebet@remizker.hu\n| address=XX, Kossuth Lajos utca 33 | lat=47.43773 | long=19.10169 | directions={{station|Pesterzsébet, városközpont|223E|224}}\n| phone=+36 1 289-1090 | tollfree=\n| hours=Mon–Fri 06:30–21:00, Sat 06:30–17:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-05-11\n| content=Supermarket.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Bevásárló utca 2",
+        "alt": "",
+        "content": "Hypermarket. Services: food bar, cafe, clothes store, shoe store, pharmacy, post office, bank, pet food, hair salon, optics.",
+        "directions": "Soroksár, Auchan áruház 123",
+        "email": "info@auchan.hu",
+        "hours": "Mon–Sat 06:00–22:00, Sun 07:00–20:00",
+        "lastedit": "2019-02-10",
+        "lat": "47.4190",
+        "long": "19.1578",
+        "name": "Auchan Soroksár",
+        "phone": "",
+        "price": "",
+        "tollfree": "+36 80 109-010",
+        "url": "https://www.auchan.hu/aruhazak/auchan-soroksar-m5",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Bevásárló utca 2",
+        "alt": "",
+        "content": "Hypermarket. Services: food bar, cafe, clothes store, shoe store, pharmacy, post office, bank, pet food, hair salon, optics.",
+        "directions": "{{station|Soroksár, Auchan áruház|123}}",
+        "email": "info@auchan.hu",
+        "hours": "Mon–Sat 06:00–22:00, Sun 07:00–20:00",
+        "lastedit": "2019-02-10",
+        "lat": "47.4190",
+        "long": "19.1578",
+        "name": "Auchan Soroksár",
+        "phone": "",
+        "price": "",
+        "tollfree": "+36 80 109-010",
+        "url": "https://www.auchan.hu/aruhazak/auchan-soroksar-m5",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy"
+      ],
+      "source_wikitext": "{{buy\n| name=Auchan Soroksár | alt= | url=https://www.auchan.hu/aruhazak/auchan-soroksar-m5 | email=info@auchan.hu\n| address=XXIII, Bevásárló utca 2 | lat=47.4190 | long=19.1578 | directions={{station|Soroksár, Auchan áruház|123}}\n| phone= | tollfree=+36 80 109-010\n| hours=Mon–Sat 06:00–22:00, Sun 07:00–20:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-02-10\n| content=Hypermarket. Services: food bar, cafe, clothes store, shoe store, pharmacy, post office, bank, pet food, hair salon, optics.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Bevásárló utca 4",
+        "alt": "",
+        "content": "Shopping center. Services: technical store, drug store, book store, leisure store, indoor playground.",
+        "directions": "Soroksár, IKEA áruház 123",
+        "email": "",
+        "hours": "Mon–Sat 10:00–20:00, Sun 10:00–18:00",
+        "lastedit": "2019-02-10",
+        "lat": "47.4123",
+        "long": "19.1636",
+        "name": "Buy-Way",
+        "phone": "+36 1 225-6600",
+        "price": "",
+        "tollfree": "",
+        "url": "https://soroksar.buyway.hu/en/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Bevásárló utca 4",
+        "alt": "",
+        "content": "Shopping center. Services: technical store, drug store, book store, leisure store, indoor playground.",
+        "directions": "{{station|Soroksár, IKEA áruház|123}}",
+        "email": "",
+        "hours": "Mon–Sat 10:00–20:00, Sun 10:00–18:00",
+        "lastedit": "2019-02-10",
+        "lat": "47.4123",
+        "long": "19.1636",
+        "name": "Buy-Way",
+        "phone": "+36 1 225-6600",
+        "price": "",
+        "tollfree": "",
+        "url": "https://soroksar.buyway.hu/en/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy"
+      ],
+      "source_wikitext": "{{buy | name=Buy-Way | alt= | url=https://soroksar.buyway.hu/en/ | email= | address=XXIII, Bevásárló utca 4 | lat=47.4123 | long=19.1636 | directions={{station|Soroksár, IKEA áruház|123}} | phone=+36 1 225-6600 | tollfree= | hours=Mon–Sat 10:00–20:00, Sun 10:00–18:00 | price= | wikipedia= | wikidata= | lastedit=2019-02-10 | content=Shopping center. Services: technical store, drug store, book store, leisure store, indoor playground.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Grassalkovich út 256",
+        "alt": "",
+        "content": "Supermarket.",
+        "directions": "Zsellér dűlő 66",
+        "email": "ertekesites@cba.hu",
+        "hours": "Mon–Fri 06:30–20:00, Sat 06:30-14:00, Sun 07:00-13:00",
+        "lastedit": "2019-02-10",
+        "lat": "47.39003",
+        "long": "19.11912",
+        "name": "CBA",
+        "phone": "+36 30 629-0524",
+        "price": "",
+        "tollfree": "+36 80 203-228",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "buy",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Grassalkovich út 256",
+        "alt": "",
+        "content": "Supermarket.",
+        "directions": "{{station|Zsellér dűlő|66}}",
+        "email": "ertekesites@cba.hu",
+        "hours": "Mon–Fri 06:30–20:00, Sat 06:30-14:00, Sun 07:00-13:00",
+        "lastedit": "2019-02-10",
+        "lat": "47.39003",
+        "long": "19.11912",
+        "name": "CBA",
+        "phone": "+36 30 629-0524",
+        "price": "",
+        "tollfree": "+36 80 203-228",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Buy"
+      ],
+      "source_wikitext": "{{buy\n| name=CBA | alt= | url= | email=ertekesites@cba.hu\n| address=XXIII, Grassalkovich út 256 | lat=47.39003 | long=19.11912 | directions={{station|Zsellér dűlő|66}}\n| phone=+36 30 629-0524 | tollfree=+36 80 203-228\n| hours=Mon–Fri 06:30–20:00, Sat 06:30-14:00, Sun 07:00-13:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-02-10\n| content=Supermarket.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XX, Török Flóris utca 240.",
+        "alt": "",
+        "content": "Fast food bar located near the terminus of tram lines 2B and 52.",
+        "directions": "Pesterzsébet, Pacsirtatelep 2B 52",
+        "email": "",
+        "hours": "Mon–Sat 09:00–20:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.42341",
+        "long": "19.12377",
+        "name": "Szani Gyros",
+        "phone": "",
+        "price": "Hamburger and gyros from 1490 Ft",
+        "tollfree": "",
+        "url": "https://www.facebook.com/1186732281400867/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "eat",
+      "price": "Hamburger and gyros from 1490 Ft",
+      "raw_fields": {
+        "address": "XX, Török Flóris utca 240.",
+        "alt": "",
+        "content": "Fast food bar located near the terminus of tram lines 2B and 52.",
+        "directions": "{{station|Pesterzsébet, Pacsirtatelep|2B|52}}",
+        "email": "",
+        "hours": "Mon–Sat 09:00–20:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.42341",
+        "long": "19.12377",
+        "name": "Szani Gyros",
+        "phone": "",
+        "price": "Hamburger and gyros from 1490&nbsp;Ft",
+        "tollfree": "",
+        "url": "https://www.facebook.com/1186732281400867/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Eat",
+        "Budget"
+      ],
+      "source_wikitext": "{{eat\n| name=Szani Gyros | alt= | url=https://www.facebook.com/1186732281400867/ | email=\n| address=XX, Török Flóris utca 240. | lat=47.42341 | long=19.12377 | directions={{station|Pesterzsébet, Pacsirtatelep|2B|52}}\n| phone= | tollfree=\n| hours=Mon–Sat 09:00–20:00 | price=Hamburger and gyros from 1490&nbsp;Ft\n| wikipedia= | wikidata=\n| lastedit=2026-03-01\n| content=Fast food bar located near the terminus of tram lines 2B and 52.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XX, Kossuth Lajos utca 31a.",
+        "alt": "",
+        "content": "Gyros place in the centre of the district.",
+        "directions": "Pesterzsébet, városközpont 35 36 66 119 148 151 223E 224 224E",
+        "email": "",
+        "hours": "Mon–Sat 11:00–20:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.43738",
+        "long": "19.10118",
+        "name": "Döner Kebab Express",
+        "phone": "+36 30 408 8300",
+        "price": "Gyros in pita 1600 Ft",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "eat",
+      "price": "Gyros in pita 1600 Ft",
+      "raw_fields": {
+        "address": "XX, Kossuth Lajos utca 31a.",
+        "alt": "",
+        "content": "Gyros place in the centre of the district.",
+        "directions": "{{station|Pesterzsébet, városközpont|35|36|66|119|148|151|223E|224|224E}}",
+        "email": "",
+        "hours": "Mon–Sat 11:00–20:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.43738",
+        "long": "19.10118",
+        "name": "Döner Kebab Express",
+        "phone": "+36 30 408 8300",
+        "price": "Gyros in pita 1600&nbsp;Ft",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Eat",
+        "Budget"
+      ],
+      "source_wikitext": "{{eat\n| name=Döner Kebab Express | alt= | url= | email=\n| address=XX, Kossuth Lajos utca 31a. | lat=47.43738 | long=19.10118 | directions={{station|Pesterzsébet, városközpont|35|36|66|119|148|151|223E|224|224E}}\n| phone=+36 30 408 8300 | tollfree=\n| hours=Mon–Sat 11:00–20:00 | price=Gyros in pita 1600&nbsp;Ft\n| wikipedia= | wikidata=\n| lastedit=2026-03-01\n| content=Gyros place in the centre of the district.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Hősök tere 10.",
+        "alt": "",
+        "content": "Food bar.",
+        "directions": "Soroksár, Hősök tere H6",
+        "email": "beppino@t-online.hu",
+        "hours": "Mon–Fri 11:00–15:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.39851",
+        "long": "19.11366",
+        "name": "Ételbár-Kifőzde",
+        "phone": "+36 20 484-6776",
+        "price": "Lunch menu: 1750 Ft",
+        "tollfree": "",
+        "url": "http://etelbar-soroksar.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "eat",
+      "price": "Lunch menu: 1750 Ft",
+      "raw_fields": {
+        "address": "XXIII, Hősök tere 10.",
+        "alt": "",
+        "content": "Food bar.",
+        "directions": "{{station|Soroksár, Hősök tere|H6}}",
+        "email": "beppino@t-online.hu",
+        "hours": "Mon–Fri 11:00–15:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.39851",
+        "long": "19.11366",
+        "name": "Ételbár-Kifőzde",
+        "phone": "+36 20 484-6776",
+        "price": "Lunch menu: 1750&nbsp;Ft",
+        "tollfree": "",
+        "url": "http://etelbar-soroksar.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Eat",
+        "Budget"
+      ],
+      "source_wikitext": "{{eat\n| name=Ételbár-Kifőzde | alt= | url=http://etelbar-soroksar.hu/ | email=beppino@t-online.hu\n| address=XXIII, Hősök tere 10. | lat=47.39851 | long=19.11366 | directions={{station|Soroksár, Hősök tere|H6}}\n| phone=+36 20 484-6776 | tollfree=\n| hours=Mon–Fri 11:00–15:00 | price=Lunch menu: 1750&nbsp;Ft\n| wikipedia= | wikidata=\n| lastedit=2026-03-01\n| content=Food bar.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Ócsai út 4.",
+        "alt": "Színes Gyorsétterem",
+        "content": "Self-service restaurant.",
+        "directions": "Ócsai úti felüljáró 66",
+        "email": "colorfood.info@gmail.com",
+        "hours": "Mon–Fri 08:00–15:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.38444",
+        "long": "19.12578",
+        "name": "Színes Restaurant",
+        "phone": "+36 30 158 3808",
+        "price": "Meals from 1500 Ft",
+        "tollfree": "",
+        "url": "http://szinesgyorsetterem.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "eat",
+      "price": "Meals from 1500 Ft",
+      "raw_fields": {
+        "address": "XXIII, Ócsai út 4.",
+        "alt": "Színes Gyorsétterem",
+        "content": "Self-service restaurant.",
+        "directions": "{{station|Ócsai úti felüljáró|66}}",
+        "email": "colorfood.info@gmail.com",
+        "hours": "Mon–Fri 08:00–15:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.38444",
+        "long": "19.12578",
+        "name": "Színes Restaurant",
+        "phone": "+36 30 158 3808",
+        "price": "Meals from 1500&nbsp;Ft",
+        "tollfree": "",
+        "url": "http://szinesgyorsetterem.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Eat",
+        "Budget"
+      ],
+      "source_wikitext": "{{eat\n| name=Színes Restaurant | alt= Színes Gyorsétterem | url=http://szinesgyorsetterem.hu/ | email=colorfood.info@gmail.com\n| address=XXIII, Ócsai út 4. | lat=47.38444 | long=19.12578 | directions={{station|Ócsai úti felüljáró|66}}\n| phone=+36 30 158 3808 | tollfree=\n| hours=Mon–Fri 08:00–15:00 | price= Meals from 1500&nbsp;Ft\n| wikipedia= | wikidata=\n| lastedit=2026-03-01\n| content=Self-service restaurant.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Grassalkovich út 251",
+        "alt": "",
+        "content": "Self-service restaurant.",
+        "directions": "Zsellér dűlő 66",
+        "email": "info@sorikifozde.hu",
+        "hours": "Mon-Sat 10:00–16:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.39048",
+        "long": "19.11950",
+        "name": "Soroksári Kifőzde",
+        "phone": "+36 1 286-0054",
+        "price": "from ~1500 Ft, lunch menu: 1890 Ft",
+        "tollfree": "",
+        "url": "http://sorikifozde.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "eat",
+      "price": "from ~1500 Ft, lunch menu: 1890 Ft",
+      "raw_fields": {
+        "address": "XXIII, Grassalkovich út 251",
+        "alt": "",
+        "content": "Self-service restaurant.",
+        "directions": "{{station|Zsellér dűlő|66}}",
+        "email": "info@sorikifozde.hu",
+        "hours": "Mon-Sat 10:00–16:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.39048",
+        "long": "19.11950",
+        "name": "Soroksári Kifőzde",
+        "phone": "+36 1 286-0054",
+        "price": "from ~1500&nbsp;Ft, lunch menu: 1890&nbsp;Ft",
+        "tollfree": "",
+        "url": "http://sorikifozde.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Eat",
+        "Budget"
+      ],
+      "source_wikitext": "{{eat\n| name=Soroksári Kifőzde | alt= | url=http://sorikifozde.hu/ | email=info@sorikifozde.hu\n| address=XXIII, Grassalkovich út 251 | lat=47.39048 | long=19.11950 | directions={{station|Zsellér dűlő|66}}\n| phone=+36 1 286-0054 | tollfree=\n| hours=Mon-Sat 10:00–16:00 | price=from ~1500&nbsp;Ft, lunch menu: 1890&nbsp;Ft\n| wikipedia= | wikidata=\n| lastedit=2026-03-01\n| content=Self-service restaurant.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XX, Zilah utca 7.",
+        "alt": "",
+        "content": "Small cosy restaurant near the centre of the district with outside seating.",
+        "directions": "Pesterzsébet, Kossuth Lajos utca 36",
+        "email": "",
+        "hours": "Mon-Thu 11:30-22:00, Fri 11:30-23:00, Sat 12:00-23:00, Sun 12:00-22:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.433991",
+        "long": "19.101129",
+        "name": "Tücsök Vendéglő",
+        "phone": "+36 1 286 4946",
+        "price": "Mains start from 4000 HUF",
+        "tollfree": "",
+        "url": "https://www.facebook.com/profile.php?id=100063709685259&name=xhp_nt__fb__action__open_user",
+        "wikidata": ""
+      },
+      "kind": "eat",
+      "price": "Mains start from 4000 HUF",
+      "raw_fields": {
+        "address": "XX, Zilah utca 7.",
+        "alt": "",
+        "content": "Small cosy restaurant near the centre of the district with outside seating.",
+        "directions": "{{station|Pesterzsébet, Kossuth Lajos utca|36}}",
+        "email": "",
+        "hours": "Mon-Thu 11:30-22:00, Fri 11:30-23:00, Sat 12:00-23:00, Sun 12:00-22:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.433991",
+        "long": "19.101129",
+        "name": "Tücsök Vendéglő",
+        "phone": "+36 1 286 4946",
+        "price": "Mains start from {{HUF|4000}}",
+        "tollfree": "",
+        "url": "https://www.facebook.com/profile.php?id=100063709685259&name=xhp_nt__fb__action__open_user",
+        "wikidata": ""
+      },
+      "section_path": [
+        "Eat",
+        "Mid-range"
+      ],
+      "source_wikitext": "{{eat\n| name=Tücsök Vendéglő | alt= | url=https://www.facebook.com/profile.php?id=100063709685259&name=xhp_nt__fb__action__open_user | email=\n| address=XX, Zilah utca 7.| lat=47.433991 | long=19.101129 | directions={{station|Pesterzsébet, Kossuth Lajos utca|36}}\n| phone=+36 1 286 4946 | tollfree=\n| hours=Mon-Thu 11:30-22:00, Fri 11:30-23:00, Sat 12:00-23:00, Sun 12:00-22:00| price= Mains start from {{HUF|4000}}\n| wikidata=\n| lastedit=2026-03-01\n| content=Small cosy restaurant near the centre of the district with outside seating.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XX, Török Flóris utca 217.",
+        "alt": "",
+        "content": "Western-themed steakhouse in the middle of the Pacsirtatelep suburb. Has some exotic meats, such as kangaroo, zebra, and crocodile steaks. Great ambience.",
+        "directions": "Wesselényi utca 2B 52",
+        "email": "buffalo@finomsag.hu",
+        "hours": "Mon-Thu 12:00-22:00, Fri 12:00-23:00, Sat 11:30-23:00, Sun 11:30-22:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.428281",
+        "long": "19.119745",
+        "name": "Buffalo Steak House",
+        "phone": "+36 70 941 0691",
+        "price": "Mains start from 3500 HUF",
+        "tollfree": "",
+        "url": "https://buffaloetterem.hu/",
+        "wikidata": ""
+      },
+      "kind": "eat",
+      "price": "Mains start from 3500 HUF",
+      "raw_fields": {
+        "address": "XX, Török Flóris utca 217.",
+        "alt": "",
+        "content": "Western-themed steakhouse in the middle of the Pacsirtatelep suburb. Has some exotic meats, such as kangaroo, zebra, and crocodile steaks. Great ambience.",
+        "directions": "{{station|Wesselényi utca|2B|52}}",
+        "email": "buffalo@finomsag.hu",
+        "hours": "Mon-Thu 12:00-22:00, Fri 12:00-23:00, Sat 11:30-23:00, Sun 11:30-22:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.428281",
+        "long": "19.119745",
+        "name": "Buffalo Steak House",
+        "phone": "+36 70 941 0691",
+        "price": "Mains start from {{HUF|3500}}",
+        "tollfree": "",
+        "url": "https://buffaloetterem.hu/",
+        "wikidata": ""
+      },
+      "section_path": [
+        "Eat",
+        "Mid-range"
+      ],
+      "source_wikitext": "{{eat\n| name=Buffalo Steak House | alt= | url=https://buffaloetterem.hu/ | email=buffalo@finomsag.hu\n| address=XX, Török Flóris utca 217.| lat=47.428281 | long=19.119745 | directions={{station|Wesselényi utca|2B|52}}\n| phone=+36 70 941 0691 | tollfree=\n| hours=Mon-Thu 12:00-22:00, Fri 12:00-23:00, Sat 11:30-23:00, Sun 11:30-22:00| price= Mains start from {{HUF|3500}}\n| wikidata=\n| lastedit=2026-03-01\n| content=Western-themed steakhouse in the middle of the Pacsirtatelep suburb. Has some exotic meats, such as kangaroo, zebra, and crocodile steaks. Great ambience.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Horgász part 66",
+        "alt": "",
+        "content": "Pizzeria and fast food bar (also fish dishes) on the bank of the Ráckevei-Duna.",
+        "directions": "Millenniumtelep H6",
+        "email": "nocsakbar@gmail.com",
+        "hours": "",
+        "lastedit": "2026-03-01",
+        "lat": "47.38300",
+        "long": "19.10282",
+        "name": "Nocsak Bar",
+        "phone": "+36 30 115-9059",
+        "price": "Pizza: from 2990 HUF, Hamburger: from 3790 HUF",
+        "tollfree": "",
+        "url": "https://www.facebook.com/nocsakbar",
+        "wikidata": ""
+      },
+      "kind": "eat",
+      "price": "Pizza: from 2990 HUF, Hamburger: from 3790 HUF",
+      "raw_fields": {
+        "address": "XXIII, Horgász part 66",
+        "alt": "",
+        "content": "Pizzeria and fast food bar (also fish dishes) on the bank of the Ráckevei-Duna.",
+        "directions": "{{station|Millenniumtelep|H6}}",
+        "email": "nocsakbar@gmail.com",
+        "hours": "",
+        "lastedit": "2026-03-01",
+        "lat": "47.38300",
+        "long": "19.10282",
+        "name": "Nocsak Bar",
+        "phone": "+36 30 115-9059",
+        "price": "Pizza: from {{HUF|2990}}, Hamburger: from {{HUF|3790}}",
+        "tollfree": "",
+        "url": "https://www.facebook.com/nocsakbar",
+        "wikidata": ""
+      },
+      "section_path": [
+        "Eat",
+        "Mid-range"
+      ],
+      "source_wikitext": "{{eat\n| name=Nocsak Bar | alt= | url=https://www.facebook.com/nocsakbar | email=nocsakbar@gmail.com\n| address=XXIII, Horgász part 66 | lat=47.38300 | long=19.10282 | directions={{station|Millenniumtelep|H6}}\n| phone=+36 30 115-9059 | tollfree=\n| hours= | price= Pizza: from {{HUF|2990}}, Hamburger: from {{HUF|3790}}\n| wikidata=\n| lastedit=2026-03-01\n| content=Pizzeria and fast food bar (also fish dishes) on the bank of the Ráckevei-Duna.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XVIII, Dobozi utca 70",
+        "alt": "",
+        "content": "Quaint little luxurious restaurant in the middle of the 18th district. Great food, albeit a bit pricey.",
+        "directions": "Dobozi utca 182 183 184 198 282E 284E",
+        "email": "etterem@gombasetterem.hu",
+        "hours": "Thu-Sat 12:00-22:30, Sun 12:00-18:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.43657",
+        "long": "19.18232",
+        "name": "Gombás Étterem",
+        "phone": "+36 30 14 31 555 (for reservations)",
+        "price": "Mains start from around 4500 HUF",
+        "tollfree": "",
+        "url": "https://www.gombasetterem.hu/"
+      },
+      "kind": "eat",
+      "price": "Mains start from around 4500 HUF",
+      "raw_fields": {
+        "address": "XVIII, Dobozi utca 70",
+        "alt": "",
+        "content": "Quaint little luxurious restaurant in the middle of the 18th district. Great food, albeit a bit pricey.",
+        "directions": "{{station|Dobozi utca|182|183|184|198|282E|284E}}",
+        "email": "etterem@gombasetterem.hu",
+        "hours": "Thu-Sat 12:00-22:30, Sun 12:00-18:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.43657",
+        "long": "19.18232",
+        "name": "Gombás Étterem",
+        "phone": "+36 30 14 31 555 (for reservations)",
+        "price": "Mains start from around {{HUF|4500}}",
+        "tollfree": "",
+        "url": "https://www.gombasetterem.hu/"
+      },
+      "section_path": [
+        "Eat",
+        "Splurge"
+      ],
+      "source_wikitext": "{{eat\n| name=Gombás Étterem | alt= | url=https://www.gombasetterem.hu/ | email=etterem@gombasetterem.hu\n| address=XVIII, Dobozi utca 70 | lat=47.43657 | long=19.18232 | directions={{station|Dobozi utca|182|183|184|198|282E|284E}}\n| phone=+36 30 14 31 555 (for reservations) | tollfree=\n| hours=Thu-Sat 12:00-22:30, Sun 12:00-18:00 | price=Mains start from around {{HUF|4500}}\n| lastedit=2026-03-01\n| content=Quaint little luxurious restaurant in the middle of the 18th district. Great food, albeit a bit pricey.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Vízisport utca 34",
+        "alt": "",
+        "content": "Open-air bar with fish dishes. Closed in wintertime",
+        "directions": "Teremszeg utca 119",
+        "email": "",
+        "hours": "May–Sep: 11:30–23:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.42874",
+        "long": "19.09232",
+        "name": "Halas Guszti",
+        "phone": "",
+        "price": "2000 HUF (price from 2021)",
+        "tollfree": "",
+        "url": "https://www.facebook.com/halasguszti/",
+        "wikidata": ""
+      },
+      "kind": "eat",
+      "price": "2000 HUF (price from 2021)",
+      "raw_fields": {
+        "address": "XXIII, Vízisport utca 34",
+        "alt": "",
+        "content": "Open-air bar with fish dishes. Closed in wintertime",
+        "directions": "{{station|Teremszeg utca|119}}",
+        "email": "",
+        "hours": "May–Sep: 11:30–23:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.42874",
+        "long": "19.09232",
+        "name": "Halas Guszti",
+        "phone": "",
+        "price": "{{HUF|2000}} (price from 2021)",
+        "tollfree": "",
+        "url": "https://www.facebook.com/halasguszti/",
+        "wikidata": ""
+      },
+      "section_path": [
+        "Eat",
+        "Splurge"
+      ],
+      "source_wikitext": "{{eat\n| name=Halas Guszti | alt= | url=https://www.facebook.com/halasguszti/ | email=\n| address=XXIII, Vízisport utca 34 | lat=47.42874 | long=19.09232 | directions={{station|Teremszeg utca|119}}\n| phone= | tollfree=\n| hours=May–Sep: 11:30–23:00 | price={{HUF|2000}} (price from 2021)\n| wikidata=\n| lastedit=2026-03-01\n| content=Open-air bar with fish dishes. Closed in wintertime\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Grassalkovich út 241",
+        "alt": "",
+        "content": "Traditional restaurant with local cuisine.",
+        "directions": "Zsellér dűlő 66",
+        "email": "info@soroksarisramli.hu",
+        "hours": "12:00–21:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.39185",
+        "long": "19.11866",
+        "name": "Sramli Csárda",
+        "phone": "+36 1 286-0037",
+        "price": "from 4500 Ft",
+        "tollfree": "",
+        "url": "http://soroksarisramli.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "eat",
+      "price": "from 4500 Ft",
+      "raw_fields": {
+        "address": "XXIII, Grassalkovich út 241",
+        "alt": "",
+        "content": "Traditional restaurant with local cuisine.",
+        "directions": "{{station|Zsellér dűlő|66}}",
+        "email": "info@soroksarisramli.hu",
+        "hours": "12:00–21:00",
+        "lastedit": "2026-03-01",
+        "lat": "47.39185",
+        "long": "19.11866",
+        "name": "Sramli Csárda",
+        "phone": "+36 1 286-0037",
+        "price": "from 4500&nbsp;Ft",
+        "tollfree": "",
+        "url": "http://soroksarisramli.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Eat",
+        "Splurge"
+      ],
+      "source_wikitext": "{{eat\n| name=Sramli Csárda | alt= | url=http://soroksarisramli.hu/ | email=info@soroksarisramli.hu\n| address=XXIII, Grassalkovich út 241 | lat=47.39185 | long=19.11866 | directions={{station|Zsellér dűlő|66}}\n| phone=+36 1 286-0037 | tollfree=\n| hours=12:00–21:00 | price=from 4500&nbsp;Ft\n| wikipedia= | wikidata=\n| lastedit=2026-03-01\n| content=Traditional restaurant with local cuisine.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Hősök tere 8.",
+        "alt": "",
+        "content": "",
+        "directions": "Soroksár, Hősök tere H6",
+        "email": "zsuzsa.megoldas@gmail.com",
+        "hours": "Tue–Sun 10:00–18:00",
+        "lastedit": "2019-02-10",
+        "lat": "47.39848",
+        "long": "19.11323",
+        "name": "Nass Confectionery",
+        "phone": "+36 20 223-6263",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.facebook.com/1089438474466102/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "drink",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Hősök tere 8.",
+        "alt": "",
+        "content": "",
+        "directions": "{{station|Soroksár, Hősök tere|H6}}",
+        "email": "zsuzsa.megoldas@gmail.com",
+        "hours": "Tue–Sun 10:00–18:00",
+        "lastedit": "2019-02-10",
+        "lat": "47.39848",
+        "long": "19.11323",
+        "name": "Nass Confectionery",
+        "phone": "+36 20 223-6263",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.facebook.com/1089438474466102/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Drink",
+        "Cafes"
+      ],
+      "source_wikitext": "{{drink\n| name=Nass Confectionery | alt= | url=https://www.facebook.com/1089438474466102/ | email=zsuzsa.megoldas@gmail.com\n| address=XXIII, Hősök tere 8. | lat=47.39848 | long=19.11323 | directions={{station|Soroksár, Hősök tere|H6}}\n| phone=+36 20 223-6263 | tollfree=\n| hours=Tue–Sun 10:00–18:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-02-10\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Haraszti út 48.",
+        "alt": "",
+        "content": "Ice cream shop and cafe.",
+        "directions": "Millenniumtelep H6",
+        "email": "",
+        "hours": "09:00–21:00",
+        "lastedit": "2021-07-04",
+        "lat": "47.37716",
+        "long": "19.10206",
+        "name": "NyaliFali",
+        "phone": "+36 70 558-5685",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.facebook.com/nyalifalisoroksar/",
+        "wikidata": ""
+      },
+      "kind": "drink",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Haraszti út 48.",
+        "alt": "",
+        "content": "Ice cream shop and cafe.",
+        "directions": "{{station|Millenniumtelep|H6}}",
+        "email": "",
+        "hours": "09:00–21:00",
+        "lastedit": "2021-07-04",
+        "lat": "47.37716",
+        "long": "19.10206",
+        "name": "NyaliFali",
+        "phone": "+36 70 558-5685",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.facebook.com/nyalifalisoroksar/",
+        "wikidata": ""
+      },
+      "section_path": [
+        "Drink",
+        "Cafes"
+      ],
+      "source_wikitext": "{{drink\n| name=NyaliFali | alt= | url=https://www.facebook.com/nyalifalisoroksar/ | email=\n| address=XXIII, Haraszti út 48. | lat=47.37716 | long=19.10206 | directions={{station|Millenniumtelep|H6}}\n| phone=+36 70 558-5685 | tollfree=\n| hours=09:00–21:00 | price=\n| wikidata=\n| lastedit=2021-07-04\n| content=Ice cream shop and cafe.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Újtelep út 6.",
+        "alt": "",
+        "content": "",
+        "directions": "Szent László utca 123 224",
+        "email": "sweetieshopinfo@gmail.com",
+        "hours": "12:00–20:00",
+        "lastedit": "2019-02-11",
+        "lat": "47.41554",
+        "long": "19.13417",
+        "name": "Sweetie Shop",
+        "phone": "+36 70 451-9999",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.facebook.com/199662880541570/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "drink",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Újtelep út 6.",
+        "alt": "",
+        "content": "",
+        "directions": "{{station|Szent László utca|123|224}}",
+        "email": "sweetieshopinfo@gmail.com",
+        "hours": "12:00–20:00",
+        "lastedit": "2019-02-11",
+        "lat": "47.41554",
+        "long": "19.13417",
+        "name": "Sweetie Shop",
+        "phone": "+36 70 451-9999",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.facebook.com/199662880541570/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Drink",
+        "Cafes"
+      ],
+      "source_wikitext": "{{drink\n| name=Sweetie Shop | alt= | url=https://www.facebook.com/199662880541570/ | email=sweetieshopinfo@gmail.com\n| address=XXIII, Újtelep út 6. | lat=47.41554 | long=19.13417 | directions={{station|Szent László utca|123|224}}\n| phone=+36 70 451-9999 | tollfree=\n| hours=12:00–20:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-02-11\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Vecsés út 75.",
+        "alt": "",
+        "content": "",
+        "directions": "Vecsés út, sorompó 166",
+        "email": "",
+        "hours": "Mon–Thu 14:00–21:00, Fri Sat 14:00–00:00, Sun 14:00–22:00",
+        "lastedit": "2019-05-13",
+        "lat": "47.39889",
+        "long": "19.12502",
+        "name": "Pfiszter Hütte",
+        "phone": "+36 70 612-1355",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.facebook.com/pfiszter.huttesoroksar/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "drink",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Vecsés út 75.",
+        "alt": "",
+        "content": "",
+        "directions": "{{station|Vecsés út, sorompó|166}}",
+        "email": "",
+        "hours": "Mon–Thu 14:00–21:00, Fri Sat 14:00–00:00, Sun 14:00–22:00",
+        "lastedit": "2019-05-13",
+        "lat": "47.39889",
+        "long": "19.12502",
+        "name": "Pfiszter Hütte",
+        "phone": "+36 70 612-1355",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.facebook.com/pfiszter.huttesoroksar/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Drink",
+        "Pubs"
+      ],
+      "source_wikitext": "{{drink\n| name=Pfiszter Hütte | alt= | url=https://www.facebook.com/pfiszter.huttesoroksar/ | email=\n| address=XXIII, Vecsés út 75. | lat=47.39889 | long=19.12502 | directions={{station|Vecsés út, sorompó|166}}\n| phone=+36 70 612-1355 | tollfree=\n| hours=Mon–Thu 14:00–21:00, Fri Sat 14:00–00:00, Sun 14:00–22:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-05-13\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Tartsay utca 52.",
+        "alt": "",
+        "content": "",
+        "directions": "Jahn Ferenc Kórház 123 224",
+        "email": "zanap07@gmail.com",
+        "hours": "Mon–Thu Sun 09:00–22:00, Fri Sat 09:00–23:00",
+        "lastedit": "2019-02-09",
+        "lat": "47.42326",
+        "long": "19.13073",
+        "name": "Texas Pub",
+        "phone": "+36 30 687-2090",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.facebook.com/texaspubsoroksar/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "drink",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Tartsay utca 52.",
+        "alt": "",
+        "content": "",
+        "directions": "{{station|Jahn Ferenc Kórház|123|224}}",
+        "email": "zanap07@gmail.com",
+        "hours": "Mon–Thu Sun 09:00–22:00, Fri Sat 09:00–23:00",
+        "lastedit": "2019-02-09",
+        "lat": "47.42326",
+        "long": "19.13073",
+        "name": "Texas Pub",
+        "phone": "+36 30 687-2090",
+        "price": "",
+        "tollfree": "",
+        "url": "https://www.facebook.com/texaspubsoroksar/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Drink",
+        "Pubs"
+      ],
+      "source_wikitext": "{{drink\n| name=Texas Pub | alt= | url=https://www.facebook.com/texaspubsoroksar/ | email=zanap07@gmail.com\n| address=XXIII, Tartsay utca 52. | lat=47.42326 | long=19.13073 | directions={{station|Jahn Ferenc Kórház|123|224}}\n| phone=+36 30 687-2090 | tollfree=\n| hours=Mon–Thu Sun 09:00–22:00, Fri Sat 09:00–23:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-02-09\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XVIII, Ráday Gedeon utca 85",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "10:00",
+        "content": "15 rooms.",
+        "directions": "Csévéző utca 200E",
+        "email": "radaypanzio@gmail.com",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.4509",
+        "long": "19.1944",
+        "name": "Ráday Guesthouse",
+        "phone": "+36 1 290-1946",
+        "price": "Double room: 8000 Ft",
+        "tollfree": "",
+        "url": "http://www.radaypanzio.neet.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "sleep",
+      "price": "Double room: 8000 Ft",
+      "raw_fields": {
+        "address": "XVIII, Ráday Gedeon utca 85",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "10:00",
+        "content": "15 rooms.",
+        "directions": "{{station|Csévéző utca|200E}}",
+        "email": "radaypanzio@gmail.com",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.4509",
+        "long": "19.1944",
+        "name": "Ráday Guesthouse",
+        "phone": "+36 1 290-1946",
+        "price": "Double room: 8000&nbsp;Ft",
+        "tollfree": "",
+        "url": "http://www.radaypanzio.neet.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Sleep",
+        "Budget"
+      ],
+      "source_wikitext": "{{sleep\n| name=Ráday Guesthouse | alt= | url=http://www.radaypanzio.neet.hu/ | email=radaypanzio@gmail.com\n| address=XVIII, Ráday Gedeon utca 85 | lat=47.4509 | long=19.1944 | directions={{station|Csévéző utca|200E}}\n| phone=+36 1 290-1946 | tollfree= | fax=\n| checkin=14:00 | checkout=10:00 | price=Double room: 8000&nbsp;Ft\n| wikipedia= | wikidata=\n| lastedit=2019-05-14\n| content=15 rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XIX, Irányi Dániel utca 47",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "10:00",
+        "content": "7 rooms.",
+        "directions": "Wesselényi utca 182 / Kőbánya–Kispest M3",
+        "email": "jade47@freemail.hu",
+        "fax": "+36 1 707-4256",
+        "lastedit": "2019-05-14",
+        "lat": "47.45877",
+        "long": "19.15280",
+        "name": "Jáde Guesthouse",
+        "phone": "+36 1 281-4256",
+        "price": "Single room: 4865 Ft, double room: 6485 Ft",
+        "tollfree": "",
+        "url": "http://users.atw.hu/jade/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "sleep",
+      "price": "Single room: 4865 Ft, double room: 6485 Ft",
+      "raw_fields": {
+        "address": "XIX, Irányi Dániel utca 47",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "10:00",
+        "content": "7 rooms.",
+        "directions": "{{station|Wesselényi utca|182}} / {{station|Kőbánya–Kispest|M3}}",
+        "email": "jade47@freemail.hu",
+        "fax": "+36 1 707-4256",
+        "lastedit": "2019-05-14",
+        "lat": "47.45877",
+        "long": "19.15280",
+        "name": "Jáde Guesthouse",
+        "phone": "+36 1 281-4256",
+        "price": "Single room: 4865&nbsp;Ft, double room: 6485&nbsp;Ft",
+        "tollfree": "",
+        "url": "http://users.atw.hu/jade/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Sleep",
+        "Budget"
+      ],
+      "source_wikitext": "{{sleep | name=Jáde Guesthouse | alt= | url=http://users.atw.hu/jade/ | email=jade47@freemail.hu | address=XIX, Irányi Dániel utca 47 | lat=47.45877 | long=19.15280 | directions={{station|Wesselényi utca|182}} / {{station|Kőbánya–Kispest|M3}} | phone=+36 1 281-4256 | tollfree= | fax=+36 1 707-4256 | checkin=14:00 | checkout=10:00 | price=Single room: 4865&nbsp;Ft, double room: 6485&nbsp;Ft | wikipedia= | wikidata= | lastedit=2019-05-14 | content=7 rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "Vas Gereben utca 2-4",
+        "alt": "Kispesti Szálló",
+        "checkin": "",
+        "checkout": "",
+        "content": "141 rooms.",
+        "directions": "Villanytelep 50",
+        "email": "",
+        "lastedit": "2024-08-07",
+        "lat": "47.45025",
+        "long": "19.15699",
+        "name": "Kispest Red Star Hostel",
+        "phone": "+36 70 514-1102",
+        "price": "8000 Ft per person",
+        "tollfree": "",
+        "url": "https://szallo.hu/kispesti-red-star/"
+      },
+      "kind": "sleep",
+      "price": "8000 Ft per person",
+      "raw_fields": {
+        "address": "Vas Gereben utca 2-4",
+        "alt": "Kispesti Szálló",
+        "checkin": "",
+        "checkout": "",
+        "content": "141 rooms.",
+        "directions": "{{station|Villanytelep|50}}",
+        "email": "",
+        "lastedit": "2024-08-07",
+        "lat": "47.45025",
+        "long": "19.15699",
+        "name": "Kispest Red Star Hostel",
+        "phone": "+36 70 514-1102",
+        "price": "8000&nbsp;Ft per person",
+        "tollfree": "",
+        "url": "https://szallo.hu/kispesti-red-star/"
+      },
+      "section_path": [
+        "Sleep",
+        "Budget"
+      ],
+      "source_wikitext": "{{sleep\n| name=Kispest Red Star Hostel | alt=Kispesti Szálló | url=https://szallo.hu/kispesti-red-star/ | email=\n| address=Vas Gereben utca 2-4 | lat=47.45025 | long=19.15699 | directions={{station|Villanytelep|50}}\n| phone=+36 70 514-1102 | tollfree=\n| checkin= | checkout= | price=8000&nbsp;Ft per person\n| lastedit=2024-08-07\n| content=141 rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XX, Nagykőrösi út 37",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "10:00",
+        "content": "8 rooms.",
+        "directions": "Kossuth Lajos utca 54",
+        "email": "absolutepanzio@gmail.com",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.45112",
+        "long": "19.11920",
+        "name": "Abszolút Grasham Guesthouse",
+        "phone": "+36 1 421-5891",
+        "price": "Single room: 7500 Ft, double room: 8500 Ft",
+        "tollfree": "",
+        "url": "http://panzioabszolutgrasham.hu/ December 2020",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "sleep",
+      "price": "Single room: 7500 Ft, double room: 8500 Ft",
+      "raw_fields": {
+        "address": "XX, Nagykőrösi út 37",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "10:00",
+        "content": "8 rooms.",
+        "directions": "{{station|Kossuth Lajos utca|54}}",
+        "email": "absolutepanzio@gmail.com",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.45112",
+        "long": "19.11920",
+        "name": "Abszolút Grasham Guesthouse",
+        "phone": "+36 1 421-5891",
+        "price": "Single room: 7500&nbsp;Ft, double room: 8500&nbsp;Ft",
+        "tollfree": "",
+        "url": "http://panzioabszolutgrasham.hu/ {{dead link|December 2020}}",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Sleep",
+        "Budget"
+      ],
+      "source_wikitext": "{{sleep | name=Abszolút Grasham Guesthouse | alt= | url=http://panzioabszolutgrasham.hu/ {{dead link|December 2020}} | email=absolutepanzio@gmail.com | address=XX, Nagykőrösi út 37 | lat=47.45112 | long=19.11920 | directions={{station|Kossuth Lajos utca|54}} | phone=+36 1 421-5891 | tollfree= | fax= | checkin=14:00 | checkout=10:00 | price=Single room: 7500&nbsp;Ft, double room: 8500&nbsp;Ft | wikipedia= | wikidata= | lastedit=2019-05-14 | content=8 rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XX, Köztemető utca 71",
+        "alt": "",
+        "checkin": "12:30",
+        "checkout": "11:00",
+        "content": "4 rooms.",
+        "directions": "Károly utca 2B 52",
+        "email": "brudapanzio@gmail.com",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.42496",
+        "long": "19.11918",
+        "name": "Bruda Guesthouse",
+        "phone": "+36 20 972-5339",
+        "price": "Single room: 6500 Ft, double room: 8500 Ft",
+        "tollfree": "",
+        "url": "http://brudapanzio.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "sleep",
+      "price": "Single room: 6500 Ft, double room: 8500 Ft",
+      "raw_fields": {
+        "address": "XX, Köztemető utca 71",
+        "alt": "",
+        "checkin": "12:30",
+        "checkout": "11:00",
+        "content": "4 rooms.",
+        "directions": "{{station|Károly utca|2B|52}}",
+        "email": "brudapanzio@gmail.com",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.42496",
+        "long": "19.11918",
+        "name": "Bruda Guesthouse",
+        "phone": "+36 20 972-5339",
+        "price": "Single room: 6500&nbsp;Ft, double room: 8500&nbsp;Ft",
+        "tollfree": "",
+        "url": "http://brudapanzio.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Sleep",
+        "Budget"
+      ],
+      "source_wikitext": "{{sleep | name=Bruda Guesthouse | alt= | url=http://brudapanzio.hu/ | email=brudapanzio@gmail.com | address=XX, Köztemető utca 71 | lat=47.42496 | long=19.11918 | directions={{station|Károly utca|2B|52}} | phone=+36 20 972-5339 | tollfree= | fax= | checkin=12:30 | checkout=11:00 | price=Single room: 6500&nbsp;Ft, double room: 8500&nbsp;Ft | wikipedia= | wikidata= | lastedit=2019-05-14 | content=4 rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XX, Szent Imre herceg utca 50",
+        "alt": "",
+        "checkin": "13:00",
+        "checkout": "10:00",
+        "content": "10 rooms.",
+        "directions": "Kossuth Lajos utca 2B 52",
+        "email": "ritapanzio@gemininet.eu",
+        "fax": "+36 1 999-9665",
+        "lastedit": "2019-05-13",
+        "lat": "47.43949",
+        "long": "19.10857",
+        "name": "Rita Guesthouse",
+        "phone": "+36 1 285-2805",
+        "price": "Single room: 7500 Ft, double room: 9000 Ft",
+        "tollfree": "",
+        "url": "http://ritapanzio.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "sleep",
+      "price": "Single room: 7500 Ft, double room: 9000 Ft",
+      "raw_fields": {
+        "address": "XX, Szent Imre herceg utca 50",
+        "alt": "",
+        "checkin": "13:00",
+        "checkout": "10:00",
+        "content": "10 rooms.",
+        "directions": "{{station|Kossuth Lajos utca|2B|52}}",
+        "email": "ritapanzio@gemininet.eu",
+        "fax": "+36 1 999-9665",
+        "lastedit": "2019-05-13",
+        "lat": "47.43949",
+        "long": "19.10857",
+        "name": "Rita Guesthouse",
+        "phone": "+36 1 285-2805",
+        "price": "Single room: 7500&nbsp;Ft, double room: 9000&nbsp;Ft",
+        "tollfree": "",
+        "url": "http://ritapanzio.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Sleep",
+        "Budget"
+      ],
+      "source_wikitext": "{{sleep\n| name=Rita Guesthouse | alt= | url=http://ritapanzio.hu/ | email=ritapanzio@gemininet.eu\n| address=XX, Szent Imre herceg utca 50 | lat=47.43949 | long=19.10857 | directions={{station|Kossuth Lajos utca|2B|52}}\n| phone=+36 1 285-2805 | tollfree= | fax=+36 1 999-9665\n| checkin=13:00 | checkout=10:00 | price=Single room: 7500&nbsp;Ft, double room: 9000&nbsp;Ft\n| wikipedia= | wikidata=\n| lastedit=2019-05-13\n| content=10 rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Tartsay utca 50",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "10:00",
+        "content": "3 rooms.",
+        "directions": "Jahn Ferenc Kórház 123 224",
+        "email": "karpatimotel@gmail.com",
+        "fax": "",
+        "lastedit": "2019-02-20",
+        "lat": "47.42313",
+        "long": "19.13058",
+        "name": "Kárpáti Motel",
+        "phone": "+36 70 223-9046",
+        "price": "Double room: 10000 Ft",
+        "tollfree": "",
+        "url": "https://www.facebook.com/KarpatiMotel/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "sleep",
+      "price": "Double room: 10000 Ft",
+      "raw_fields": {
+        "address": "XXIII, Tartsay utca 50",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "10:00",
+        "content": "3 rooms.",
+        "directions": "{{station|Jahn Ferenc Kórház|123|224}}",
+        "email": "karpatimotel@gmail.com",
+        "fax": "",
+        "lastedit": "2019-02-20",
+        "lat": "47.42313",
+        "long": "19.13058",
+        "name": "Kárpáti Motel",
+        "phone": "+36 70 223-9046",
+        "price": "Double room: 10000&nbsp;Ft",
+        "tollfree": "",
+        "url": "https://www.facebook.com/KarpatiMotel/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Sleep",
+        "Budget"
+      ],
+      "source_wikitext": "{{sleep\n| name=Kárpáti Motel | alt= | url=https://www.facebook.com/KarpatiMotel/ | email=karpatimotel@gmail.com\n| address=XXIII, Tartsay utca 50 | lat=47.42313 | long=19.13058 | directions={{station|Jahn Ferenc Kórház|123|224}}\n| phone=+36 70 223-9046 | tollfree= | fax=\n| checkin=14:00 | checkout=10:00 | price=Double room: 10000&nbsp;Ft\n| wikipedia= | wikidata=\n| lastedit=2019-02-20\n| content=3 rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XIX, Hunyadi út 185–187",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "18 rooms.",
+        "directions": "Nagysándor József utca 54",
+        "email": "hunyadipanzio@hunyadipanzio.hu",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.44657",
+        "long": "19.12690",
+        "name": "Hunyadi Guesthouse",
+        "phone": "+36 1 282-5489",
+        "price": "Single room: 11200 Ft, double room: 12305 Ft",
+        "tollfree": "",
+        "url": "http://hunyadipanzio.hu/en/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "sleep",
+      "price": "Single room: 11200 Ft, double room: 12305 Ft",
+      "raw_fields": {
+        "address": "XIX, Hunyadi út 185–187",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "18 rooms.",
+        "directions": "{{station|Nagysándor József utca|54}}",
+        "email": "hunyadipanzio@hunyadipanzio.hu",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.44657",
+        "long": "19.12690",
+        "name": "Hunyadi Guesthouse",
+        "phone": "+36 1 282-5489",
+        "price": "Single room: 11200&nbsp;Ft, double room: 12305&nbsp;Ft",
+        "tollfree": "",
+        "url": "http://hunyadipanzio.hu/en/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Sleep",
+        "Mid-range"
+      ],
+      "source_wikitext": "{{sleep | name=Hunyadi Guesthouse | alt= | url=http://hunyadipanzio.hu/en/ | email=hunyadipanzio@hunyadipanzio.hu | address=XIX, Hunyadi út 185–187 | lat=47.44657 | long=19.12690 | directions={{station|Nagysándor József utca|54}} | phone=+36 1 282-5489 | tollfree= | fax= | checkin= | checkout= | price=Single room: 11200&nbsp;Ft, double room: 12305&nbsp;Ft | wikipedia= | wikidata= | lastedit=2019-05-14 | content=18 rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XX, Wesselényi utca 87",
+        "alt": "",
+        "checkin": "13:00",
+        "checkout": "10:00",
+        "content": "5 rooms.",
+        "directions": "Wesselényi utca 2B 52",
+        "email": "info@baipanzio.hu",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.42760",
+        "long": "19.11875",
+        "name": "Bai Guesthouse",
+        "phone": "+36 1 284-2887",
+        "price": "Single room: 9000 Ft, double room: 12000 Ft",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "sleep",
+      "price": "Single room: 9000 Ft, double room: 12000 Ft",
+      "raw_fields": {
+        "address": "XX, Wesselényi utca 87",
+        "alt": "",
+        "checkin": "13:00",
+        "checkout": "10:00",
+        "content": "5 rooms.",
+        "directions": "{{station|Wesselényi utca|2B|52}}",
+        "email": "info@baipanzio.hu",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.42760",
+        "long": "19.11875",
+        "name": "Bai Guesthouse",
+        "phone": "+36 1 284-2887",
+        "price": "Single room: 9000&nbsp;Ft, double room: 12000&nbsp;Ft",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Sleep",
+        "Mid-range"
+      ],
+      "source_wikitext": "{{sleep\n| name=Bai Guesthouse | alt= | url= | email=info@baipanzio.hu\n| address=XX, Wesselényi utca 87 | lat=47.42760 | long=19.11875 | directions={{station|Wesselényi utca|2B|52}}\n| phone=+36 1 284-2887 | tollfree= | fax=\n| checkin=13:00 | checkout=10:00 | price=Single room: 9000&nbsp;Ft, double room: 12000&nbsp;Ft\n| wikipedia= | wikidata=\n| lastedit=2019-05-14\n| content=5 rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XX, Vörösmarty utca 44",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "11:00",
+        "content": "20 rooms.",
+        "directions": "Vörösmarty utca 2B 52",
+        "email": "hoteloswaldo@yahoo.de",
+        "fax": "",
+        "lastedit": "2019-05-13",
+        "lat": "47.4331",
+        "long": "19.1062",
+        "name": "Oswaldo Guesthouse",
+        "phone": "+36 1 284-4454",
+        "price": "Single room: 8900 Ft, double room: 11900 Ft",
+        "tollfree": "",
+        "url": "http://hoteloswaldo.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "sleep",
+      "price": "Single room: 8900 Ft, double room: 11900 Ft",
+      "raw_fields": {
+        "address": "XX, Vörösmarty utca 44",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "11:00",
+        "content": "20 rooms.",
+        "directions": "{{station|Vörösmarty utca|2B|52}}",
+        "email": "hoteloswaldo@yahoo.de",
+        "fax": "",
+        "lastedit": "2019-05-13",
+        "lat": "47.4331",
+        "long": "19.1062",
+        "name": "Oswaldo Guesthouse",
+        "phone": "+36 1 284-4454",
+        "price": "Single room: 8900&nbsp;Ft, double room: 11900&nbsp;Ft",
+        "tollfree": "",
+        "url": "http://hoteloswaldo.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Sleep",
+        "Mid-range"
+      ],
+      "source_wikitext": "{{sleep\n| name=Oswaldo Guesthouse | alt= | url=http://hoteloswaldo.hu/ | email=hoteloswaldo@yahoo.de\n| address=XX, Vörösmarty utca 44 | lat=47.4331 | long=19.1062 | directions={{station|Vörösmarty utca|2B|52}}\n| phone=+36 1 284-4454 | tollfree= | fax=\n| checkin=14:00 | checkout=11:00 | price=Single room: 8900&nbsp;Ft, double room: 11900&nbsp;Ft\n| wikipedia= | wikidata=\n| lastedit=2019-05-13\n| content=20 rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XX, Mártírok útja 156-158",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "10:00",
+        "content": "22 rooms.",
+        "directions": "Magyar utca 123",
+        "email": "pannapanzio@pannapanzio.hu",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.4391",
+        "long": "19.1271",
+        "name": "Panna Guesthouse",
+        "phone": "+36 1 285-1390",
+        "price": "Double room: 12600 Ft",
+        "tollfree": "",
+        "url": "http://www.pannapanzio.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "sleep",
+      "price": "Double room: 12600 Ft",
+      "raw_fields": {
+        "address": "XX, Mártírok útja 156-158",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "10:00",
+        "content": "22 rooms.",
+        "directions": "{{station|Magyar utca|123}}",
+        "email": "pannapanzio@pannapanzio.hu",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.4391",
+        "long": "19.1271",
+        "name": "Panna Guesthouse",
+        "phone": "+36 1 285-1390",
+        "price": "Double room: 12600&nbsp;Ft",
+        "tollfree": "",
+        "url": "http://www.pannapanzio.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Sleep",
+        "Mid-range"
+      ],
+      "source_wikitext": "{{sleep\n| name=Panna Guesthouse | alt= | url=http://www.pannapanzio.hu/ | email=pannapanzio@pannapanzio.hu\n| address=XX, Mártírok útja 156-158 | lat=47.4391 | long=19.1271 | directions={{station|Magyar utca|123}}\n| phone=+36 1 285-1390 | tollfree= | fax=\n| checkin=14:00 | checkout=10:00 | price=Double room: 12600&nbsp;Ft\n| wikipedia= | wikidata=\n| lastedit=2019-05-14\n| content=22 rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XVIII, Királyhágó út 57",
+        "alt": "",
+        "checkin": "13:30",
+        "checkout": "10:30",
+        "content": "9 apartments.",
+        "directions": "Halomi út 182",
+        "email": "airportpremiumapartments@gmail.com",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.4240",
+        "long": "19.2128",
+        "name": "Airport Premium Apartments",
+        "phone": "+36 30 557-3904",
+        "price": "Aprartment for one person: 17065 Ft, for two persons: 20075 Ft",
+        "tollfree": "",
+        "url": "https://airportpremiumapartments.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "sleep",
+      "price": "Aprartment for one person: 17065 Ft, for two persons: 20075 Ft",
+      "raw_fields": {
+        "address": "XVIII, Királyhágó út 57",
+        "alt": "",
+        "checkin": "13:30",
+        "checkout": "10:30",
+        "content": "9 apartments.",
+        "directions": "{{station|Halomi út|182}}",
+        "email": "airportpremiumapartments@gmail.com",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.4240",
+        "long": "19.2128",
+        "name": "Airport Premium Apartments",
+        "phone": "+36 30 557-3904",
+        "price": "Aprartment for one person: 17065 Ft, for two persons: 20075&nbsp;Ft",
+        "tollfree": "",
+        "url": "https://airportpremiumapartments.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Sleep",
+        "Splurge"
+      ],
+      "source_wikitext": "{{sleep | name=Airport Premium Apartments | alt= | url=https://airportpremiumapartments.hu/ | email=airportpremiumapartments@gmail.com | address=XVIII, Királyhágó út 57 | lat=47.4240 | long=19.2128 | directions={{station|Halomi út|182}} | phone=+36 30 557-3904 | tollfree= | fax= | checkin=13:30 | checkout=10:30 | price=Aprartment for one person: 17065 Ft, for two persons: 20075&nbsp;Ft | wikipedia= | wikidata= | lastedit=2019-05-14 | content=9 apartments.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XVIII, Ferenc utca 51",
+        "alt": "",
+        "checkin": "13:00",
+        "checkout": "10:00",
+        "content": "9 rooms.",
+        "directions": "Tinódi utca 182",
+        "email": "irinipanzio@irinipanzio.hu",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.45304",
+        "long": "19.16792",
+        "name": "Irini Guesthouse",
+        "phone": "+36 1 294-3695",
+        "price": "Single room: 13685 Ft, double room: 18285 Ft",
+        "tollfree": "",
+        "url": "https://szallas.hu/irini-panzio-budapest",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "sleep",
+      "price": "Single room: 13685 Ft, double room: 18285 Ft",
+      "raw_fields": {
+        "address": "XVIII, Ferenc utca 51",
+        "alt": "",
+        "checkin": "13:00",
+        "checkout": "10:00",
+        "content": "9 rooms.",
+        "directions": "{{station|Tinódi utca|182}}",
+        "email": "irinipanzio@irinipanzio.hu",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.45304",
+        "long": "19.16792",
+        "name": "Irini Guesthouse",
+        "phone": "+36 1 294-3695",
+        "price": "Single room: 13685&nbsp;Ft, double room: 18285&nbsp;Ft",
+        "tollfree": "",
+        "url": "https://szallas.hu/irini-panzio-budapest",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Sleep",
+        "Splurge"
+      ],
+      "source_wikitext": "{{sleep\n| name=Irini Guesthouse | alt= | url=https://szallas.hu/irini-panzio-budapest | email=irinipanzio@irinipanzio.hu\n| address=XVIII, Ferenc utca 51 | lat=47.45304 | long=19.16792 | directions={{station|Tinódi utca|182}}\n| phone=+36 1 294-3695 | tollfree= | fax=\n| checkin=13:00 | checkout=10:00 | price=Single room: 13685&nbsp;Ft, double room: 18285&nbsp;Ft\n| wikipedia= | wikidata=\n| lastedit=2019-05-14\n| content=9 rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XIX, Bartók Béla utca 5",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "11:00",
+        "content": "40 rooms.",
+        "directions": "Kőbánya–Kispest M3",
+        "email": "info@hotelchesscom.hu",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.46119",
+        "long": "19.14992",
+        "name": "Hotel Chesscom",
+        "phone": "+36 1 280-1713",
+        "price": "Single room: 19130 Ft, double room: 23346 Ft",
+        "tollfree": "",
+        "url": "http://hotelchesscom.hu/en",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "sleep",
+      "price": "Single room: 19130 Ft, double room: 23346 Ft",
+      "raw_fields": {
+        "address": "XIX, Bartók Béla utca 5",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "11:00",
+        "content": "40 rooms.",
+        "directions": "{{station|Kőbánya–Kispest|M3}}",
+        "email": "info@hotelchesscom.hu",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.46119",
+        "long": "19.14992",
+        "name": "Hotel Chesscom",
+        "phone": "+36 1 280-1713",
+        "price": "Single room: 19130&nbsp;Ft, double room: 23346&nbsp;Ft",
+        "tollfree": "",
+        "url": "http://hotelchesscom.hu/en",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Sleep",
+        "Splurge"
+      ],
+      "source_wikitext": "{{sleep | name=Hotel Chesscom | alt= | url=http://hotelchesscom.hu/en | email=info@hotelchesscom.hu | address=XIX, Bartók Béla utca 5 | lat=47.46119 | long=19.14992 | directions={{station|Kőbánya–Kispest|M3}} | phone=+36 1 280-1713 | tollfree= | fax= | checkin=14:00 | checkout=11:00 | price=Single room: 19130&nbsp;Ft, double room: 23346&nbsp;Ft | wikipedia= | wikidata= | lastedit=2019-05-14 | content=40 rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XIX, Bethlen Gábor utca 31",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "10:00",
+        "content": "28 rooms.",
+        "directions": "Kőbánya–Kispest M3",
+        "email": "hotelsunshinekft@gmail.com",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.46045",
+        "long": "19.14943",
+        "name": "Hotel Sunshine",
+        "phone": "+36 1 720-7771",
+        "price": "Single room: 25910 Ft, double room: 27350 Ft",
+        "tollfree": "",
+        "url": "https://www.hotelsunshinebudapest.com/en-gb",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "sleep",
+      "price": "Single room: 25910 Ft, double room: 27350 Ft",
+      "raw_fields": {
+        "address": "XIX, Bethlen Gábor utca 31",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "10:00",
+        "content": "28 rooms.",
+        "directions": "{{station|Kőbánya–Kispest|M3}}",
+        "email": "hotelsunshinekft@gmail.com",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.46045",
+        "long": "19.14943",
+        "name": "Hotel Sunshine",
+        "phone": "+36 1 720-7771",
+        "price": "Single room: 25910&nbsp;Ft, double room: 27350&nbsp;Ft",
+        "tollfree": "",
+        "url": "https://www.hotelsunshinebudapest.com/en-gb",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Sleep",
+        "Splurge"
+      ],
+      "source_wikitext": "{{sleep | name=Hotel Sunshine | alt= | url=https://www.hotelsunshinebudapest.com/en-gb | email=hotelsunshinekft@gmail.com | address=XIX, Bethlen Gábor utca 31 | lat=47.46045 | long=19.14943 | directions={{station|Kőbánya–Kispest|M3}} | phone=+36 1 720-7771 | tollfree= | fax= | checkin=14:00 | checkout=10:00 | price=Single room: 25910&nbsp;Ft, double room: 27350&nbsp;Ft | wikipedia= | wikidata= | lastedit=2019-05-14 | content=28 rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XX, Vízisport utca 12-18",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "10:00",
+        "content": "21 rooms.",
+        "directions": "Vízisport utca 119",
+        "email": "info@dunagarden.hu",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.4334",
+        "long": "19.0904",
+        "name": "Duna Garden Hotel",
+        "phone": "+36 1 287-8250",
+        "price": "Single room: 32350 Ft, double room: 38820 Ft",
+        "tollfree": "",
+        "url": "https://www.dunagarden.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "sleep",
+      "price": "Single room: 32350 Ft, double room: 38820 Ft",
+      "raw_fields": {
+        "address": "XX, Vízisport utca 12-18",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "10:00",
+        "content": "21 rooms.",
+        "directions": "{{station|Vízisport utca|119}}",
+        "email": "info@dunagarden.hu",
+        "fax": "",
+        "lastedit": "2019-05-14",
+        "lat": "47.4334",
+        "long": "19.0904",
+        "name": "Duna Garden Hotel",
+        "phone": "+36 1 287-8250",
+        "price": "Single room: 32350&nbsp;Ft, double room: 38820&nbsp;Ft",
+        "tollfree": "",
+        "url": "https://www.dunagarden.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Sleep",
+        "Splurge"
+      ],
+      "source_wikitext": "{{sleep\n| name=Duna Garden Hotel | alt= | url=https://www.dunagarden.hu/ | email=info@dunagarden.hu\n| address=XX, Vízisport utca 12-18 | lat=47.4334 | long=19.0904 | directions={{station|Vízisport utca|119}}\n| phone=+36 1 287-8250 | tollfree= | fax=\n| checkin=14:00 | checkout=10:00 | price=Single room: 32350&nbsp;Ft, double room: 38820&nbsp;Ft\n| wikipedia= | wikidata=\n| lastedit=2019-05-14\n| content=21 rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Ócsai út 4",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "80 rooms.",
+        "directions": "Ócsai úti felüljáró 66",
+        "email": "info@bestlinehotel.hu",
+        "fax": "",
+        "lastedit": "2019-02-08",
+        "lat": "47.38445",
+        "long": "19.12640",
+        "name": "Bestline Hotel",
+        "phone": "+36 1 289-0999",
+        "price": "Single room: 14930 Ft, double room: 18105 Ft",
+        "tollfree": "",
+        "url": "https://www.bestlinehotel.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "sleep",
+      "price": "Single room: 14930 Ft, double room: 18105 Ft",
+      "raw_fields": {
+        "address": "XXIII, Ócsai út 4",
+        "alt": "",
+        "checkin": "",
+        "checkout": "",
+        "content": "80 rooms.",
+        "directions": "{{station|Ócsai úti felüljáró|66}}",
+        "email": "info@bestlinehotel.hu",
+        "fax": "",
+        "lastedit": "2019-02-08",
+        "lat": "47.38445",
+        "long": "19.12640",
+        "name": "Bestline Hotel",
+        "phone": "+36 1 289-0999",
+        "price": "Single room: 14930&nbsp;Ft, double room: 18105&nbsp;Ft",
+        "tollfree": "",
+        "url": "https://www.bestlinehotel.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Sleep",
+        "Splurge"
+      ],
+      "source_wikitext": "{{sleep | name=Bestline Hotel | alt= | url=https://www.bestlinehotel.hu/ | email=info@bestlinehotel.hu | address=XXIII, Ócsai út 4 | lat=47.38445 | long=19.12640 | directions={{station|Ócsai úti felüljáró|66}} | phone=+36 1 289-0999 | tollfree= | fax= | checkin= | checkout= | price=Single room: 14930&nbsp;Ft, double room: 18105&nbsp;Ft | wikipedia= | wikidata= | lastedit=2019-02-08 | content=80 rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Felső Duna sor 1",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "11:00",
+        "content": "15 rooms.",
+        "directions": "Soroksár felső H6",
+        "email": "info@lerose.hu",
+        "fax": "+36 1 289-0104",
+        "lastedit": "2019-02-13",
+        "lat": "47.40978",
+        "long": "19.11010",
+        "name": "Le Rose Hotel",
+        "phone": "+36 1 289-0104",
+        "price": "Single room: 13500 Ft, double room: 19800 Ft",
+        "tollfree": "",
+        "url": "http://lerose.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "sleep",
+      "price": "Single room: 13500 Ft, double room: 19800 Ft",
+      "raw_fields": {
+        "address": "XXIII, Felső Duna sor 1",
+        "alt": "",
+        "checkin": "14:00",
+        "checkout": "11:00",
+        "content": "15 rooms.",
+        "directions": "{{station|Soroksár felső|H6}}",
+        "email": "info@lerose.hu",
+        "fax": "+36 1 289-0104",
+        "lastedit": "2019-02-13",
+        "lat": "47.40978",
+        "long": "19.11010",
+        "name": "Le Rose Hotel",
+        "phone": "+36 1 289-0104",
+        "price": "Single room: 13500&nbsp;Ft, double room: 19800&nbsp;Ft",
+        "tollfree": "",
+        "url": "http://lerose.hu/",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Sleep",
+        "Splurge"
+      ],
+      "source_wikitext": "{{sleep\n| name=Le Rose Hotel | alt= | url=http://lerose.hu/ | email=info@lerose.hu\n| address=XXIII, Felső Duna sor 1 | lat=47.40978 | long=19.11010 | directions={{station|Soroksár felső|H6}}\n| phone=+36 1 289-0104 | tollfree= | fax=+36 1 289-0104\n| checkin=14:00 | checkout=11:00 | price=Single room: 13500&nbsp;Ft, double room: 19800&nbsp;Ft\n| wikipedia= | wikidata=\n| lastedit=2019-02-13\n| content=15 rooms.\n}}"
+    },
+    {
+      "fields": {
+        "address": "XIX, Templom tér 22",
+        "alt": "",
+        "content": "",
+        "directions": "Templom tér 42",
+        "email": "ugyfelszolgalat@posta.hu",
+        "hours": "Mon 07:30–20:00, Tue–Thu 08:00–20:00, Fri 08:00–19:30, Sat 08:00–12:00",
+        "lastedit": "2019-05-12",
+        "lat": "47.45395",
+        "long": "19.14216",
+        "name": "Kispest 1 Post Office",
+        "phone": "+36 1 211-3010",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "listing",
+      "price": null,
+      "raw_fields": {
+        "address": "XIX, Templom tér 22",
+        "alt": "",
+        "content": "",
+        "directions": "{{station|Templom tér|42}}",
+        "email": "ugyfelszolgalat@posta.hu",
+        "hours": "Mon 07:30–20:00, Tue–Thu 08:00–20:00, Fri 08:00–19:30, Sat 08:00–12:00",
+        "lastedit": "2019-05-12",
+        "lat": "47.45395",
+        "long": "19.14216",
+        "name": "Kispest 1 Post Office",
+        "phone": "+36 1 211-3010",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Connect"
+      ],
+      "source_wikitext": "{{listing\n| name=Kispest 1 Post Office | alt= | url= | email=ugyfelszolgalat@posta.hu\n| address=XIX, Templom tér 22 | lat=47.45395 | long=19.14216 | directions={{station|Templom tér|42}}\n| phone=+36 1 211-3010 | tollfree=\n| hours=Mon 07:30–20:00, Tue–Thu 08:00–20:00, Fri 08:00–19:30, Sat 08:00–12:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-05-12\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XVIII, Üllői út 400",
+        "alt": "",
+        "content": "",
+        "directions": "Baross utca 50",
+        "email": "ugyfelszolgalat@posta.hu",
+        "hours": "Mon–Fri 08:00–20:00, Sat 08:00–14:00",
+        "lastedit": "2019-05-12",
+        "lat": "47.44434",
+        "long": "19.17644",
+        "name": "Pestszentlőrinc 1 Post Office",
+        "phone": "+36 1 290-8885",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "listing",
+      "price": null,
+      "raw_fields": {
+        "address": "XVIII, Üllői út 400",
+        "alt": "",
+        "content": "",
+        "directions": "{{station|Baross utca|50}}",
+        "email": "ugyfelszolgalat@posta.hu",
+        "hours": "Mon–Fri 08:00–20:00, Sat 08:00–14:00",
+        "lastedit": "2019-05-12",
+        "lat": "47.44434",
+        "long": "19.17644",
+        "name": "Pestszentlőrinc 1 Post Office",
+        "phone": "+36 1 290-8885",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Connect"
+      ],
+      "source_wikitext": "{{listing\n| name=Pestszentlőrinc 1 Post Office | alt= | url= | email=ugyfelszolgalat@posta.hu\n| address=XVIII, Üllői út 400 | lat=47.44434 | long=19.17644 | directions={{station|Baross utca|50}}\n| phone=+36 1 290-8885 | tollfree=\n| hours=Mon–Fri 08:00–20:00, Sat 08:00–14:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-05-12\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XVIII, Nemes utca 10",
+        "alt": "",
+        "content": "",
+        "directions": "Pestszentimre vasútállomás S21",
+        "email": "ugyfelszolgalat@posta.hu",
+        "hours": "Mon–Fri 08:00–19:00, Sat 08:00–12:00",
+        "lastedit": "2019-05-12",
+        "lat": "47.40487",
+        "long": "19.18719",
+        "name": "Pestszentimre 1 Post Office",
+        "phone": "+36 1 294-4563",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "listing",
+      "price": null,
+      "raw_fields": {
+        "address": "XVIII, Nemes utca 10",
+        "alt": "",
+        "content": "",
+        "directions": "{{station|Pestszentimre vasútállomás|S21}}",
+        "email": "ugyfelszolgalat@posta.hu",
+        "hours": "Mon–Fri 08:00–19:00, Sat 08:00–12:00",
+        "lastedit": "2019-05-12",
+        "lat": "47.40487",
+        "long": "19.18719",
+        "name": "Pestszentimre 1 Post Office",
+        "phone": "+36 1 294-4563",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Connect"
+      ],
+      "source_wikitext": "{{listing\n| name=Pestszentimre 1 Post Office | alt= | url= | email=ugyfelszolgalat@posta.hu\n| address=XVIII, Nemes utca 10 | lat=47.40487 | long=19.18719 | directions={{station|Pestszentimre vasútállomás|S21}}\n| phone=+36 1 294-4563 | tollfree=\n| hours=Mon–Fri 08:00–19:00, Sat 08:00–12:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-05-12\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XX, Nagy Győri István utca 16-18",
+        "alt": "",
+        "content": "",
+        "directions": "Vörösmarty utca 2B 52",
+        "email": "ugyfelszolgalat@posta.hu",
+        "hours": "Mon–Fri 08:00–20:00, Sat 08:00–14:00",
+        "lastedit": "2019-05-12",
+        "lat": "47.43484",
+        "long": "19.10238",
+        "name": "Pesterzsébet 1 Post Office",
+        "phone": "+36 1 421-4335",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "listing",
+      "price": null,
+      "raw_fields": {
+        "address": "XX, Nagy Győri István utca 16-18",
+        "alt": "",
+        "content": "",
+        "directions": "{{station|Vörösmarty utca|2B|52}}",
+        "email": "ugyfelszolgalat@posta.hu",
+        "hours": "Mon–Fri 08:00–20:00, Sat 08:00–14:00",
+        "lastedit": "2019-05-12",
+        "lat": "47.43484",
+        "long": "19.10238",
+        "name": "Pesterzsébet 1 Post Office",
+        "phone": "+36 1 421-4335",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Connect"
+      ],
+      "source_wikitext": "{{listing\n| name=Pesterzsébet 1 Post Office | alt= | url= | email=ugyfelszolgalat@posta.hu\n| address=XX, Nagy Győri István utca 16-18 | lat=47.43484 | long=19.10238 | directions={{station|Vörösmarty utca|2B|52}}\n| phone=+36 1 421-4335  | tollfree=\n| hours=Mon–Fri 08:00–20:00, Sat 08:00–14:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-05-12\n| content=\n}}"
+    },
+    {
+      "fields": {
+        "address": "XXIII, Grassalkovich út 153",
+        "alt": "",
+        "content": "",
+        "directions": "Soroksár, Hősök tere H6",
+        "email": "ugyfelszolgalat@posta.hu",
+        "hours": "Mon Tue Thu Fri 08:00–19:00, Wed 08:00–20:00",
+        "image": "Budapest Soroksár 1 posta, 2017 Soroksár.jpg",
+        "lastedit": "2019-02-10",
+        "lat": "47.40014",
+        "long": "19.11472",
+        "name": "Soroksár 1 Post Office",
+        "phone": "+36 1 283-0271",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "kind": "listing",
+      "price": null,
+      "raw_fields": {
+        "address": "XXIII, Grassalkovich út 153",
+        "alt": "",
+        "content": "",
+        "directions": "{{station|Soroksár, Hősök tere|H6}}",
+        "email": "ugyfelszolgalat@posta.hu",
+        "hours": "Mon Tue Thu Fri 08:00–19:00, Wed 08:00–20:00",
+        "image": "Budapest Soroksár 1 posta, 2017 Soroksár.jpg",
+        "lastedit": "2019-02-10",
+        "lat": "47.40014",
+        "long": "19.11472",
+        "name": "Soroksár 1 Post Office",
+        "phone": "+36 1 283-0271",
+        "price": "",
+        "tollfree": "",
+        "url": "",
+        "wikidata": "",
+        "wikipedia": ""
+      },
+      "section_path": [
+        "Connect"
+      ],
+      "source_wikitext": "{{listing | image=Budapest Soroksár 1 posta, 2017 Soroksár.jpg\n| name=Soroksár 1 Post Office | alt= | url= | email=ugyfelszolgalat@posta.hu\n| address=XXIII, Grassalkovich út 153 | lat=47.40014 | long=19.11472 | directions={{station|Soroksár, Hősök tere|H6}}\n| phone=+36 1 283-0271 | tollfree=\n| hours=Mon Tue Thu Fri 08:00–19:00, Wed 08:00–20:00 | price=\n| wikipedia= | wikidata=\n| lastedit=2019-02-10\n| content=\n}}"
+    }
+  ],
+  "page_kind": "district",
+  "parser_version": "1.0.1",
+  "provenance": {
+    "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396098&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "attribution": "Budapest/South Pest — Wikivoyage contributors; see source history for authors.",
+    "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FSouth+Pest&action=history",
+    "license": {
+      "name": "Creative Commons Attribution-Share Alike 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+    "page_id": 170383,
+    "raw_path": "raw/api/df94e15c4dda7894-90fdb2c321de84974d7b639418e98f82b36a85d2ac0df9f43a82a07f5785cf05.json",
+    "raw_sha256": "90fdb2c321de84974d7b639418e98f82b36a85d2ac0df9f43a82a07f5785cf05",
+    "retrieved_at": "2026-11-28T23:03:12.985989+00:00",
+    "revision_id": 5396098,
+    "revision_timestamp": "2026-10-20T00:30:39Z",
+    "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396098",
+    "source": "Wikivoyage",
+    "source_url": "https://en.wikivoyage.org/wiki/Budapest/South_Pest",
+    "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+  },
+  "schema_version": 1,
+  "sections": [
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "South Pest is in Budapest. This article describes Districts XVIII (Pestszentlőrinc–Pestszentimre), XIX (Kispest), XX (Pesterzsébet) and XXIII (Soroksár)."
+        }
+      ],
+      "heading": "Introduction",
+      "level": 0,
+      "path": []
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Understand",
+      "level": 2,
+      "path": [
+        "Understand"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Kispest"
+        },
+        {
+          "kind": "list_item",
+          "text": "Pesterzsébet"
+        },
+        {
+          "kind": "list_item",
+          "text": "Soroksár"
+        }
+      ],
+      "heading": "Visitor information",
+      "level": 3,
+      "path": [
+        "Understand",
+        "Visitor information"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "To Kispest from the center:"
+        },
+        {
+          "kind": "list_item",
+          "text": "By M3 to Határ út."
+        },
+        {
+          "kind": "paragraph",
+          "text": "To Pestszentlőrinc from the center:"
+        },
+        {
+          "kind": "list_item",
+          "text": "From Határ út M3 by 50 to Szarvas csárda tér."
+        },
+        {
+          "kind": "list_item",
+          "text": "From Kőbánya–Kispest M3 by S50 to Pestszentlőrinc Train Station."
+        },
+        {
+          "kind": "list_item",
+          "text": "From Kőbánya–Kispest M3 by 182, 182A, 184, 193E, 282E or 284E to Szarvas csárda tér."
+        },
+        {
+          "kind": "list_item",
+          "text": "From Blaha Lujza tér M2 by 217E to Szarvas csárda tér (only on weekdays)."
+        },
+        {
+          "kind": "paragraph",
+          "text": "To Pestszentimre from the center:"
+        },
+        {
+          "kind": "list_item",
+          "text": "From Kőbánya–Kispest M3 by S21 to Pestszentimre Train Station."
+        },
+        {
+          "kind": "list_item",
+          "text": "From Határ út M3 by 84E, 89E, 94E or 294E to Pestszentimre vasútállomás."
+        },
+        {
+          "kind": "list_item",
+          "text": "From Boráros tér H7 by 54, 55 or 255E to Pestszentimre vasútállomás."
+        },
+        {
+          "kind": "list_item",
+          "text": "From Népliget M3 by 254E to Pestszentimre vasútállomás (only on weekdays)."
+        },
+        {
+          "kind": "paragraph",
+          "text": "To Pesterzsébet from the center:"
+        },
+        {
+          "kind": "list_item",
+          "text": "From Közvágóhíd by H6 to Pesterzsébet felső."
+        },
+        {
+          "kind": "list_item",
+          "text": "From Határ út M3 by 52 to Kossuth Lajos utca."
+        },
+        {
+          "kind": "list_item",
+          "text": "From Jászai Mari tér by 2B to Kossuth Lajos utca."
+        },
+        {
+          "kind": "list_item",
+          "text": "From Kőbánya–Kispest M3 by S25 to Pesterzsébet Train Station."
+        },
+        {
+          "kind": "list_item",
+          "text": "From Boráros tér H7 by 223E, 224 or 224E to Pesterzsébet, városközpont."
+        },
+        {
+          "kind": "list_item",
+          "text": "From Határ út M3 by 66, 66B or 66E to Pesterzsébet, városközpont."
+        },
+        {
+          "kind": "list_item",
+          "text": "From Kőbánya–Kispest M3 by 148 to Pesterzsébet, városközpont."
+        },
+        {
+          "kind": "paragraph",
+          "text": "To Soroksár from the center:"
+        },
+        {
+          "kind": "list_item",
+          "text": "From Közvágóhíd by H6 to Soroksár, Hősök tere."
+        },
+        {
+          "kind": "list_item",
+          "text": "From Kőbánya–Kispest M3 by S25 to Soroksár Train Station."
+        },
+        {
+          "kind": "list_item",
+          "text": "From Határ út M3 by 66, 66B or 66E to Soroksár, Hősök tere."
+        }
+      ],
+      "heading": "Get in",
+      "level": 2,
+      "path": [
+        "Get in"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "In District XXIII:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Botanical Garden of Soroksár. Soroksári Botanikus Kert. http://sorbotkert.hu/. botkert@kertk.szie.hu. XXIII, Túri István út. Kertészeti Egyetem 166. +36 1 287-2432. Mar 24–Nov 23 Mon–Fri 08:00–16:00, Sat 09:00–16:00; Nov 24–Mar 23 Mon–Fri 08:00–16:00. Adult: 500 Ft; senior, student: 300 Ft"
+        },
+        {
+          "kind": "list_item",
+          "text": "Galéria '13. https://galeria13.hu/. iroda@galeria13.hu. XXIII, Hősök tere 13. Soroksár, Hősök tere H6. +36 1 287-3057. Thu Fri 14:00–18:00. Art gallery."
+        },
+        {
+          "kind": "list_item",
+          "text": "Local History Museum of Soroksár. Soroksári Helytörténeti Gyűjtemény. https://www.galeria13.hu/muzeum.html December 2020. iroda@galeria13.hu. XXIII, Szitás utca 105. Soroksár, Hősök tere H6. +36 1 287-3057. Only by appointment. Exhibition about the history of lifestyle and industry, wildlife of South Pest, agricultural tools."
+        },
+        {
+          "kind": "list_item",
+          "text": "Our Lady Roman Catholic Church. Nagyboldogasszony római katolikus templom. XXIII, Hősök tere. Soroksár, Hősök tere H6"
+        },
+        {
+          "kind": "list_item",
+          "text": "Swabian Heritage Museum of Soroksár. Soroksári Sváb Tájház. https://www.facebook.com/SoroksariNemetNemzetisegiTajhaz/. snno@ph.soroksar.hu. XXIII, Szikes utca 6. Soroksár, Hősök tere H6. +36 30 606-2514. Wed 14:00–18:00, Sun 10:00–12:00. Exhibition about the lifestyle of Swabian people."
+        }
+      ],
+      "heading": "See",
+      "level": 2,
+      "path": [
+        "See"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "In District XIX:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Kispest Swimming Pool. Kispesti Uszoda. http://kispestiuszoda.hu/. uszoda@kispest.hu. XIX. Simonyi Zsigmond utca 31. : Kőbánya-Kispest station and walk 300 m. +36 1 2806095. +36 1 2806095. Adults with sauna ticket Ft1430, Adult weekdays after 19:00 or after 17:00 on weekends with Sauna ticket Ft1120, Children/3-14 years/Ft760, Youth (with student card) with sauna ticket Ft970, Senior (retired ID card) with sauna ticket Ft970. Swimming lessons."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In District XXIII:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Aranycsitkó Horse Farm. https://soroksarilovastanya.hu/. aranycsitko@gmail.com. XXIII, Ócsai út. 1.5 km walk from Polimer 66. +36 20 969-8555"
+        },
+        {
+          "kind": "list_item",
+          "text": "Celeritas Shooting Club. http://www.celeritas-sch.com/. booking@celeritas-sch.com. XXIII, Grassalkovich út 294. Zsellér dűlő 66. Mon Tue Thu Fri 11:30–15:00. 16000 Ft per person"
+        },
+        {
+          "kind": "list_item",
+          "text": "Kis Blero Fishing Lake. http://www.blero-horgaszto.hu/. blero.horgaszto@gmail.com. XXIII, Vecsés út. Telefondűlő út 166. +36 70 420-5832. Tue–Sun 06:00–18:00"
+        },
+        {
+          "kind": "list_item",
+          "text": "Mihály Táncsics Community Center. Táncsics Mihály Művelődési Ház. http://tmh.hu/. info@tmh.hu. XXIII, Grassalkovich út 122-124. Soroksár, Hősök tere H6. +36 1 286-0262. Ticket office: Mon Tue Thu 14:00–20:00, Wed 14:00–17:00, Fri 14:00–18:00"
+        },
+        {
+          "kind": "list_item",
+          "text": "Nyiharda Horse Farm. http://www.nyiharda.hu/. nyiharda.lske@gmail.com. XXIII, Szigetdûlõ 2. Hold utca 66. +36 30 768-5198"
+        },
+        {
+          "kind": "list_item",
+          "text": "Sári Fedák Theatre. Fedák Sári Színház. https://fedakszinhaz.hu/. szervezes@fedakszinhaz.hu. XXIII, Hősök tere 21. Soroksár, Hősök tere H6. +36 1 409-7249. Ticket office: Mon–Fri 10:00–21:00. 1900–3300 Ft"
+        },
+        {
+          "kind": "list_item",
+          "text": "St. Lőrinc Golf Club. http://lorincgolf.hu/. stlorincgolfclub@gmail.com. XXIII, Szentlőrinci út 19-21. Dinnyehegyi út 123. +36 1 951-3152"
+        },
+        {
+          "kind": "list_item",
+          "text": "Tündérkert. https://www.facebook.com/tunderkerthivatalos/. info@tmh.hu. XXIII, Molnár utca 113. Soroksár, Hősök tere H6 / Soroksár, Molnár-sziget D14. +36 1 286-0262. 07:00–18:00. Leisure park."
+        }
+      ],
+      "heading": "Do",
+      "level": 2,
+      "path": [
+        "Do"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "In District XVIII:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Lőrinc Center. http://lorinccenter.hu/. office@mark-consulting.hu. XVIII, Üllői út 661. Honvéd utca 50. +36 1 428-8020. Mon–Sat 09:00–20:00, Sun 10:00–18:00. Shopping center. Services: supermarket, food bar, clothes store, drug store, bank."
+        },
+        {
+          "kind": "list_item",
+          "text": "Lőrinc Market. http://lorincpiac.hu/. info@lorincpiac.hu. XVIII, Balassa utca 2-10. Szarvas csárda tér 50. +36 1 297-5225. Mon Sat 06:00–14:00, Tue–Fri 06:00–17:00. Services: grocery store, butcher, bakery."
+        },
+        {
+          "kind": "list_item",
+          "text": "Sallai Center. XVIII, Cziffra György utca 15. Margó Tivadar utca 198. Spar Supermarket: Mon–Fri 07:00–21:00, Sat 07:00–20:00, Sun 08:00–16:00. Shopping center."
+        },
+        {
+          "kind": "list_item",
+          "text": "Sárkány Center. http://www.sarkanycenter.com/hu/. info@sarkany-center.hu. XVIII, Gyömrői út 79-83. Felsőcsatári út 200E. +36 30 999-8888. 09:00–18:00. Shopping center. Services: clothes store, shoe store, Asian food, furniture store, indoor playground."
+        },
+        {
+          "kind": "list_item",
+          "text": "Spar. info@spar.hu. XVIII, Nemes utca 7. Pestszentimre vasútállomás S21. +36 20 823-9560. Mon–Fri 06:30–20:00, Sat 06:30–18:00. Supermarket."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In District XIX:"
+        },
+        {
+          "kind": "list_item",
+          "text": "KÖKI Terminál. http://kokiterminal.hu/. info@kokiterminal.hu. XIX, Vak Bottyán utca 75. Kőbánya–Kispest M3. +36 1 919-1333. 06:00–22:00; Tesco Hypermarket: Mon–Sat 06:00–22:00, Sun 07:00–20:00. Shopping center. Services: hypermarket, DIY store, food bar, cafe, technical store, drug store, clothes store, shoe store, book store, optics, hair salon, pharmacy, bank."
+        },
+        {
+          "kind": "list_item",
+          "text": "Market of Kispest. http://kispestipiac.hu/. piac@kispest.hu. XIX, Kossuth tér 10. Kossuth tér 50. +36 1 282-9486. Mon 07:00–17:00, Tue–Fri 06:00–18:00, Sat 06:00–14:00. Services: grocery store, butcher, bakery."
+        },
+        {
+          "kind": "list_item",
+          "text": "Nagykőrösi Street Flea Market. Ecseri Market. http://piaconline.hu/. csapi.ig@csapi.hu. XIX, Nagykőrösi út 156. Naszód utca (Használtcikk piac) 294E. +36 1 348-3200. Mon–Fri 08:00–16:00, Sat 05:00–15:00, Sun 08:00–13:00. Budapest's largest flea market."
+        },
+        {
+          "kind": "list_item",
+          "text": "Shopmark. http://shopmark.hu/. info@shopmark.hu. XIX, Üllői út 201. Határ út M3. +36 20 823-8645. Mon–Sat 09:00–20:00, Sun 09:00–18:00; Interspar Hypermarket: Mon–Sat 07:00–21:00, Sun 08:30–19:30. Shopping center. Services: hypermarket, technical store, food bar, cafe, drug store, clothes store, shoe store, optics, pharmacy, bank, post office."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In District XX:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Interspar. info@spar.hu. XX, Széchenyi utca 1. Pesterzsébet, városközpont 223E 224 / János tér 52. +36 20 823-8076. Mon–Sat 06:00–22:00, Sun 08:30–19:30. Hypermarket."
+        },
+        {
+          "kind": "list_item",
+          "text": "Market of Pesterzsébet. https://www.erzsebetipiac.hu/. piac@integritxx.hu. XX, Kossuth Lajos utca 82. Tátra tér 224 / Kossuth Lajos utca 52. +36 1 284-2137. Mon 07:00–16:00, Tue–Thu 06:00–17:00, Fri 06:00–18:00, Sat 06:00–14:00. Services: grocery store, butcher, bakery."
+        },
+        {
+          "kind": "list_item",
+          "text": "Príma. cbaerzsebet@remizker.hu. XX, Kossuth Lajos utca 33. Pesterzsébet, városközpont 223E 224. +36 1 289-1090. Mon–Fri 06:30–21:00, Sat 06:30–17:00. Supermarket."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In District XXIII:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Auchan Soroksár. https://www.auchan.hu/aruhazak/auchan-soroksar-m5. info@auchan.hu. XXIII, Bevásárló utca 2. Soroksár, Auchan áruház 123. +36 80 109-010. Mon–Sat 06:00–22:00, Sun 07:00–20:00. Hypermarket. Services: food bar, cafe, clothes store, shoe store, pharmacy, post office, bank, pet food, hair salon, optics."
+        },
+        {
+          "kind": "list_item",
+          "text": "Buy-Way. https://soroksar.buyway.hu/en/. XXIII, Bevásárló utca 4. Soroksár, IKEA áruház 123. +36 1 225-6600. Mon–Sat 10:00–20:00, Sun 10:00–18:00. Shopping center. Services: technical store, drug store, book store, leisure store, indoor playground."
+        },
+        {
+          "kind": "list_item",
+          "text": "CBA. ertekesites@cba.hu. XXIII, Grassalkovich út 256. Zsellér dűlő 66. +36 30 629-0524. +36 80 203-228. Mon–Fri 06:30–20:00, Sat 06:30-14:00, Sun 07:00-13:00. Supermarket."
+        }
+      ],
+      "heading": "Buy",
+      "level": 2,
+      "path": [
+        "Buy"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Under 2000 Ft 2000-4500 Ft Over 4500 Ft"
+        }
+      ],
+      "heading": "Eat",
+      "level": 2,
+      "path": [
+        "Eat"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "In District XX:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Szani Gyros. https://www.facebook.com/1186732281400867/. XX, Török Flóris utca 240.. Pesterzsébet, Pacsirtatelep 2B 52. Mon–Sat 09:00–20:00. Hamburger and gyros from 1490 Ft. Fast food bar located near the terminus of tram lines 2B and 52."
+        },
+        {
+          "kind": "list_item",
+          "text": "Döner Kebab Express. XX, Kossuth Lajos utca 31a.. Pesterzsébet, városközpont 35 36 66 119 148 151 223E 224 224E. +36 30 408 8300. Mon–Sat 11:00–20:00. Gyros in pita 1600 Ft. Gyros place in the centre of the district."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In District XXIII:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Ételbár-Kifőzde. http://etelbar-soroksar.hu/. beppino@t-online.hu. XXIII, Hősök tere 10.. Soroksár, Hősök tere H6. +36 20 484-6776. Mon–Fri 11:00–15:00. Lunch menu: 1750 Ft. Food bar."
+        },
+        {
+          "kind": "list_item",
+          "text": "Színes Restaurant. Színes Gyorsétterem. http://szinesgyorsetterem.hu/. colorfood.info@gmail.com. XXIII, Ócsai út 4.. Ócsai úti felüljáró 66. +36 30 158 3808. Mon–Fri 08:00–15:00. Meals from 1500 Ft. Self-service restaurant."
+        },
+        {
+          "kind": "list_item",
+          "text": "Soroksári Kifőzde. http://sorikifozde.hu/. info@sorikifozde.hu. XXIII, Grassalkovich út 251. Zsellér dűlő 66. +36 1 286-0054. Mon-Sat 10:00–16:00. from ~1500 Ft, lunch menu: 1890 Ft. Self-service restaurant."
+        }
+      ],
+      "heading": "Budget",
+      "level": 3,
+      "path": [
+        "Eat",
+        "Budget"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "In District XX:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Tücsök Vendéglő. https://www.facebook.com/profile.php?id=100063709685259&name=xhp_nt__fb__action__open_user. XX, Zilah utca 7.. Pesterzsébet, Kossuth Lajos utca 36. +36 1 286 4946. Mon-Thu 11:30-22:00, Fri 11:30-23:00, Sat 12:00-23:00, Sun 12:00-22:00. Mains start from 4000 HUF. Small cosy restaurant near the centre of the district with outside seating."
+        },
+        {
+          "kind": "list_item",
+          "text": "Buffalo Steak House. https://buffaloetterem.hu/. buffalo@finomsag.hu. XX, Török Flóris utca 217.. Wesselényi utca 2B 52. +36 70 941 0691. Mon-Thu 12:00-22:00, Fri 12:00-23:00, Sat 11:30-23:00, Sun 11:30-22:00. Mains start from 3500 HUF. Western-themed steakhouse in the middle of the Pacsirtatelep suburb. Has some exotic meats, such as kangaroo, zebra, and crocodile steaks. Great ambience."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In District XXIII:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Nocsak Bar. https://www.facebook.com/nocsakbar. nocsakbar@gmail.com. XXIII, Horgász part 66. Millenniumtelep H6. +36 30 115-9059. Pizza: from 2990 HUF, Hamburger: from 3790 HUF. Pizzeria and fast food bar (also fish dishes) on the bank of the Ráckevei-Duna."
+        }
+      ],
+      "heading": "Mid-range",
+      "level": 3,
+      "path": [
+        "Eat",
+        "Mid-range"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "In District XVIII:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Gombás Étterem. https://www.gombasetterem.hu/. etterem@gombasetterem.hu. XVIII, Dobozi utca 70. Dobozi utca 182 183 184 198 282E 284E. +36 30 14 31 555 (for reservations). Thu-Sat 12:00-22:30, Sun 12:00-18:00. Mains start from around 4500 HUF. Quaint little luxurious restaurant in the middle of the 18th district. Great food, albeit a bit pricey."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In District XXIII:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Halas Guszti. https://www.facebook.com/halasguszti/. XXIII, Vízisport utca 34. Teremszeg utca 119. May–Sep: 11:30–23:00. 2000 HUF (price from 2021). Open-air bar with fish dishes. Closed in wintertime"
+        },
+        {
+          "kind": "list_item",
+          "text": "Sramli Csárda. http://soroksarisramli.hu/. info@soroksarisramli.hu. XXIII, Grassalkovich út 241. Zsellér dűlő 66. +36 1 286-0037. 12:00–21:00. from 4500 Ft. Traditional restaurant with local cuisine."
+        }
+      ],
+      "heading": "Splurge",
+      "level": 3,
+      "path": [
+        "Eat",
+        "Splurge"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [],
+      "heading": "Drink",
+      "level": 2,
+      "path": [
+        "Drink"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "In District XXIII:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Nass Confectionery. https://www.facebook.com/1089438474466102/. zsuzsa.megoldas@gmail.com. XXIII, Hősök tere 8.. Soroksár, Hősök tere H6. +36 20 223-6263. Tue–Sun 10:00–18:00"
+        },
+        {
+          "kind": "list_item",
+          "text": "NyaliFali. https://www.facebook.com/nyalifalisoroksar/. XXIII, Haraszti út 48.. Millenniumtelep H6. +36 70 558-5685. 09:00–21:00. Ice cream shop and cafe."
+        },
+        {
+          "kind": "list_item",
+          "text": "Sweetie Shop. https://www.facebook.com/199662880541570/. sweetieshopinfo@gmail.com. XXIII, Újtelep út 6.. Szent László utca 123 224. +36 70 451-9999. 12:00–20:00"
+        }
+      ],
+      "heading": "Cafes",
+      "level": 3,
+      "path": [
+        "Drink",
+        "Cafes"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "In District XXIII:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Pfiszter Hütte. https://www.facebook.com/pfiszter.huttesoroksar/. XXIII, Vecsés út 75.. Vecsés út, sorompó 166. +36 70 612-1355. Mon–Thu 14:00–21:00, Fri Sat 14:00–00:00, Sun 14:00–22:00"
+        },
+        {
+          "kind": "list_item",
+          "text": "Texas Pub. https://www.facebook.com/texaspubsoroksar/. zanap07@gmail.com. XXIII, Tartsay utca 52.. Jahn Ferenc Kórház 123 224. +36 30 687-2090. Mon–Thu Sun 09:00–22:00, Fri Sat 09:00–23:00"
+        }
+      ],
+      "heading": "Pubs",
+      "level": 3,
+      "path": [
+        "Drink",
+        "Pubs"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Under 11000 Ft 11000–14000 Ft Over 14000 Ft"
+        }
+      ],
+      "heading": "Sleep",
+      "level": 2,
+      "path": [
+        "Sleep"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "In District XVIII:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Ráday Guesthouse. http://www.radaypanzio.neet.hu/. radaypanzio@gmail.com. XVIII, Ráday Gedeon utca 85. Csévéző utca 200E. +36 1 290-1946. 14:00. 10:00. Double room: 8000 Ft. 15 rooms."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In District XIX:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Jáde Guesthouse. http://users.atw.hu/jade/. jade47@freemail.hu. XIX, Irányi Dániel utca 47. Wesselényi utca 182 / Kőbánya–Kispest M3. +36 1 281-4256. +36 1 707-4256. 14:00. 10:00. Single room: 4865 Ft, double room: 6485 Ft. 7 rooms."
+        },
+        {
+          "kind": "list_item",
+          "text": "Kispest Red Star Hostel. Kispesti Szálló. https://szallo.hu/kispesti-red-star/. Vas Gereben utca 2-4. Villanytelep 50. +36 70 514-1102. 8000 Ft per person. 141 rooms."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In District XX:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Abszolút Grasham Guesthouse. http://panzioabszolutgrasham.hu/ December 2020. absolutepanzio@gmail.com. XX, Nagykőrösi út 37. Kossuth Lajos utca 54. +36 1 421-5891. 14:00. 10:00. Single room: 7500 Ft, double room: 8500 Ft. 8 rooms."
+        },
+        {
+          "kind": "list_item",
+          "text": "Bruda Guesthouse. http://brudapanzio.hu/. brudapanzio@gmail.com. XX, Köztemető utca 71. Károly utca 2B 52. +36 20 972-5339. 12:30. 11:00. Single room: 6500 Ft, double room: 8500 Ft. 4 rooms."
+        },
+        {
+          "kind": "list_item",
+          "text": "Rita Guesthouse. http://ritapanzio.hu/. ritapanzio@gemininet.eu. XX, Szent Imre herceg utca 50. Kossuth Lajos utca 2B 52. +36 1 285-2805. +36 1 999-9665. 13:00. 10:00. Single room: 7500 Ft, double room: 9000 Ft. 10 rooms."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In District XXIII:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Kárpáti Motel. https://www.facebook.com/KarpatiMotel/. karpatimotel@gmail.com. XXIII, Tartsay utca 50. Jahn Ferenc Kórház 123 224. +36 70 223-9046. 14:00. 10:00. Double room: 10000 Ft. 3 rooms."
+        }
+      ],
+      "heading": "Budget",
+      "level": 3,
+      "path": [
+        "Sleep",
+        "Budget"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "In District XIX:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Hunyadi Guesthouse. http://hunyadipanzio.hu/en/. hunyadipanzio@hunyadipanzio.hu. XIX, Hunyadi út 185–187. Nagysándor József utca 54. +36 1 282-5489. Single room: 11200 Ft, double room: 12305 Ft. 18 rooms."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In District XX:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Bai Guesthouse. info@baipanzio.hu. XX, Wesselényi utca 87. Wesselényi utca 2B 52. +36 1 284-2887. 13:00. 10:00. Single room: 9000 Ft, double room: 12000 Ft. 5 rooms."
+        },
+        {
+          "kind": "list_item",
+          "text": "Oswaldo Guesthouse. http://hoteloswaldo.hu/. hoteloswaldo@yahoo.de. XX, Vörösmarty utca 44. Vörösmarty utca 2B 52. +36 1 284-4454. 14:00. 11:00. Single room: 8900 Ft, double room: 11900 Ft. 20 rooms."
+        },
+        {
+          "kind": "list_item",
+          "text": "Panna Guesthouse. http://www.pannapanzio.hu/. pannapanzio@pannapanzio.hu. XX, Mártírok útja 156-158. Magyar utca 123. +36 1 285-1390. 14:00. 10:00. Double room: 12600 Ft. 22 rooms."
+        }
+      ],
+      "heading": "Mid-range",
+      "level": 3,
+      "path": [
+        "Sleep",
+        "Mid-range"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "In District XVIII:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Airport Premium Apartments. https://airportpremiumapartments.hu/. airportpremiumapartments@gmail.com. XVIII, Királyhágó út 57. Halomi út 182. +36 30 557-3904. 13:30. 10:30. Aprartment for one person: 17065 Ft, for two persons: 20075 Ft. 9 apartments."
+        },
+        {
+          "kind": "list_item",
+          "text": "Irini Guesthouse. https://szallas.hu/irini-panzio-budapest. irinipanzio@irinipanzio.hu. XVIII, Ferenc utca 51. Tinódi utca 182. +36 1 294-3695. 13:00. 10:00. Single room: 13685 Ft, double room: 18285 Ft. 9 rooms."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In District XIX:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Hotel Chesscom. http://hotelchesscom.hu/en. info@hotelchesscom.hu. XIX, Bartók Béla utca 5. Kőbánya–Kispest M3. +36 1 280-1713. 14:00. 11:00. Single room: 19130 Ft, double room: 23346 Ft. 40 rooms."
+        },
+        {
+          "kind": "list_item",
+          "text": "Hotel Sunshine. https://www.hotelsunshinebudapest.com/en-gb. hotelsunshinekft@gmail.com. XIX, Bethlen Gábor utca 31. Kőbánya–Kispest M3. +36 1 720-7771. 14:00. 10:00. Single room: 25910 Ft, double room: 27350 Ft. 28 rooms."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In District XX:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Duna Garden Hotel. https://www.dunagarden.hu/. info@dunagarden.hu. XX, Vízisport utca 12-18. Vízisport utca 119. +36 1 287-8250. 14:00. 10:00. Single room: 32350 Ft, double room: 38820 Ft. 21 rooms."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In District XXIII:"
+        },
+        {
+          "kind": "list_item",
+          "text": "Bestline Hotel. https://www.bestlinehotel.hu/. info@bestlinehotel.hu. XXIII, Ócsai út 4. Ócsai úti felüljáró 66. +36 1 289-0999. Single room: 14930 Ft, double room: 18105 Ft. 80 rooms."
+        },
+        {
+          "kind": "list_item",
+          "text": "Le Rose Hotel. http://lerose.hu/. info@lerose.hu. XXIII, Felső Duna sor 1. Soroksár felső H6. +36 1 289-0104. +36 1 289-0104. 14:00. 11:00. Single room: 13500 Ft, double room: 19800 Ft. 15 rooms."
+        }
+      ],
+      "heading": "Splurge",
+      "level": 3,
+      "path": [
+        "Sleep",
+        "Splurge"
+      ]
+    },
+    {
+      "anchor": null,
+      "blocks": [
+        {
+          "kind": "list_item",
+          "text": "Kispest 1 Post Office. ugyfelszolgalat@posta.hu. XIX, Templom tér 22. Templom tér 42. +36 1 211-3010. Mon 07:30–20:00, Tue–Thu 08:00–20:00, Fri 08:00–19:30, Sat 08:00–12:00"
+        },
+        {
+          "kind": "list_item",
+          "text": "Pestszentlőrinc 1 Post Office. ugyfelszolgalat@posta.hu. XVIII, Üllői út 400. Baross utca 50. +36 1 290-8885. Mon–Fri 08:00–20:00, Sat 08:00–14:00"
+        },
+        {
+          "kind": "list_item",
+          "text": "Pestszentimre 1 Post Office. ugyfelszolgalat@posta.hu. XVIII, Nemes utca 10. Pestszentimre vasútállomás S21. +36 1 294-4563. Mon–Fri 08:00–19:00, Sat 08:00–12:00"
+        },
+        {
+          "kind": "list_item",
+          "text": "Pesterzsébet 1 Post Office. ugyfelszolgalat@posta.hu. XX, Nagy Győri István utca 16-18. Vörösmarty utca 2B 52. +36 1 421-4335. Mon–Fri 08:00–20:00, Sat 08:00–14:00"
+        },
+        {
+          "kind": "list_item",
+          "text": "Soroksár 1 Post Office. ugyfelszolgalat@posta.hu. XXIII, Grassalkovich út 153. Soroksár, Hősök tere H6. +36 1 283-0271. Mon Tue Thu Fri 08:00–19:00, Wed 08:00–20:00"
+        }
+      ],
+      "heading": "Connect",
+      "level": 2,
+      "path": [
+        "Connect"
+      ]
+    }
+  ],
+  "statistics": {
+    "blocks": 123,
+    "listings": 80,
+    "priced_listings": 33,
+    "sections": 19
+  },
+  "title": "Budapest/South Pest"
+}

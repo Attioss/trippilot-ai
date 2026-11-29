@@ -1,0 +1,19 @@
+{
+  "baseline_raw_bytes_unchanged": {
+    "benchmark.jsonl": true,
+    "functional.jsonl": true,
+    "resources.json": true,
+    "run.json": true,
+    "summary.json": true,
+    "warmup.jsonl": true
+  },
+  "chunk_count": 2703,
+  "index_fingerprint": "709f521ef0598d93244e2765b0350900046b2dbc060f4da1c3c46541da7bc056",
+  "index_hashes_match_original": true,
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "production_sources_match_final_measured_run": true,
+  "suite_matches_original": true,
+  "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb",
+  "uv_lock_matches_original": true,
+  "verified_at": "2026-11-29T06:28:54.007840+00:00"
+}

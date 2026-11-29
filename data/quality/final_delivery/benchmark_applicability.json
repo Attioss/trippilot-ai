@@ -1,0 +1,8 @@
+{
+  "benchmark_reused": true,
+  "differences": {
+    "configuration_sha256": [],
+    "source_sha256": []
+  },
+  "reason": "Only tests, documentation, review scripts and ignored staging/cache artifacts changed during final cleanup. All recorded runtime source and configuration bytes match; model/corpus/index unchanged."
+}

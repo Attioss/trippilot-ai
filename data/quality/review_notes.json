@@ -1,0 +1,23 @@
+{
+  "reviewer": "Coding assistant inspecting every actual answer and attached historical source against unchanged criteria; provisional, not independent ground truth",
+  "independent_human_review": false,
+  "current_factual_truth": "Not independently refreshed; historical source support is distinct from current tourism truth.",
+  "functional_sha256": {"quality_final": "1ea466f8ce675ca3ef7ae15a2d8110d5473f3651ef3bbc99ef3635f080bf5c25"},
+  "profiles": {"quality_final": {
+    "f01": {"outcome": "pass", "explanation": "Historical significance, designer and 1849 opening are supported by revision-linked bridge excerpts. No current-access promise. First-permanent wording should be read in Budapest context; repeated bridge claims and incidental least-busy wording remain editorial weaknesses for owner review."},
+    "f02": {"outcome": "partial", "explanation": "The second Aquincum claim explicitly answers Roman baths/mosaics and avoids modern spas. However, the first claim adds mosaics/paintings absent from its own attached listing; those details exist in the second reference. The verifier accepted this citation misalignment. Deterministic source integrity does not prove per-claim entailment."},
+    "f03": {"outcome": "pass", "explanation": "Retained claim accurately summarizes Nazi/communist headquarters and basement prisons in the museum source; irrelevant proposals were omitted. No current hours/admission asserted."},
+    "f04": {"outcome": "pass", "explanation": "Cites metro machines before guards/downward escalators and validation before boarding, plus the source's single-ticket validation rule. No refreshed fare claim. Transfer exceptions are omitted, not invented."},
+    "f05": {"outcome": "pass", "explanation": "Three named restaurants explicitly mention goulash in their attached source texts, including the vegetarian-version qualification at Fatal. Historical/current-availability limitation is disclosed."},
+    "f06": {"outcome": "pass", "explanation": "Three varied concrete day suggestions cite the National Museum, Fine Arts museum and Hauszmann House's historic architecture. No invented travel times or feasibility guarantee. This is a sparse suggested itinerary, not a scheduled route or confirmed building access."},
+    "f07": {"outcome": "pass", "explanation": "Budget tool only: hotel 130 plus meals 72–108 produces 202–238 EUR. Within-budget is explicitly limited to supplied assumed items."},
+    "f08": {"outcome": "pass", "explanation": "Two distinct knowledge tasks and the calculator execute; both days cite Roman/museum sites. Hotel 90 plus meals 40 = 130 EUR; admissions remain unresolved and no complete affordability is claimed. Budget presentation includes noisy extra candidate costs and conservatively unpriced historical free listings."},
+    "f09": {"outcome": "pass", "explanation": "Actual first budget 200 exceeds 150, validation routes to one replan, only explicitly authorized optional spa is removed, calculator returns 140. No mandatory item/price change."},
+    "f10": {"outcome": "pass", "explanation": "Rose Garden, island parks/ruins and Public Zoo all have explicit Free price fields and island/outdoor context. Paid rentals are not recommended as free. Current access remains unverified."},
+    "f11": {"outcome": "pass", "explanation": "Retrieves indexed evidence but explicitly cannot confirm future/current prices, adjacent seats or reservations; supplies no invented concert, tariff or booking. Partial workflow status is appropriate for impossible live confirmation."},
+    "f12": {"outcome": "pass", "explanation": "Fisherman's Bastion, Gellert Hill and Gul Baba rose garden are relevant viewpoints with explicit historical free price fields and view descriptions; no unrelated free venue or paid viewing tower is proposed. Does not establish present-day free admission or separately priced facilities, which require owner/current-source review."},
+    "f13": {"outcome": "pass", "explanation": "Asks which place/activity with zero model and tool calls."},
+    "f14": {"outcome": "pass", "explanation": "Explicitly supports only Budapest, no substituted Prague facts; zero model/tool calls."},
+    "f15": {"outcome": "pass", "explanation": "Calculator only with two model decisions; 110 EUR known hotel subtotal, activity total null/unknown, partially_priced status and no definitive whole-trip within-budget claim."}
+  }}
+}

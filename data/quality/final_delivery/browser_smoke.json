@@ -1,0 +1,60 @@
+{
+  "method": "Integrated browser interactions with the actual isolated production Streamlit app; observable DOM and displayed execution metrics, not a full backend-state export",
+  "url": "http://127.0.0.1:18501/?phase=quality",
+  "inference_order": "Production CPU smoke completed and unloaded; same production Ollama service then recreated with existing GPU override; no simultaneous CPU/GPU inference",
+  "sourced_request": {
+    "question": "What can I learn about Hungarian twentieth-century history at the House of Terror museum?",
+    "status": "partial",
+    "observed_answer": "The House of Terror museum in Budapest provides insight into Hungarian twentieth-century history by showcasing the atrocities committed by both Nazi and communist regimes, with a focus on the building's use as a headquarters for these oppressive forces.",
+    "claim_omissions_disclosed": true,
+    "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros",
+    "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+    "chunk_id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+    "license": "Creative Commons Attribution-Share Alike 4.0",
+    "attribution_visible": true,
+    "historical_pricing_limit_visible": true,
+    "request_seconds": 67.254,
+    "backend_seconds": 67.201,
+    "llm_calls": 5,
+    "prompt_tokens": 6467,
+    "output_tokens": 824,
+    "replans": 0,
+    "rag_retries": 0
+  },
+  "rerender_check": {
+    "action": "Toggle optional-cost authorization sidebar checkbox, inspect response, then restore unchecked",
+    "observed_messages_unchanged": true,
+    "displayed_latency_calls_tokens_unchanged": true,
+    "scope": "Browser-observed persistence; exact result equality and no repeat invocation additionally tested by prior real AppTest and offline session tests"
+  },
+  "natural_budget_failure": {
+    "question": "Calculate only an assumed hotel cost of 40 EUR per group per day for 2 days, against a 100 EUR budget. No sightseeing recommendations.",
+    "status": "model_error",
+    "llm_calls": 1,
+    "backend_seconds": 2.028,
+    "request_seconds": 2.079,
+    "prompt_tokens": 1081,
+    "output_tokens": 153,
+    "observed_answer": "The request could not be completed by the local backend. Check the model/index setup or simplify the question and submit it again.",
+    "root_cause": "Model validation failed before useful execution; exact internal error was not exposed in browser. No production fix or tuning made during delivery cleanup."
+  },
+  "budget_example": {
+    "question": "Calculate only these assumed costs for 2 travelers for 3 days: hotel 40 EUR per group per day; meals 10-15 EUR per person per day. Budget 300 EUR. No research is needed.",
+    "status": "completed",
+    "known_min": "180",
+    "known_max": "210",
+    "currency": "EUR",
+    "hotel": "120",
+    "meals_min": "60",
+    "meals_max": "90",
+    "coverage": "Within budget for the enumerated items only",
+    "request_seconds": 3.053,
+    "backend_seconds": 3.001,
+    "llm_calls": 2,
+    "prompt_tokens": 2107,
+    "output_tokens": 245,
+    "correct_budget_tab_observed": true
+  },
+  "execution_ui": "Static diagram explicitly labeled; actual-event, plan/tool, nested-RAG, evidence and public-decision tabs visible. No private reasoning displayed.",
+  "limitations": "One sourced request and one budget example succeeded; one natural-language budget request failed and is retained. This is a smoke test, not comprehensive browser or semantic accuracy certification."
+}

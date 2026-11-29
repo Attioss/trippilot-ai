@@ -1,0 +1,12 @@
+destinations = ["Budapest"]
+language = "en"
+district_category = "Category:District articles"
+data_dir = "data"
+timeout_seconds = 30.0
+max_attempts = 3
+retry_base_seconds = 1.0
+retry_max_seconds = 30.0
+request_interval_seconds = 5.0
+max_discovery_requests = 50
+max_pages = 100
+user_agent = "TripPilot/0.1 (local educational travel document ingestion)"

@@ -1,0 +1,126 @@
+{
+  "baseline": {
+    "checks": [
+      {
+        "integrity": "passed",
+        "records": 1,
+        "split": "warmup"
+      },
+      {
+        "integrity": "passed",
+        "records": 15,
+        "split": "functional"
+      },
+      {
+        "integrity": "passed",
+        "records": 50,
+        "split": "benchmark"
+      }
+    ],
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "note": "Integrity and arithmetic audit only; no semantic correctness claim.",
+    "raw_sha256": {
+      "benchmark.jsonl": "ca0b649071b7fab7b5fe2673386ecef41871c131b87e323568e3075bb69ac51c",
+      "functional.jsonl": "1aeee12b320cb3204488b7563a2de831e3a1b0770e51804addf8289ef326f24c",
+      "resources.json": "a5a8cdad8ee0e13feb2f3d7a6a525aaa2aff151c09d552a46c2ac9dc8bd86ff4",
+      "run.json": "01777f8fa4338076482590c69147b067fafe09e8003838e5ffc7075adb6ac8bb",
+      "summary.json": "b3971e8086f31ff755939d1e89344e5d050b4e6c70c2707adfcef988130456ac",
+      "warmup.jsonl": "fabab9eec744ebd38eb351e3fc3657b7867490aff29db4a04016c5f1399399a3"
+    },
+    "run": "/workspace/data/evaluation/baseline",
+    "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb"
+  },
+  "optimized": {
+    "checks": [
+      {
+        "integrity": "passed",
+        "records": 1,
+        "split": "warmup"
+      },
+      {
+        "integrity": "passed",
+        "records": 15,
+        "split": "functional"
+      },
+      {
+        "integrity": "passed",
+        "records": 50,
+        "split": "benchmark"
+      }
+    ],
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "note": "Integrity and arithmetic audit only; no semantic correctness claim.",
+    "raw_sha256": {
+      "benchmark.jsonl": "fd914271d50aca9e7791a52e14971ca469fce9f9a22fe6a64b6de1c7ee34a311",
+      "functional.jsonl": "649111c2314be924f36fe41a9cbce9ec3d3cc89e1c055ff3a21cd674410425b7",
+      "resources.json": "3f20f3f12290b4cc2f45accf146f2b41f6ba8cc996deef1eee7b7a2cd16686eb",
+      "run.json": "7117c8e6c6c9ccc6b51dca13db8a130318c23dbd3e0964e1dc8246379459a2d7",
+      "summary.json": "9dd69f5a640ab705287651182c02629cad7be1adb879fe17cbce902f06f29bd5",
+      "warmup.jsonl": "5375fa86349e7326cf1ef034dfda50d0a8482e1a8a68f3c3025e9ebe0b2da97b"
+    },
+    "run": "/workspace/data/evaluation/optimized",
+    "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb"
+  },
+  "optimized_final": {
+    "checks": [
+      {
+        "integrity": "passed",
+        "records": 1,
+        "split": "warmup"
+      },
+      {
+        "integrity": "passed",
+        "records": 15,
+        "split": "functional"
+      },
+      {
+        "integrity": "passed",
+        "records": 50,
+        "split": "benchmark"
+      }
+    ],
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "note": "Integrity and arithmetic audit only; no semantic correctness claim.",
+    "raw_sha256": {
+      "benchmark.jsonl": "20bfdba49e400d550e057051a41cfebc3cd689c80456152651e2c7680b467868",
+      "functional.jsonl": "66b11eb8083e2339710f8dc87e7fdc53957963fa4a1a382bbd30472dbcfba089",
+      "resources.json": "2585ad6e87c89f4876cb671eb1ee25b43a88b9ed68b5559a4d2311470c230b44",
+      "run.json": "a51915a0354de328e968bde661a7cbd26048d572b08db896d6cb6e8bfba71aeb",
+      "summary.json": "a216166ff781d6eac3d95669feaa510120354ba74eed48d19bce2ee19ceab33c",
+      "warmup.jsonl": "d997b22dbd676cbe5ec9c9c6948b8b411740751a686ff26c3397682d4db153db"
+    },
+    "run": "/workspace/data/evaluation/optimized_final",
+    "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb"
+  },
+  "quality_final": {
+    "checks": [
+      {
+        "integrity": "passed",
+        "records": 1,
+        "split": "warmup"
+      },
+      {
+        "integrity": "passed",
+        "records": 15,
+        "split": "functional"
+      },
+      {
+        "integrity": "passed",
+        "records": 50,
+        "split": "benchmark"
+      }
+    ],
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "note": "Integrity and arithmetic audit only; no semantic correctness claim.",
+    "raw_sha256": {
+      "benchmark.jsonl": "cbfa533fa4e86489615fdcb52755721b377a21d1d97b0162ab5ebfb47c008372",
+      "functional.jsonl": "1ea466f8ce675ca3ef7ae15a2d8110d5473f3651ef3bbc99ef3635f080bf5c25",
+      "resources.json": "cdd3814ed05cc0f35953ad7294fbe2601f4b116ee9e4513c15101479133ea7bb",
+      "run.json": "b5d0f2cf971c82607043d4be99260721de8c86ff1a174fb0d29c9f0ed08b70ac",
+      "summary.json": "7ba947e61214626042d8cc6f8fedc625c735a7ad0c2ab6c75b4c4393be60501f",
+      "warmup.jsonl": "79b48c4ae31030af56f30feeea42d6bedb0bd7541574e64b3f9213223ec84ace"
+    },
+    "run": "/workspace/data/evaluation/quality_final",
+    "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb"
+  }
+}

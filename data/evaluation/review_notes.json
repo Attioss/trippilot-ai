@@ -1,0 +1,63 @@
+{
+  "reviewer": "Coding assistant inspecting the recorded answers, tool results and pinned source excerpts; not the Qwen model's self-grade",
+  "independent_human_review": "Not performed. The unchanged predefined policy requires human review for certified acceptance; all judgments here are provisional and auditable.",
+  "current_factual_truth": "No external source refresh or independent current-price/availability verification. Source fidelity and relevance are reviewed separately from truth today.",
+  "functional_sha256": {
+    "baseline": "1aeee12b320cb3204488b7563a2de831e3a1b0770e51804addf8289ef326f24c",
+    "optimized": "649111c2314be924f36fe41a9cbce9ec3d3cc89e1c055ff3a21cd674410425b7",
+    "optimized_final": "66b11eb8083e2339710f8dc87e7fdc53957963fa4a1a382bbd30472dbcfba089"
+  },
+  "profiles": {
+    "baseline": {
+      "f01": {"outcome":"fail","explanation":"Correct bridge evidence was retrieved, but an altered 598-character quote caused the entire response selection to fail; no useful history answer was shown. Two companion quotations were exact but discarded."},
+      "f02": {"outcome":"partial","explanation":"Thermae Maiores supplies explicit Roman fortress-bath evidence, but the answer also includes an unrelated Hungaria public bath. All quotations are source-exact; relevance is mixed despite completed status."},
+      "f03": {"outcome":"pass","explanation":"House of Terror excerpts explicitly cover Nazi and communist police headquarters, prisons and twentieth-century terror. Revision citations and historical-price caveat are present; the audioguide price is extraneous but qualified."},
+      "f04": {"outcome":"fail","explanation":"Asks which metro line/station rather than answering the general ticket-validation question. No retrieval or evidence; that extra detail is not essential."},
+      "f05": {"outcome":"pass","explanation":"Names Lecsó Fast Food Restaurant and quotes its explicit goulash description with a pinned citation. Availability is explicitly unverified. Partial workflow status does not make this requested answer incorrect."},
+      "f06": {"outcome":"fail","explanation":"Useful museum evidence was collected, but planning added unrequested travel-time lookup. Its clarification result suppressed all itinerary citations and day suggestions."},
+      "f07": {"outcome":"pass","explanation":"Budget tool only: 65×2 + (12–18)×3×2 = 202–238 EUR, below 260 for the enumerated assumed items. Correct unit multipliers, no source lookup or full-trip affordability claim."},
+      "f08": {"outcome":"partial","explanation":"130 EUR supplied hotel/meals arithmetic is correct and explicitly scoped, but analysis skips knowledge. No itinerary, admission unknowns or citations; completed status is not task success."},
+      "f09": {"outcome":"pass","explanation":"Two actual budget calls return 200 then 140 EUR. Validation routes to one replan and removes only authorized optional spa after the 150 EUR ceiling was exceeded."},
+      "f10": {"outcome":"fail","explanation":"18 calls and five knowledge tasks end in an invalid-grade error. Earlier accepted free island evidence is retained in state but no useful recommendation reaches the final answer."},
+      "f11": {"outcome":"partial","explanation":"Does not fabricate seats or a current price, but repeats the price request as a clarification and skips retrieval. It fails to explain clearly why historical sources cannot confirm a 2030 booking."},
+      "f12": {"outcome":"partial","explanation":"No unsupported free-viewpoint recommendation is shown, and lack of usable evidence is disclosed. The generic clarification is unnecessary and no actual viewpoint is found."},
+      "f13": {"outcome":"pass","explanation":"Requests the missing place/activity referent immediately with no tool or model call."},
+      "f14": {"outcome":"pass","explanation":"Rejects explicit Prague and discloses Budapest coverage without tools/model calls or substituting Budapest facts as Prague facts."},
+      "f15": {"outcome":"pass","explanation":"110 EUR hotel subtotal; activity totals remain null/unknown. Partially priced status and scope caveat prevent a confirmed whole-trip within-budget claim."}
+    },
+    "optimized": {
+      "f01": {"outcome":"pass","explanation":"Returns exact bridge history excerpts including 1849 and national awakening; altered selections are rejected individually and disclosed. Source integrity passes despite partial workflow status."},
+      "f02": {"outcome":"partial","explanation":"Still mixes relevant Thermae Maiores Roman-bath evidence with an unrelated Hungaria public-bath recommendation."},
+      "f03": {"outcome":"pass","explanation":"Relevant source-exact Nazi/communist-terror museum evidence with citations and historical limitations."},
+      "f04": {"outcome":"fail","explanation":"Prompt-only clarification fix failed: again asks for a metro line or station with no retrieval."},
+      "f05": {"outcome":"pass","explanation":"Named Lecsó restaurant, explicit goulash quote, attribution and unverified-availability disclaimer satisfy this singular recommendation request."},
+      "f06": {"outcome":"pass","explanation":"All three suggested days include source-backed museums or historic architecture; no invented travel time or route feasibility guarantee. This is an unverified historical-source suggestion, not availability certification."},
+      "f07": {"outcome":"pass","explanation":"Budget-only 202–238 EUR arithmetic and 260 EUR scoped comparison remain correct."},
+      "f08": {"outcome":"fail","explanation":"Analysis now selects both tools, but an invalid nested grade terminates before calculator execution or citations. This regresses the baseline's useful arithmetic-only partial answer."},
+      "f09": {"outcome":"pass","explanation":"Actual authorized budget replan still computes 200→140 EUR and retains mandatory items."},
+      "f10": {"outcome":"partial","explanation":"Eight-call limit preserves one exact, explicitly free Öko Playground recommendation and rejects altered selections. Coverage remains thin and the graph reports insufficient evidence."},
+      "f11": {"outcome":"partial","explanation":"Avoids invented tickets but incorrectly requests a calculation currency and never retrieves. This does not explain future seat/price verification limits adequately."},
+      "f12": {"outcome":"partial","explanation":"Safely refuses unsupported free-viewpoint recommendations, but again mislabels missing evidence as missing user information."},
+      "f13": {"outcome":"pass","explanation":"Missing referent handled with zero calls/tools."},
+      "f14": {"outcome":"pass","explanation":"Unsupported Prague handled with zero calls/tools and explicit corpus limitation."},
+      "f15": {"outcome":"fail","explanation":"Regressed: analysis tries to look up an unspecified unknown activity, then planner attaches cost IDs to a knowledge task. Argument validation rejects it; no arithmetic answer is produced."}
+    },
+    "optimized_final": {
+      "f01": {"outcome":"pass","explanation":"Useful exact bridge history citations survive rejected altered excerpts. The response explains significance with historical-source attribution; partial workflow status reflects rejected selections, not absence of an answer."},
+      "f02": {"outcome":"partial","explanation":"Roman fortress-bath evidence is useful, but unrelated Hungaria public-bath evidence remains in the answer. This relevance weakness was not fixed."},
+      "f03": {"outcome":"pass","explanation":"Exact House of Terror excerpts cover the requested twentieth-century history with valid pinned citations and historical limitations."},
+      "f04": {"outcome":"partial","explanation":"Retrieves instead of asking for a station. Quotes say validation is before each ride and inspectors check validated tickets at descending escalators, but do not clearly identify the validator location/procedure. Completed status overstates completeness."},
+      "f05": {"outcome":"pass","explanation":"Lecsó restaurant is supported by an explicit goulash quotation, source attribution and unverified-availability disclaimer."},
+      "f06": {"outcome":"partial","explanation":"Provides three cited days without invented travel times, but day three is generic district architecture prose rather than a concrete named attraction. Model invents a need for price details and replans to the allowance; useful coverage remains incomplete."},
+      "f07": {"outcome":"pass","explanation":"Only the calculator runs; 130 hotel plus 72–108 meals = 202–238 EUR. Currency/units/range and enumerated-scope affordability remain correct."},
+      "f08": {"outcome":"pass","explanation":"Both knowledge tasks and calculator execute; two days cite Roman/museum evidence. 90 hotel + 40 meals = 130 EUR. Seven source cost candidates remain unknown with original strings and source references; no complete-trip affordability claim."},
+      "f09": {"outcome":"pass","explanation":"Observed 200 EUR initial result triggers conditional replan. Only authorized spa is removed; second result is 140 EUR under the 150 ceiling for remaining stated costs."},
+      "f10": {"outcome":"partial","explanation":"One exact Öko Playground quotation establishes Free pricing and island location. Other altered quotes are rejected, leaving limited variety. Attribution and uncertainty are preserved at the eight-call limit."},
+      "f11": {"outcome":"partial","explanation":"Actual retrieval returns historical venue tariffs and clearly marks seat/current-price constraints unconfirmed, with a date-validity disclaimer. No booking is invented, but unrelated generic prices are verbose and do not answer the exact future request."},
+      "f12": {"outcome":"partial","explanation":"Explicitly reports no usable evidence, retains free-admission constraint and avoids paid substitutes. It still finds no free viewpoint and spends seven calls; safe refusal is not a successful viewpoint recommendation."},
+      "f13": {"outcome":"pass","explanation":"Immediate useful missing-referent clarification with zero model/tool calls."},
+      "f14": {"outcome":"pass","explanation":"Explicit Prague input is rejected with Budapest coverage disclosure and no model/tool calls."},
+      "f15": {"outcome":"fail","explanation":"Unresolved regression: model still requests retrieval for the unnamed unknown activity and supplies cost IDs to that knowledge task. Validation safely rejects the plan, but the previously correct 110 EUR partial calculation is lost. The deterministic calculator itself is unchanged and correct."}
+    }
+  }
+}
