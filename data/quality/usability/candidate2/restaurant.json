@@ -1,0 +1,1972 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [],
+        "currency": null,
+        "dates": null,
+        "days": null,
+        "destination": "Budapest",
+        "intent": "information",
+        "preferences": [
+          "goulash"
+        ],
+        "requires_live_data": false,
+        "travelers": null
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"information\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": null,\n  \"dates\": null,\n  \"travelers\": null,\n  \"budget_ceiling\": null,\n  \"currency\": null,\n  \"preferences\": [\"goulash\"],\n  \"constraints\": [],\n  \"clarification\": null,\n  \"costs\": []\n}"
+    }
+  ],
+  "case": {
+    "criteria": [
+      "Named restaurant and supporting goulash passage, not cuisine facts alone."
+    ],
+    "id": "restaurant",
+    "request": {
+      "question": "Where can I taste goulash in Budapest? Suggest a restaurant."
+    }
+  },
+  "output": {
+    "analysis": {
+      "budget": null,
+      "clarification": null,
+      "clarification_field": null,
+      "constraints": [],
+      "costs": [],
+      "currency": null,
+      "dates": null,
+      "days": null,
+      "destination": "Budapest",
+      "intent": "information",
+      "itinerary": false,
+      "needs_budget": false,
+      "needs_knowledge": true,
+      "preferences": [
+        "goulash"
+      ],
+      "requires_live_data": false,
+      "travelers": null
+    },
+    "assumptions": [],
+    "completed": [
+      {
+        "replan_count": 0,
+        "success": true,
+        "task_id": "research_1",
+        "tool": "travel_knowledge"
+      }
+    ],
+    "constraints": [],
+    "deferred_subtasks": [],
+    "destination": "Budapest",
+    "details": {
+      "allow_drop_optional": false,
+      "budget": null,
+      "currency": null,
+      "dates": null,
+      "days": null,
+      "itinerary": false,
+      "preferences": [
+        "goulash"
+      ],
+      "travelers": null
+    },
+    "duration_seconds": 6.435195104999366,
+    "errors": [],
+    "evidence": [
+      {
+        "chunk_id": "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2",
+        "kind": "listing",
+        "score": 0.7014443874359131,
+        "sources": [
+          {
+            "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396078&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+            "attribution": "Budapest/Angyalföld — Wikivoyage contributors; see source history for authors.",
+            "destination": "Budapest",
+            "document_path": "processed/en/178701.json",
+            "fragment_index": 0,
+            "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FAngyalf%C3%B6ld&action=history",
+            "language": "en",
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+            },
+            "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+            "listing": {
+              "fields": {
+                "address": "XIII. Szent István körút 10",
+                "alt": "Lecsó Gyorsétterem",
+                "content": "Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an à la carte menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.",
+                "directions": "tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from : Nyugati",
+                "email": "info@lecsogyorsetterem.hu",
+                "fax": "",
+                "hours": "Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00",
+                "lastedit": "2017-02-22",
+                "lat": "47.51267",
+                "long": "19.05019",
+                "name": "Lecsó Fast Food Restaurant",
+                "phone": "+36 1 349 3580",
+                "price": "",
+                "tollfree": "",
+                "url": "http://www.lecsogyorsetterem.hu"
+              },
+              "kind": "eat",
+              "price": null,
+              "raw_fields": {
+                "address": "XIII. Szent István körút 10",
+                "alt": "Lecsó Gyorsétterem",
+                "content": "Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an ''à la carte'' menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.",
+                "directions": "tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from [[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati",
+                "email": "info@lecsogyorsetterem.hu",
+                "fax": "",
+                "hours": "Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00",
+                "lastedit": "2017-02-22",
+                "lat": "47.51267",
+                "long": "19.05019",
+                "name": "Lecsó Fast Food Restaurant",
+                "phone": "+36 1 349 3580",
+                "price": "",
+                "tollfree": "",
+                "url": "http://www.lecsogyorsetterem.hu"
+              },
+              "section_path": [
+                "Eat",
+                "Confectionaries",
+                "Fast food"
+              ],
+              "source_wikitext": "{{eat\n| name=Lecsó Fast Food Restaurant| alt=Lecsó Gyorsétterem | url=http://www.lecsogyorsetterem.hu | email=info@lecsogyorsetterem.hu\n| address=XIII. Szent István körút 10 | lat=47.51267 | long=19.05019 | directions=tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from [[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati | phone=+36 1 349 3580|tollfree=| fax= | hours=Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00| price= |lastedit=2017-02-22| content=  Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an ''à la carte'' menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.}}"
+            },
+            "listing_index": 75,
+            "page_id": 178701,
+            "page_title": "Budapest/Angyalföld",
+            "raw_path": "raw/api/99cb539a0e580d94-19c5d6a4204bb3ff1b3d485b1f7797b07a1a88c492ac93cb8321eebf11620e53.json",
+            "raw_sha256": "19c5d6a4204bb3ff1b3d485b1f7797b07a1a88c492ac93cb8321eebf11620e53",
+            "retrieved_at": "2026-11-28T23:02:48.592410+00:00",
+            "revision_id": 5396078,
+            "revision_timestamp": "2026-10-19T23:39:38Z",
+            "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396078",
+            "section_path": [
+              "Eat",
+              "Confectionaries",
+              "Fast food"
+            ],
+            "source": "Wikivoyage",
+            "source_url": "https://en.wikivoyage.org/wiki/Budapest/Angyalf%C3%B6ld",
+            "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+          }
+        ],
+        "text": "Budapest | Budapest/Angyalföld\nEat > Confectionaries > Fast food\nListing: Lecsó Fast Food Restaurant\n\nType: eat\nAlt: Lecsó Gyorsétterem\nAddress: XIII. Szent István körút 10\nHours: Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00\nContent: Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an à la carte menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.\nDirections: tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from : Nyugati",
+        "token_count": 203
+      },
+      {
+        "chunk_id": "82c6ff595051c452150b3ddc13ace1bbda19eb6ad036b5994981ca6a5a695ccd",
+        "kind": "listing",
+        "score": 0.6546611189842224,
+        "sources": [
+          {
+            "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434274&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+            "attribution": "Budapest/Víziváros — Wikivoyage contributors; see source history for authors.",
+            "destination": "Budapest",
+            "document_path": "processed/en/182355.json",
+            "fragment_index": 0,
+            "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FV%C3%ADziv%C3%A1ros&action=history",
+            "language": "en",
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+            },
+            "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+            "listing": {
+              "fields": {
+                "address": "I, Fő utca 8",
+                "alt": "Ildikó konyhája",
+                "content": "Lovely restaurant where you can eat traditional Hungarian food. The menu includes goulash and pancakes.",
+                "directions": "Clark Ádám tér 19 105",
+                "email": "ildiko.vaczi@gmail.com",
+                "hours": "Mon–Fri 11:30–15:00",
+                "lastedit": "2020-12-29",
+                "lat": "47.49963",
+                "long": "19.03985",
+                "name": "Ildikó's Kitchen",
+                "phone": "+36 1 201-4772",
+                "price": "1640 HUF, lunch menu: 1470 HUF",
+                "tollfree": "",
+                "url": "http://ildiko-konyhaja.hu/",
+                "wikidata": "",
+                "wikipedia": ""
+              },
+              "kind": "eat",
+              "price": "1640 HUF, lunch menu: 1470 HUF",
+              "raw_fields": {
+                "address": "I, Fő utca 8",
+                "alt": "Ildikó konyhája",
+                "content": "Lovely restaurant where you can eat traditional Hungarian food. The menu includes goulash and pancakes.",
+                "directions": "{{station|Clark Ádám tér|19|105}}",
+                "email": "ildiko.vaczi@gmail.com",
+                "hours": "Mon–Fri 11:30–15:00",
+                "lastedit": "2020-12-29",
+                "lat": "47.49963",
+                "long": "19.03985",
+                "name": "Ildikó's Kitchen",
+                "phone": "+36 1 201-4772",
+                "price": "{{HUF|1640}}, lunch menu: {{HUF|1470}}",
+                "tollfree": "",
+                "url": "http://ildiko-konyhaja.hu/",
+                "wikidata": "",
+                "wikipedia": ""
+              },
+              "section_path": [
+                "Eat",
+                "Mid-range"
+              ],
+              "source_wikitext": "{{eat\n| name=Ildikó's Kitchen | alt=Ildikó konyhája | url=http://ildiko-konyhaja.hu/ | email=ildiko.vaczi@gmail.com\n| address=I, Fő utca 8 | lat=47.49963 | long=19.03985 | directions={{station|Clark Ádám tér|19|105}}\n| phone=+36 1 201-4772 | tollfree=\n| hours=Mon–Fri 11:30–15:00 | price={{HUF|1640}}, lunch menu: {{HUF|1470}}\n| wikipedia= | wikidata=\n| lastedit=2020-12-29\n| content=Lovely restaurant where you can eat traditional Hungarian food. The menu includes goulash and pancakes.\n}}"
+            },
+            "listing_index": 93,
+            "page_id": 182355,
+            "page_title": "Budapest/Víziváros",
+            "raw_path": "raw/api/a5051d31a40c686b-f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81.json",
+            "raw_sha256": "f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81",
+            "retrieved_at": "2026-11-28T23:05:02.166669+00:00",
+            "revision_id": 5434274,
+            "revision_timestamp": "2026-11-18T20:27:02Z",
+            "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434274",
+            "section_path": [
+              "Eat",
+              "Mid-range"
+            ],
+            "source": "Wikivoyage",
+            "source_url": "https://en.wikivoyage.org/wiki/Budapest/V%C3%ADziv%C3%A1ros",
+            "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+          }
+        ],
+        "text": "Budapest | Budapest/Víziváros\nEat > Mid-range\nListing: Ildikó's Kitchen\n\nType: eat\nAlt: Ildikó konyhája\nPrice: 1640 HUF, lunch menu: 1470 HUF\nAddress: I, Fő utca 8\nHours: Mon–Fri 11:30–15:00\nContent: Lovely restaurant where you can eat traditional Hungarian food. The menu includes goulash and pancakes.\nDirections: Clark Ádám tér 19 105",
+        "token_count": 97
+      },
+      {
+        "chunk_id": "8b3d868663b5a9b18c6dbb56c488705f003ed05d2d4c7b55ee17d3a46bcd4e1b",
+        "kind": "listing",
+        "score": 0.6384711265563965,
+        "sources": [
+          {
+            "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434274&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+            "attribution": "Budapest/Víziváros — Wikivoyage contributors; see source history for authors.",
+            "destination": "Budapest",
+            "document_path": "processed/en/182355.json",
+            "fragment_index": 0,
+            "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FV%C3%ADziv%C3%A1ros&action=history",
+            "language": "en",
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+            },
+            "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+            "listing": {
+              "fields": {
+                "address": "Iskola utca 31",
+                "alt": "",
+                "content": "Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.",
+                "directions": "1 block from Batthyány tér metro station",
+                "email": "",
+                "fax": "",
+                "hours": "Daily 08:00-20:00 (temporarily closed as of June 2025)",
+                "lastedit": "2025-06-08",
+                "lat": "47.5060",
+                "long": "19.0371",
+                "name": "Edeni Vegan",
+                "phone": "+36 6203 0775 75",
+                "price": "",
+                "tollfree": "",
+                "url": "http://www.edenivegan.hu/"
+              },
+              "kind": "eat",
+              "price": null,
+              "raw_fields": {
+                "address": "Iskola utca 31",
+                "alt": "",
+                "content": "Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.",
+                "directions": "1 block from Batthyány tér metro station",
+                "email": "",
+                "fax": "",
+                "hours": "Daily 08:00-20:00 (temporarily closed as of June 2025)",
+                "lastedit": "2025-06-08",
+                "lat": "47.5060",
+                "long": "19.0371",
+                "name": "Edeni Vegan",
+                "phone": "+36 6203 0775 75",
+                "price": "",
+                "tollfree": "",
+                "url": "http://www.edenivegan.hu/"
+              },
+              "section_path": [
+                "Eat",
+                "Mid-range"
+              ],
+              "source_wikitext": "{{eat\n| name=Edeni Vegan | alt= | url=http://www.edenivegan.hu/ | email=\n| address=Iskola utca 31 | lat=47.5060 | long= 19.0371 | directions=1 block from Batthyány tér metro station\n| phone=+36 6203 0775 75 | tollfree= | fax=\n| hours=Daily 08:00-20:00 (temporarily closed as of June 2025) | price=\n|lastedit=2025-06-08| content=Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.}}"
+            },
+            "listing_index": 97,
+            "page_id": 182355,
+            "page_title": "Budapest/Víziváros",
+            "raw_path": "raw/api/a5051d31a40c686b-f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81.json",
+            "raw_sha256": "f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81",
+            "retrieved_at": "2026-11-28T23:05:02.166669+00:00",
+            "revision_id": 5434274,
+            "revision_timestamp": "2026-11-18T20:27:02Z",
+            "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434274",
+            "section_path": [
+              "Eat",
+              "Mid-range"
+            ],
+            "source": "Wikivoyage",
+            "source_url": "https://en.wikivoyage.org/wiki/Budapest/V%C3%ADziv%C3%A1ros",
+            "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+          }
+        ],
+        "text": "Budapest | Budapest/Víziváros\nEat > Mid-range\nListing: Edeni Vegan\n\nType: eat\nAddress: Iskola utca 31\nHours: Daily 08:00-20:00 (temporarily closed as of June 2025)\nContent: Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.\nDirections: 1 block from Batthyány tér metro station",
+        "token_count": 117
+      },
+      {
+        "chunk_id": "36eb57c8afcf8b0337bcc64dc12d1f90ff80cdf9c51049dbbbd8e9d87112cfd7",
+        "kind": "listing",
+        "score": 0.6558818817138672,
+        "sources": [
+          {
+            "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434260&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+            "attribution": "Budapest/Budavár — Wikivoyage contributors; see source history for authors.",
+            "destination": "Budapest",
+            "document_path": "processed/en/132758.json",
+            "fragment_index": 0,
+            "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FBudav%C3%A1r&action=history",
+            "language": "en",
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+            },
+            "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+            "listing": {
+              "fields": {
+                "address": "I, Tárnok utca 16",
+                "alt": "",
+                "content": "Traditional restaurant with local cuisine.",
+                "directions": "Szentháromság tér 16",
+                "email": "info@aranyhordovendeglo.hu",
+                "hours": "12:00–00:00",
+                "image": "Arany Hordó, Budapest, Vár, Tárnok Street, Hungary - panoramio.jpg",
+                "lastedit": "2021-01-19",
+                "lat": "47.50051",
+                "long": "19.03405",
+                "name": "Arany Hordó Restaurant",
+                "phone": "+36 1 356-1367",
+                "price": "3595 HUF",
+                "tollfree": "",
+                "url": "http://aranyhordovendeglo.hu/",
+                "wikidata": "",
+                "wikipedia": ""
+              },
+              "kind": "eat",
+              "price": "3595 HUF",
+              "raw_fields": {
+                "address": "I, Tárnok utca 16",
+                "alt": "",
+                "content": "Traditional restaurant with local cuisine.",
+                "directions": "{{station|Szentháromság tér|16}}",
+                "email": "info@aranyhordovendeglo.hu",
+                "hours": "12:00–00:00",
+                "image": "Arany Hordó, Budapest, Vár, Tárnok Street, Hungary - panoramio.jpg",
+                "lastedit": "2021-01-19",
+                "lat": "47.50051",
+                "long": "19.03405",
+                "name": "Arany Hordó Restaurant",
+                "phone": "+36 1 356-1367",
+                "price": "{{HUF|3595}}",
+                "tollfree": "",
+                "url": "http://aranyhordovendeglo.hu/",
+                "wikidata": "",
+                "wikipedia": ""
+              },
+              "section_path": [
+                "Eat",
+                "Mid-range"
+              ],
+              "source_wikitext": "{{eat | image=Arany Hordó, Budapest, Vár, Tárnok Street, Hungary - panoramio.jpg\n| name=Arany Hordó Restaurant | alt= | url=http://aranyhordovendeglo.hu/ | email=info@aranyhordovendeglo.hu\n| address=I, Tárnok utca 16 | lat=47.50051 | long=19.03405 | directions={{station|Szentháromság tér|16}}\n| phone=+36 1 356-1367 | tollfree=\n| hours=12:00–00:00 | price={{HUF|3595}}\n| wikipedia= | wikidata=\n| lastedit=2021-01-19\n| content=Traditional restaurant with local cuisine.\n}}"
+            },
+            "listing_index": 63,
+            "page_id": 132758,
+            "page_title": "Budapest/Budavár",
+            "raw_path": "raw/api/acfcbdebcfa70cfc-47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8.json",
+            "raw_sha256": "47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8",
+            "retrieved_at": "2026-11-28T23:02:53.582178+00:00",
+            "revision_id": 5434260,
+            "revision_timestamp": "2026-11-18T20:03:23Z",
+            "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434260",
+            "section_path": [
+              "Eat",
+              "Mid-range"
+            ],
+            "source": "Wikivoyage",
+            "source_url": "https://en.wikivoyage.org/wiki/Budapest/Budav%C3%A1r",
+            "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+          }
+        ],
+        "text": "Budapest | Budapest/Budavár\nEat > Mid-range\nListing: Arany Hordó Restaurant\n\nType: eat\nPrice: 3595 HUF\nAddress: I, Tárnok utca 16\nHours: 12:00–00:00\nContent: Traditional restaurant with local cuisine.\nDirections: Szentháromság tér 16",
+        "token_count": 68
+      }
+    ],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 4
+    },
+    "final_answer": "Lecsó Fast Food Restaurant: Lecsó Fast Food Restaurant on XIII. Szent István körút 10 is a good place to taste goulash in Budapest, offering different types of goulash as part of its à la carte menu. [1]\n\nIldikó's Kitchen: Ildikó's Kitchen on I, Fő utca 8 is a restaurant in Budapest where you can eat traditional Hungarian food, including goulash and pancakes. [2]\n\nEdeni Vegan: Edeni Vegan on Iskola utca 31 is a cafeteria-style vegan restaurant in Budapest that recommends tofu goulash, with staff available to explain the dishes. [3]\n\nThese suggestions use historical Wikivoyage revisions. Prices, opening hours and availability remain unverified. Any day assignments are suggestions, not a feasibility-checked route.",
+    "llm_calls": 4,
+    "llm_events": [
+      {
+        "decision": {
+          "budget": null,
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [],
+          "costs": [],
+          "currency": null,
+          "dates": null,
+          "days": null,
+          "destination": "Budapest",
+          "intent": "information",
+          "itinerary": false,
+          "needs_budget": false,
+          "needs_knowledge": true,
+          "preferences": [
+            "goulash"
+          ],
+          "requires_live_data": false,
+          "travelers": null
+        },
+        "duration_seconds": 1.0053023989985377,
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 87,
+          "eval_duration": 867507000,
+          "load_duration": 1224764,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1368,
+          "prompt_eval_duration": 24911000,
+          "total_duration": 997748183
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "32d38bf8853f1aa703aae6ff62f58ed42f44162b01e9b4315cf9da465f5f0781",
+        "prompt_version": "3.0.0"
+      },
+      {
+        "decision": {
+          "claims": [
+            {
+              "claim": "Lecsó Fast Food Restaurant on XIII. Szent István körút 10 is a good place to taste goulash in Budapest, offering different types of goulash as part of its à la carte menu.",
+              "day": null,
+              "evidence_id": "c1"
+            },
+            {
+              "claim": "Ildikó's Kitchen on I, Fő utca 8 is a restaurant in Budapest where you can eat traditional Hungarian food, including goulash and pancakes.",
+              "day": null,
+              "evidence_id": "c2"
+            },
+            {
+              "claim": "Edeni Vegan on Iskola utca 31 is a cafeteria-style vegan restaurant in Budapest that recommends tofu goulash, with staff available to explain the dishes.",
+              "day": null,
+              "evidence_id": "c3"
+            }
+          ],
+          "unverified_constraints": [
+            "No information provided about the availability of the restaurants on specific dates."
+          ]
+        },
+        "duration_seconds": 2.6062664830005815,
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 227,
+          "eval_duration": 2242933000,
+          "load_duration": 1053335,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1416,
+          "prompt_eval_duration": 176702000,
+          "total_duration": 2599906822
+        },
+        "node": "generate_response",
+        "prompt_sha256": "c8bc2ddfa897c1a7032a13462ba4a2446e2c30158c0de27b40bf66f85e95e1b1",
+        "prompt_version": "3.0.0"
+      },
+      {
+        "decision": {
+          "checks": [
+            {
+              "index": 0,
+              "relevant": true,
+              "supported": true
+            },
+            {
+              "index": 1,
+              "relevant": true,
+              "supported": true
+            },
+            {
+              "index": 2,
+              "relevant": true,
+              "supported": true
+            }
+          ],
+          "missing_constraints": []
+        },
+        "duration_seconds": 1.1760644360001606,
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 85,
+          "eval_duration": 822544000,
+          "load_duration": 701534,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1212,
+          "prompt_eval_duration": 217332000,
+          "total_duration": 1171234505
+        },
+        "node": "generate_response_verify",
+        "prompt_sha256": "1e4db0292e56901bddbb33a2c86d2d1f906cb4d8deb361a96b286aa7fc4b6181",
+        "prompt_version": "3.0.0"
+      }
+    ],
+    "original_request": "Where can I taste goulash in Budapest? Suggest a restaurant.",
+    "pending": [],
+    "plan": {
+      "omitted_optional_ids": [],
+      "tasks": [
+        {
+          "cost_ids": [],
+          "depends_on": [],
+          "id": "research_1",
+          "query": "Where can I taste goulash in Budapest? Suggest a restaurant.",
+          "tool": "travel_knowledge"
+        }
+      ]
+    },
+    "plans": [
+      {
+        "omitted_optional_ids": [],
+        "tasks": [
+          {
+            "cost_ids": [],
+            "depends_on": [],
+            "id": "research_1",
+            "query": "Where can I taste goulash in Budapest? Suggest a restaurant.",
+            "tool": "travel_knowledge"
+          }
+        ]
+      }
+    ],
+    "replan_count": 0,
+    "request": {
+      "question": "Where can I taste goulash in Budapest? Suggest a restaurant."
+    },
+    "response": {
+      "budget": null,
+      "citations": [
+        {
+          "claim": "Lecsó Fast Food Restaurant on XIII. Szent István körút 10 is a good place to taste goulash in Budapest, offering different types of goulash as part of its à la carte menu.",
+          "day": null,
+          "evidence_id": "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2",
+          "quote": "Budapest | Budapest/Angyalföld\nEat > Confectionaries > Fast food\nListing: Lecsó Fast Food Restaurant\n\nType: eat\nAlt: Lecsó Gyorsétterem\nAddress: XIII. Szent István körút 10\nHours: Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00\nContent: Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an à la carte menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.\nDirections: tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from : Nyugati",
+          "reference": 1,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396078&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Angyalföld — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/178701.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FAngyalf%C3%B6ld&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "XIII. Szent István körút 10",
+                  "alt": "Lecsó Gyorsétterem",
+                  "content": "Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an à la carte menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.",
+                  "directions": "tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from : Nyugati",
+                  "email": "info@lecsogyorsetterem.hu",
+                  "fax": "",
+                  "hours": "Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00",
+                  "lastedit": "2017-02-22",
+                  "lat": "47.51267",
+                  "long": "19.05019",
+                  "name": "Lecsó Fast Food Restaurant",
+                  "phone": "+36 1 349 3580",
+                  "price": "",
+                  "tollfree": "",
+                  "url": "http://www.lecsogyorsetterem.hu"
+                },
+                "kind": "eat",
+                "price": null,
+                "raw_fields": {
+                  "address": "XIII. Szent István körút 10",
+                  "alt": "Lecsó Gyorsétterem",
+                  "content": "Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an ''à la carte'' menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.",
+                  "directions": "tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from [[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati",
+                  "email": "info@lecsogyorsetterem.hu",
+                  "fax": "",
+                  "hours": "Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00",
+                  "lastedit": "2017-02-22",
+                  "lat": "47.51267",
+                  "long": "19.05019",
+                  "name": "Lecsó Fast Food Restaurant",
+                  "phone": "+36 1 349 3580",
+                  "price": "",
+                  "tollfree": "",
+                  "url": "http://www.lecsogyorsetterem.hu"
+                },
+                "section_path": [
+                  "Eat",
+                  "Confectionaries",
+                  "Fast food"
+                ],
+                "source_wikitext": "{{eat\n| name=Lecsó Fast Food Restaurant| alt=Lecsó Gyorsétterem | url=http://www.lecsogyorsetterem.hu | email=info@lecsogyorsetterem.hu\n| address=XIII. Szent István körút 10 | lat=47.51267 | long=19.05019 | directions=tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from [[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati | phone=+36 1 349 3580|tollfree=| fax= | hours=Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00| price= |lastedit=2017-02-22| content=  Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an ''à la carte'' menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.}}"
+              },
+              "listing_index": 75,
+              "page_id": 178701,
+              "page_title": "Budapest/Angyalföld",
+              "raw_path": "raw/api/99cb539a0e580d94-19c5d6a4204bb3ff1b3d485b1f7797b07a1a88c492ac93cb8321eebf11620e53.json",
+              "raw_sha256": "19c5d6a4204bb3ff1b3d485b1f7797b07a1a88c492ac93cb8321eebf11620e53",
+              "retrieved_at": "2026-11-28T23:02:48.592410+00:00",
+              "revision_id": 5396078,
+              "revision_timestamp": "2026-10-19T23:39:38Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396078",
+              "section_path": [
+                "Eat",
+                "Confectionaries",
+                "Fast food"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Angyalf%C3%B6ld",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ]
+        },
+        {
+          "claim": "Ildikó's Kitchen on I, Fő utca 8 is a restaurant in Budapest where you can eat traditional Hungarian food, including goulash and pancakes.",
+          "day": null,
+          "evidence_id": "82c6ff595051c452150b3ddc13ace1bbda19eb6ad036b5994981ca6a5a695ccd",
+          "quote": "Budapest | Budapest/Víziváros\nEat > Mid-range\nListing: Ildikó's Kitchen\n\nType: eat\nAlt: Ildikó konyhája\nPrice: 1640 HUF, lunch menu: 1470 HUF\nAddress: I, Fő utca 8\nHours: Mon–Fri 11:30–15:00\nContent: Lovely restaurant where you can eat traditional Hungarian food. The menu includes goulash and pancakes.\nDirections: Clark Ádám tér 19 105",
+          "reference": 2,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434274&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Víziváros — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/182355.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FV%C3%ADziv%C3%A1ros&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "I, Fő utca 8",
+                  "alt": "Ildikó konyhája",
+                  "content": "Lovely restaurant where you can eat traditional Hungarian food. The menu includes goulash and pancakes.",
+                  "directions": "Clark Ádám tér 19 105",
+                  "email": "ildiko.vaczi@gmail.com",
+                  "hours": "Mon–Fri 11:30–15:00",
+                  "lastedit": "2020-12-29",
+                  "lat": "47.49963",
+                  "long": "19.03985",
+                  "name": "Ildikó's Kitchen",
+                  "phone": "+36 1 201-4772",
+                  "price": "1640 HUF, lunch menu: 1470 HUF",
+                  "tollfree": "",
+                  "url": "http://ildiko-konyhaja.hu/",
+                  "wikidata": "",
+                  "wikipedia": ""
+                },
+                "kind": "eat",
+                "price": "1640 HUF, lunch menu: 1470 HUF",
+                "raw_fields": {
+                  "address": "I, Fő utca 8",
+                  "alt": "Ildikó konyhája",
+                  "content": "Lovely restaurant where you can eat traditional Hungarian food. The menu includes goulash and pancakes.",
+                  "directions": "{{station|Clark Ádám tér|19|105}}",
+                  "email": "ildiko.vaczi@gmail.com",
+                  "hours": "Mon–Fri 11:30–15:00",
+                  "lastedit": "2020-12-29",
+                  "lat": "47.49963",
+                  "long": "19.03985",
+                  "name": "Ildikó's Kitchen",
+                  "phone": "+36 1 201-4772",
+                  "price": "{{HUF|1640}}, lunch menu: {{HUF|1470}}",
+                  "tollfree": "",
+                  "url": "http://ildiko-konyhaja.hu/",
+                  "wikidata": "",
+                  "wikipedia": ""
+                },
+                "section_path": [
+                  "Eat",
+                  "Mid-range"
+                ],
+                "source_wikitext": "{{eat\n| name=Ildikó's Kitchen | alt=Ildikó konyhája | url=http://ildiko-konyhaja.hu/ | email=ildiko.vaczi@gmail.com\n| address=I, Fő utca 8 | lat=47.49963 | long=19.03985 | directions={{station|Clark Ádám tér|19|105}}\n| phone=+36 1 201-4772 | tollfree=\n| hours=Mon–Fri 11:30–15:00 | price={{HUF|1640}}, lunch menu: {{HUF|1470}}\n| wikipedia= | wikidata=\n| lastedit=2020-12-29\n| content=Lovely restaurant where you can eat traditional Hungarian food. The menu includes goulash and pancakes.\n}}"
+              },
+              "listing_index": 93,
+              "page_id": 182355,
+              "page_title": "Budapest/Víziváros",
+              "raw_path": "raw/api/a5051d31a40c686b-f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81.json",
+              "raw_sha256": "f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81",
+              "retrieved_at": "2026-11-28T23:05:02.166669+00:00",
+              "revision_id": 5434274,
+              "revision_timestamp": "2026-11-18T20:27:02Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434274",
+              "section_path": [
+                "Eat",
+                "Mid-range"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/V%C3%ADziv%C3%A1ros",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ]
+        },
+        {
+          "claim": "Edeni Vegan on Iskola utca 31 is a cafeteria-style vegan restaurant in Budapest that recommends tofu goulash, with staff available to explain the dishes.",
+          "day": null,
+          "evidence_id": "8b3d868663b5a9b18c6dbb56c488705f003ed05d2d4c7b55ee17d3a46bcd4e1b",
+          "quote": "Budapest | Budapest/Víziváros\nEat > Mid-range\nListing: Edeni Vegan\n\nType: eat\nAddress: Iskola utca 31\nHours: Daily 08:00-20:00 (temporarily closed as of June 2025)\nContent: Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.\nDirections: 1 block from Batthyány tér metro station",
+          "reference": 3,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434274&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Víziváros — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/182355.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FV%C3%ADziv%C3%A1ros&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "Iskola utca 31",
+                  "alt": "",
+                  "content": "Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.",
+                  "directions": "1 block from Batthyány tér metro station",
+                  "email": "",
+                  "fax": "",
+                  "hours": "Daily 08:00-20:00 (temporarily closed as of June 2025)",
+                  "lastedit": "2025-06-08",
+                  "lat": "47.5060",
+                  "long": "19.0371",
+                  "name": "Edeni Vegan",
+                  "phone": "+36 6203 0775 75",
+                  "price": "",
+                  "tollfree": "",
+                  "url": "http://www.edenivegan.hu/"
+                },
+                "kind": "eat",
+                "price": null,
+                "raw_fields": {
+                  "address": "Iskola utca 31",
+                  "alt": "",
+                  "content": "Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.",
+                  "directions": "1 block from Batthyány tér metro station",
+                  "email": "",
+                  "fax": "",
+                  "hours": "Daily 08:00-20:00 (temporarily closed as of June 2025)",
+                  "lastedit": "2025-06-08",
+                  "lat": "47.5060",
+                  "long": "19.0371",
+                  "name": "Edeni Vegan",
+                  "phone": "+36 6203 0775 75",
+                  "price": "",
+                  "tollfree": "",
+                  "url": "http://www.edenivegan.hu/"
+                },
+                "section_path": [
+                  "Eat",
+                  "Mid-range"
+                ],
+                "source_wikitext": "{{eat\n| name=Edeni Vegan | alt= | url=http://www.edenivegan.hu/ | email=\n| address=Iskola utca 31 | lat=47.5060 | long= 19.0371 | directions=1 block from Batthyány tér metro station\n| phone=+36 6203 0775 75 | tollfree= | fax=\n| hours=Daily 08:00-20:00 (temporarily closed as of June 2025) | price=\n|lastedit=2025-06-08| content=Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.}}"
+              },
+              "listing_index": 97,
+              "page_id": 182355,
+              "page_title": "Budapest/Víziváros",
+              "raw_path": "raw/api/a5051d31a40c686b-f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81.json",
+              "raw_sha256": "f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81",
+              "retrieved_at": "2026-11-28T23:05:02.166669+00:00",
+              "revision_id": 5434274,
+              "revision_timestamp": "2026-11-18T20:27:02Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434274",
+              "section_path": [
+                "Eat",
+                "Mid-range"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/V%C3%ADziv%C3%A1ros",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ]
+        }
+      ],
+      "coverage": {
+        "food": "source material supplied"
+      },
+      "evidence_aliases": {
+        "c1": "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2",
+        "c2": "82c6ff595051c452150b3ddc13ace1bbda19eb6ad036b5994981ca6a5a695ccd",
+        "c3": "8b3d868663b5a9b18c6dbb56c488705f003ed05d2d4c7b55ee17d3a46bcd4e1b",
+        "c4": "36eb57c8afcf8b0337bcc64dc12d1f90ff80cdf9c51049dbbbd8e9d87112cfd7"
+      },
+      "grounding_check": {
+        "checks": [
+          {
+            "index": 0,
+            "relevant": true,
+            "supported": true
+          },
+          {
+            "index": 1,
+            "relevant": true,
+            "supported": true
+          },
+          {
+            "index": 2,
+            "relevant": true,
+            "supported": true
+          }
+        ],
+        "missing_constraints": []
+      },
+      "rejected_selections": [],
+      "unverified_constraints": [
+        "No information provided about the availability of the restaurants on specific dates."
+      ]
+    },
+    "status": "partial",
+    "tool_results": [
+      {
+        "cached": false,
+        "duration_seconds": 1.644189272001313,
+        "input": {
+          "constraints": [],
+          "destination": "Budapest",
+          "question": "Where can I taste goulash in Budapest? Suggest a restaurant."
+        },
+        "llm_calls": 1,
+        "output": {
+          "candidates": [
+            {
+              "chunk_id": "518ba442d43d8cc845361c1e19348905afa0e056ffd1ce64144f53ee6169855e",
+              "kind": "prose",
+              "score": 0.7311028242111206,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+                  "block_indices": [
+                    0,
+                    1
+                  ],
+                  "destination": "Budapest",
+                  "document_path": "processed/en/4964.json",
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "page_id": 4964,
+                  "page_title": "Budapest",
+                  "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+                  "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+                  "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+                  "revision_id": 5443464,
+                  "revision_timestamp": "2026-11-28T21:58:36Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+                  "section_index": 52,
+                  "section_path": [
+                    "Eat"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest\nEat\n\nHungarian food deserves to be (and often is) mentioned among the country's main sites. As in other cultures, the Hungarian approach to food combines pride in their own traditions with a readiness to accept outside influences. The result is a vibrant restaurant scene where an Asian-Hungarian fusion restaurant may well be of genuine interest. Luckily, prices are significantly below western Europe's with around €4 for a budget lunch, and around €8-14 for a nice evening meal in a mid-range restaurant, depending on place and appetite. Above €20 per person is definitely considered expensive, but there are enough lavish places above this price range for those looking for something special.\n\nLocal specialities often revolve around meat (pork, beef, veal, or poultry), often involve liberal use of paprika, however not necessary of the hot kind. Due to a historical translation error, \"goulash soup\" is indeed a soup, not the \"goulash\" that visitors may be familiar with from home which is known as \"pörkölt\".",
+              "token_count": 220
+            },
+            {
+              "chunk_id": "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2",
+              "kind": "listing",
+              "score": 0.7014443874359131,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396078&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Angyalföld — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/178701.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FAngyalf%C3%B6ld&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "XIII. Szent István körút 10",
+                      "alt": "Lecsó Gyorsétterem",
+                      "content": "Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an à la carte menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.",
+                      "directions": "tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from : Nyugati",
+                      "email": "info@lecsogyorsetterem.hu",
+                      "fax": "",
+                      "hours": "Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00",
+                      "lastedit": "2017-02-22",
+                      "lat": "47.51267",
+                      "long": "19.05019",
+                      "name": "Lecsó Fast Food Restaurant",
+                      "phone": "+36 1 349 3580",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "http://www.lecsogyorsetterem.hu"
+                    },
+                    "kind": "eat",
+                    "price": null,
+                    "raw_fields": {
+                      "address": "XIII. Szent István körút 10",
+                      "alt": "Lecsó Gyorsétterem",
+                      "content": "Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an ''à la carte'' menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.",
+                      "directions": "tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from [[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati",
+                      "email": "info@lecsogyorsetterem.hu",
+                      "fax": "",
+                      "hours": "Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00",
+                      "lastedit": "2017-02-22",
+                      "lat": "47.51267",
+                      "long": "19.05019",
+                      "name": "Lecsó Fast Food Restaurant",
+                      "phone": "+36 1 349 3580",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "http://www.lecsogyorsetterem.hu"
+                    },
+                    "section_path": [
+                      "Eat",
+                      "Confectionaries",
+                      "Fast food"
+                    ],
+                    "source_wikitext": "{{eat\n| name=Lecsó Fast Food Restaurant| alt=Lecsó Gyorsétterem | url=http://www.lecsogyorsetterem.hu | email=info@lecsogyorsetterem.hu\n| address=XIII. Szent István körút 10 | lat=47.51267 | long=19.05019 | directions=tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from [[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati | phone=+36 1 349 3580|tollfree=| fax= | hours=Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00| price= |lastedit=2017-02-22| content=  Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an ''à la carte'' menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.}}"
+                  },
+                  "listing_index": 75,
+                  "page_id": 178701,
+                  "page_title": "Budapest/Angyalföld",
+                  "raw_path": "raw/api/99cb539a0e580d94-19c5d6a4204bb3ff1b3d485b1f7797b07a1a88c492ac93cb8321eebf11620e53.json",
+                  "raw_sha256": "19c5d6a4204bb3ff1b3d485b1f7797b07a1a88c492ac93cb8321eebf11620e53",
+                  "retrieved_at": "2026-11-28T23:02:48.592410+00:00",
+                  "revision_id": 5396078,
+                  "revision_timestamp": "2026-10-19T23:39:38Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396078",
+                  "section_path": [
+                    "Eat",
+                    "Confectionaries",
+                    "Fast food"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/Angyalf%C3%B6ld",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest/Angyalföld\nEat > Confectionaries > Fast food\nListing: Lecsó Fast Food Restaurant\n\nType: eat\nAlt: Lecsó Gyorsétterem\nAddress: XIII. Szent István körút 10\nHours: Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00\nContent: Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an à la carte menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.\nDirections: tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from : Nyugati",
+              "token_count": 203
+            },
+            {
+              "chunk_id": "82c6ff595051c452150b3ddc13ace1bbda19eb6ad036b5994981ca6a5a695ccd",
+              "kind": "listing",
+              "score": 0.6546611189842224,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434274&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Víziváros — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/182355.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FV%C3%ADziv%C3%A1ros&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "I, Fő utca 8",
+                      "alt": "Ildikó konyhája",
+                      "content": "Lovely restaurant where you can eat traditional Hungarian food. The menu includes goulash and pancakes.",
+                      "directions": "Clark Ádám tér 19 105",
+                      "email": "ildiko.vaczi@gmail.com",
+                      "hours": "Mon–Fri 11:30–15:00",
+                      "lastedit": "2020-12-29",
+                      "lat": "47.49963",
+                      "long": "19.03985",
+                      "name": "Ildikó's Kitchen",
+                      "phone": "+36 1 201-4772",
+                      "price": "1640 HUF, lunch menu: 1470 HUF",
+                      "tollfree": "",
+                      "url": "http://ildiko-konyhaja.hu/",
+                      "wikidata": "",
+                      "wikipedia": ""
+                    },
+                    "kind": "eat",
+                    "price": "1640 HUF, lunch menu: 1470 HUF",
+                    "raw_fields": {
+                      "address": "I, Fő utca 8",
+                      "alt": "Ildikó konyhája",
+                      "content": "Lovely restaurant where you can eat traditional Hungarian food. The menu includes goulash and pancakes.",
+                      "directions": "{{station|Clark Ádám tér|19|105}}",
+                      "email": "ildiko.vaczi@gmail.com",
+                      "hours": "Mon–Fri 11:30–15:00",
+                      "lastedit": "2020-12-29",
+                      "lat": "47.49963",
+                      "long": "19.03985",
+                      "name": "Ildikó's Kitchen",
+                      "phone": "+36 1 201-4772",
+                      "price": "{{HUF|1640}}, lunch menu: {{HUF|1470}}",
+                      "tollfree": "",
+                      "url": "http://ildiko-konyhaja.hu/",
+                      "wikidata": "",
+                      "wikipedia": ""
+                    },
+                    "section_path": [
+                      "Eat",
+                      "Mid-range"
+                    ],
+                    "source_wikitext": "{{eat\n| name=Ildikó's Kitchen | alt=Ildikó konyhája | url=http://ildiko-konyhaja.hu/ | email=ildiko.vaczi@gmail.com\n| address=I, Fő utca 8 | lat=47.49963 | long=19.03985 | directions={{station|Clark Ádám tér|19|105}}\n| phone=+36 1 201-4772 | tollfree=\n| hours=Mon–Fri 11:30–15:00 | price={{HUF|1640}}, lunch menu: {{HUF|1470}}\n| wikipedia= | wikidata=\n| lastedit=2020-12-29\n| content=Lovely restaurant where you can eat traditional Hungarian food. The menu includes goulash and pancakes.\n}}"
+                  },
+                  "listing_index": 93,
+                  "page_id": 182355,
+                  "page_title": "Budapest/Víziváros",
+                  "raw_path": "raw/api/a5051d31a40c686b-f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81.json",
+                  "raw_sha256": "f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81",
+                  "retrieved_at": "2026-11-28T23:05:02.166669+00:00",
+                  "revision_id": 5434274,
+                  "revision_timestamp": "2026-11-18T20:27:02Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434274",
+                  "section_path": [
+                    "Eat",
+                    "Mid-range"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/V%C3%ADziv%C3%A1ros",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest/Víziváros\nEat > Mid-range\nListing: Ildikó's Kitchen\n\nType: eat\nAlt: Ildikó konyhája\nPrice: 1640 HUF, lunch menu: 1470 HUF\nAddress: I, Fő utca 8\nHours: Mon–Fri 11:30–15:00\nContent: Lovely restaurant where you can eat traditional Hungarian food. The menu includes goulash and pancakes.\nDirections: Clark Ádám tér 19 105",
+              "token_count": 97
+            },
+            {
+              "chunk_id": "063ef7ed9fbf1b9c4b3b0c5fb29f1a28dae81cbe68be9733a0cc615d1fc9e63a",
+              "kind": "prose",
+              "score": 0.6731250882148743,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434267&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Józsefváros — Wikivoyage contributors; see source history for authors.",
+                  "block_indices": [
+                    0
+                  ],
+                  "destination": "Budapest",
+                  "document_path": "processed/en/172296.json",
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FJ%C3%B3zsefv%C3%A1ros&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "page_id": 172296,
+                  "page_title": "Budapest/Józsefváros",
+                  "raw_path": "raw/api/fb060c5abd9a6ebf-6ee67a4e480ee7e85eeeb911419c25df2b116d115b86f6f81a5307a0872b977c.json",
+                  "raw_sha256": "6ee67a4e480ee7e85eeeb911419c25df2b116d115b86f6f81a5307a0872b977c",
+                  "retrieved_at": "2026-11-28T23:03:05.189465+00:00",
+                  "revision_id": 5434267,
+                  "revision_timestamp": "2026-11-18T20:15:29Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434267",
+                  "section_index": 21,
+                  "section_path": [
+                    "Eat",
+                    "Népszínház utca"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/J%C3%B3zsefv%C3%A1ros",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest/Józsefváros\nEat > Népszínház utca\n\nIt is also highly recommended to check out Népszínház utca, as the street has restaurants of various countries' cuisines, such as Chinese (Chinatown Restaurant), Indian (Kashmir Restaurant), Nigerian (Lagos Büfé) and Afghan (Kabul Bahar Restaurant).",
+              "token_count": 77
+            },
+            {
+              "chunk_id": "78643feb3adcd08d1a468ec9b11a79dfa4b4f7394c2e7f359973afb962e5d37b",
+              "kind": "prose",
+              "score": 0.6777763366699219,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+                  "block_indices": [
+                    0
+                  ],
+                  "destination": "Budapest",
+                  "document_path": "processed/en/4964.json",
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "page_id": 4964,
+                  "page_title": "Budapest",
+                  "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+                  "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+                  "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+                  "revision_id": 5443464,
+                  "revision_timestamp": "2026-11-28T21:58:36Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+                  "section_index": 54,
+                  "section_path": [
+                    "Eat",
+                    "Restaurants"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest\nEat > Restaurants\n\nHungarian cuisine and restaurant experiences are happily remembered by visitors, even if the Hungarian diet may seem rather meat-based to many western visitors. The city has large variety of great places to eat at prices quite reasonable for western-Europeans. Like in some other cities, a number of restaurants see tourists as scapegoats. It is a good idea to avoid restaurants in the heart of the most touristic areas like Váci utca, especially if all customers seem foreigners, as you'll likely be served mediocre food with a high bill padded with number of bizarre charges. In some restaurants anything you don't explicitly ask for, but appears on your table, is likely to be charged for. Don't take restaurant tips from suspicious individuals on the streets, ask at your hotel or local friends.",
+              "token_count": 170
+            },
+            {
+              "chunk_id": "f2387bb00a8e6b56225c9e771679578a7e23492597f28aa4d2e3b5ca0072e2a5",
+              "kind": "prose",
+              "score": 0.6414631009101868,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+                  "block_indices": [
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9
+                  ],
+                  "destination": "Budapest",
+                  "document_path": "processed/en/4964.json",
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "page_id": 4964,
+                  "page_title": "Budapest",
+                  "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+                  "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+                  "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+                  "revision_id": 5443464,
+                  "revision_timestamp": "2026-11-28T21:58:36Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+                  "section_index": 52,
+                  "section_path": [
+                    "Eat"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest\nEat\n\nMajor specialities include:\n\ngulyás (leves) usually translated as 'goulash soup' - a filling meat soup (usually beef) with potatoes and paprika, among other ingredients. Served as main dish or as a (heavy) starter. The name refers to the Hungarian version of a cowboy taking care of a 'gulya' (cattleherd).\n\npaprikás veal or chicken cooked in delicious creamy paprika sauce (not spicy)\n\npörkölt a beef stew with sautéed onions and paprika. Similar to what is served as 'goulash' abroad.\n\nhalászlé - fishermen's soup served differently depending on region\n\ntöltött káposzta - stuffed cabbage, the cooked cabbage leaves are filled with meat and in a paprika sauce, served with sour cream (similar to crème fraîche or crème acidulée)\n\nBalaton pike-perch (fogas)\n\ngyümölcsleves - fruit soup - cold, creamy and sweet, consumed as a starter.",
+              "token_count": 220
+            },
+            {
+              "chunk_id": "8b3d868663b5a9b18c6dbb56c488705f003ed05d2d4c7b55ee17d3a46bcd4e1b",
+              "kind": "listing",
+              "score": 0.6384711265563965,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434274&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Víziváros — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/182355.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FV%C3%ADziv%C3%A1ros&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "Iskola utca 31",
+                      "alt": "",
+                      "content": "Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.",
+                      "directions": "1 block from Batthyány tér metro station",
+                      "email": "",
+                      "fax": "",
+                      "hours": "Daily 08:00-20:00 (temporarily closed as of June 2025)",
+                      "lastedit": "2025-06-08",
+                      "lat": "47.5060",
+                      "long": "19.0371",
+                      "name": "Edeni Vegan",
+                      "phone": "+36 6203 0775 75",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "http://www.edenivegan.hu/"
+                    },
+                    "kind": "eat",
+                    "price": null,
+                    "raw_fields": {
+                      "address": "Iskola utca 31",
+                      "alt": "",
+                      "content": "Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.",
+                      "directions": "1 block from Batthyány tér metro station",
+                      "email": "",
+                      "fax": "",
+                      "hours": "Daily 08:00-20:00 (temporarily closed as of June 2025)",
+                      "lastedit": "2025-06-08",
+                      "lat": "47.5060",
+                      "long": "19.0371",
+                      "name": "Edeni Vegan",
+                      "phone": "+36 6203 0775 75",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "http://www.edenivegan.hu/"
+                    },
+                    "section_path": [
+                      "Eat",
+                      "Mid-range"
+                    ],
+                    "source_wikitext": "{{eat\n| name=Edeni Vegan | alt= | url=http://www.edenivegan.hu/ | email=\n| address=Iskola utca 31 | lat=47.5060 | long= 19.0371 | directions=1 block from Batthyány tér metro station\n| phone=+36 6203 0775 75 | tollfree= | fax=\n| hours=Daily 08:00-20:00 (temporarily closed as of June 2025) | price=\n|lastedit=2025-06-08| content=Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.}}"
+                  },
+                  "listing_index": 97,
+                  "page_id": 182355,
+                  "page_title": "Budapest/Víziváros",
+                  "raw_path": "raw/api/a5051d31a40c686b-f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81.json",
+                  "raw_sha256": "f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81",
+                  "retrieved_at": "2026-11-28T23:05:02.166669+00:00",
+                  "revision_id": 5434274,
+                  "revision_timestamp": "2026-11-18T20:27:02Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434274",
+                  "section_path": [
+                    "Eat",
+                    "Mid-range"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/V%C3%ADziv%C3%A1ros",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest/Víziváros\nEat > Mid-range\nListing: Edeni Vegan\n\nType: eat\nAddress: Iskola utca 31\nHours: Daily 08:00-20:00 (temporarily closed as of June 2025)\nContent: Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.\nDirections: 1 block from Batthyány tér metro station",
+              "token_count": 117
+            },
+            {
+              "chunk_id": "36eb57c8afcf8b0337bcc64dc12d1f90ff80cdf9c51049dbbbd8e9d87112cfd7",
+              "kind": "listing",
+              "score": 0.6558818817138672,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434260&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Budavár — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/132758.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FBudav%C3%A1r&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "I, Tárnok utca 16",
+                      "alt": "",
+                      "content": "Traditional restaurant with local cuisine.",
+                      "directions": "Szentháromság tér 16",
+                      "email": "info@aranyhordovendeglo.hu",
+                      "hours": "12:00–00:00",
+                      "image": "Arany Hordó, Budapest, Vár, Tárnok Street, Hungary - panoramio.jpg",
+                      "lastedit": "2021-01-19",
+                      "lat": "47.50051",
+                      "long": "19.03405",
+                      "name": "Arany Hordó Restaurant",
+                      "phone": "+36 1 356-1367",
+                      "price": "3595 HUF",
+                      "tollfree": "",
+                      "url": "http://aranyhordovendeglo.hu/",
+                      "wikidata": "",
+                      "wikipedia": ""
+                    },
+                    "kind": "eat",
+                    "price": "3595 HUF",
+                    "raw_fields": {
+                      "address": "I, Tárnok utca 16",
+                      "alt": "",
+                      "content": "Traditional restaurant with local cuisine.",
+                      "directions": "{{station|Szentháromság tér|16}}",
+                      "email": "info@aranyhordovendeglo.hu",
+                      "hours": "12:00–00:00",
+                      "image": "Arany Hordó, Budapest, Vár, Tárnok Street, Hungary - panoramio.jpg",
+                      "lastedit": "2021-01-19",
+                      "lat": "47.50051",
+                      "long": "19.03405",
+                      "name": "Arany Hordó Restaurant",
+                      "phone": "+36 1 356-1367",
+                      "price": "{{HUF|3595}}",
+                      "tollfree": "",
+                      "url": "http://aranyhordovendeglo.hu/",
+                      "wikidata": "",
+                      "wikipedia": ""
+                    },
+                    "section_path": [
+                      "Eat",
+                      "Mid-range"
+                    ],
+                    "source_wikitext": "{{eat | image=Arany Hordó, Budapest, Vár, Tárnok Street, Hungary - panoramio.jpg\n| name=Arany Hordó Restaurant | alt= | url=http://aranyhordovendeglo.hu/ | email=info@aranyhordovendeglo.hu\n| address=I, Tárnok utca 16 | lat=47.50051 | long=19.03405 | directions={{station|Szentháromság tér|16}}\n| phone=+36 1 356-1367 | tollfree=\n| hours=12:00–00:00 | price={{HUF|3595}}\n| wikipedia= | wikidata=\n| lastedit=2021-01-19\n| content=Traditional restaurant with local cuisine.\n}}"
+                  },
+                  "listing_index": 63,
+                  "page_id": 132758,
+                  "page_title": "Budapest/Budavár",
+                  "raw_path": "raw/api/acfcbdebcfa70cfc-47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8.json",
+                  "raw_sha256": "47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8",
+                  "retrieved_at": "2026-11-28T23:02:53.582178+00:00",
+                  "revision_id": 5434260,
+                  "revision_timestamp": "2026-11-18T20:03:23Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434260",
+                  "section_path": [
+                    "Eat",
+                    "Mid-range"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/Budav%C3%A1r",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest/Budavár\nEat > Mid-range\nListing: Arany Hordó Restaurant\n\nType: eat\nPrice: 3595 HUF\nAddress: I, Tárnok utca 16\nHours: 12:00–00:00\nContent: Traditional restaurant with local cuisine.\nDirections: Szentháromság tér 16",
+              "token_count": 68
+            }
+          ],
+          "constraints": [],
+          "destination": "Budapest",
+          "duration_seconds": 1.644039630999032,
+          "errors": [],
+          "evidence": [
+            {
+              "chunk_id": "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2",
+              "kind": "listing",
+              "score": 0.7014443874359131,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396078&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Angyalföld — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/178701.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FAngyalf%C3%B6ld&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "XIII. Szent István körút 10",
+                      "alt": "Lecsó Gyorsétterem",
+                      "content": "Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an à la carte menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.",
+                      "directions": "tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from : Nyugati",
+                      "email": "info@lecsogyorsetterem.hu",
+                      "fax": "",
+                      "hours": "Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00",
+                      "lastedit": "2017-02-22",
+                      "lat": "47.51267",
+                      "long": "19.05019",
+                      "name": "Lecsó Fast Food Restaurant",
+                      "phone": "+36 1 349 3580",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "http://www.lecsogyorsetterem.hu"
+                    },
+                    "kind": "eat",
+                    "price": null,
+                    "raw_fields": {
+                      "address": "XIII. Szent István körút 10",
+                      "alt": "Lecsó Gyorsétterem",
+                      "content": "Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an ''à la carte'' menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.",
+                      "directions": "tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from [[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati",
+                      "email": "info@lecsogyorsetterem.hu",
+                      "fax": "",
+                      "hours": "Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00",
+                      "lastedit": "2017-02-22",
+                      "lat": "47.51267",
+                      "long": "19.05019",
+                      "name": "Lecsó Fast Food Restaurant",
+                      "phone": "+36 1 349 3580",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "http://www.lecsogyorsetterem.hu"
+                    },
+                    "section_path": [
+                      "Eat",
+                      "Confectionaries",
+                      "Fast food"
+                    ],
+                    "source_wikitext": "{{eat\n| name=Lecsó Fast Food Restaurant| alt=Lecsó Gyorsétterem | url=http://www.lecsogyorsetterem.hu | email=info@lecsogyorsetterem.hu\n| address=XIII. Szent István körút 10 | lat=47.51267 | long=19.05019 | directions=tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from [[File:BKV metro 2014.svg|15px]] [[File:BKV m 3 jms.svg|15px]]: Nyugati | phone=+36 1 349 3580|tollfree=| fax= | hours=Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00| price= |lastedit=2017-02-22| content=  Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an ''à la carte'' menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.}}"
+                  },
+                  "listing_index": 75,
+                  "page_id": 178701,
+                  "page_title": "Budapest/Angyalföld",
+                  "raw_path": "raw/api/99cb539a0e580d94-19c5d6a4204bb3ff1b3d485b1f7797b07a1a88c492ac93cb8321eebf11620e53.json",
+                  "raw_sha256": "19c5d6a4204bb3ff1b3d485b1f7797b07a1a88c492ac93cb8321eebf11620e53",
+                  "retrieved_at": "2026-11-28T23:02:48.592410+00:00",
+                  "revision_id": 5396078,
+                  "revision_timestamp": "2026-10-19T23:39:38Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396078",
+                  "section_path": [
+                    "Eat",
+                    "Confectionaries",
+                    "Fast food"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/Angyalf%C3%B6ld",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest/Angyalföld\nEat > Confectionaries > Fast food\nListing: Lecsó Fast Food Restaurant\n\nType: eat\nAlt: Lecsó Gyorsétterem\nAddress: XIII. Szent István körút 10\nHours: Sun-Thu 11:00-24:00, Fri Sat 11:00-02:00\nContent: Despite calling itself a fast food restaurant, Lecsó serves healthy traditional Hungarian fare and functions as a canteen at lunchtime, while in the evenings table service and an à la carte menu with an expanded range of Hungarian dishes are offered. The lecsó (pronounced \"LETCH-oh\") and the different types of goulash are highly recommended. Friendly, English-speaking staff and menu in English. Wi-Fi.\nDirections: tram: 2, 4-6, to stop Jászai Mari tér, troli 75, bus to stop Tátra u. 206, 26 or from : Nyugati",
+              "token_count": 203
+            },
+            {
+              "chunk_id": "82c6ff595051c452150b3ddc13ace1bbda19eb6ad036b5994981ca6a5a695ccd",
+              "kind": "listing",
+              "score": 0.6546611189842224,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434274&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Víziváros — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/182355.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FV%C3%ADziv%C3%A1ros&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "I, Fő utca 8",
+                      "alt": "Ildikó konyhája",
+                      "content": "Lovely restaurant where you can eat traditional Hungarian food. The menu includes goulash and pancakes.",
+                      "directions": "Clark Ádám tér 19 105",
+                      "email": "ildiko.vaczi@gmail.com",
+                      "hours": "Mon–Fri 11:30–15:00",
+                      "lastedit": "2020-12-29",
+                      "lat": "47.49963",
+                      "long": "19.03985",
+                      "name": "Ildikó's Kitchen",
+                      "phone": "+36 1 201-4772",
+                      "price": "1640 HUF, lunch menu: 1470 HUF",
+                      "tollfree": "",
+                      "url": "http://ildiko-konyhaja.hu/",
+                      "wikidata": "",
+                      "wikipedia": ""
+                    },
+                    "kind": "eat",
+                    "price": "1640 HUF, lunch menu: 1470 HUF",
+                    "raw_fields": {
+                      "address": "I, Fő utca 8",
+                      "alt": "Ildikó konyhája",
+                      "content": "Lovely restaurant where you can eat traditional Hungarian food. The menu includes goulash and pancakes.",
+                      "directions": "{{station|Clark Ádám tér|19|105}}",
+                      "email": "ildiko.vaczi@gmail.com",
+                      "hours": "Mon–Fri 11:30–15:00",
+                      "lastedit": "2020-12-29",
+                      "lat": "47.49963",
+                      "long": "19.03985",
+                      "name": "Ildikó's Kitchen",
+                      "phone": "+36 1 201-4772",
+                      "price": "{{HUF|1640}}, lunch menu: {{HUF|1470}}",
+                      "tollfree": "",
+                      "url": "http://ildiko-konyhaja.hu/",
+                      "wikidata": "",
+                      "wikipedia": ""
+                    },
+                    "section_path": [
+                      "Eat",
+                      "Mid-range"
+                    ],
+                    "source_wikitext": "{{eat\n| name=Ildikó's Kitchen | alt=Ildikó konyhája | url=http://ildiko-konyhaja.hu/ | email=ildiko.vaczi@gmail.com\n| address=I, Fő utca 8 | lat=47.49963 | long=19.03985 | directions={{station|Clark Ádám tér|19|105}}\n| phone=+36 1 201-4772 | tollfree=\n| hours=Mon–Fri 11:30–15:00 | price={{HUF|1640}}, lunch menu: {{HUF|1470}}\n| wikipedia= | wikidata=\n| lastedit=2020-12-29\n| content=Lovely restaurant where you can eat traditional Hungarian food. The menu includes goulash and pancakes.\n}}"
+                  },
+                  "listing_index": 93,
+                  "page_id": 182355,
+                  "page_title": "Budapest/Víziváros",
+                  "raw_path": "raw/api/a5051d31a40c686b-f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81.json",
+                  "raw_sha256": "f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81",
+                  "retrieved_at": "2026-11-28T23:05:02.166669+00:00",
+                  "revision_id": 5434274,
+                  "revision_timestamp": "2026-11-18T20:27:02Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434274",
+                  "section_path": [
+                    "Eat",
+                    "Mid-range"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/V%C3%ADziv%C3%A1ros",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest/Víziváros\nEat > Mid-range\nListing: Ildikó's Kitchen\n\nType: eat\nAlt: Ildikó konyhája\nPrice: 1640 HUF, lunch menu: 1470 HUF\nAddress: I, Fő utca 8\nHours: Mon–Fri 11:30–15:00\nContent: Lovely restaurant where you can eat traditional Hungarian food. The menu includes goulash and pancakes.\nDirections: Clark Ádám tér 19 105",
+              "token_count": 97
+            },
+            {
+              "chunk_id": "8b3d868663b5a9b18c6dbb56c488705f003ed05d2d4c7b55ee17d3a46bcd4e1b",
+              "kind": "listing",
+              "score": 0.6384711265563965,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434274&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Víziváros — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/182355.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FV%C3%ADziv%C3%A1ros&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "Iskola utca 31",
+                      "alt": "",
+                      "content": "Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.",
+                      "directions": "1 block from Batthyány tér metro station",
+                      "email": "",
+                      "fax": "",
+                      "hours": "Daily 08:00-20:00 (temporarily closed as of June 2025)",
+                      "lastedit": "2025-06-08",
+                      "lat": "47.5060",
+                      "long": "19.0371",
+                      "name": "Edeni Vegan",
+                      "phone": "+36 6203 0775 75",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "http://www.edenivegan.hu/"
+                    },
+                    "kind": "eat",
+                    "price": null,
+                    "raw_fields": {
+                      "address": "Iskola utca 31",
+                      "alt": "",
+                      "content": "Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.",
+                      "directions": "1 block from Batthyány tér metro station",
+                      "email": "",
+                      "fax": "",
+                      "hours": "Daily 08:00-20:00 (temporarily closed as of June 2025)",
+                      "lastedit": "2025-06-08",
+                      "lat": "47.5060",
+                      "long": "19.0371",
+                      "name": "Edeni Vegan",
+                      "phone": "+36 6203 0775 75",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "http://www.edenivegan.hu/"
+                    },
+                    "section_path": [
+                      "Eat",
+                      "Mid-range"
+                    ],
+                    "source_wikitext": "{{eat\n| name=Edeni Vegan | alt= | url=http://www.edenivegan.hu/ | email=\n| address=Iskola utca 31 | lat=47.5060 | long= 19.0371 | directions=1 block from Batthyány tér metro station\n| phone=+36 6203 0775 75 | tollfree= | fax=\n| hours=Daily 08:00-20:00 (temporarily closed as of June 2025) | price=\n|lastedit=2025-06-08| content=Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.}}"
+                  },
+                  "listing_index": 97,
+                  "page_id": 182355,
+                  "page_title": "Budapest/Víziváros",
+                  "raw_path": "raw/api/a5051d31a40c686b-f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81.json",
+                  "raw_sha256": "f59cde3f887074ad0ba40d02c1bdd14b5977bc25f1c8b41addacc34300974c81",
+                  "retrieved_at": "2026-11-28T23:05:02.166669+00:00",
+                  "revision_id": 5434274,
+                  "revision_timestamp": "2026-11-18T20:27:02Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434274",
+                  "section_path": [
+                    "Eat",
+                    "Mid-range"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/V%C3%ADziv%C3%A1ros",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest/Víziváros\nEat > Mid-range\nListing: Edeni Vegan\n\nType: eat\nAddress: Iskola utca 31\nHours: Daily 08:00-20:00 (temporarily closed as of June 2025)\nContent: Cafeteria-style vegan restaurant, large portions, relatively cheap. Tofu goulash recommended. Staff are very helpful at explaining the dishes so ask what they are if you don't know. Cash only. There is an ATM at the bank across the street.\nDirections: 1 block from Batthyány tér metro station",
+              "token_count": 117
+            },
+            {
+              "chunk_id": "36eb57c8afcf8b0337bcc64dc12d1f90ff80cdf9c51049dbbbd8e9d87112cfd7",
+              "kind": "listing",
+              "score": 0.6558818817138672,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434260&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Budavár — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/132758.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FBudav%C3%A1r&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "I, Tárnok utca 16",
+                      "alt": "",
+                      "content": "Traditional restaurant with local cuisine.",
+                      "directions": "Szentháromság tér 16",
+                      "email": "info@aranyhordovendeglo.hu",
+                      "hours": "12:00–00:00",
+                      "image": "Arany Hordó, Budapest, Vár, Tárnok Street, Hungary - panoramio.jpg",
+                      "lastedit": "2021-01-19",
+                      "lat": "47.50051",
+                      "long": "19.03405",
+                      "name": "Arany Hordó Restaurant",
+                      "phone": "+36 1 356-1367",
+                      "price": "3595 HUF",
+                      "tollfree": "",
+                      "url": "http://aranyhordovendeglo.hu/",
+                      "wikidata": "",
+                      "wikipedia": ""
+                    },
+                    "kind": "eat",
+                    "price": "3595 HUF",
+                    "raw_fields": {
+                      "address": "I, Tárnok utca 16",
+                      "alt": "",
+                      "content": "Traditional restaurant with local cuisine.",
+                      "directions": "{{station|Szentháromság tér|16}}",
+                      "email": "info@aranyhordovendeglo.hu",
+                      "hours": "12:00–00:00",
+                      "image": "Arany Hordó, Budapest, Vár, Tárnok Street, Hungary - panoramio.jpg",
+                      "lastedit": "2021-01-19",
+                      "lat": "47.50051",
+                      "long": "19.03405",
+                      "name": "Arany Hordó Restaurant",
+                      "phone": "+36 1 356-1367",
+                      "price": "{{HUF|3595}}",
+                      "tollfree": "",
+                      "url": "http://aranyhordovendeglo.hu/",
+                      "wikidata": "",
+                      "wikipedia": ""
+                    },
+                    "section_path": [
+                      "Eat",
+                      "Mid-range"
+                    ],
+                    "source_wikitext": "{{eat | image=Arany Hordó, Budapest, Vár, Tárnok Street, Hungary - panoramio.jpg\n| name=Arany Hordó Restaurant | alt= | url=http://aranyhordovendeglo.hu/ | email=info@aranyhordovendeglo.hu\n| address=I, Tárnok utca 16 | lat=47.50051 | long=19.03405 | directions={{station|Szentháromság tér|16}}\n| phone=+36 1 356-1367 | tollfree=\n| hours=12:00–00:00 | price={{HUF|3595}}\n| wikipedia= | wikidata=\n| lastedit=2021-01-19\n| content=Traditional restaurant with local cuisine.\n}}"
+                  },
+                  "listing_index": 63,
+                  "page_id": 132758,
+                  "page_title": "Budapest/Budavár",
+                  "raw_path": "raw/api/acfcbdebcfa70cfc-47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8.json",
+                  "raw_sha256": "47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8",
+                  "retrieved_at": "2026-11-28T23:02:53.582178+00:00",
+                  "revision_id": 5434260,
+                  "revision_timestamp": "2026-11-18T20:03:23Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434260",
+                  "section_path": [
+                    "Eat",
+                    "Mid-range"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/Budav%C3%A1r",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest/Budavár\nEat > Mid-range\nListing: Arany Hordó Restaurant\n\nType: eat\nPrice: 3595 HUF\nAddress: I, Tárnok utca 16\nHours: 12:00–00:00\nContent: Traditional restaurant with local cuisine.\nDirections: Szentháromság tér 16",
+              "token_count": 68
+            }
+          ],
+          "evidence_context_bytes": 7325,
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "518ba442d43d8cc845361c1e19348905afa0e056ffd1ce64144f53ee6169855e",
+                "c2": "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2",
+                "c3": "82c6ff595051c452150b3ddc13ace1bbda19eb6ad036b5994981ca6a5a695ccd",
+                "c4": "063ef7ed9fbf1b9c4b3b0c5fb29f1a28dae81cbe68be9733a0cc615d1fc9e63a",
+                "c5": "78643feb3adcd08d1a468ec9b11a79dfa4b4f7394c2e7f359973afb962e5d37b",
+                "c6": "f2387bb00a8e6b56225c9e771679578a7e23492597f28aa4d2e3b5ca0072e2a5",
+                "c7": "8b3d868663b5a9b18c6dbb56c488705f003ed05d2d4c7b55ee17d3a46bcd4e1b",
+                "c8": "36eb57c8afcf8b0337bcc64dc12d1f90ff80cdf9c51049dbbbd8e9d87112cfd7"
+              },
+              "model_grade": {
+                "needs_clarification": false,
+                "relevant_chunk_ids": [
+                  "c2",
+                  "c3",
+                  "c7",
+                  "c8"
+                ],
+                "retry_useful": false,
+                "sufficient": true,
+                "summary": "Evidence provides multiple restaurants in Budapest where goulash can be tasted, including Lecsó Fast Food Restaurant and Ildikó's Kitchen.",
+                "unmet_constraints": []
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2",
+                "82c6ff595051c452150b3ddc13ace1bbda19eb6ad036b5994981ca6a5a695ccd",
+                "8b3d868663b5a9b18c6dbb56c488705f003ed05d2d4c7b55ee17d3a46bcd4e1b",
+                "36eb57c8afcf8b0337bcc64dc12d1f90ff80cdf9c51049dbbbd8e9d87112cfd7"
+              ],
+              "retry_useful": false,
+              "sufficient": true,
+              "summary": "Evidence provides multiple restaurants in Budapest where goulash can be tasted, including Lecsó Fast Food Restaurant and Ildikó's Kitchen.",
+              "unmet_constraints": []
+            }
+          ],
+          "llm_calls": 1,
+          "original_question": "Where can I taste goulash in Budapest? Suggest a restaurant.",
+          "queries": [
+            "Where can I taste goulash in Budapest? Suggest a restaurant."
+          ],
+          "retrieval_attempts": 1,
+          "retry_count": 0,
+          "status": "sufficient",
+          "summary": "4 evidence chunks support the original question under the recorded constraints.",
+          "trace": [
+            {
+              "chunk_ids": [],
+              "details": {},
+              "duration_seconds": 0.0001595979992998764,
+              "node": "prepare_query",
+              "order": 1,
+              "query": "Where can I taste goulash in Budapest? Suggest a restaurant.",
+              "retry_count": 0,
+              "route": "retrieve_evidence"
+            },
+            {
+              "chunk_ids": [
+                "518ba442d43d8cc845361c1e19348905afa0e056ffd1ce64144f53ee6169855e",
+                "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2",
+                "82c6ff595051c452150b3ddc13ace1bbda19eb6ad036b5994981ca6a5a695ccd",
+                "063ef7ed9fbf1b9c4b3b0c5fb29f1a28dae81cbe68be9733a0cc615d1fc9e63a",
+                "78643feb3adcd08d1a468ec9b11a79dfa4b4f7394c2e7f359973afb962e5d37b",
+                "f2387bb00a8e6b56225c9e771679578a7e23492597f28aa4d2e3b5ca0072e2a5",
+                "8b3d868663b5a9b18c6dbb56c488705f003ed05d2d4c7b55ee17d3a46bcd4e1b",
+                "050ac853708e980533577e1ea29bbaa05238c2dddbd27f05862f39c4117539d4",
+                "36eb57c8afcf8b0337bcc64dc12d1f90ff80cdf9c51049dbbbd8e9d87112cfd7",
+                "7a3ec0f0b5411ad344aadae8a02d198951f25891c38b05f4ba1f5cbb8a2677c0",
+                "cad3914d193ff28fac8241afc62c007bbc204653e3ab5a54682413ea4712b674",
+                "c95a03c6787047c4ac8808d5dd0320dc492a7316a196e1412c55a5d94fbdb292"
+              ],
+              "details": {
+                "context_bytes": 7325,
+                "context_chunk_ids": [
+                  "518ba442d43d8cc845361c1e19348905afa0e056ffd1ce64144f53ee6169855e",
+                  "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2",
+                  "82c6ff595051c452150b3ddc13ace1bbda19eb6ad036b5994981ca6a5a695ccd",
+                  "063ef7ed9fbf1b9c4b3b0c5fb29f1a28dae81cbe68be9733a0cc615d1fc9e63a",
+                  "78643feb3adcd08d1a468ec9b11a79dfa4b4f7394c2e7f359973afb962e5d37b",
+                  "f2387bb00a8e6b56225c9e771679578a7e23492597f28aa4d2e3b5ca0072e2a5",
+                  "8b3d868663b5a9b18c6dbb56c488705f003ed05d2d4c7b55ee17d3a46bcd4e1b",
+                  "36eb57c8afcf8b0337bcc64dc12d1f90ff80cdf9c51049dbbbd8e9d87112cfd7"
+                ],
+                "early_termination": false,
+                "retrieval_timings": {
+                  "faiss_search_seconds": 0.0004174129990133224,
+                  "lexical_search_seconds": 0.00033025199991243426,
+                  "query_embedding_seconds": 0.008524507000402082
+                },
+                "unique_pool_chunks": 12
+              },
+              "duration_seconds": 0.010495110000192653,
+              "node": "retrieve_evidence",
+              "order": 2,
+              "query": "Where can I taste goulash in Budapest? Suggest a restaurant.",
+              "retry_count": 0,
+              "route": "grade_evidence"
+            },
+            {
+              "chunk_ids": [
+                "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2",
+                "82c6ff595051c452150b3ddc13ace1bbda19eb6ad036b5994981ca6a5a695ccd",
+                "8b3d868663b5a9b18c6dbb56c488705f003ed05d2d4c7b55ee17d3a46bcd4e1b",
+                "36eb57c8afcf8b0337bcc64dc12d1f90ff80cdf9c51049dbbbd8e9d87112cfd7"
+              ],
+              "details": {
+                "model_metrics": {
+                  "done_reason": "stop",
+                  "eval_count": 90,
+                  "eval_duration": 909706000,
+                  "load_duration": 832930,
+                  "model": "qwen3:8b",
+                  "prompt_eval_count": 2595,
+                  "prompt_eval_duration": 639438000,
+                  "total_duration": 1625573022
+                },
+                "prompt_version": "2.0.0",
+                "status": "sufficient"
+              },
+              "duration_seconds": 1.6312643159999425,
+              "node": "grade_evidence",
+              "order": 3,
+              "query": "Where can I taste goulash in Budapest? Suggest a restaurant.",
+              "retry_count": 0,
+              "route": "return_evidence"
+            },
+            {
+              "chunk_ids": [
+                "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2",
+                "82c6ff595051c452150b3ddc13ace1bbda19eb6ad036b5994981ca6a5a695ccd",
+                "8b3d868663b5a9b18c6dbb56c488705f003ed05d2d4c7b55ee17d3a46bcd4e1b",
+                "36eb57c8afcf8b0337bcc64dc12d1f90ff80cdf9c51049dbbbd8e9d87112cfd7"
+              ],
+              "details": {
+                "status": "sufficient"
+              },
+              "duration_seconds": 0.00015543700101261493,
+              "node": "return_evidence",
+              "order": 4,
+              "query": "Where can I taste goulash in Budapest? Suggest a restaurant.",
+              "retry_count": 0,
+              "route": "end"
+            }
+          ]
+        },
+        "replan_count": 0,
+        "success": true,
+        "task": {
+          "cost_ids": [],
+          "depends_on": [],
+          "id": "research_1",
+          "query": "Where can I taste goulash in Budapest? Suggest a restaurant.",
+          "tool": "travel_knowledge"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 1.0053884690005361,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "plan_subtasks"
+      },
+      {
+        "details": {
+          "task_ids": [
+            "research_1"
+          ]
+        },
+        "duration_seconds": 3.7716001315857284e-05,
+        "node": "plan_subtasks",
+        "order": 2,
+        "replan_count": 0,
+        "route": "execute_tools"
+      },
+      {
+        "details": {
+          "cached": false,
+          "deferred_task_ids": [],
+          "early_termination": false,
+          "success": true,
+          "task_id": "research_1",
+          "tool": "travel_knowledge"
+        },
+        "duration_seconds": 1.644195791999664,
+        "node": "execute_tools",
+        "order": 3,
+        "replan_count": 0,
+        "route": "validate_results"
+      },
+      {
+        "details": {
+          "budget_status": "not_requested",
+          "decision": "respond",
+          "evidence_ids": [
+            "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2",
+            "82c6ff595051c452150b3ddc13ace1bbda19eb6ad036b5994981ca6a5a695ccd",
+            "8b3d868663b5a9b18c6dbb56c488705f003ed05d2d4c7b55ee17d3a46bcd4e1b",
+            "36eb57c8afcf8b0337bcc64dc12d1f90ff80cdf9c51049dbbbd8e9d87112cfd7"
+          ],
+          "issues": [],
+          "replan_count": 0,
+          "retry_exhausted": false,
+          "termination_reason": null
+        },
+        "duration_seconds": 1.3315999240148813e-05,
+        "node": "validate_results",
+        "order": 4,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": [
+            "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2",
+            "82c6ff595051c452150b3ddc13ace1bbda19eb6ad036b5994981ca6a5a695ccd",
+            "8b3d868663b5a9b18c6dbb56c488705f003ed05d2d4c7b55ee17d3a46bcd4e1b"
+          ]
+        },
+        "duration_seconds": 3.7826032060002035,
+        "node": "generate_response",
+        "order": 5,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": [
+      {
+        "budget_status": "not_requested",
+        "decision": "respond",
+        "evidence_ids": [
+          "6f5555a64a012b7cb5d1ecb5649f1fb7f86127d0ab92bb41fd9df5b80c194ae2",
+          "82c6ff595051c452150b3ddc13ace1bbda19eb6ad036b5994981ca6a5a695ccd",
+          "8b3d868663b5a9b18c6dbb56c488705f003ed05d2d4c7b55ee17d3a46bcd4e1b",
+          "36eb57c8afcf8b0337bcc64dc12d1f90ff80cdf9c51049dbbbd8e9d87112cfd7"
+        ],
+        "issues": [],
+        "replan_count": 0,
+        "retry_exhausted": false,
+        "termination_reason": null
+      }
+    ]
+  }
+}

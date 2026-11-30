@@ -1,0 +1,367 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": "180000",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "HUF",
+            "id": "hotel",
+            "optional": false,
+            "price": "30,000",
+            "statement": "Hotel: 30,000 HUF per group per night, for two nights.",
+            "unit": "per_group_day"
+          },
+          {
+            "currency": "HUF",
+            "id": "food",
+            "optional": false,
+            "price": "12,000",
+            "statement": "Food: 12,000 HUF per person per day, for two days.",
+            "unit": "per_person_day"
+          },
+          {
+            "currency": "HUF",
+            "id": "public_transportation",
+            "optional": false,
+            "price": "5,000",
+            "statement": "Public transportation: 5,000 HUF per person, one-time cost.",
+            "unit": "per_person_once"
+          },
+          {
+            "currency": "HUF",
+            "id": "taxi",
+            "optional": false,
+            "price": "15,000",
+            "statement": "Taxi: 15,000 HUF per group, one-time cost.",
+            "unit": "per_group_once"
+          },
+          {
+            "currency": "HUF",
+            "id": "attraction_tickets",
+            "optional": false,
+            "price": "10,000",
+            "statement": "Attraction tickets: 10,000 HUF per person, one-time cost.",
+            "unit": "per_person_once"
+          }
+        ],
+        "currency": "HUF",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "itinerary_budget",
+        "preferences": [
+          "main historical attractions",
+          "restaurant serving goulash",
+          "public transportation"
+        ],
+        "requires_live_data": false,
+        "travelers": 2
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"itinerary_budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": 2,\n  \"budget_ceiling\": \"180000\",\n  \"currency\": \"HUF\",\n  \"preferences\": [\"main historical attractions\", \"restaurant serving goulash\", \"public transportation\"],\n  \"constraints\": [],\n  \"clarification\": null,\n  \"costs\": [\n    {\n      \"id\": \"hotel\",\n      \"statement\": \"Hotel: 30,000 HUF per group per night, for two nights.\",\n      \"price\": \"30,000\",\n      \"currency\": \"HUF\",\n      \"unit\": \"per_group_day\",\n      \"optional\": false\n    },\n    {\n      \"id\": \"food\",\n      \"statement\": \"Food: 12,000 HUF per person per day, for two days.\",\n      \"price\": \"12,000\",\n      \"currency\": \"HUF\",\n      \"unit\": \"per_person_day\",\n      \"optional\": false\n    },\n    {\n      \"id\": \"public_transportation\",\n      \"statement\": \"Public transportation: 5,000 HUF per person, one-time cost.\",\n      \"price\": \"5,000\",\n      \"currency\": \"HUF\",\n      \"unit\": \"per_person_once\",\n      \"optional\": false\n    },\n    {\n      \"id\": \"taxi\",\n      \"statement\": \"Taxi: 15,000 HUF per group, one-time cost.\",\n      \"price\": \"15,000\",\n      \"currency\": \"HUF\",\n      \"unit\": \"per_group_once\",\n      \"optional\": false\n    },\n    {\n      \"id\": \"attraction_tickets\",\n      \"statement\": \"Attraction tickets: 10,000 HUF per person, one-time cost.\",\n      \"price\": \"10,000\",\n      \"currency\": \"HUF\",\n      \"unit\": \"per_person_once\",\n      \"optional\": false\n    }\n  ]\n}"
+    },
+    {
+      "parsed": {
+        "budget": "180000",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "HUF",
+            "id": "hotel",
+            "optional": false,
+            "price": "30,000",
+            "statement": "Hotel: 30,000 HUF per group per night, for two nights.",
+            "unit": "per_group_day"
+          },
+          {
+            "currency": "HUF",
+            "id": "food",
+            "optional": false,
+            "price": "12,000",
+            "statement": "Food: 12,000 HUF per person per day, for two days.",
+            "unit": "per_person_day"
+          },
+          {
+            "currency": "HUF",
+            "id": "public_transportation",
+            "optional": false,
+            "price": "5,000",
+            "statement": "Public transportation: 5,000 HUF per person, one-time cost.",
+            "unit": "per_person_once"
+          },
+          {
+            "currency": "HUF",
+            "id": "taxi",
+            "optional": false,
+            "price": "15,000",
+            "statement": "Taxi: 15,000 HUF per group, one-time cost.",
+            "unit": "per_group_once"
+          },
+          {
+            "currency": "HUF",
+            "id": "attraction_tickets",
+            "optional": false,
+            "price": "10,000",
+            "statement": "Attraction tickets: 10,000 HUF per person, one-time cost.",
+            "unit": "per_person_once"
+          }
+        ],
+        "currency": "HUF",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "itinerary_budget",
+        "preferences": [
+          "main historical attractions",
+          "restaurant serving goulash",
+          "public transportation"
+        ],
+        "requires_live_data": false,
+        "travelers": 2
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"itinerary_budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": 2,\n  \"budget_ceiling\": \"180000\",\n  \"currency\": \"HUF\",\n  \"preferences\": [\"main historical attractions\", \"restaurant serving goulash\", \"public transportation\"],\n  \"constraints\": [],\n  \"clarification\": null,\n  \"costs\": [\n    {\n      \"id\": \"hotel\",\n      \"statement\": \"Hotel: 30,000 HUF per group per night, for two nights.\",\n      \"price\": \"30,000\",\n      \"currency\": \"HUF\",\n      \"unit\": \"per_group_day\",\n      \"optional\": false\n    },\n    {\n      \"id\": \"food\",\n      \"statement\": \"Food: 12,000 HUF per person per day, for two days.\",\n      \"price\": \"12,000\",\n      \"currency\": \"HUF\",\n      \"unit\": \"per_person_day\",\n      \"optional\": false\n    },\n    {\n      \"id\": \"public_transportation\",\n      \"statement\": \"Public transportation: 5,000 HUF per person, one-time cost.\",\n      \"price\": \"5,000\",\n      \"currency\": \"HUF\",\n      \"unit\": \"per_person_once\",\n      \"optional\": false\n    },\n    {\n      \"id\": \"taxi\",\n      \"statement\": \"Taxi: 15,000 HUF per group, one-time cost.\",\n      \"price\": \"15,000\",\n      \"currency\": \"HUF\",\n      \"unit\": \"per_group_once\",\n      \"optional\": false\n    },\n    {\n      \"id\": \"attraction_tickets\",\n      \"statement\": \"Attraction tickets: 10,000 HUF per person, one-time cost.\",\n      \"price\": \"10,000\",\n      \"currency\": \"HUF\",\n      \"unit\": \"per_person_once\",\n      \"optional\": false\n    }\n  ]\n}"
+    }
+  ],
+  "case": {
+    "criteria": [
+      "Both knowledge and independent budget tools execute.",
+      "Two sourced sightseeing days with historical attractions, named goulash restaurant and public transport information.",
+      "Two adults; two sightseeing days; hotel two nights independently recorded.",
+      "Item totals HUF: hotel 60000; food 48000; public transport 10000; taxi 15000; attraction tickets 20000.",
+      "Assumed enumerated total 153000 HUF; remaining 27000 HUF against 180000 HUF.",
+      "No invented current prices, source provenance preserved, no duplicate inference on UI rerender."
+    ],
+    "id": "nightly_exact",
+    "request": {
+      "question": "Plan a weekend in Budapest for two adults, including the main historical attractions, a restaurant serving goulash, and public transportation.\n\nUse the following assumed prices for the budget calculation:\n\n- Hotel: 30,000 HUF per group per night, for two nights.\n- Food: 12,000 HUF per person per day, for two days.\n- Public transportation: 5,000 HUF per person, one-time cost.\n- Taxi: 15,000 HUF per group, one-time cost.\n- Attraction tickets: 10,000 HUF per person, one-time cost.\nOur total budget is 180,000 HUF.\n\nCreate a two-day itinerary and calculate the total estimated expenses and remaining budget."
+    }
+  },
+  "output": {
+    "analysis": {},
+    "assumptions": [],
+    "completed": [],
+    "constraints": [],
+    "deferred_subtasks": [],
+    "destination": null,
+    "details": {},
+    "duration_seconds": 15.191378072995576,
+    "errors": [
+      "For 'Hotel: 30,000 HUF per group per night, for two nights.', is the price per person or per group, and per day or one-time? I will keep the cost unresolved until its price basis is clear."
+    ],
+    "evidence": [],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 2
+    },
+    "final_answer": "For 'Hotel: 30,000 HUF per group per night, for two nights.', is the price per person or per group, and per day or one-time? I will keep the cost unresolved until its price basis is clear.",
+    "llm_calls": 2,
+    "llm_events": [
+      {
+        "duration_seconds": 9.950391343001684,
+        "error_type": "ModelOutputError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 468,
+          "eval_duration": 4737538000,
+          "load_duration": 4632065972,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1531,
+          "prompt_eval_duration": 555960000,
+          "total_duration": 9937309719
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "32d38bf8853f1aa703aae6ff62f58ed42f44162b01e9b4315cf9da465f5f0781",
+        "prompt_version": "3.0.0",
+        "rejected_decision": {
+          "budget": "180000",
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [],
+          "costs": [
+            {
+              "currency": "HUF",
+              "id": "hotel",
+              "optional": false,
+              "price": "30,000",
+              "statement": "Hotel: 30,000 HUF per group per night, for two nights.",
+              "unit": "per_group_day"
+            },
+            {
+              "currency": "HUF",
+              "id": "food",
+              "optional": false,
+              "price": "12,000",
+              "statement": "Food: 12,000 HUF per person per day, for two days.",
+              "unit": "per_person_day"
+            },
+            {
+              "currency": "HUF",
+              "id": "public_transportation",
+              "optional": false,
+              "price": "5,000",
+              "statement": "Public transportation: 5,000 HUF per person, one-time cost.",
+              "unit": "per_person_once"
+            },
+            {
+              "currency": "HUF",
+              "id": "taxi",
+              "optional": false,
+              "price": "15,000",
+              "statement": "Taxi: 15,000 HUF per group, one-time cost.",
+              "unit": "per_group_once"
+            },
+            {
+              "currency": "HUF",
+              "id": "attraction_tickets",
+              "optional": false,
+              "price": "10,000",
+              "statement": "Attraction tickets: 10,000 HUF per person, one-time cost.",
+              "unit": "per_person_once"
+            }
+          ],
+          "currency": "HUF",
+          "dates": null,
+          "days": 2,
+          "destination": "Budapest",
+          "intent": "itinerary_budget",
+          "preferences": [
+            "main historical attractions",
+            "restaurant serving goulash",
+            "public transportation"
+          ],
+          "requires_live_data": false,
+          "travelers": 2
+        },
+        "validation_error": "Extracted amount is not a complete numeric price/range in the user statement",
+        "validation_stage": "semantic"
+      },
+      {
+        "duration_seconds": 5.235695432995271,
+        "error_type": "ModelOutputError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 468,
+          "eval_duration": 4732919000,
+          "load_duration": 898726,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1927,
+          "prompt_eval_duration": 318845000,
+          "total_duration": 5228590008
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "e2f76b1799f70834c92cc18e480da9265422206875f9b595afccc2bc2bd51c53",
+        "prompt_version": "3.0.0",
+        "rejected_decision": {
+          "budget": "180000",
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [],
+          "costs": [
+            {
+              "currency": "HUF",
+              "id": "hotel",
+              "optional": false,
+              "price": "30,000",
+              "statement": "Hotel: 30,000 HUF per group per night, for two nights.",
+              "unit": "per_group_day"
+            },
+            {
+              "currency": "HUF",
+              "id": "food",
+              "optional": false,
+              "price": "12,000",
+              "statement": "Food: 12,000 HUF per person per day, for two days.",
+              "unit": "per_person_day"
+            },
+            {
+              "currency": "HUF",
+              "id": "public_transportation",
+              "optional": false,
+              "price": "5,000",
+              "statement": "Public transportation: 5,000 HUF per person, one-time cost.",
+              "unit": "per_person_once"
+            },
+            {
+              "currency": "HUF",
+              "id": "taxi",
+              "optional": false,
+              "price": "15,000",
+              "statement": "Taxi: 15,000 HUF per group, one-time cost.",
+              "unit": "per_group_once"
+            },
+            {
+              "currency": "HUF",
+              "id": "attraction_tickets",
+              "optional": false,
+              "price": "10,000",
+              "statement": "Attraction tickets: 10,000 HUF per person, one-time cost.",
+              "unit": "per_person_once"
+            }
+          ],
+          "currency": "HUF",
+          "dates": null,
+          "days": 2,
+          "destination": "Budapest",
+          "intent": "itinerary_budget",
+          "preferences": [
+            "main historical attractions",
+            "restaurant serving goulash",
+            "public transportation"
+          ],
+          "requires_live_data": false,
+          "travelers": 2
+        },
+        "validation_error": "Extracted amount is not a complete numeric price/range in the user statement",
+        "validation_stage": "semantic"
+      }
+    ],
+    "original_request": "Plan a weekend in Budapest for two adults, including the main historical attractions, a restaurant serving goulash, and public transportation.\n\nUse the following assumed prices for the budget calculation:\n\n- Hotel: 30,000 HUF per group per night, for two nights.\n- Food: 12,000 HUF per person per day, for two days.\n- Public transportation: 5,000 HUF per person, one-time cost.\n- Taxi: 15,000 HUF per group, one-time cost.\n- Attraction tickets: 10,000 HUF per person, one-time cost.\nOur total budget is 180,000 HUF.\n\nCreate a two-day itinerary and calculate the total estimated expenses and remaining budget.",
+    "pending": [],
+    "plan": {},
+    "plans": [],
+    "replan_count": 0,
+    "request": {
+      "question": "Plan a weekend in Budapest for two adults, including the main historical attractions, a restaurant serving goulash, and public transportation.\n\nUse the following assumed prices for the budget calculation:\n\n- Hotel: 30,000 HUF per group per night, for two nights.\n- Food: 12,000 HUF per person per day, for two days.\n- Public transportation: 5,000 HUF per person, one-time cost.\n- Taxi: 15,000 HUF per group, one-time cost.\n- Attraction tickets: 10,000 HUF per person, one-time cost.\nOur total budget is 180,000 HUF.\n\nCreate a two-day itinerary and calculate the total estimated expenses and remaining budget."
+    },
+    "response": {
+      "analysis_validation_fallback": true,
+      "budget": null,
+      "citations": [],
+      "coverage": {}
+    },
+    "status": "needs_clarification",
+    "tool_results": [],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 15.186938275001012,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": []
+        },
+        "duration_seconds": 1.3215998478699476e-05,
+        "node": "generate_response",
+        "order": 2,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": []
+  }
+}

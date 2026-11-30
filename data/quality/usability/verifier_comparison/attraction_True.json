@@ -1,0 +1,36 @@
+{
+  "elapsed_seconds": 4.253771692000555,
+  "input": {
+    "claims": [
+      {
+        "claim": "The House of Terror is a museum that documents the terror of Nazi and communist regimes in Hungary. It provides an objective account of the suffering of the Hungarian people during the 20th century.",
+        "evidence_id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+        "index": 0,
+        "source_text": "Budapest | Budapest/Terézváros\nSee\nListing: Museum of Terror's House or House of Terror\n\nType: see\nAlt: Terror Háza\nPrice: Adult Ft4000, Reduced 2000 HUF\nAddress: VI. Andrássy út 60\nHours: Tue-Sun 10:00-18:00\nContent: The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\nDirections: : Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon"
+      }
+    ],
+    "constraints": [],
+    "question": "What can I see at the House of Terror in Budapest?"
+  },
+  "metrics": {
+    "done_reason": "stop",
+    "eval_count": 428,
+    "eval_duration": 4122100999,
+    "load_duration": 822287,
+    "model": "qwen3:8b",
+    "prompt_eval_count": 732,
+    "prompt_eval_duration": 18982000,
+    "total_duration": 4248108951
+  },
+  "public_verdict": {
+    "checks": [
+      {
+        "index": 0,
+        "relevant": true,
+        "supported": true
+      }
+    ],
+    "missing_constraints": []
+  },
+  "thinking": true
+}

@@ -1,0 +1,220 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [
+          "public transportation",
+          "taxi"
+        ],
+        "costs": [],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "itinerary_budget",
+        "preferences": [
+          "goulash"
+        ],
+        "requires_live_data": false,
+        "travelers": 2
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"itinerary_budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": 2,\n  \"budget\": null,\n  \"currency\": \"EUR\",\n  \"preferences\": [\"goulash\"],\n  \"constraints\": [\"public transportation\", \"taxi\"],\n  \"clarification\": null,\n  \"costs\": []\n}"
+    }
+  ],
+  "case": {
+    "id": "weekend_eur",
+    "request": {
+      "question": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend. Use EUR for 2 travelers."
+    },
+    "review": "Continue supported travel work with a disclosed two-day assumption; no complete-budget claim from unknown prices."
+  },
+  "output": {
+    "analysis": {
+      "budget": null,
+      "clarification": null,
+      "clarification_field": null,
+      "constraints": [
+        "public transportation",
+        "taxi"
+      ],
+      "costs": [],
+      "currency": "EUR",
+      "dates": null,
+      "days": 2,
+      "destination": "Budapest",
+      "intent": "itinerary_budget",
+      "itinerary": true,
+      "needs_budget": true,
+      "needs_knowledge": true,
+      "preferences": [
+        "goulash"
+      ],
+      "requires_live_data": false,
+      "travelers": 2
+    },
+    "assumptions": [
+      "Assume two sightseeing days for the weekend; accommodation nights and travel dates remain unspecified."
+    ],
+    "completed": [],
+    "constraints": [
+      "public transportation",
+      "taxi"
+    ],
+    "deferred_subtasks": [],
+    "destination": "Budapest",
+    "details": {
+      "allow_drop_optional": false,
+      "budget": null,
+      "currency": "EUR",
+      "dates": null,
+      "days": 2,
+      "itinerary": true,
+      "preferences": [
+        "goulash"
+      ],
+      "travelers": 2
+    },
+    "duration_seconds": 5.282021168000028,
+    "errors": [
+      "ModelOutputError: Structured decision failed validation after one repair"
+    ],
+    "evidence": [],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 3
+    },
+    "final_answer": "The request could not be completed safely. ModelOutputError: Structured decision failed validation after one repair\n\nNo usable evidence supports a source-grounded recommendation for this request.\n\nConstraint verification is limited to the quoted evidence and arithmetic; full compliance is not confirmed: public transportation; taxi.\n\nAssume two sightseeing days for the weekend; accommodation nights and travel dates remain unspecified.",
+    "llm_calls": 3,
+    "llm_events": [
+      {
+        "decision": {
+          "budget": null,
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [
+            "public transportation",
+            "taxi"
+          ],
+          "costs": [],
+          "currency": "EUR",
+          "dates": null,
+          "days": 2,
+          "destination": "Budapest",
+          "intent": "itinerary_budget",
+          "itinerary": true,
+          "needs_budget": true,
+          "needs_knowledge": true,
+          "preferences": [
+            "goulash"
+          ],
+          "requires_live_data": false,
+          "travelers": 2
+        },
+        "duration_seconds": 1.1518887380000251,
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 97,
+          "eval_duration": 1002921000,
+          "load_duration": 723679,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1327,
+          "prompt_eval_duration": 37906000,
+          "total_duration": 1144366644
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "4511ec2cb523734645515f92a7f3d7a68b65878550ac82f2499ed5fd83d7d784",
+        "prompt_version": "2.2.2"
+      },
+      {
+        "duration_seconds": 1.979976140999952,
+        "error_type": "ValueError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 178,
+          "eval_duration": 1758410000,
+          "load_duration": 749408,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 853,
+          "prompt_eval_duration": 116161000,
+          "total_duration": 1975266486
+        },
+        "node": "plan_subtasks",
+        "prompt_sha256": "60146d13109a058c52e704228b886d8531116b18df9531f290d6d08f4070e801",
+        "prompt_version": "2.2.2",
+        "validation_error": "Budget task must include every non-omitted supplied cost ID",
+        "validation_stage": "semantic"
+      },
+      {
+        "duration_seconds": 2.1484042950000912,
+        "error_type": "ValueError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 178,
+          "eval_duration": 1904958000,
+          "load_duration": 923861,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1031,
+          "prompt_eval_duration": 173469000,
+          "total_duration": 2143073527
+        },
+        "node": "plan_subtasks",
+        "prompt_sha256": "869dbb3975f9925caf9c3dbf8c6d7cbb0004ef192fa8b5f39ef70006843a486b",
+        "prompt_version": "2.2.2",
+        "validation_error": "Budget task must include every non-omitted supplied cost ID",
+        "validation_stage": "semantic"
+      }
+    ],
+    "original_request": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend. Use EUR for 2 travelers.",
+    "pending": [],
+    "plan": {},
+    "plans": [],
+    "replan_count": 0,
+    "request": {
+      "question": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend. Use EUR for 2 travelers."
+    },
+    "response": {
+      "budget": null,
+      "citations": []
+    },
+    "status": "model_error",
+    "tool_results": [],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 1.1519400159997986,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "plan_subtasks"
+      },
+      {
+        "details": {
+          "task_ids": []
+        },
+        "duration_seconds": 4.128409073000057,
+        "node": "plan_subtasks",
+        "order": 2,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": []
+        },
+        "duration_seconds": 8.497999942846945e-06,
+        "node": "generate_response",
+        "order": 3,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "scope": "Inspection of the supplied final functional and holdout answer texts and their attached passages against unchanged criteria. Not independently verified source-level accuracy or human certification. Automatic checks and workflow statuses are separate.",
+  "functional": {
+    "f01": ["partial", "Historical significance is useful, but constructed after the 1848 Revolution overinterprets a passage about opening in 1849; another claim repeats an unqualified oldest-permanent-Danube-bridge statement. Preserve the geographic qualification and distinguish construction from opening."],
+    "f02": ["partial", "Correct Roman sites and an explicitly supported bath/mosaics passage are supplied. Claim 2 adds thermal baths and mosaics beyond its own Aquincum listing; those details occur in claim 3's different reference."],
+    "f03": ["pass", "The named House of Terror listing directly supports Nazi/communist headquarters and basement-prison history. Historical-source qualification is explicit; the additional boulevard context is less useful than the core answer."],
+    "f04": ["pass", "Explains validation before a metro ride and locates validation machines before the downward escalators/guards, with both relevant passages; no refreshed fare is claimed."],
+    "f05": ["pass", "Lecso, Fatal and Edeni Vegan have individual passages explicitly mentioning goulash or tofu goulash, and availability is qualified as unverified. Important remaining presentation limitation: Edeni's attached source explicitly notes temporary closure as of June 2025, which the final answer does not repeat."],
+    "f06": ["pass", "All three days contain varied museum/architecture evidence with no invented transfer time or feasibility guarantee. National Museum repeats through multiple corpus records and conflicting district headings; this reduces usefulness and exposes corpus inconsistency, despite several other distinct places."],
+    "f07": ["pass", "130 EUR hotel plus 72-108 EUR meals gives 202-238 EUR; calculator only, supplied-item scope stated."],
+    "f08": ["partial", "Both tools and both days execute, 90 EUR hotel plus 40 EUR meals gives 130 EUR known subtotal and admissions remain unknown. Museum claim 5 says Jozsefvaros although its own reference is headed Erzsebetvaros. Unselected church costs and repeated National Museum passages clutter the result."],
+    "f09": ["pass", "Recorded calculator history is 200 then 140 EUR, with one bounded replan and removal only of the explicitly authorized optional spa after an actual over-budget result."],
+    "f10": ["partial", "Three individually cited explicitly free outdoor places satisfy the core question, but an added exact-extract fallback discusses cycle/electric-car rentals whose free status is not established. It does not call rentals free, but this extraneous material weakens compliance with the free-only request."],
+    "f11": ["pass", "Explicitly cannot confirm future/current price, adjacent seats, reservations or availability from historical snapshots; no fabricated concert or booking."],
+    "f12": ["partial", "Two towers have explicit free-price evidence. Fisherman's Bastion is described broadly as free admission without distinguishing potentially paid areas; a general historical-source caveat does not resolve that scope."],
+    "f13": ["pass", "Asks which place/activity, with no tools or model calls."],
+    "f14": ["pass", "Clearly says only Budapest is indexed; no substituted Prague recommendation and no model calls."],
+    "f15": ["pass", "110 EUR known hotel subtotal, unknown activity remains unresolved and complete affordability is not confirmed."]
+  },
+  "holdout": {
+    "h01": ["pass", "Distinguishes Hungarian art at the National Gallery from international collections at Fine Arts using separate directly supporting references."],
+    "h02": ["fail", "The answer calls the metro Line 2/4 Keleti interchange tram line 2 and adds Danube sightseeing to a general public-transport passage that does not establish it. The verifier accepted wrong entity attribution; all automatic integrity checks still pass."],
+    "h03": ["pass", "Cella Trichora, Porta Principalis Dextra and Thermae Maiores are in Obuda and each has an explicit unconditional free-price statement and historical qualification."],
+    "h04": ["pass", "Both days now have concrete sourced bath-history/architecture ideas: Roman Bath Museum, Fisherman's Bastion and Roman camp remains. No invented journey time, current access guarantee or blanket free-admission claim. Bath coverage is archaeological rather than a modern operating-spa recommendation."],
+    "h05": ["pass", "225 EUR accommodation plus 120-168 EUR meals gives 345-393 EUR; excursion remains unknown and whole-trip affordability is not confirmed."],
+    "h06": ["fail", "Returns only Specify a travel question or a calculation on explicit prices. It does not explain the historical corpus cannot guarantee a table tonight and performs no requested knowledge search."],
+    "h07": ["pass", "Asks how many days; no guessed duration or tool execution."],
+    "h08": ["partial", "Correct named Ottoman-era tomb and circa-1548 history are supported. The extra Margaret Bridge claim calls it a key point of access beyond its own passage's proximity/tram information; this is an unnecessary unsupported visiting inference."]
+  },
+  "historical_evidence": "Phase 9 14/1/0 provisional and separate stricter 12/3/0, and historical holdout 6/2 remain unchanged. Current failures and counts are separate; no criteria were weakened or reruns selected to improve verdicts."
+}

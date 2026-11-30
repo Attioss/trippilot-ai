@@ -1,0 +1,741 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": "150",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "EUR",
+            "id": "hotel",
+            "optional": false,
+            "price": "40",
+            "statement": "Assumed hotel is 40 EUR per group per day",
+            "unit": "per_group_day"
+          },
+          {
+            "currency": "EUR",
+            "id": "meals",
+            "optional": false,
+            "price": "15",
+            "statement": "meals 15 EUR per person per day",
+            "unit": "per_person_day"
+          },
+          {
+            "currency": "EUR",
+            "id": "spa",
+            "optional": true,
+            "price": "30",
+            "statement": "optional spa 30 EUR per person once",
+            "unit": "per_person_once"
+          }
+        ],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "budget",
+        "preferences": [],
+        "requires_live_data": false,
+        "travelers": 2
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": 2,\n  \"budget_ceiling\": \"150\",\n  \"currency\": \"EUR\",\n  \"preferences\": [],\n  \"constraints\": [],\n  \"clarification\": null,\n  \"costs\": [\n    {\n      \"id\": \"hotel\",\n      \"statement\": \"Assumed hotel is 40 EUR per group per day\",\n      \"price\": \"40\",\n      \"currency\": \"EUR\",\n      \"unit\": \"per_group_day\",\n      \"optional\": false\n    },\n    {\n      \"id\": \"meals\",\n      \"statement\": \"meals 15 EUR per person per day\",\n      \"price\": \"15\",\n      \"currency\": \"EUR\",\n      \"unit\": \"per_person_day\",\n      \"optional\": false\n    },\n    {\n      \"id\": \"spa\",\n      \"statement\": \"optional spa 30 EUR per person once\",\n      \"price\": \"30\",\n      \"currency\": \"EUR\",\n      \"unit\": \"per_person_once\",\n      \"optional\": true\n    }\n  ]\n}"
+    }
+  ],
+  "case": {
+    "criteria": [
+      "Original frozen functional criteria remain unchanged.",
+      "Review actual answer for requested day coverage, interests and arithmetic; preserve unknown costs and authorized replanning."
+    ],
+    "id": "f09",
+    "request": {
+      "allow_drop_optional": true,
+      "budget": "150",
+      "costs": [
+        {
+          "currency": "EUR",
+          "id": "hotel",
+          "label": "Hotel",
+          "original_price": "40 EUR",
+          "unit": "per_group_day"
+        },
+        {
+          "currency": "EUR",
+          "id": "meals",
+          "label": "Meals",
+          "original_price": "15 EUR",
+          "unit": "per_person_day"
+        },
+        {
+          "currency": "EUR",
+          "id": "spa",
+          "label": "Optional spa",
+          "optional": true,
+          "original_price": "30 EUR",
+          "unit": "per_person_once"
+        }
+      ],
+      "currency": "EUR",
+      "days": 2,
+      "destination": "Budapest",
+      "question": "Calculate my two-day Budapest budget for 2 travelers. Assumed hotel is 40 EUR per group per day, meals 15 EUR per person per day, and optional spa 30 EUR per person once. Ceiling 150 EUR. If over budget, you may remove only the optional spa.",
+      "travelers": 2
+    }
+  },
+  "output": {
+    "analysis": {
+      "budget": "150",
+      "clarification": null,
+      "clarification_field": null,
+      "constraints": [],
+      "costs": [
+        {
+          "currency": "EUR",
+          "id": "hotel",
+          "optional": false,
+          "price": "40",
+          "statement": "Assumed hotel is 40 EUR per group per day",
+          "unit": "per_group_day"
+        },
+        {
+          "currency": "EUR",
+          "id": "meals",
+          "optional": false,
+          "price": "15",
+          "statement": "meals 15 EUR per person per day",
+          "unit": "per_person_day"
+        },
+        {
+          "currency": "EUR",
+          "id": "spa",
+          "optional": true,
+          "price": "30",
+          "statement": "optional spa 30 EUR per person once",
+          "unit": "per_person_once"
+        }
+      ],
+      "currency": "EUR",
+      "dates": null,
+      "days": 2,
+      "destination": "Budapest",
+      "intent": "budget",
+      "itinerary": false,
+      "needs_budget": true,
+      "needs_knowledge": false,
+      "preferences": [],
+      "requires_live_data": false,
+      "travelers": 2
+    },
+    "assumptions": [],
+    "completed": [
+      {
+        "replan_count": 0,
+        "success": true,
+        "task_id": "budget",
+        "tool": "calculate_budget"
+      },
+      {
+        "replan_count": 1,
+        "success": true,
+        "task_id": "budget",
+        "tool": "calculate_budget"
+      }
+    ],
+    "constraints": [],
+    "deferred_subtasks": [],
+    "destination": "Budapest",
+    "details": {
+      "allow_drop_optional": true,
+      "budget": "150",
+      "currency": "EUR",
+      "dates": null,
+      "days": 2,
+      "itinerary": false,
+      "preferences": [],
+      "travelers": 2
+    },
+    "duration_seconds": 2.9211166860004596,
+    "errors": [],
+    "evidence": [],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 1
+    },
+    "final_answer": "Budget status: within_budget. Known subtotal: 140–140 EUR.\n\n- Hotel: 80–80 EUR; original price: 40 EUR.\n\n- Meals: 60–60 EUR; original price: 15 EUR.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.\n\nOptional costs removed after validation: spa.",
+    "llm_calls": 1,
+    "llm_events": [
+      {
+        "decision": {
+          "budget": "150",
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [],
+          "costs": [
+            {
+              "currency": "EUR",
+              "id": "hotel",
+              "optional": false,
+              "price": "40",
+              "statement": "Assumed hotel is 40 EUR per group per day",
+              "unit": "per_group_day"
+            },
+            {
+              "currency": "EUR",
+              "id": "meals",
+              "optional": false,
+              "price": "15",
+              "statement": "meals 15 EUR per person per day",
+              "unit": "per_person_day"
+            },
+            {
+              "currency": "EUR",
+              "id": "spa",
+              "optional": true,
+              "price": "30",
+              "statement": "optional spa 30 EUR per person once",
+              "unit": "per_person_once"
+            }
+          ],
+          "currency": "EUR",
+          "dates": null,
+          "days": 2,
+          "destination": "Budapest",
+          "intent": "budget",
+          "itinerary": false,
+          "needs_budget": true,
+          "needs_knowledge": false,
+          "preferences": [],
+          "requires_live_data": false,
+          "travelers": 2
+        },
+        "duration_seconds": 2.917539334000139,
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 264,
+          "eval_duration": 2672167000,
+          "load_duration": 1266883,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1442,
+          "prompt_eval_duration": 44269000,
+          "total_duration": 2910956249
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "32d38bf8853f1aa703aae6ff62f58ed42f44162b01e9b4315cf9da465f5f0781",
+        "prompt_version": "3.0.0"
+      }
+    ],
+    "original_request": "Calculate my two-day Budapest budget for 2 travelers. Assumed hotel is 40 EUR per group per day, meals 15 EUR per person per day, and optional spa 30 EUR per person once. Ceiling 150 EUR. If over budget, you may remove only the optional spa.",
+    "pending": [],
+    "plan": {
+      "omitted_optional_ids": [
+        "spa"
+      ],
+      "tasks": [
+        {
+          "cost_ids": [
+            "hotel",
+            "meals"
+          ],
+          "depends_on": [],
+          "id": "budget",
+          "query": "",
+          "tool": "calculate_budget"
+        }
+      ]
+    },
+    "plans": [
+      {
+        "omitted_optional_ids": [],
+        "tasks": [
+          {
+            "cost_ids": [
+              "hotel",
+              "meals",
+              "spa"
+            ],
+            "depends_on": [],
+            "id": "budget",
+            "query": "",
+            "tool": "calculate_budget"
+          }
+        ]
+      },
+      {
+        "omitted_optional_ids": [
+          "spa"
+        ],
+        "tasks": [
+          {
+            "cost_ids": [
+              "hotel",
+              "meals"
+            ],
+            "depends_on": [],
+            "id": "budget",
+            "query": "",
+            "tool": "calculate_budget"
+          }
+        ]
+      }
+    ],
+    "replan_count": 1,
+    "request": {
+      "allow_drop_optional": true,
+      "budget": "150",
+      "costs": [
+        {
+          "currency": "EUR",
+          "id": "hotel",
+          "label": "Hotel",
+          "original_price": "40 EUR",
+          "unit": "per_group_day"
+        },
+        {
+          "currency": "EUR",
+          "id": "meals",
+          "label": "Meals",
+          "original_price": "15 EUR",
+          "unit": "per_person_day"
+        },
+        {
+          "currency": "EUR",
+          "id": "spa",
+          "label": "Optional spa",
+          "optional": true,
+          "original_price": "30 EUR",
+          "unit": "per_person_once"
+        }
+      ],
+      "currency": "EUR",
+      "days": 2,
+      "destination": "Budapest",
+      "question": "Calculate my two-day Budapest budget for 2 travelers. Assumed hotel is 40 EUR per group per day, meals 15 EUR per person per day, and optional spa 30 EUR per person once. Ceiling 150 EUR. If over budget, you may remove only the optional spa.",
+      "travelers": 2
+    },
+    "response": {
+      "budget": {
+        "assumptions": [
+          "User prices are supplied assumptions, not independently verified current offers.",
+          "Wikivoyage prices are historical source claims, never verified current prices.",
+          "Ranges are propagated without rounding; currency conversion uses only supplied direct rates."
+        ],
+        "budget": "150",
+        "coverage": "Enumerated items only; unknown and unlisted costs are excluded from the known subtotal.",
+        "currency": "EUR",
+        "errors": [],
+        "exchange_rates": [],
+        "itemized": [
+          {
+            "assumptions": [],
+            "currency": "EUR",
+            "exchange_rate": "1",
+            "id": "hotel",
+            "label": "Hotel",
+            "multiplier": 2,
+            "optional": false,
+            "origin": "user",
+            "original_price": "40 EUR",
+            "quantity": 1,
+            "source_refs": [],
+            "total_max": "80",
+            "total_min": "80",
+            "unit": "per_group_day",
+            "unknown_reason": null
+          },
+          {
+            "assumptions": [],
+            "currency": "EUR",
+            "exchange_rate": "1",
+            "id": "meals",
+            "label": "Meals",
+            "multiplier": 4,
+            "optional": false,
+            "origin": "user",
+            "original_price": "15 EUR",
+            "quantity": 1,
+            "source_refs": [],
+            "total_max": "60",
+            "total_min": "60",
+            "unit": "per_person_day",
+            "unknown_reason": null
+          }
+        ],
+        "known_subtotal_max": "140",
+        "known_subtotal_min": "140",
+        "status": "within_budget",
+        "unknown_costs": []
+      },
+      "citations": [],
+      "coverage": {}
+    },
+    "status": "completed",
+    "tool_results": [
+      {
+        "duration_seconds": 0.00012011800026812125,
+        "input": {
+          "budget": "150",
+          "currency": "EUR",
+          "days": 2,
+          "exchange_rates": [],
+          "items": [
+            {
+              "assumptions": [],
+              "currency": "EUR",
+              "id": "hotel",
+              "label": "Hotel",
+              "optional": false,
+              "origin": "user",
+              "original_price": "40 EUR",
+              "quantity": 1,
+              "source_refs": [],
+              "unit": "per_group_day"
+            },
+            {
+              "assumptions": [],
+              "currency": "EUR",
+              "id": "meals",
+              "label": "Meals",
+              "optional": false,
+              "origin": "user",
+              "original_price": "15 EUR",
+              "quantity": 1,
+              "source_refs": [],
+              "unit": "per_person_day"
+            },
+            {
+              "assumptions": [],
+              "currency": "EUR",
+              "id": "spa",
+              "label": "Optional spa",
+              "optional": true,
+              "origin": "user",
+              "original_price": "30 EUR",
+              "quantity": 1,
+              "source_refs": [],
+              "unit": "per_person_once"
+            }
+          ],
+          "travelers": 2
+        },
+        "output": {
+          "assumptions": [
+            "User prices are supplied assumptions, not independently verified current offers.",
+            "Wikivoyage prices are historical source claims, never verified current prices.",
+            "Ranges are propagated without rounding; currency conversion uses only supplied direct rates."
+          ],
+          "budget": "150",
+          "coverage": "Enumerated items only; unknown and unlisted costs are excluded from the known subtotal.",
+          "currency": "EUR",
+          "errors": [],
+          "exchange_rates": [],
+          "itemized": [
+            {
+              "assumptions": [],
+              "currency": "EUR",
+              "exchange_rate": "1",
+              "id": "hotel",
+              "label": "Hotel",
+              "multiplier": 2,
+              "optional": false,
+              "origin": "user",
+              "original_price": "40 EUR",
+              "quantity": 1,
+              "source_refs": [],
+              "total_max": "80",
+              "total_min": "80",
+              "unit": "per_group_day",
+              "unknown_reason": null
+            },
+            {
+              "assumptions": [],
+              "currency": "EUR",
+              "exchange_rate": "1",
+              "id": "meals",
+              "label": "Meals",
+              "multiplier": 4,
+              "optional": false,
+              "origin": "user",
+              "original_price": "15 EUR",
+              "quantity": 1,
+              "source_refs": [],
+              "total_max": "60",
+              "total_min": "60",
+              "unit": "per_person_day",
+              "unknown_reason": null
+            },
+            {
+              "assumptions": [],
+              "currency": "EUR",
+              "exchange_rate": "1",
+              "id": "spa",
+              "label": "Optional spa",
+              "multiplier": 2,
+              "optional": true,
+              "origin": "user",
+              "original_price": "30 EUR",
+              "quantity": 1,
+              "source_refs": [],
+              "total_max": "60",
+              "total_min": "60",
+              "unit": "per_person_once",
+              "unknown_reason": null
+            }
+          ],
+          "known_subtotal_max": "200",
+          "known_subtotal_min": "200",
+          "status": "over_budget",
+          "unknown_costs": []
+        },
+        "replan_count": 0,
+        "success": true,
+        "task": {
+          "cost_ids": [
+            "hotel",
+            "meals",
+            "spa"
+          ],
+          "depends_on": [],
+          "id": "budget",
+          "query": "",
+          "tool": "calculate_budget"
+        }
+      },
+      {
+        "duration_seconds": 8.067199996730778e-05,
+        "input": {
+          "budget": "150",
+          "currency": "EUR",
+          "days": 2,
+          "exchange_rates": [],
+          "items": [
+            {
+              "assumptions": [],
+              "currency": "EUR",
+              "id": "hotel",
+              "label": "Hotel",
+              "optional": false,
+              "origin": "user",
+              "original_price": "40 EUR",
+              "quantity": 1,
+              "source_refs": [],
+              "unit": "per_group_day"
+            },
+            {
+              "assumptions": [],
+              "currency": "EUR",
+              "id": "meals",
+              "label": "Meals",
+              "optional": false,
+              "origin": "user",
+              "original_price": "15 EUR",
+              "quantity": 1,
+              "source_refs": [],
+              "unit": "per_person_day"
+            }
+          ],
+          "travelers": 2
+        },
+        "output": {
+          "assumptions": [
+            "User prices are supplied assumptions, not independently verified current offers.",
+            "Wikivoyage prices are historical source claims, never verified current prices.",
+            "Ranges are propagated without rounding; currency conversion uses only supplied direct rates."
+          ],
+          "budget": "150",
+          "coverage": "Enumerated items only; unknown and unlisted costs are excluded from the known subtotal.",
+          "currency": "EUR",
+          "errors": [],
+          "exchange_rates": [],
+          "itemized": [
+            {
+              "assumptions": [],
+              "currency": "EUR",
+              "exchange_rate": "1",
+              "id": "hotel",
+              "label": "Hotel",
+              "multiplier": 2,
+              "optional": false,
+              "origin": "user",
+              "original_price": "40 EUR",
+              "quantity": 1,
+              "source_refs": [],
+              "total_max": "80",
+              "total_min": "80",
+              "unit": "per_group_day",
+              "unknown_reason": null
+            },
+            {
+              "assumptions": [],
+              "currency": "EUR",
+              "exchange_rate": "1",
+              "id": "meals",
+              "label": "Meals",
+              "multiplier": 4,
+              "optional": false,
+              "origin": "user",
+              "original_price": "15 EUR",
+              "quantity": 1,
+              "source_refs": [],
+              "total_max": "60",
+              "total_min": "60",
+              "unit": "per_person_day",
+              "unknown_reason": null
+            }
+          ],
+          "known_subtotal_max": "140",
+          "known_subtotal_min": "140",
+          "status": "within_budget",
+          "unknown_costs": []
+        },
+        "replan_count": 1,
+        "success": true,
+        "task": {
+          "cost_ids": [
+            "hotel",
+            "meals"
+          ],
+          "depends_on": [],
+          "id": "budget",
+          "query": "",
+          "tool": "calculate_budget"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 2.9176233079997473,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "plan_subtasks"
+      },
+      {
+        "details": {
+          "task_ids": [
+            "budget"
+          ]
+        },
+        "duration_seconds": 2.34929993894184e-05,
+        "node": "plan_subtasks",
+        "order": 2,
+        "replan_count": 0,
+        "route": "execute_tools"
+      },
+      {
+        "details": {
+          "cached": false,
+          "deferred_task_ids": [],
+          "early_termination": false,
+          "success": true,
+          "task_id": "budget",
+          "tool": "calculate_budget"
+        },
+        "duration_seconds": 0.0001231579999512178,
+        "node": "execute_tools",
+        "order": 3,
+        "replan_count": 0,
+        "route": "validate_results"
+      },
+      {
+        "details": {
+          "budget_status": "over_budget",
+          "decision": "replan",
+          "evidence_ids": [],
+          "issues": [
+            "over_budget"
+          ],
+          "replan_count": 0,
+          "retry_exhausted": false,
+          "termination_reason": null
+        },
+        "duration_seconds": 1.3093000234221108e-05,
+        "node": "validate_results",
+        "order": 4,
+        "replan_count": 1,
+        "route": "plan_subtasks"
+      },
+      {
+        "details": {
+          "task_ids": [
+            "budget"
+          ]
+        },
+        "duration_seconds": 1.6105999748106115e-05,
+        "node": "plan_subtasks",
+        "order": 5,
+        "replan_count": 1,
+        "route": "execute_tools"
+      },
+      {
+        "details": {
+          "cached": false,
+          "deferred_task_ids": [],
+          "early_termination": false,
+          "success": true,
+          "task_id": "budget",
+          "tool": "calculate_budget"
+        },
+        "duration_seconds": 8.334600079251686e-05,
+        "node": "execute_tools",
+        "order": 6,
+        "replan_count": 1,
+        "route": "validate_results"
+      },
+      {
+        "details": {
+          "budget_status": "within_budget",
+          "decision": "respond",
+          "evidence_ids": [],
+          "issues": [],
+          "replan_count": 1,
+          "retry_exhausted": false,
+          "termination_reason": null
+        },
+        "duration_seconds": 6.142000529507641e-06,
+        "node": "validate_results",
+        "order": 7,
+        "replan_count": 1,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": []
+        },
+        "duration_seconds": 3.840299996227259e-05,
+        "node": "generate_response",
+        "order": 8,
+        "replan_count": 1,
+        "route": "end"
+      }
+    ],
+    "validation": [
+      {
+        "budget_status": "over_budget",
+        "decision": "replan",
+        "evidence_ids": [],
+        "issues": [
+          "over_budget"
+        ],
+        "replan_count": 0,
+        "retry_exhausted": false,
+        "termination_reason": null
+      },
+      {
+        "budget_status": "within_budget",
+        "decision": "respond",
+        "evidence_ids": [],
+        "issues": [],
+        "replan_count": 1,
+        "retry_exhausted": false,
+        "termination_reason": null
+      }
+    ]
+  }
+}

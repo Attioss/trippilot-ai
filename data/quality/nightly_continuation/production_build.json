@@ -1,0 +1,31 @@
+{
+  "tag": "trippilot:nightly-continuation-20261130",
+  "manifest_list_digest": "sha256:029d2c4f4184ba9bee15ea32dfdb2485824137a1300e0fb0890eeaf76dbb1e5d",
+  "project": "trippilot-usability-20261130",
+  "validation_port": 18531,
+  "scope": "Rebuilt app image and recreated initialize/app using existing isolated volumes and existing GPU override. No new dependencies or source downloads. Real production browser inference succeeded; services stopped before development evaluation.",
+  "identity_and_service_state": {
+    "image_id": "sha256:029d2c4f4184ba9bee15ea32dfdb2485824137a1300e0fb0890eeaf76dbb1e5d",
+    "services": [
+      {
+        "service": "app",
+        "image": "trippilot:nightly-continuation-20261130",
+        "state": "exited",
+        "exit_code": 137
+      },
+      {
+        "service": "initialize",
+        "image": "trippilot:nightly-continuation-20261130",
+        "state": "exited",
+        "exit_code": 0
+      },
+      {
+        "service": "ollama",
+        "image": "ollama/ollama@sha256:1cabd20e1762a7a8444bf4a7110b346d923cd77ab6c97c984434140638c913ec",
+        "state": "exited",
+        "exit_code": 0
+      }
+    ]
+  },
+  "shutdown_note": "App exit 137 follows deliberate docker compose stop after completed requests; initialize exit 0. No inference was interrupted."
+}

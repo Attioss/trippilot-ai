@@ -1,0 +1,23 @@
+{
+  "scope": "Additional supplied-answer review against the same frozen criteria, focusing on individual citation alignment. This supplements the basic coverage review; it is not independent source-level accuracy or human certification.",
+  "basic_coverage_review": "acceptance_review.json",
+  "stricter_counts": {"pass": 9, "partial": 4, "fail": 0},
+  "partial_cases": [
+    {"id": "weekend", "finding": "The useful two-day plan, goulash, transport and unknown budget are supplied, but the final food-price claim adds prices in Hungarian forint or euros beyond its own Eat passage. The cited numerical examples are EUR; no conversion or current verification was established.", "evidence": "acceptance_release/weekend.json, response citation 8"},
+    {"id": "local", "finding": "Coverage and HUF resolution succeed, but the food-price claim adds payment/currency wording not established by its individual Eat passage. The source examples remain historical EUR amounts.", "evidence": "acceptance_release/local.json, response citation 8"},
+    {"id": "ft", "finding": "The food-price claim gives EUR examples and then says with prices in HUF, an unsupported/ambiguous currency qualification. The actual calculator preserves HUF and unknown totals correctly; the answer still provides both days and all requested topics.", "evidence": "acceptance_release/ft.json, response citation 8"},
+    {"id": "f08", "finding": "Both tools, two days and the 130 EUR known subtotal are correct. The Hungarian National Museum claim adds Józsefváros, while its own cited listing is headed Budapest/Erzsébetváros and states only Múzeum körút. Cross-passage location support is insufficient for this individual citation. Unselected church listings also clutter the unknown-cost breakdown.", "evidence": "acceptance_release/f08.json, response citation 5 and budget itemized rows"}
+  ],
+  "other_case_findings": [
+    {"id": "huf", "review": "pass", "finding": "Both days, a goulash restaurant, public transport and taxi material are present; historical EUR food examples are not converted or added to the HUF total."},
+    {"id": "forints", "review": "pass", "finding": "Both days and all requested topics are supplied, with five explicit unknown budget categories and no complete affordability claim."},
+    {"id": "mixed", "review": "pass", "finding": "Two days, sights, named goulash restaurants, transport/taxi and unresolved EUR budget categories are supplied. The diagnostic answer redundantly asks for traveler count although two was extracted; final presentation wording was subsequently corrected without changing model decisions."},
+    {"id": "hotel", "review": "pass", "finding": "80 EUR from 40 per group per day times two days, against 100 EUR; one analyzer call, calculator only."},
+    {"id": "ambiguous", "review": "pass", "finding": "No unit is guessed; explicit per-person/group and per-day/one-time basis is requested. The clarification remains wordier than necessary and redundantly mentions duration."},
+    {"id": "attraction", "review": "pass", "finding": "The actual named House of Terror listing supports the Nazi/communist headquarters and basement-prison description. No current access is guaranteed."},
+    {"id": "restaurant", "review": "pass", "finding": "Three named restaurants have individual goulash/tofu-goulash passages, with historical-source qualification."},
+    {"id": "f06", "review": "pass", "finding": "All three days contain varied sourced museum/architecture suggestions and no invented journey durations. National Museum appears through duplicate corpus records on multiple days, which reduces itinerary quality; routes and daily feasibility remain unchecked."},
+    {"id": "f09", "review": "pass", "finding": "Actual over-budget calculation precedes one authorized optional-spa removal and recalculation to 140 EUR; no mandatory cost is omitted."}
+  ],
+  "limitations": "These observations do not certify every claim, current source truth or repeated-run reliability. Coverage checklist presence is not factual correctness. Earlier failed candidates and the verifier comparison remain preserved."
+}

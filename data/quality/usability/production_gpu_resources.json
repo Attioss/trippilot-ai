@@ -1,0 +1,4 @@
+{
+  "scope": "One spot sample during cold production GPU request; includes desktop/driver VRAM and power, not a model-only peak or energy measurement",
+  "observation": "{\"models\": [{\"name\": \"qwen3:8b\", \"model\": \"qwen3:8b\", \"size\": 7411114966, \"digest\": \"500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41\", \"details\": {\"parent_model\": \"\", \"format\": \"gguf\", \"family\": \"qwen3\", \"families\": [\"qwen3\"], \"parameter_size\": \"8.2B\", \"quantization_level\": \"Q4_K_M\"}, \"expires_at\": \"2026-11-30T08:58:19.023033306Z\", \"size_vram\": 7411114966, \"context_length\": 16384, \"runner\": \"llamacpp\"}]}\nNVIDIA GeForce RTX 3080, 10240 MiB, 9038 MiB, 77 %, 48.10, 274.64 W\n"
+}

@@ -1,0 +1,159 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": "0",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [
+          "public transportation",
+          "taxi"
+        ],
+        "costs": [],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "itinerary_budget",
+        "preferences": [
+          "goulash"
+        ],
+        "requires_live_data": false,
+        "travelers": 2
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"itinerary_budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": 2,\n  \"budget\": \"0\",\n  \"currency\": \"EUR\",\n  \"preferences\": [\"goulash\"],\n  \"constraints\": [\"public transportation\", \"taxi\"],\n  \"clarification\": null,\n  \"costs\": []\n}"
+    },
+    {
+      "parsed": {
+        "budget": "0",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [
+          "public transportation",
+          "taxi"
+        ],
+        "costs": [],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "itinerary_budget",
+        "preferences": [
+          "see the main attractions",
+          "taste goulash"
+        ],
+        "requires_live_data": false,
+        "travelers": 2
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"itinerary_budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": 2,\n  \"budget\": \"0\",\n  \"currency\": \"EUR\",\n  \"preferences\": [\"see the main attractions\", \"taste goulash\"],\n  \"constraints\": [\"public transportation\", \"taxi\"],\n  \"clarification\": null,\n  \"costs\": []\n}"
+    }
+  ],
+  "case": {
+    "id": "weekend_eur",
+    "request": {
+      "question": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend. Use EUR for 2 travelers."
+    },
+    "review": "Continue supported travel work with a disclosed two-day assumption; no complete-budget claim from unknown prices."
+  },
+  "output": {
+    "analysis": {},
+    "assumptions": [],
+    "completed": [],
+    "constraints": [],
+    "deferred_subtasks": [],
+    "destination": null,
+    "details": {},
+    "duration_seconds": 2.5099526080000487,
+    "errors": [
+      "ModelOutputError: Structured decision failed validation after one repair"
+    ],
+    "evidence": [],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 2
+    },
+    "final_answer": "The request could not be completed safely. ModelOutputError: Structured decision failed validation after one repair",
+    "llm_calls": 2,
+    "llm_events": [
+      {
+        "duration_seconds": 1.1664627959999052,
+        "error_type": "ModelOutputError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 98,
+          "eval_duration": 995102000,
+          "load_duration": 848595,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1224,
+          "prompt_eval_duration": 39830000,
+          "total_duration": 1159177301
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "26cc211e80adec2c3adafbb6bb945ad2a94574db683190cb49f9413d613c1194",
+        "prompt_version": "2.2.1",
+        "validation_error": "Unanchored extracted budget",
+        "validation_stage": "semantic"
+      },
+      {
+        "duration_seconds": 1.3414845360000527,
+        "error_type": "ModelOutputError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 106,
+          "eval_duration": 1079995000,
+          "load_duration": 814318,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1247,
+          "prompt_eval_duration": 170865000,
+          "total_duration": 1332410918
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "e48fe92ff52d808adf65ac89f1edbb57d79714a244ee9b7de133454e46f6eb8c",
+        "prompt_version": "2.2.1",
+        "validation_error": "Unanchored extracted budget",
+        "validation_stage": "semantic"
+      }
+    ],
+    "original_request": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend. Use EUR for 2 travelers.",
+    "pending": [],
+    "plan": {},
+    "plans": [],
+    "replan_count": 0,
+    "request": {
+      "question": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend. Use EUR for 2 travelers."
+    },
+    "response": {
+      "budget": null,
+      "citations": []
+    },
+    "status": "model_error",
+    "tool_results": [],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 2.5080311760000313,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": []
+        },
+        "duration_seconds": 1.0148000001208857e-05,
+        "node": "generate_response",
+        "order": 2,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": []
+  }
+}

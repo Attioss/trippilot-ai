@@ -8,6 +8,6 @@ output_tokens = 1800
 timeout_seconds = 90.0
 temperature = 0.0
 thinking = false
-verification_thinking = true
+verification_thinking = false
 max_llm_calls = 16
 early_termination = true

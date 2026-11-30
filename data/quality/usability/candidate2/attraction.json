@@ -1,0 +1,1568 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [],
+        "currency": null,
+        "dates": null,
+        "days": null,
+        "destination": "Budapest",
+        "intent": "information",
+        "preferences": [],
+        "requires_live_data": false,
+        "travelers": null
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"information\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": null,\n  \"dates\": null,\n  \"travelers\": null,\n  \"budget_ceiling\": null,\n  \"currency\": null,\n  \"preferences\": [],\n  \"constraints\": [],\n  \"clarification\": null,\n  \"costs\": []\n}"
+    }
+  ],
+  "case": {
+    "criteria": [
+      "Useful relevant source-backed description; no unnecessary clarification."
+    ],
+    "id": "attraction",
+    "request": {
+      "question": "What can I see at the House of Terror in Budapest?"
+    }
+  },
+  "output": {
+    "analysis": {
+      "budget": null,
+      "clarification": null,
+      "clarification_field": null,
+      "constraints": [],
+      "costs": [],
+      "currency": null,
+      "dates": null,
+      "days": null,
+      "destination": "Budapest",
+      "intent": "information",
+      "itinerary": false,
+      "needs_budget": false,
+      "needs_knowledge": true,
+      "preferences": [],
+      "requires_live_data": false,
+      "travelers": null
+    },
+    "assumptions": [],
+    "completed": [
+      {
+        "replan_count": 0,
+        "success": true,
+        "task_id": "research_1",
+        "tool": "travel_knowledge"
+      }
+    ],
+    "constraints": [],
+    "deferred_subtasks": [],
+    "destination": "Budapest",
+    "details": {
+      "allow_drop_optional": false,
+      "budget": null,
+      "currency": null,
+      "dates": null,
+      "days": null,
+      "itinerary": false,
+      "preferences": [],
+      "travelers": null
+    },
+    "duration_seconds": 6.644720653999684,
+    "errors": [],
+    "evidence": [
+      {
+        "chunk_id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+        "kind": "listing",
+        "score": 0.7258725166320801,
+        "sources": [
+          {
+            "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396099&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+            "attribution": "Budapest/Terézváros — Wikivoyage contributors; see source history for authors.",
+            "destination": "Budapest",
+            "document_path": "processed/en/178732.json",
+            "fragment_index": 0,
+            "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FTer%C3%A9zv%C3%A1ros&action=history",
+            "language": "en",
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+            },
+            "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+            "listing": {
+              "fields": {
+                "address": "VI. Andrássy út 60",
+                "alt": "Terror Háza",
+                "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                "directions": ": Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                "email": "muzeum@terrorhaza.hu",
+                "hours": "Tue-Sun 10:00-18:00",
+                "image": "Terrorhazacivertanlegi.jpg",
+                "lastedit": "2025-11-06",
+                "lat": "47.50677",
+                "long": "19.06507",
+                "name": "Museum of Terror's House or House of Terror",
+                "phone": "+36 (1) 374 26 00",
+                "price": "Adult Ft4000, Reduced 2000 HUF",
+                "tollfree": "",
+                "url": "https://www.terrorhaza.hu/en/visitor-information"
+              },
+              "kind": "see",
+              "price": "Adult Ft4000, Reduced 2000 HUF",
+              "raw_fields": {
+                "address": "VI. Andrássy út 60",
+                "alt": "Terror Háza",
+                "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                "email": "muzeum@terrorhaza.hu",
+                "hours": "Tue-Sun 10:00-18:00",
+                "image": "Terrorhazacivertanlegi.jpg",
+                "lastedit": "2025-11-06",
+                "lat": "47.50677",
+                "long": "19.06507",
+                "name": "Museum of Terror's House or House of Terror",
+                "phone": "+36 (1) 374 26 00",
+                "price": "Adult Ft4000, Reduced 2000 HUF",
+                "tollfree": "",
+                "url": "https://www.terrorhaza.hu/en/visitor-information"
+              },
+              "section_path": [
+                "See"
+              ],
+              "source_wikitext": "{{see\n| name=Museum of Terror's House or House of Terror | alt=Terror Háza | url=https://www.terrorhaza.hu/en/visitor-information | email=muzeum@terrorhaza.hu\n| address=VI. Andrássy út 60 | lat=47.50677 | long=19.06507 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon\n| phone=+36 (1) 374 26 00 | tollfree=\n| hours=Tue-Sun 10:00-18:00 | price=Adult Ft4000, Reduced 2000 HUF\n| image=Terrorhazacivertanlegi.jpg\n| lastedit=2025-11-06\n| content=The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\n}}"
+            },
+            "listing_index": 14,
+            "page_id": 178732,
+            "page_title": "Budapest/Terézváros",
+            "raw_path": "raw/api/46d29b664c1ba90e-902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52.json",
+            "raw_sha256": "902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52",
+            "retrieved_at": "2026-11-28T23:03:14.568706+00:00",
+            "revision_id": 5396099,
+            "revision_timestamp": "2026-10-20T00:33:38Z",
+            "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+            "section_path": [
+              "See"
+            ],
+            "source": "Wikivoyage",
+            "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros",
+            "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+          }
+        ],
+        "text": "Budapest | Budapest/Terézváros\nSee\nListing: Museum of Terror's House or House of Terror\n\nType: see\nAlt: Terror Háza\nPrice: Adult Ft4000, Reduced 2000 HUF\nAddress: VI. Andrássy út 60\nHours: Tue-Sun 10:00-18:00\nContent: The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\nDirections: : Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+        "token_count": 211
+      },
+      {
+        "chunk_id": "245f6a5857713fc6aa3cb7cd311a4a146c662a9ef99b0e01f7bba136bfa6349d",
+        "kind": "listing",
+        "score": 0.5951439142227173,
+        "sources": [
+          {
+            "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396099&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+            "attribution": "Budapest/Terézváros — Wikivoyage contributors; see source history for authors.",
+            "destination": "Budapest",
+            "document_path": "processed/en/178732.json",
+            "fragment_index": 0,
+            "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FTer%C3%A9zv%C3%A1ros&action=history",
+            "language": "en",
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+            },
+            "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+            "listing": {
+              "fields": {
+                "address": "Andrássy út",
+                "alt": "Andrássy út",
+                "content": "This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A UNESCO World Heritage Site. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy of Music, Zoltán Kodály Memorial House, College of Fine Arts, Ferenc Hopp East-Asian Art Museum, Heroes' Square: the entrance of the City Park, with the Millennium Monument, the Palace of Art (Budapest), the Museum of Fine Arts (Budapest), famous luxury fashion shops like Dolce & Gabbana, Louis Vuitton, Armani, and Gucci.",
+                "directions": ": various stations",
+                "email": "",
+                "fax": "",
+                "hours": "",
+                "image": "Andrassy ut 01.jpg",
+                "lat": "",
+                "long": "",
+                "name": "Andrássy Avenue",
+                "phone": "",
+                "price": "",
+                "tollfree": "",
+                "url": "http://wow.iit.bme.hu/hungary/budapest/bptour/bpand03.htm"
+              },
+              "kind": "see",
+              "price": null,
+              "raw_fields": {
+                "address": "Andrássy út",
+                "alt": "Andrássy út",
+                "content": "This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A [[UNESCO World Heritage Site]]. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy of Music, Zoltán Kodály Memorial House, College of Fine Arts, Ferenc Hopp East-Asian Art Museum, Heroes' Square: the entrance of the City Park, with the Millennium Monument, the Palace of Art (Budapest), the Museum of Fine Arts (Budapest), famous luxury fashion shops like Dolce & Gabbana, Louis Vuitton, Armani, and Gucci.",
+                "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: various stations",
+                "email": "",
+                "fax": "",
+                "hours": "",
+                "image": "Andrassy ut 01.jpg",
+                "lat": "",
+                "long": "",
+                "name": "Andrássy Avenue",
+                "phone": "",
+                "price": "",
+                "tollfree": "",
+                "url": "http://wow.iit.bme.hu/hungary/budapest/bptour/bpand03.htm"
+              },
+              "section_path": [
+                "See"
+              ],
+              "source_wikitext": "{{see| image=Andrassy ut 01.jpg| name=Andrássy Avenue| alt=Andrássy út| url=http://wow.iit.bme.hu/hungary/budapest/bptour/bpand03.htm| email=| address=Andrássy út| lat=| long=| directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: various stations| phone=| tollfree=| fax=| hours=| price=| content=This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A [[UNESCO World Heritage Site]]. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy of Music, Zoltán Kodály Memorial House, College of Fine Arts, Ferenc Hopp East-Asian Art Museum, Heroes' Square: the entrance of the City Park, with the Millennium Monument, the Palace of Art (Budapest), the Museum of Fine Arts (Budapest), famous luxury fashion shops like Dolce & Gabbana, Louis Vuitton, Armani, and Gucci.\n}}"
+            },
+            "listing_index": 8,
+            "page_id": 178732,
+            "page_title": "Budapest/Terézváros",
+            "raw_path": "raw/api/46d29b664c1ba90e-902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52.json",
+            "raw_sha256": "902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52",
+            "retrieved_at": "2026-11-28T23:03:14.568706+00:00",
+            "revision_id": 5396099,
+            "revision_timestamp": "2026-10-20T00:33:38Z",
+            "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+            "section_path": [
+              "See"
+            ],
+            "source": "Wikivoyage",
+            "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros",
+            "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+          }
+        ],
+        "text": "Budapest | Budapest/Terézváros\nSee\nListing: Andrássy Avenue\n\nType: see\nAlt: Andrássy út\nAddress: Andrássy út\nContent: This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A UNESCO World Heritage Site. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy",
+        "token_count": 224
+      },
+      {
+        "chunk_id": "bb69de841b0b51562c2ef69eebcac6bc05bc776239c96e2879949fab321f8f6d",
+        "kind": "prose",
+        "score": 0.5986117720603943,
+        "sources": [
+          {
+            "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+            "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+            "block_indices": [
+              4
+            ],
+            "destination": "Budapest",
+            "document_path": "processed/en/4964.json",
+            "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+            "language": "en",
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+            },
+            "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+            "page_id": 4964,
+            "page_title": "Budapest",
+            "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+            "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+            "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+            "revision_id": 5443464,
+            "revision_timestamp": "2026-11-28T21:58:36Z",
+            "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+            "section_index": 39,
+            "section_path": [
+              "See"
+            ],
+            "source": "Wikivoyage",
+            "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+            "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+          }
+        ],
+        "text": "Budapest | Budapest\nSee\n\nEastwards from the city centre (Belváros) the 'Andrássy út' boulevard in Terézváros stretches to the City Park ('Városliget'). It is listed on UNESCO World Heritage Site and has some important sights along it. First is the State Opera House, one of the most beautiful opera houses in the world. The main staircase was an important element of the building in the 19th century for ladies to show off their new gowns. Second is Oktogon (eight angled) square House of Terror, the former secret police headquarters that now is a museum which objectively documents the terror of the Nazi and Communist eras. Next are some eastern culture museums in the Hopp Museum of East Asian Art a great collection from China, Japan, India, Nepal, Tibet and Mongolia. Nearby is another similar collection, namely Ráth György Museum. Along the boulevard after Oktogon square, you will find many embassies in nice, over 100 year old villas.",
+        "token_count": 209
+      }
+    ],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 4
+    },
+    "final_answer": "Some proposed claims did not pass the grounding or relevance checks and were omitted.\n\nAndrássy Avenue: The House of Terror is located on Andrássy Avenue, a UNESCO World Heritage Site, and is one of the main attractions along this iconic boulevard in Budapest, which links Erzsébet Square with the Városliget. [1]\n\nThese suggestions use historical Wikivoyage revisions. Prices, opening hours and availability remain unverified. Any day assignments are suggestions, not a feasibility-checked route.",
+    "llm_calls": 4,
+    "llm_events": [
+      {
+        "decision": {
+          "budget": null,
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [],
+          "costs": [],
+          "currency": null,
+          "dates": null,
+          "days": null,
+          "destination": "Budapest",
+          "intent": "information",
+          "itinerary": false,
+          "needs_budget": false,
+          "needs_knowledge": true,
+          "preferences": [],
+          "requires_live_data": false,
+          "travelers": null
+        },
+        "duration_seconds": 1.0221393430001626,
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 83,
+          "eval_duration": 831968000,
+          "load_duration": 1919306,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1366,
+          "prompt_eval_duration": 23840000,
+          "total_duration": 1013594607
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "32d38bf8853f1aa703aae6ff62f58ed42f44162b01e9b4315cf9da465f5f0781",
+        "prompt_version": "3.0.0"
+      },
+      {
+        "decision": {
+          "claims": [
+            {
+              "claim": "The House of Terror in Budapest, located at VI. Andrássy út 60, was used by both Nazis and the communist-led Political Police/State Security Police as headquarters. The museum, converted in 2002, documents the terror of Nazi and communist regimes in Hungary, with a focus on the 20th century.",
+              "day": null,
+              "evidence_id": "c1"
+            },
+            {
+              "claim": "The House of Terror is located on Andrássy Avenue, a UNESCO World Heritage Site, and is one of the main attractions along this iconic boulevard in Budapest, which links Erzsébet Square with the Városliget.",
+              "day": null,
+              "evidence_id": "c2"
+            },
+            {
+              "claim": "The House of Terror, situated at the Oktogon square on Andrássy Avenue, is a museum that objectively documents the terror of the Nazi and Communist eras in Hungary, with a focus on the 20th century.",
+              "day": null,
+              "evidence_id": "c3"
+            }
+          ],
+          "unverified_constraints": [
+            "No information was provided about the availability of the audioguide or the exact hours of operation for the House of Terror."
+          ]
+        },
+        "duration_seconds": 3.4743565330009005,
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 291,
+          "eval_duration": 2878807000,
+          "load_duration": 715949,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1551,
+          "prompt_eval_duration": 382996000,
+          "total_duration": 3469646400
+        },
+        "node": "generate_response",
+        "prompt_sha256": "c8bc2ddfa897c1a7032a13462ba4a2446e2c30158c0de27b40bf66f85e95e1b1",
+        "prompt_version": "3.0.0"
+      },
+      {
+        "decision": {
+          "checks": [
+            {
+              "index": 0,
+              "relevant": true,
+              "supported": true
+            }
+          ],
+          "missing_constraints": []
+        },
+        "duration_seconds": 0.6537125900013052,
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 39,
+          "eval_duration": 380046000,
+          "load_duration": 584279,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 764,
+          "prompt_eval_duration": 179475000,
+          "total_duration": 647877540
+        },
+        "node": "generate_response_verify",
+        "prompt_sha256": "1e4db0292e56901bddbb33a2c86d2d1f906cb4d8deb361a96b286aa7fc4b6181",
+        "prompt_version": "3.0.0"
+      }
+    ],
+    "original_request": "What can I see at the House of Terror in Budapest?",
+    "pending": [],
+    "plan": {
+      "omitted_optional_ids": [],
+      "tasks": [
+        {
+          "cost_ids": [],
+          "depends_on": [],
+          "id": "research_1",
+          "query": "What can I see at the House of Terror in Budapest?",
+          "tool": "travel_knowledge"
+        }
+      ]
+    },
+    "plans": [
+      {
+        "omitted_optional_ids": [],
+        "tasks": [
+          {
+            "cost_ids": [],
+            "depends_on": [],
+            "id": "research_1",
+            "query": "What can I see at the House of Terror in Budapest?",
+            "tool": "travel_knowledge"
+          }
+        ]
+      }
+    ],
+    "replan_count": 0,
+    "request": {
+      "question": "What can I see at the House of Terror in Budapest?"
+    },
+    "response": {
+      "budget": null,
+      "citations": [
+        {
+          "claim": "The House of Terror is located on Andrássy Avenue, a UNESCO World Heritage Site, and is one of the main attractions along this iconic boulevard in Budapest, which links Erzsébet Square with the Városliget.",
+          "day": null,
+          "evidence_id": "245f6a5857713fc6aa3cb7cd311a4a146c662a9ef99b0e01f7bba136bfa6349d",
+          "quote": "Budapest | Budapest/Terézváros\nSee\nListing: Andrássy Avenue\n\nType: see\nAlt: Andrássy út\nAddress: Andrássy út\nContent: This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A UNESCO World Heritage Site. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy",
+          "reference": 1,
+          "sources": [
+            {
+              "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396099&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+              "attribution": "Budapest/Terézváros — Wikivoyage contributors; see source history for authors.",
+              "destination": "Budapest",
+              "document_path": "processed/en/178732.json",
+              "fragment_index": 0,
+              "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FTer%C3%A9zv%C3%A1ros&action=history",
+              "language": "en",
+              "license": {
+                "name": "Creative Commons Attribution-Share Alike 4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+              },
+              "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+              "listing": {
+                "fields": {
+                  "address": "Andrássy út",
+                  "alt": "Andrássy út",
+                  "content": "This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A UNESCO World Heritage Site. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy of Music, Zoltán Kodály Memorial House, College of Fine Arts, Ferenc Hopp East-Asian Art Museum, Heroes' Square: the entrance of the City Park, with the Millennium Monument, the Palace of Art (Budapest), the Museum of Fine Arts (Budapest), famous luxury fashion shops like Dolce & Gabbana, Louis Vuitton, Armani, and Gucci.",
+                  "directions": ": various stations",
+                  "email": "",
+                  "fax": "",
+                  "hours": "",
+                  "image": "Andrassy ut 01.jpg",
+                  "lat": "",
+                  "long": "",
+                  "name": "Andrássy Avenue",
+                  "phone": "",
+                  "price": "",
+                  "tollfree": "",
+                  "url": "http://wow.iit.bme.hu/hungary/budapest/bptour/bpand03.htm"
+                },
+                "kind": "see",
+                "price": null,
+                "raw_fields": {
+                  "address": "Andrássy út",
+                  "alt": "Andrássy út",
+                  "content": "This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A [[UNESCO World Heritage Site]]. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy of Music, Zoltán Kodály Memorial House, College of Fine Arts, Ferenc Hopp East-Asian Art Museum, Heroes' Square: the entrance of the City Park, with the Millennium Monument, the Palace of Art (Budapest), the Museum of Fine Arts (Budapest), famous luxury fashion shops like Dolce & Gabbana, Louis Vuitton, Armani, and Gucci.",
+                  "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: various stations",
+                  "email": "",
+                  "fax": "",
+                  "hours": "",
+                  "image": "Andrassy ut 01.jpg",
+                  "lat": "",
+                  "long": "",
+                  "name": "Andrássy Avenue",
+                  "phone": "",
+                  "price": "",
+                  "tollfree": "",
+                  "url": "http://wow.iit.bme.hu/hungary/budapest/bptour/bpand03.htm"
+                },
+                "section_path": [
+                  "See"
+                ],
+                "source_wikitext": "{{see| image=Andrassy ut 01.jpg| name=Andrássy Avenue| alt=Andrássy út| url=http://wow.iit.bme.hu/hungary/budapest/bptour/bpand03.htm| email=| address=Andrássy út| lat=| long=| directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: various stations| phone=| tollfree=| fax=| hours=| price=| content=This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A [[UNESCO World Heritage Site]]. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy of Music, Zoltán Kodály Memorial House, College of Fine Arts, Ferenc Hopp East-Asian Art Museum, Heroes' Square: the entrance of the City Park, with the Millennium Monument, the Palace of Art (Budapest), the Museum of Fine Arts (Budapest), famous luxury fashion shops like Dolce & Gabbana, Louis Vuitton, Armani, and Gucci.\n}}"
+              },
+              "listing_index": 8,
+              "page_id": 178732,
+              "page_title": "Budapest/Terézváros",
+              "raw_path": "raw/api/46d29b664c1ba90e-902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52.json",
+              "raw_sha256": "902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52",
+              "retrieved_at": "2026-11-28T23:03:14.568706+00:00",
+              "revision_id": 5396099,
+              "revision_timestamp": "2026-10-20T00:33:38Z",
+              "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+              "section_path": [
+                "See"
+              ],
+              "source": "Wikivoyage",
+              "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros",
+              "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+            }
+          ]
+        }
+      ],
+      "coverage": {},
+      "evidence_aliases": {
+        "c1": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+        "c2": "245f6a5857713fc6aa3cb7cd311a4a146c662a9ef99b0e01f7bba136bfa6349d",
+        "c3": "bb69de841b0b51562c2ef69eebcac6bc05bc776239c96e2879949fab321f8f6d"
+      },
+      "grounding_check": {
+        "checks": [
+          {
+            "index": 0,
+            "relevant": true,
+            "supported": true
+          }
+        ],
+        "missing_constraints": []
+      },
+      "rejected_selections": [
+        {
+          "evidence_id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+          "reason": "Synthesized claim introduces an unsupported numeric fact"
+        },
+        {
+          "evidence_id": "bb69de841b0b51562c2ef69eebcac6bc05bc776239c96e2879949fab321f8f6d",
+          "reason": "Synthesized claim introduces an unsupported numeric fact"
+        }
+      ],
+      "unverified_constraints": [
+        "No information was provided about the availability of the audioguide or the exact hours of operation for the House of Terror."
+      ]
+    },
+    "status": "partial",
+    "tool_results": [
+      {
+        "cached": false,
+        "duration_seconds": 1.4909061479993397,
+        "input": {
+          "constraints": [],
+          "destination": "Budapest",
+          "question": "What can I see at the House of Terror in Budapest?"
+        },
+        "llm_calls": 1,
+        "output": {
+          "candidates": [
+            {
+              "chunk_id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+              "kind": "listing",
+              "score": 0.7258725166320801,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396099&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Terézváros — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/178732.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FTer%C3%A9zv%C3%A1ros&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "VI. Andrássy út 60",
+                      "alt": "Terror Háza",
+                      "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                      "directions": ": Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                      "email": "muzeum@terrorhaza.hu",
+                      "hours": "Tue-Sun 10:00-18:00",
+                      "image": "Terrorhazacivertanlegi.jpg",
+                      "lastedit": "2025-11-06",
+                      "lat": "47.50677",
+                      "long": "19.06507",
+                      "name": "Museum of Terror's House or House of Terror",
+                      "phone": "+36 (1) 374 26 00",
+                      "price": "Adult Ft4000, Reduced 2000 HUF",
+                      "tollfree": "",
+                      "url": "https://www.terrorhaza.hu/en/visitor-information"
+                    },
+                    "kind": "see",
+                    "price": "Adult Ft4000, Reduced 2000 HUF",
+                    "raw_fields": {
+                      "address": "VI. Andrássy út 60",
+                      "alt": "Terror Háza",
+                      "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                      "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                      "email": "muzeum@terrorhaza.hu",
+                      "hours": "Tue-Sun 10:00-18:00",
+                      "image": "Terrorhazacivertanlegi.jpg",
+                      "lastedit": "2025-11-06",
+                      "lat": "47.50677",
+                      "long": "19.06507",
+                      "name": "Museum of Terror's House or House of Terror",
+                      "phone": "+36 (1) 374 26 00",
+                      "price": "Adult Ft4000, Reduced 2000 HUF",
+                      "tollfree": "",
+                      "url": "https://www.terrorhaza.hu/en/visitor-information"
+                    },
+                    "section_path": [
+                      "See"
+                    ],
+                    "source_wikitext": "{{see\n| name=Museum of Terror's House or House of Terror | alt=Terror Háza | url=https://www.terrorhaza.hu/en/visitor-information | email=muzeum@terrorhaza.hu\n| address=VI. Andrássy út 60 | lat=47.50677 | long=19.06507 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon\n| phone=+36 (1) 374 26 00 | tollfree=\n| hours=Tue-Sun 10:00-18:00 | price=Adult Ft4000, Reduced 2000 HUF\n| image=Terrorhazacivertanlegi.jpg\n| lastedit=2025-11-06\n| content=The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\n}}"
+                  },
+                  "listing_index": 14,
+                  "page_id": 178732,
+                  "page_title": "Budapest/Terézváros",
+                  "raw_path": "raw/api/46d29b664c1ba90e-902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52.json",
+                  "raw_sha256": "902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52",
+                  "retrieved_at": "2026-11-28T23:03:14.568706+00:00",
+                  "revision_id": 5396099,
+                  "revision_timestamp": "2026-10-20T00:33:38Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+                  "section_path": [
+                    "See"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest/Terézváros\nSee\nListing: Museum of Terror's House or House of Terror\n\nType: see\nAlt: Terror Háza\nPrice: Adult Ft4000, Reduced 2000 HUF\nAddress: VI. Andrássy út 60\nHours: Tue-Sun 10:00-18:00\nContent: The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\nDirections: : Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+              "token_count": 211
+            },
+            {
+              "chunk_id": "245f6a5857713fc6aa3cb7cd311a4a146c662a9ef99b0e01f7bba136bfa6349d",
+              "kind": "listing",
+              "score": 0.5951439142227173,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396099&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Terézváros — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/178732.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FTer%C3%A9zv%C3%A1ros&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "Andrássy út",
+                      "alt": "Andrássy út",
+                      "content": "This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A UNESCO World Heritage Site. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy of Music, Zoltán Kodály Memorial House, College of Fine Arts, Ferenc Hopp East-Asian Art Museum, Heroes' Square: the entrance of the City Park, with the Millennium Monument, the Palace of Art (Budapest), the Museum of Fine Arts (Budapest), famous luxury fashion shops like Dolce & Gabbana, Louis Vuitton, Armani, and Gucci.",
+                      "directions": ": various stations",
+                      "email": "",
+                      "fax": "",
+                      "hours": "",
+                      "image": "Andrassy ut 01.jpg",
+                      "lat": "",
+                      "long": "",
+                      "name": "Andrássy Avenue",
+                      "phone": "",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "http://wow.iit.bme.hu/hungary/budapest/bptour/bpand03.htm"
+                    },
+                    "kind": "see",
+                    "price": null,
+                    "raw_fields": {
+                      "address": "Andrássy út",
+                      "alt": "Andrássy út",
+                      "content": "This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A [[UNESCO World Heritage Site]]. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy of Music, Zoltán Kodály Memorial House, College of Fine Arts, Ferenc Hopp East-Asian Art Museum, Heroes' Square: the entrance of the City Park, with the Millennium Monument, the Palace of Art (Budapest), the Museum of Fine Arts (Budapest), famous luxury fashion shops like Dolce & Gabbana, Louis Vuitton, Armani, and Gucci.",
+                      "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: various stations",
+                      "email": "",
+                      "fax": "",
+                      "hours": "",
+                      "image": "Andrassy ut 01.jpg",
+                      "lat": "",
+                      "long": "",
+                      "name": "Andrássy Avenue",
+                      "phone": "",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "http://wow.iit.bme.hu/hungary/budapest/bptour/bpand03.htm"
+                    },
+                    "section_path": [
+                      "See"
+                    ],
+                    "source_wikitext": "{{see| image=Andrassy ut 01.jpg| name=Andrássy Avenue| alt=Andrássy út| url=http://wow.iit.bme.hu/hungary/budapest/bptour/bpand03.htm| email=| address=Andrássy út| lat=| long=| directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: various stations| phone=| tollfree=| fax=| hours=| price=| content=This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A [[UNESCO World Heritage Site]]. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy of Music, Zoltán Kodály Memorial House, College of Fine Arts, Ferenc Hopp East-Asian Art Museum, Heroes' Square: the entrance of the City Park, with the Millennium Monument, the Palace of Art (Budapest), the Museum of Fine Arts (Budapest), famous luxury fashion shops like Dolce & Gabbana, Louis Vuitton, Armani, and Gucci.\n}}"
+                  },
+                  "listing_index": 8,
+                  "page_id": 178732,
+                  "page_title": "Budapest/Terézváros",
+                  "raw_path": "raw/api/46d29b664c1ba90e-902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52.json",
+                  "raw_sha256": "902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52",
+                  "retrieved_at": "2026-11-28T23:03:14.568706+00:00",
+                  "revision_id": 5396099,
+                  "revision_timestamp": "2026-10-20T00:33:38Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+                  "section_path": [
+                    "See"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest/Terézváros\nSee\nListing: Andrássy Avenue\n\nType: see\nAlt: Andrássy út\nAddress: Andrássy út\nContent: This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A UNESCO World Heritage Site. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy",
+              "token_count": 224
+            },
+            {
+              "chunk_id": "bb69de841b0b51562c2ef69eebcac6bc05bc776239c96e2879949fab321f8f6d",
+              "kind": "prose",
+              "score": 0.5986117720603943,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+                  "block_indices": [
+                    4
+                  ],
+                  "destination": "Budapest",
+                  "document_path": "processed/en/4964.json",
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "page_id": 4964,
+                  "page_title": "Budapest",
+                  "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+                  "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+                  "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+                  "revision_id": 5443464,
+                  "revision_timestamp": "2026-11-28T21:58:36Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+                  "section_index": 39,
+                  "section_path": [
+                    "See"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest\nSee\n\nEastwards from the city centre (Belváros) the 'Andrássy út' boulevard in Terézváros stretches to the City Park ('Városliget'). It is listed on UNESCO World Heritage Site and has some important sights along it. First is the State Opera House, one of the most beautiful opera houses in the world. The main staircase was an important element of the building in the 19th century for ladies to show off their new gowns. Second is Oktogon (eight angled) square House of Terror, the former secret police headquarters that now is a museum which objectively documents the terror of the Nazi and Communist eras. Next are some eastern culture museums in the Hopp Museum of East Asian Art a great collection from China, Japan, India, Nepal, Tibet and Mongolia. Nearby is another similar collection, namely Ráth György Museum. Along the boulevard after Oktogon square, you will find many embassies in nice, over 100 year old villas.",
+              "token_count": 209
+            },
+            {
+              "chunk_id": "07cdce297a4c7f405b7d37294ba00c3a7d3cb0c824f7c600910d308863e0ad4a",
+              "kind": "listing",
+              "score": 0.587877631187439,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434276&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Óbuda — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/134301.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2F%C3%93buda&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "III, Fő tér",
+                      "alt": "Lakóházak",
+                      "content": "Fő tér 5: One-story, eclectic neo-classical house with balcony. Fő tér 4: Classicism ('copf style'), storey, corner house, built around 1780. Harrer Pál utca 2: One-story, eclectic house with courtyard.",
+                      "directions": "Szentlélek tér H5",
+                      "email": "",
+                      "hours": "",
+                      "image": "Budapest, Kun Zsigmond Memorial Museum, Fo ter, 4.JPG",
+                      "lastedit": "2019-03-26",
+                      "lat": "47.54146",
+                      "long": "19.04454",
+                      "name": "Dwelling Houses",
+                      "phone": "",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "",
+                      "wikidata": "",
+                      "wikipedia": ""
+                    },
+                    "kind": "see",
+                    "price": null,
+                    "raw_fields": {
+                      "address": "III, Fő tér",
+                      "alt": "Lakóházak",
+                      "content": "Fő tér 5: One-story, eclectic neo-classical house with balcony. Fő tér 4: Classicism ('copf style'), storey, corner house, built around 1780. Harrer Pál utca 2: One-story, eclectic house with courtyard.",
+                      "directions": "{{station|Szentlélek tér|H5}}",
+                      "email": "",
+                      "hours": "",
+                      "image": "Budapest, Kun Zsigmond Memorial Museum, Fo ter, 4.JPG",
+                      "lastedit": "2019-03-26",
+                      "lat": "47.54146",
+                      "long": "19.04454",
+                      "name": "Dwelling Houses",
+                      "phone": "",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "",
+                      "wikidata": "",
+                      "wikipedia": ""
+                    },
+                    "section_path": [
+                      "See",
+                      "Historical buildings and statues"
+                    ],
+                    "source_wikitext": "{{see | image=Budapest, Kun Zsigmond Memorial Museum, Fo ter, 4.JPG\n| name=Dwelling Houses | alt=Lakóházak | url= | email=\n| address=III, Fő tér | lat=47.54146 | long=19.04454 | directions={{station|Szentlélek tér|H5}}\n| phone= | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=2019-03-26\n| content=Fő tér 5: One-story, eclectic neo-classical house with balcony. Fő tér 4: Classicism ('copf style'), storey, corner house, built around 1780. Harrer Pál utca 2: One-story, eclectic house with courtyard.\n}}"
+                  },
+                  "listing_index": 5,
+                  "page_id": 134301,
+                  "page_title": "Budapest/Óbuda",
+                  "raw_path": "raw/api/ea087818dea40400-634f1bbc1d27834ec56aa9ea27ca7ba11b54d20d53d3e1b6fd943590937cd509.json",
+                  "raw_sha256": "634f1bbc1d27834ec56aa9ea27ca7ba11b54d20d53d3e1b6fd943590937cd509",
+                  "retrieved_at": "2026-11-28T23:05:13.514690+00:00",
+                  "revision_id": 5434276,
+                  "revision_timestamp": "2026-11-18T20:32:15Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434276",
+                  "section_path": [
+                    "See",
+                    "Historical buildings and statues"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/%C3%93buda",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest/Óbuda\nSee > Historical buildings and statues\nListing: Dwelling Houses\n\nType: see\nAlt: Lakóházak\nAddress: III, Fő tér\nContent: Fő tér 5: One-story, eclectic neo-classical house with balcony. Fő tér 4: Classicism ('copf style'), storey, corner house, built around 1780. Harrer Pál utca 2: One-story, eclectic house with courtyard.\nDirections: Szentlélek tér H5",
+              "token_count": 104
+            },
+            {
+              "chunk_id": "407d97cbe9744d65a5e0623161e887acc8d498e69e17d98710d0a27ceebe15b0",
+              "kind": "prose",
+              "score": 0.6186239719390869,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+                  "block_indices": [
+                    0
+                  ],
+                  "destination": "Budapest",
+                  "document_path": "processed/en/4964.json",
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "page_id": 4964,
+                  "page_title": "Budapest",
+                  "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+                  "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+                  "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+                  "revision_id": 5443464,
+                  "revision_timestamp": "2026-11-28T21:58:36Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+                  "section_index": 40,
+                  "section_path": [
+                    "Do"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest\nDo\n\nThe simplest, and perhaps best of all: get a map, circle the things you want to see, divide up your time and stroll around in the city. Spend time in charming cafés or restaurants, preferably not right at the main tourist sites, look at the market stands, walk on a bridge in the evening. The lively atmosphere of this jewel of a city both by day and by night cannot be experienced via guided tours, locked into a tourist bus/boat. Locals are usually happy to help, also to tell you what they think is best to see, what is better to stay away from or for a little chat just to keep up their English or German. Don't hesitate to ask questions.",
+              "token_count": 148
+            },
+            {
+              "chunk_id": "cfea5cb40e29963b176241abbeffd42d8ff2820e66aca9dc9247654f98e1f826",
+              "kind": "listing",
+              "score": 0.60487961769104,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434260&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Budavár — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/132758.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FBudav%C3%A1r&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "I, Szentháromság tér 5",
+                      "alt": "Szent Mihály-kápolna",
+                      "content": "15 min 3D movie about the history of Hungary in a 700 years old Gothic chapel.",
+                      "directions": "Szentháromság tér 16",
+                      "email": "info@3dpast.com",
+                      "hours": "10:00–17:00",
+                      "lastedit": "2021-01-14",
+                      "lat": "47.50198",
+                      "long": "19.03488",
+                      "name": "3D Past – Saint Michael Chapel",
+                      "phone": "+36 70 313-0970",
+                      "price": "1500 HUF",
+                      "tollfree": "",
+                      "url": "http://www.3dpast.com/?lang=gb",
+                      "wikidata": ""
+                    },
+                    "kind": "do",
+                    "price": "1500 HUF",
+                    "raw_fields": {
+                      "address": "I, Szentháromság tér 5",
+                      "alt": "Szent Mihály-kápolna",
+                      "content": "15 min 3D movie about the history of Hungary in a 700 years old Gothic chapel.",
+                      "directions": "{{station|Szentháromság tér|16}}",
+                      "email": "info@3dpast.com",
+                      "hours": "10:00–17:00",
+                      "lastedit": "2021-01-14",
+                      "lat": "47.50198",
+                      "long": "19.03488",
+                      "name": "3D Past – Saint Michael Chapel",
+                      "phone": "+36 70 313-0970",
+                      "price": "{{HUF|1500}}",
+                      "tollfree": "",
+                      "url": "http://www.3dpast.com/?lang=gb",
+                      "wikidata": ""
+                    },
+                    "section_path": [
+                      "Do"
+                    ],
+                    "source_wikitext": "{{do\n| name=3D Past – Saint Michael Chapel | alt=Szent Mihály-kápolna | url=http://www.3dpast.com/?lang=gb | email=info@3dpast.com\n| address=I, Szentháromság tér 5 | lat=47.50198 | long=19.03488 | directions={{station|Szentháromság tér|16}}\n| phone=+36 70 313-0970 | tollfree=\n| hours=10:00–17:00 | price={{HUF|1500}}\n| wikidata=\n| lastedit=2021-01-14\n| content=15 min 3D movie about the history of Hungary in a 700 years old Gothic chapel.\n}}"
+                  },
+                  "listing_index": 54,
+                  "page_id": 132758,
+                  "page_title": "Budapest/Budavár",
+                  "raw_path": "raw/api/acfcbdebcfa70cfc-47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8.json",
+                  "raw_sha256": "47bc9c18893aae1b1df39adc1c23d56b036f5089d24dc543925b27a26fa3a9b8",
+                  "retrieved_at": "2026-11-28T23:02:53.582178+00:00",
+                  "revision_id": 5434260,
+                  "revision_timestamp": "2026-11-18T20:03:23Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434260",
+                  "section_path": [
+                    "Do"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/Budav%C3%A1r",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest/Budavár\nDo\nListing: 3D Past – Saint Michael Chapel\n\nType: do\nAlt: Szent Mihály-kápolna\nPrice: 1500 HUF\nAddress: I, Szentháromság tér 5\nHours: 10:00–17:00\nContent: 15 min 3D movie about the history of Hungary in a 700 years old Gothic chapel.\nDirections: Szentháromság tér 16",
+              "token_count": 88
+            },
+            {
+              "chunk_id": "7daf8f43d26ccde78ac01b0334c44c43457e2b1c84028701e855e11444f7a048",
+              "kind": "listing",
+              "score": 0.49887508153915405,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434258&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Aquincum — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/171893.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FAquincum&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "III, Templom utca",
+                      "alt": "Lakóházak",
+                      "content": "Templom utca 13: L-shaped Baroque groundfloor house built in circa 1750. Its window frames are decorated with grape pattern. Templom utca 38: Baroque groundfloor house built in circa 1780.",
+                      "directions": "Templom utca 243",
+                      "email": "",
+                      "hours": "",
+                      "image": "Templom utca 38, 2018 Békásmegyer.jpg",
+                      "lastedit": "2019-04-19",
+                      "lat": "47.60225",
+                      "long": "19.04247",
+                      "name": "Dwelling Houses",
+                      "phone": "",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "",
+                      "wikidata": "",
+                      "wikipedia": ""
+                    },
+                    "kind": "see",
+                    "price": null,
+                    "raw_fields": {
+                      "address": "III, Templom utca",
+                      "alt": "Lakóházak",
+                      "content": "Templom utca 13: L-shaped Baroque groundfloor house built in circa 1750. Its window frames are decorated with grape pattern. Templom utca 38: Baroque groundfloor house built in circa 1780.",
+                      "directions": "{{station|Templom utca|243}}",
+                      "email": "",
+                      "hours": "",
+                      "image": "Templom utca 38, 2018 Békásmegyer.jpg",
+                      "lastedit": "2019-04-19",
+                      "lat": "47.60225",
+                      "long": "19.04247",
+                      "name": "Dwelling Houses",
+                      "phone": "",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "",
+                      "wikidata": "",
+                      "wikipedia": ""
+                    },
+                    "section_path": [
+                      "See"
+                    ],
+                    "source_wikitext": "{{see | image=Templom utca 38, 2018 Békásmegyer.jpg\n| name=Dwelling Houses | alt=Lakóházak | url= | email=\n| address=III, Templom utca | lat=47.60225 | long=19.04247 | directions={{station|Templom utca|243}}\n| phone= | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=2019-04-19\n| content=Templom utca 13: L-shaped Baroque groundfloor house built in circa 1750. Its window frames are decorated with grape pattern. Templom utca 38: Baroque groundfloor house built in circa 1780.\n}}"
+                  },
+                  "listing_index": 15,
+                  "page_id": 171893,
+                  "page_title": "Budapest/Aquincum",
+                  "raw_path": "raw/api/4dcecb93b2407d94-3701798d8facb26a34125bc0368db93321a65b1d76d1c7444afa44a5f6461277.json",
+                  "raw_sha256": "3701798d8facb26a34125bc0368db93321a65b1d76d1c7444afa44a5f6461277",
+                  "retrieved_at": "2026-11-28T23:02:50.188215+00:00",
+                  "revision_id": 5434258,
+                  "revision_timestamp": "2026-11-18T19:58:37Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434258",
+                  "section_path": [
+                    "See"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/Aquincum",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest/Aquincum\nSee\nListing: Dwelling Houses\n\nType: see\nAlt: Lakóházak\nAddress: III, Templom utca\nContent: Templom utca 13: L-shaped Baroque groundfloor house built in circa 1750. Its window frames are decorated with grape pattern. Templom utca 38: Baroque groundfloor house built in circa 1780.\nDirections: Templom utca 243",
+              "token_count": 88
+            },
+            {
+              "chunk_id": "ab4a55c25abb2495dc649274fc0e5124225c99945edcd0ecf6f1ebe32ead9286",
+              "kind": "listing",
+              "score": 0.5092583894729614,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5434276&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Óbuda — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/134301.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2F%C3%93buda&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "III, Lajos utca",
+                      "alt": "Lakóházak",
+                      "content": "Fényes Adolf utca 2: Former tanner house, classicist, built around 1830. Lajos utca 104: One-storey 18th century house with eclectic facade. Lajos utca 102: One-storey, Baroque house with romantic facade, built around 1860. Lajos utca 100: One-storey, classicist house with eclectic facade, built around 1800.",
+                      "directions": "Nagyszombat utca 9 / Tímár utca H5",
+                      "email": "",
+                      "hours": "",
+                      "lastedit": "2019-03-26",
+                      "lat": "47.53336",
+                      "long": "19.04092",
+                      "name": "Dwelling Houses",
+                      "phone": "",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "",
+                      "wikidata": "",
+                      "wikipedia": ""
+                    },
+                    "kind": "see",
+                    "price": null,
+                    "raw_fields": {
+                      "address": "III, Lajos utca",
+                      "alt": "Lakóházak",
+                      "content": "Fényes Adolf utca 2: Former tanner house, classicist, built around 1830. Lajos utca 104: One-storey 18th century house with eclectic facade. Lajos utca 102: One-storey, Baroque house with romantic facade, built around 1860. Lajos utca 100: One-storey, classicist house with eclectic facade, built around 1800.",
+                      "directions": "{{station|Nagyszombat utca|9}} / {{station|Tímár utca|H5}}",
+                      "email": "",
+                      "hours": "",
+                      "lastedit": "2019-03-26",
+                      "lat": "47.53336",
+                      "long": "19.04092",
+                      "name": "Dwelling Houses",
+                      "phone": "",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "",
+                      "wikidata": "",
+                      "wikipedia": ""
+                    },
+                    "section_path": [
+                      "See",
+                      "Historical buildings and statues"
+                    ],
+                    "source_wikitext": "{{see\n| name=Dwelling Houses | alt=Lakóházak | url= | email=\n| address=III, Lajos utca | lat=47.53336 | long=19.04092 | directions={{station|Nagyszombat utca|9}} / {{station|Tímár utca|H5}}\n| phone= | tollfree=\n| hours= | price=\n| wikipedia= | wikidata=\n| lastedit=2019-03-26\n| content=Fényes Adolf utca 2: Former tanner house, classicist, built around 1830. Lajos utca 104: One-storey 18th century house with eclectic facade. Lajos utca 102: One-storey, Baroque house with romantic facade, built around 1860. Lajos utca 100: One-storey, classicist house with eclectic facade, built around 1800.\n}}"
+                  },
+                  "listing_index": 10,
+                  "page_id": 134301,
+                  "page_title": "Budapest/Óbuda",
+                  "raw_path": "raw/api/ea087818dea40400-634f1bbc1d27834ec56aa9ea27ca7ba11b54d20d53d3e1b6fd943590937cd509.json",
+                  "raw_sha256": "634f1bbc1d27834ec56aa9ea27ca7ba11b54d20d53d3e1b6fd943590937cd509",
+                  "retrieved_at": "2026-11-28T23:05:13.514690+00:00",
+                  "revision_id": 5434276,
+                  "revision_timestamp": "2026-11-18T20:32:15Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5434276",
+                  "section_path": [
+                    "See",
+                    "Historical buildings and statues"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/%C3%93buda",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest/Óbuda\nSee > Historical buildings and statues\nListing: Dwelling Houses\n\nType: see\nAlt: Lakóházak\nAddress: III, Lajos utca\nContent: Fényes Adolf utca 2: Former tanner house, classicist, built around 1830. Lajos utca 104: One-storey 18th century house with eclectic facade. Lajos utca 102: One-storey, Baroque house with romantic facade, built around 1860. Lajos utca 100: One-storey, classicist house with eclectic facade, built around 1800.\nDirections: Nagyszombat utca 9 / Tímár utca H5",
+              "token_count": 129
+            }
+          ],
+          "constraints": [],
+          "destination": "Budapest",
+          "duration_seconds": 1.4908057940010622,
+          "errors": [],
+          "evidence": [
+            {
+              "chunk_id": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+              "kind": "listing",
+              "score": 0.7258725166320801,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396099&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Terézváros — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/178732.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FTer%C3%A9zv%C3%A1ros&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "VI. Andrássy út 60",
+                      "alt": "Terror Háza",
+                      "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                      "directions": ": Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                      "email": "muzeum@terrorhaza.hu",
+                      "hours": "Tue-Sun 10:00-18:00",
+                      "image": "Terrorhazacivertanlegi.jpg",
+                      "lastedit": "2025-11-06",
+                      "lat": "47.50677",
+                      "long": "19.06507",
+                      "name": "Museum of Terror's House or House of Terror",
+                      "phone": "+36 (1) 374 26 00",
+                      "price": "Adult Ft4000, Reduced 2000 HUF",
+                      "tollfree": "",
+                      "url": "https://www.terrorhaza.hu/en/visitor-information"
+                    },
+                    "kind": "see",
+                    "price": "Adult Ft4000, Reduced 2000 HUF",
+                    "raw_fields": {
+                      "address": "VI. Andrássy út 60",
+                      "alt": "Terror Háza",
+                      "content": "The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.",
+                      "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+                      "email": "muzeum@terrorhaza.hu",
+                      "hours": "Tue-Sun 10:00-18:00",
+                      "image": "Terrorhazacivertanlegi.jpg",
+                      "lastedit": "2025-11-06",
+                      "lat": "47.50677",
+                      "long": "19.06507",
+                      "name": "Museum of Terror's House or House of Terror",
+                      "phone": "+36 (1) 374 26 00",
+                      "price": "Adult Ft4000, Reduced 2000 HUF",
+                      "tollfree": "",
+                      "url": "https://www.terrorhaza.hu/en/visitor-information"
+                    },
+                    "section_path": [
+                      "See"
+                    ],
+                    "source_wikitext": "{{see\n| name=Museum of Terror's House or House of Terror | alt=Terror Háza | url=https://www.terrorhaza.hu/en/visitor-information | email=muzeum@terrorhaza.hu\n| address=VI. Andrássy út 60 | lat=47.50677 | long=19.06507 | directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon\n| phone=+36 (1) 374 26 00 | tollfree=\n| hours=Tue-Sun 10:00-18:00 | price=Adult Ft4000, Reduced 2000 HUF\n| image=Terrorhazacivertanlegi.jpg\n| lastedit=2025-11-06\n| content=The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\n}}"
+                  },
+                  "listing_index": 14,
+                  "page_id": 178732,
+                  "page_title": "Budapest/Terézváros",
+                  "raw_path": "raw/api/46d29b664c1ba90e-902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52.json",
+                  "raw_sha256": "902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52",
+                  "retrieved_at": "2026-11-28T23:03:14.568706+00:00",
+                  "revision_id": 5396099,
+                  "revision_timestamp": "2026-10-20T00:33:38Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+                  "section_path": [
+                    "See"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest/Terézváros\nSee\nListing: Museum of Terror's House or House of Terror\n\nType: see\nAlt: Terror Háza\nPrice: Adult Ft4000, Reduced 2000 HUF\nAddress: VI. Andrássy út 60\nHours: Tue-Sun 10:00-18:00\nContent: The building in the block of \"Andrássy út 60.\" was used both by Nazis and the communist-led Political Police/State Security Police as headquarters. In the basement a labyrinth of prisons was created. Many people were jailed and starved or beaten to death here. 2002, the \"house of fear\" was converted into a stylish but depressing museum about Nazi and communist terror which helps visitors to understand Hungary's 20th century. You can rent an audioguide at the front desk for 2000 HUF. This is recommended because otherwise each room only has a paper flyer in English or Hungarian.\nDirections: : Vörösmarty; Corner of Csengery Street, a few hundred metres from Oktogon",
+              "token_count": 211
+            },
+            {
+              "chunk_id": "245f6a5857713fc6aa3cb7cd311a4a146c662a9ef99b0e01f7bba136bfa6349d",
+              "kind": "listing",
+              "score": 0.5951439142227173,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5396099&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest/Terézváros — Wikivoyage contributors; see source history for authors.",
+                  "destination": "Budapest",
+                  "document_path": "processed/en/178732.json",
+                  "fragment_index": 0,
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest%2FTer%C3%A9zv%C3%A1ros&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "listing": {
+                    "fields": {
+                      "address": "Andrássy út",
+                      "alt": "Andrássy út",
+                      "content": "This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A UNESCO World Heritage Site. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy of Music, Zoltán Kodály Memorial House, College of Fine Arts, Ferenc Hopp East-Asian Art Museum, Heroes' Square: the entrance of the City Park, with the Millennium Monument, the Palace of Art (Budapest), the Museum of Fine Arts (Budapest), famous luxury fashion shops like Dolce & Gabbana, Louis Vuitton, Armani, and Gucci.",
+                      "directions": ": various stations",
+                      "email": "",
+                      "fax": "",
+                      "hours": "",
+                      "image": "Andrassy ut 01.jpg",
+                      "lat": "",
+                      "long": "",
+                      "name": "Andrássy Avenue",
+                      "phone": "",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "http://wow.iit.bme.hu/hungary/budapest/bptour/bpand03.htm"
+                    },
+                    "kind": "see",
+                    "price": null,
+                    "raw_fields": {
+                      "address": "Andrássy út",
+                      "alt": "Andrássy út",
+                      "content": "This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A [[UNESCO World Heritage Site]]. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy of Music, Zoltán Kodály Memorial House, College of Fine Arts, Ferenc Hopp East-Asian Art Museum, Heroes' Square: the entrance of the City Park, with the Millennium Monument, the Palace of Art (Budapest), the Museum of Fine Arts (Budapest), famous luxury fashion shops like Dolce & Gabbana, Louis Vuitton, Armani, and Gucci.",
+                      "directions": "[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: various stations",
+                      "email": "",
+                      "fax": "",
+                      "hours": "",
+                      "image": "Andrassy ut 01.jpg",
+                      "lat": "",
+                      "long": "",
+                      "name": "Andrássy Avenue",
+                      "phone": "",
+                      "price": "",
+                      "tollfree": "",
+                      "url": "http://wow.iit.bme.hu/hungary/budapest/bptour/bpand03.htm"
+                    },
+                    "section_path": [
+                      "See"
+                    ],
+                    "source_wikitext": "{{see| image=Andrassy ut 01.jpg| name=Andrássy Avenue| alt=Andrássy út| url=http://wow.iit.bme.hu/hungary/budapest/bptour/bpand03.htm| email=| address=Andrássy út| lat=| long=| directions=[[File:BKV metro 2014.svg|15px]] [[File:BKV m 1 jms.svg|15px]]: various stations| phone=| tollfree=| fax=| hours=| price=| content=This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A [[UNESCO World Heritage Site]]. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy of Music, Zoltán Kodály Memorial House, College of Fine Arts, Ferenc Hopp East-Asian Art Museum, Heroes' Square: the entrance of the City Park, with the Millennium Monument, the Palace of Art (Budapest), the Museum of Fine Arts (Budapest), famous luxury fashion shops like Dolce & Gabbana, Louis Vuitton, Armani, and Gucci.\n}}"
+                  },
+                  "listing_index": 8,
+                  "page_id": 178732,
+                  "page_title": "Budapest/Terézváros",
+                  "raw_path": "raw/api/46d29b664c1ba90e-902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52.json",
+                  "raw_sha256": "902880c5733a8fed8c20dc9f91a604bb1c19efad0332826601466e184e576b52",
+                  "retrieved_at": "2026-11-28T23:03:14.568706+00:00",
+                  "revision_id": 5396099,
+                  "revision_timestamp": "2026-10-20T00:33:38Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5396099",
+                  "section_path": [
+                    "See"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest/Ter%C3%A9zv%C3%A1ros",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest/Terézváros\nSee\nListing: Andrássy Avenue\n\nType: see\nAlt: Andrássy út\nAddress: Andrássy út\nContent: This is an iconic boulevard in Budapest, dating back to 1872. It links Erzsébet Square with the Városliget. Lined with spectacular Neo-renaissance mansions and townhouses featuring fine facades and interiors, it was recognised as a World Heritage Site in 2002. It is also one of Budapest's main shopping streets, with fine cafes, restaurants, theatres, and luxury boutiques. A UNESCO World Heritage Site. Notable spots here: Hungarian State Opera House, Drechsler House, The \"Pest Broadway\": a junction of Nagymező utca with four exquisite theatres at its four corners, Franz Liszt square: a square with the Academy of Music and a multitude of cafés, Oktogon: junction with Grand Boulevard, House of Terror (Terror Háza): commemorating the two main oppressing regimes in Hungary, Fascism and Communism, and their victims (website, ÁVH), Franz Liszt Memorial House and the old Academy",
+              "token_count": 224
+            },
+            {
+              "chunk_id": "bb69de841b0b51562c2ef69eebcac6bc05bc776239c96e2879949fab321f8f6d",
+              "kind": "prose",
+              "score": 0.5986117720603943,
+              "sources": [
+                {
+                  "api_request_url": "https://en.wikivoyage.org/w/api.php?action=query&format=json&formatversion=2&revids=5443464&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+                  "attribution": "Budapest — Wikivoyage contributors; see source history for authors.",
+                  "block_indices": [
+                    4
+                  ],
+                  "destination": "Budapest",
+                  "document_path": "processed/en/4964.json",
+                  "history_url": "https://en.wikivoyage.org/w/index.php?title=Budapest&action=history",
+                  "language": "en",
+                  "license": {
+                    "name": "Creative Commons Attribution-Share Alike 4.0",
+                    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                  },
+                  "license_raw_path": "raw/api/683b9c80a871b708-088eb6f5f2df77fd6e01c370b16dd9a6c7ca21b35992c980cac29aaea9301712.json",
+                  "page_id": 4964,
+                  "page_title": "Budapest",
+                  "raw_path": "raw/api/51a4618044370077-2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3.json",
+                  "raw_sha256": "2fb63c5becae589efbec40db1cd6cdc0326497611e591236dfd48b2345aed4b3",
+                  "retrieved_at": "2026-11-28T23:02:46.786267+00:00",
+                  "revision_id": 5443464,
+                  "revision_timestamp": "2026-11-28T21:58:36Z",
+                  "revision_url": "https://en.wikivoyage.org/w/index.php?oldid=5443464",
+                  "section_index": 39,
+                  "section_path": [
+                    "See"
+                  ],
+                  "source": "Wikivoyage",
+                  "source_url": "https://en.wikivoyage.org/wiki/Budapest",
+                  "transformations": "Wikitext headings and prose parsed locally; navigation/media/reference controls removed; whitespace normalized; source listing templates extracted. Prices retained as source text."
+                }
+              ],
+              "text": "Budapest | Budapest\nSee\n\nEastwards from the city centre (Belváros) the 'Andrássy út' boulevard in Terézváros stretches to the City Park ('Városliget'). It is listed on UNESCO World Heritage Site and has some important sights along it. First is the State Opera House, one of the most beautiful opera houses in the world. The main staircase was an important element of the building in the 19th century for ladies to show off their new gowns. Second is Oktogon (eight angled) square House of Terror, the former secret police headquarters that now is a museum which objectively documents the terror of the Nazi and Communist eras. Next are some eastern culture museums in the Hopp Museum of East Asian Art a great collection from China, Japan, India, Nepal, Tibet and Mongolia. Nearby is another similar collection, namely Ráth György Museum. Along the boulevard after Oktogon square, you will find many embassies in nice, over 100 year old villas.",
+              "token_count": 209
+            }
+          ],
+          "evidence_context_bytes": 7471,
+          "grades": [
+            {
+              "coverage_gap_not_missing_input": false,
+              "guard_rejected_ids": [],
+              "id_aliases": {
+                "c1": "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+                "c2": "245f6a5857713fc6aa3cb7cd311a4a146c662a9ef99b0e01f7bba136bfa6349d",
+                "c3": "bb69de841b0b51562c2ef69eebcac6bc05bc776239c96e2879949fab321f8f6d",
+                "c4": "07cdce297a4c7f405b7d37294ba00c3a7d3cb0c824f7c600910d308863e0ad4a",
+                "c5": "407d97cbe9744d65a5e0623161e887acc8d498e69e17d98710d0a27ceebe15b0",
+                "c6": "cfea5cb40e29963b176241abbeffd42d8ff2820e66aca9dc9247654f98e1f826",
+                "c7": "7daf8f43d26ccde78ac01b0334c44c43457e2b1c84028701e855e11444f7a048",
+                "c8": "ab4a55c25abb2495dc649274fc0e5124225c99945edcd0ecf6f1ebe32ead9286"
+              },
+              "model_grade": {
+                "needs_clarification": false,
+                "relevant_chunk_ids": [
+                  "c1",
+                  "c2",
+                  "c3"
+                ],
+                "retry_useful": false,
+                "sufficient": true,
+                "summary": "Evidence covers the House of Terror's history, exhibits, and location in Budapest.",
+                "unmet_constraints": []
+              },
+              "needs_clarification": false,
+              "relevant_chunk_ids": [
+                "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+                "245f6a5857713fc6aa3cb7cd311a4a146c662a9ef99b0e01f7bba136bfa6349d",
+                "bb69de841b0b51562c2ef69eebcac6bc05bc776239c96e2879949fab321f8f6d"
+              ],
+              "retry_useful": false,
+              "sufficient": true,
+              "summary": "Evidence covers the House of Terror's history, exhibits, and location in Budapest.",
+              "unmet_constraints": []
+            }
+          ],
+          "llm_calls": 1,
+          "original_question": "What can I see at the House of Terror in Budapest?",
+          "queries": [
+            "What can I see at the House of Terror in Budapest?"
+          ],
+          "retrieval_attempts": 1,
+          "retry_count": 0,
+          "status": "sufficient",
+          "summary": "3 evidence chunks support the original question under the recorded constraints.",
+          "trace": [
+            {
+              "chunk_ids": [],
+              "details": {},
+              "duration_seconds": 0.00015335100033553317,
+              "node": "prepare_query",
+              "order": 1,
+              "query": "What can I see at the House of Terror in Budapest?",
+              "retry_count": 0,
+              "route": "retrieve_evidence"
+            },
+            {
+              "chunk_ids": [
+                "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+                "245f6a5857713fc6aa3cb7cd311a4a146c662a9ef99b0e01f7bba136bfa6349d",
+                "bb69de841b0b51562c2ef69eebcac6bc05bc776239c96e2879949fab321f8f6d",
+                "07cdce297a4c7f405b7d37294ba00c3a7d3cb0c824f7c600910d308863e0ad4a",
+                "407d97cbe9744d65a5e0623161e887acc8d498e69e17d98710d0a27ceebe15b0",
+                "cfea5cb40e29963b176241abbeffd42d8ff2820e66aca9dc9247654f98e1f826",
+                "7daf8f43d26ccde78ac01b0334c44c43457e2b1c84028701e855e11444f7a048",
+                "ab4a55c25abb2495dc649274fc0e5124225c99945edcd0ecf6f1ebe32ead9286",
+                "e842a10a649ff75b6cb784e40237e775481f10f83c0a41c26ddbc655d37e470a",
+                "4abf6e231ffeaa422302462ce2e9541b3c8143465f25230f079144320d3b5012",
+                "ab10362128c7e870454262332ee49f439f2e9becd2d048b5423aaf0ba3d1b8ea",
+                "9cefb88730d2667fc833d92d7600fc4cc96064bc7622f5473e2e095fd47c1f1f"
+              ],
+              "details": {
+                "context_bytes": 7471,
+                "context_chunk_ids": [
+                  "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+                  "245f6a5857713fc6aa3cb7cd311a4a146c662a9ef99b0e01f7bba136bfa6349d",
+                  "bb69de841b0b51562c2ef69eebcac6bc05bc776239c96e2879949fab321f8f6d",
+                  "07cdce297a4c7f405b7d37294ba00c3a7d3cb0c824f7c600910d308863e0ad4a",
+                  "407d97cbe9744d65a5e0623161e887acc8d498e69e17d98710d0a27ceebe15b0",
+                  "cfea5cb40e29963b176241abbeffd42d8ff2820e66aca9dc9247654f98e1f826",
+                  "7daf8f43d26ccde78ac01b0334c44c43457e2b1c84028701e855e11444f7a048",
+                  "ab4a55c25abb2495dc649274fc0e5124225c99945edcd0ecf6f1ebe32ead9286"
+                ],
+                "early_termination": false,
+                "retrieval_timings": {
+                  "faiss_search_seconds": 0.00048397799946542364,
+                  "lexical_search_seconds": 0.0021967110005789436,
+                  "query_embedding_seconds": 0.009086831001695828
+                },
+                "unique_pool_chunks": 12
+              },
+              "duration_seconds": 0.01351055800114409,
+              "node": "retrieve_evidence",
+              "order": 2,
+              "query": "What can I see at the House of Terror in Budapest?",
+              "retry_count": 0,
+              "route": "grade_evidence"
+            },
+            {
+              "chunk_ids": [
+                "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+                "245f6a5857713fc6aa3cb7cd311a4a146c662a9ef99b0e01f7bba136bfa6349d",
+                "bb69de841b0b51562c2ef69eebcac6bc05bc776239c96e2879949fab321f8f6d"
+              ],
+              "details": {
+                "model_metrics": {
+                  "done_reason": "stop",
+                  "eval_count": 73,
+                  "eval_duration": 732833000,
+                  "load_duration": 763474,
+                  "model": "qwen3:8b",
+                  "prompt_eval_count": 2631,
+                  "prompt_eval_duration": 642665000,
+                  "total_duration": 1468910979
+                },
+                "prompt_version": "2.0.0",
+                "status": "sufficient"
+              },
+              "duration_seconds": 1.4748976829996536,
+              "node": "grade_evidence",
+              "order": 3,
+              "query": "What can I see at the House of Terror in Budapest?",
+              "retry_count": 0,
+              "route": "return_evidence"
+            },
+            {
+              "chunk_ids": [
+                "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+                "245f6a5857713fc6aa3cb7cd311a4a146c662a9ef99b0e01f7bba136bfa6349d",
+                "bb69de841b0b51562c2ef69eebcac6bc05bc776239c96e2879949fab321f8f6d"
+              ],
+              "details": {
+                "status": "sufficient"
+              },
+              "duration_seconds": 0.00014236499919206835,
+              "node": "return_evidence",
+              "order": 4,
+              "query": "What can I see at the House of Terror in Budapest?",
+              "retry_count": 0,
+              "route": "end"
+            }
+          ]
+        },
+        "replan_count": 0,
+        "success": true,
+        "task": {
+          "cost_ids": [],
+          "depends_on": [],
+          "id": "research_1",
+          "query": "What can I see at the House of Terror in Budapest?",
+          "tool": "travel_knowledge"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 1.022212567000679,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "plan_subtasks"
+      },
+      {
+        "details": {
+          "task_ids": [
+            "research_1"
+          ]
+        },
+        "duration_seconds": 4.129700027988292e-05,
+        "node": "plan_subtasks",
+        "order": 2,
+        "replan_count": 0,
+        "route": "execute_tools"
+      },
+      {
+        "details": {
+          "cached": false,
+          "deferred_task_ids": [],
+          "early_termination": false,
+          "success": true,
+          "task_id": "research_1",
+          "tool": "travel_knowledge"
+        },
+        "duration_seconds": 1.4909122659992136,
+        "node": "execute_tools",
+        "order": 3,
+        "replan_count": 0,
+        "route": "validate_results"
+      },
+      {
+        "details": {
+          "budget_status": "not_requested",
+          "decision": "respond",
+          "evidence_ids": [
+            "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+            "245f6a5857713fc6aa3cb7cd311a4a146c662a9ef99b0e01f7bba136bfa6349d",
+            "bb69de841b0b51562c2ef69eebcac6bc05bc776239c96e2879949fab321f8f6d"
+          ],
+          "issues": [],
+          "replan_count": 0,
+          "retry_exhausted": false,
+          "termination_reason": null
+        },
+        "duration_seconds": 1.3374999980442226e-05,
+        "node": "validate_results",
+        "order": 4,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": [
+            "245f6a5857713fc6aa3cb7cd311a4a146c662a9ef99b0e01f7bba136bfa6349d"
+          ]
+        },
+        "duration_seconds": 4.128343031999975,
+        "node": "generate_response",
+        "order": 5,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": [
+      {
+        "budget_status": "not_requested",
+        "decision": "respond",
+        "evidence_ids": [
+          "6b12d297f18248fd5aff795399b063d7b0af12757d697bd38e584e8bbd9eaed6",
+          "245f6a5857713fc6aa3cb7cd311a4a146c662a9ef99b0e01f7bba136bfa6349d",
+          "bb69de841b0b51562c2ef69eebcac6bc05bc776239c96e2879949fab321f8f6d"
+        ],
+        "issues": [],
+        "replan_count": 0,
+        "retry_exhausted": false,
+        "termination_reason": null
+      }
+    ]
+  }
+}

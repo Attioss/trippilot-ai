@@ -2,8 +2,8 @@
 
 This specification describes the current prototype. The [README](README.md) is the
 reviewer entry point; [requirements traceability](docs/REQUIREMENTS_TRACEABILITY.md)
-uses the owner's verified assessment summary. The private PDF was not inspected
-or included. Detailed earlier contracts remain in the [history archive](docs/history/PHASE_CONTRACTS.md).
+maps the assessment requirements to implementation and evidence. Detailed earlier
+contracts remain in the [history archive](docs/history/PHASE_CONTRACTS.md).
 
 ## Scope and runtime
 
@@ -13,9 +13,11 @@ or paid API is required. Development infrastructure is preserved. Production use
 separate CPU-compatible Compose resources and an optional NVIDIA override.
 
 Only English Budapest is indexed. There is no booking, current availability source,
-route solver, implicit currency conversion or conversational follow-up memory.
-Requests are independent. These limits and historical-source uncertainty are shown
-in the UI. No additional model/service/dependency is required by final cleanup.
+route solver or implicit currency conversion. Completed requests are independent.
+A pending clarification retains only its original request, question and structured
+context in the current session, with up to three replies of 600 characters each.
+Cancel the pending request or start a new conversation before an unrelated request.
+No completed-turn memory or additional model/service/dependency is introduced.
 
 ## Ingestion and source contract
 
@@ -85,17 +87,22 @@ Analysis chooses one typed intent (`information`, `itinerary`, `budget`,
 prices remain arithmetic inputs. A clear informational question needs no invented
 trip dates or traveler count. Essential missing inputs trigger clarification.
 
-The planner selects either or both typed tools according to the actual request:
+Python constructs the plan from validated local intent and interests, selecting
+either or both typed tools according to the actual request:
 
 - `travel_knowledge`: wraps the compiled RAG subgraph; accepts original question,
   query, destination and constraints; returns status, evidence/candidates, complete
   attribution, ranking signals and nested events.
 - `calculate_budget`: independent Decimal arithmetic; accepts item prices, explicit
-  per-person/group and per-day/one-time units, quantities, sources, travelers/days,
+  per-person/group and per-day/per-night/one-time units, quantities, sources, travelers/days,
   currency/ceiling and optional explicitly supplied exchange rates. Returns itemized
-  min/max, known subtotal, unknowns/errors, coverage, assumptions and validation.
+  min/max, known subtotal, remaining ceiling after known costs, unknowns/errors,
+  coverage, assumptions and validation. Each nightly item has an explicit night count;
+  sightseeing days never substitute for accommodation nights. Unambiguous English
+  thousands grouping is accepted; ambiguous monetary formatting remains rejected.
 
-At most two distinct knowledge topics gather varied places; a required budget task
+At most three distinct knowledge topics gather sights, dining and transport within
+the four-task allowance; a required budget task
 follows them. Pending tasks execute conditionally. Failed evidence work does not
 suppress independent arithmetic or hide previous useful outputs. Identical retrieval
 inputs can reuse prior request-local results without double-counting old model calls.
@@ -108,9 +115,12 @@ items within a ceiling do not establish an entire-trip affordability guarantee.
 
 The model drafts natural claims and source aliases; Python resolves IDs and attaches
 complete exact source chunks. Information answers have at most three claims,
-itineraries six. Numeric facts must occur in their reference; textual day labels
-must match assigned day/duration. A separate structured verifier checks factual
-support and relevance independently. Rejected claims are omitted. If verification
+itineraries twelve. Numeric facts must occur in their reference. Python deduplicates
+passages before assigning sightseeing days; dining and transport do not fill a day.
+A separate structured verifier checks support and relevance against each claim's
+own reference. Rejected claims are omitted. Remaining accepted exact extracts can
+fill uncovered requested topics; coverage presence does not establish correctness.
+If verification
 is unavailable, only labelled exact extracts remain and status is partial.
 
 This is a safeguard, **not a proof of entailment**: citation alignment and unsupported
@@ -118,12 +128,13 @@ synthesis failures remain documented. Current historical access/price disclaimer
 must remain. The response does not guarantee full constraint compliance or feasibility.
 
 The shared request-local default allowance is 16 model attempts, four tasks, one
-main replan and one nested retry. Main malformed decisions get one bounded repair;
+budget replan and one nested retry per RAG invocation. Main malformed decisions get one bounded repair;
 all attempts are counted. No-progress and unavailable-service failures are not blindly
 repaired. These controls bound attempts, not deadlines or total tokens.
 
-Main and nested decisions use non-thinking Qwen by default; final claim verification
-alone uses reasoning with a 3,072 output-token cap after a targeted relevance probe.
+Main and nested decisions and final claim verification use non-thinking Qwen.
+A paired component probe found no verdict improvement from thinking verification;
+its limited scope and remaining false acceptance are documented in the usability review.
 Main output cap is 1,800; context is 16,384. Model/endpoint/temperature/context/output/
 timeout are validated/configurable, restricted to local inference. No hidden reasoning
 is logged or displayed. External LangChain/LangSmith/Hugging Face/Streamlit telemetry
@@ -134,6 +145,11 @@ is disabled. Sources cannot introduce arbitrary tools or executable code.
 The root Streamlit entry uses the real backend. Cache only shared service/model/index
 resources, protected by an instance lock. Chat/request/results belong to session state.
 Consume each pending submission once so unrelated rerenders cannot repeat execution.
+Clarification replies preserve the original constraints and costs and add bounded,
+scoped context. Contradictory price bases require an explicit correction; changed
+amounts/currencies require a new request. Missing or ambiguous prices stay unknown.
+Successful completion and cancellation clear pending clarification state. Sessions
+never share pending requests; completed transcripts are not inference context.
 Render dynamic text/JSON literally; validate HTTP(S) source links and reject credentials.
 
 Each response exposes sources/revisions/license, suggested days, known/unknown budget,
@@ -146,9 +162,10 @@ current-schema model/verifier outputs. A shared test guard forbids external netw
 Live evaluation preserves original 15 questions/criteria, a separate eight-case holdout
 and fixed sequential 50-request workload. Functional verdicts are provisional source
 reviews, distinct from workflow statuses and independent human accuracy. Historical
-and failed results are immutable; final test/documentation cleanup preserves runtime
-source/config hashes and reuses the applicable benchmark.
+and failed results are immutable. The usability revision is separately evaluated;
+the focused [nightly pricing and continuation report](docs/NIGHTLY_CONTINUATION.md)
+records new production validation and measurements for the subsequent runtime.
 
 See [quality and performance results](data/QUALITY_IMPROVEMENT_REPORT.md),
 [final delivery validation](docs/FINAL_DELIVERY.md), [cleanup](docs/CLEANUP_REPORT.md)
-and [production instructions](docs/DEPLOYMENT.md). No stage, commit or push is authorized.
+and [production instructions](docs/DEPLOYMENT.md).

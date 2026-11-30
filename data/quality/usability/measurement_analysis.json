@@ -1,0 +1,906 @@
+{
+  "benchmark_automatic_checks_pass": 50,
+  "benchmark_model_phases_seconds": {
+    "eval_duration": 252.70322199,
+    "load_duration": 0.137471761,
+    "prompt_eval_duration": 11.606558999,
+    "total_duration": 290.749359455
+  },
+  "changes_percent": {
+    "analyzer_reliability_complete": {
+      "calls_percent": -29.326923076923073,
+      "input_tokens_percent": -16.582586890668626,
+      "max": -35.415754714521405,
+      "mean": -45.69404089985887,
+      "median": -48.14127577168056,
+      "output_tokens_percent": -41.84752493535279,
+      "p95": -31.28853502241945,
+      "throughput_percent": 84.11461243110432
+    },
+    "baseline": {
+      "calls_percent": -12.5,
+      "input_tokens_percent": 40.3384894633436,
+      "max": -55.80516250876148,
+      "mean": -8.897181900190333,
+      "median": 46.53188422182299,
+      "output_tokens_percent": -14.455048738239984,
+      "p95": -43.207124769555946,
+      "throughput_percent": 9.750145245330511
+    },
+    "optimized_final": {
+      "calls_percent": -34.375,
+      "input_tokens_percent": 0.1801186077472261,
+      "max": -1.4020438708409744,
+      "mean": -27.001672419480794,
+      "median": -18.180406456737508,
+      "output_tokens_percent": -25.745872641509436,
+      "p95": 1.9707437569195685,
+      "throughput_percent": 36.973229235893236
+    },
+    "quality_final": {
+      "calls_percent": -29.326923076923073,
+      "input_tokens_percent": -13.492046415123337,
+      "max": -47.36013711412578,
+      "mean": -50.76516202046274,
+      "median": -53.53752379340786,
+      "output_tokens_percent": -45.935561422714486,
+      "p95": -45.88562698785951,
+      "throughput_percent": 103.07851355818651
+    }
+  },
+  "functional_automatic_checks_pass": 15,
+  "functional_model_phases_seconds": {
+    "eval_duration": 73.179082,
+    "load_duration": 0.036371303,
+    "prompt_eval_duration": 12.794656,
+    "total_duration": 93.428401311
+  },
+  "historical_benchmarks": {
+    "analyzer_reliability_complete": {
+      "calls_with_token_metrics": 208,
+      "completion_rate": 0.28,
+      "elapsed_seconds": 538.2167969279999,
+      "error_rate": 0.0,
+      "input_tokens": 337378,
+      "latency_seconds": {
+        "count": 50,
+        "max": 28.684905229000833,
+        "mean": 10.762257175759968,
+        "median": 10.96485414000017,
+        "p95": 26.718585580999388,
+        "total": 538.1128587879984
+      },
+      "llm_calls": {
+        "count": 50,
+        "max": 7.0,
+        "mean": 4.16,
+        "median": 5.0,
+        "p95": 7.0,
+        "total": 208.0
+      },
+      "main_nodes_seconds": {
+        "analyze_request": {
+          "count": 50,
+          "max": 3.3624610059996485,
+          "mean": 1.4235494096399817,
+          "median": 1.1649415224997028,
+          "p95": 3.0335084090002056,
+          "total": 71.17747048199908
+        },
+        "execute_tools": {
+          "count": 68,
+          "max": 4.157434241999908,
+          "mean": 1.1784749805441446,
+          "median": 1.5937632314999064,
+          "p95": 2.1815606449999905,
+          "total": 80.13629867700183
+        },
+        "generate_response": {
+          "count": 50,
+          "max": 20.580271071000425,
+          "mean": 6.529662536760025,
+          "median": 6.740997974000038,
+          "p95": 17.232576848999997,
+          "total": 326.4831268380012
+        },
+        "plan_subtasks": {
+          "count": 48,
+          "max": 3.467601253000794,
+          "mean": 1.2536480319167254,
+          "median": 0.9362535885002217,
+          "p95": 3.2987415540001166,
+          "total": 60.17510553200282
+        },
+        "validate_results": {
+          "count": 48,
+          "max": 1.758399957907386e-05,
+          "mean": 1.1462145778295962e-05,
+          "median": 1.1259499842708465e-05,
+          "p95": 1.679299930401612e-05,
+          "total": 0.0005501829973582062
+        }
+      },
+      "main_replans": 4,
+      "output_tokens": 43312,
+      "partial_rate": 0.6,
+      "rag_nodes_seconds": {
+        "grade_evidence": {
+          "count": 47,
+          "max": 2.170750682000289,
+          "mean": 1.664323506872395,
+          "median": 1.6846013680005854,
+          "p95": 2.030891958000211,
+          "total": 78.22320482300256
+        },
+        "prepare_query": {
+          "count": 44,
+          "max": 0.0009628040006646188,
+          "mean": 0.00023183284088190703,
+          "median": 0.00019329699989611981,
+          "p95": 0.00036568900031852536,
+          "total": 0.01020064499880391
+        },
+        "retrieve_evidence": {
+          "count": 47,
+          "max": 0.016107643999930588,
+          "mean": 0.009969061510693133,
+          "median": 0.009893958999782626,
+          "p95": 0.013462438000715338,
+          "total": 0.46854589100257726
+        },
+        "return_evidence": {
+          "count": 44,
+          "max": 0.0007071939999150345,
+          "mean": 0.00022987361361711837,
+          "median": 0.0002263225001115643,
+          "p95": 0.0004648179992727819,
+          "total": 0.010114438999153208
+        },
+        "rewrite_query": {
+          "count": 3,
+          "max": 0.46738595299939334,
+          "mean": 0.4393282799998512,
+          "median": 0.427927448000446,
+          "p95": 0.46738595299939334,
+          "total": 1.3179848399995535
+        }
+      },
+      "requests": 50,
+      "retrieval_retries": 3,
+      "status_counts": {
+        "completed": 14,
+        "needs_clarification": 3,
+        "partial": 30,
+        "unsupported_destination": 3
+      },
+      "throughput_requests_per_second": 0.09289936747679907,
+      "tools_seconds": {
+        "calculate_budget": {
+          "count": 18,
+          "max": 0.00028924700018251315,
+          "mean": 0.00017343244437344966,
+          "median": 0.0001648344996283413,
+          "p95": 0.00028924700018251315,
+          "total": 0.003121783998722094
+        },
+        "travel_knowledge": {
+          "count": 44,
+          "max": 4.1574238149996745,
+          "mean": 1.8211145590909465,
+          "median": 1.7225462665001032,
+          "p95": 3.8348243469999943,
+          "total": 80.12904060000164
+        },
+        "travel_knowledge_cached": {
+          "count": 6,
+          "max": 0.0006634190003751428,
+          "mean": 0.0006039898333559298,
+          "median": 0.0006005894997542782,
+          "p95": 0.0006634190003751428,
+          "total": 0.0036239390001355787
+        }
+      }
+    },
+    "baseline": {
+      "calls_with_token_metrics": 168,
+      "completion_rate": 0.34,
+      "elapsed_seconds": 320.8293511110005,
+      "error_rate": 0.12,
+      "input_tokens": 200538,
+      "latency_seconds": {
+        "count": 50,
+        "max": 41.9187638300009,
+        "mean": 6.415330614380219,
+        "median": 3.8805434740006604,
+        "p95": 32.32576533500105,
+        "total": 320.7665307190109
+      },
+      "llm_calls": {
+        "count": 50,
+        "max": 19.0,
+        "mean": 3.36,
+        "median": 3.0,
+        "p95": 13.0,
+        "total": 168.0
+      },
+      "main_nodes_seconds": {
+        "analyze_request": {
+          "count": 50,
+          "max": 2.503302065999378,
+          "mean": 1.2024218434396972,
+          "median": 1.0191824800003815,
+          "p95": 2.482486016000621,
+          "total": 60.121092171984856
+        },
+        "execute_tools": {
+          "count": 60,
+          "max": 9.326165979000507,
+          "mean": 2.4422637961001783,
+          "median": 1.8369453710001835,
+          "p95": 7.624450417999469,
+          "total": 146.5358277660107
+        },
+        "generate_response": {
+          "count": 50,
+          "max": 5.7724196599992865,
+          "mean": 1.3108649290600078,
+          "median": 7.811999239493161e-06,
+          "p95": 5.074615999999878,
+          "total": 65.54324645300039
+        },
+        "plan_subtasks": {
+          "count": 45,
+          "max": 2.805252414998904,
+          "mean": 1.0766895727110548,
+          "median": 0.8306636710003659,
+          "p95": 2.7843287289997534,
+          "total": 48.451030771997466
+        },
+        "validate_results": {
+          "count": 45,
+          "max": 2.4171000404749066e-05,
+          "mean": 8.713311237645233e-06,
+          "median": 8.209999577957205e-06,
+          "p95": 1.3619999663205817e-05,
+          "total": 0.00039209900569403544
+        }
+      },
+      "main_replans": 7,
+      "output_tokens": 29443,
+      "partial_rate": 0.16,
+      "rag_nodes_seconds": {
+        "grade_evidence": {
+          "count": 52,
+          "max": 9.31525694999982,
+          "mean": 2.7457857607501657,
+          "median": 2.880468059001032,
+          "p95": 4.119024686000557,
+          "total": 142.7808595590086
+        },
+        "prepare_query": {
+          "count": 42,
+          "max": 0.00040528499994252343,
+          "mean": 0.0002059362856189615,
+          "median": 0.00018656450083653908,
+          "p95": 0.00029032900056336075,
+          "total": 0.008649323995996383
+        },
+        "retrieve_evidence": {
+          "count": 52,
+          "max": 0.017804125000111526,
+          "mean": 0.008144237596227937,
+          "median": 0.00716386650037748,
+          "p95": 0.015044231000501895,
+          "total": 0.42350035500385275
+        },
+        "return_evidence": {
+          "count": 42,
+          "max": 5.505000444827601e-06,
+          "mean": 3.4995712537368362e-06,
+          "median": 3.307500264781993e-06,
+          "p95": 4.86899989482481e-06,
+          "total": 0.00014698199265694711
+        },
+        "rewrite_query": {
+          "count": 10,
+          "max": 0.395571282999299,
+          "mean": 0.3228734117001295,
+          "median": 0.3128131210005449,
+          "p95": 0.395571282999299,
+          "total": 3.228734117001295
+        }
+      },
+      "requests": 50,
+      "retrieval_retries": 10,
+      "status_counts": {
+        "completed": 17,
+        "model_error": 6,
+        "needs_clarification": 16,
+        "partial": 8,
+        "unsupported_destination": 3
+      },
+      "throughput_requests_per_second": 0.1558460902247719,
+      "tools_seconds": {
+        "calculate_budget": {
+          "count": 18,
+          "max": 0.0002640809998410987,
+          "mean": 0.00014408388880029734,
+          "median": 0.00012017350036330754,
+          "p95": 0.0002640809998410987,
+          "total": 0.0025935099984053522
+        },
+        "travel_knowledge": {
+          "count": 42,
+          "max": 9.32616289500038,
+          "mean": 3.488881342166765,
+          "median": 3.0054055354985394,
+          "p95": 7.697437515000274,
+          "total": 146.53301637100412
+        }
+      }
+    },
+    "optimized_final": {
+      "calls_with_token_metrics": 224,
+      "completion_rate": 0.32,
+      "elapsed_seconds": 400.4097867669989,
+      "error_rate": 0.06,
+      "input_tokens": 280926,
+      "latency_seconds": {
+        "count": 50,
+        "max": 18.78936468899701,
+        "mean": 8.006412165639704,
+        "median": 6.949720995000462,
+        "p95": 18.003920436000044,
+        "total": 400.3206082819852
+      },
+      "llm_calls": {
+        "count": 50,
+        "max": 8.0,
+        "mean": 4.48,
+        "median": 4.0,
+        "p95": 8.0,
+        "total": 224.0
+      },
+      "main_nodes_seconds": {
+        "analyze_request": {
+          "count": 50,
+          "max": 2.9778549520015076,
+          "mean": 1.3561548483002843,
+          "median": 1.1546493410005496,
+          "p95": 2.7158218379991013,
+          "total": 67.80774241501422
+        },
+        "execute_tools": {
+          "count": 96,
+          "max": 2.8316798259984353,
+          "mean": 0.8245636065834105,
+          "median": 0.7370141330011393,
+          "p95": 2.5809969389993057,
+          "total": 79.15810623200741
+        },
+        "generate_response": {
+          "count": 50,
+          "max": 8.302495500000077,
+          "mean": 3.109359342599928,
+          "median": 3.293551172999287,
+          "p95": 8.208240273001138,
+          "total": 155.4679671299964
+        },
+        "plan_subtasks": {
+          "count": 65,
+          "max": 3.5624805679981364,
+          "mean": 1.5035492098154815,
+          "median": 0.9737560760004271,
+          "p95": 3.216294245001336,
+          "total": 97.73069863800629
+        },
+        "validate_results": {
+          "count": 59,
+          "max": 2.4013999791350216e-05,
+          "mean": 1.160757602843598e-05,
+          "median": 1.1269999959040433e-05,
+          "p95": 1.7760998161975294e-05,
+          "total": 0.0006848469856777228
+        }
+      },
+      "main_replans": 21,
+      "output_tokens": 33920,
+      "partial_rate": 0.5,
+      "rag_nodes_seconds": {
+        "grade_evidence": {
+          "count": 94,
+          "max": 1.325398568998935,
+          "mean": 0.7798990114149111,
+          "median": 1.0242125550012133,
+          "p95": 1.2822142449986131,
+          "total": 73.31050707300165
+        },
+        "prepare_query": {
+          "count": 77,
+          "max": 0.0003492880023259204,
+          "mean": 0.0001981813117484532,
+          "median": 0.00018672700025490485,
+          "p95": 0.0002810569967550691,
+          "total": 0.015259961004630895
+        },
+        "retrieve_evidence": {
+          "count": 94,
+          "max": 0.012315323001530487,
+          "mean": 0.007697952553265148,
+          "median": 0.0073890265011868905,
+          "p95": 0.010658338000212098,
+          "total": 0.723607540006924
+        },
+        "return_evidence": {
+          "count": 77,
+          "max": 0.000248530999670038,
+          "mean": 6.276997392687209e-05,
+          "median": 3.100300091318786e-05,
+          "p95": 0.00015829399853828363,
+          "total": 0.004833287992369151
+        },
+        "rewrite_query": {
+          "count": 30,
+          "max": 0.3596004169994558,
+          "mean": 0.1643778881663214,
+          "median": 0.24424109450046672,
+          "p95": 0.3576635060016997,
+          "total": 4.931336644989642
+        }
+      },
+      "requests": 50,
+      "retrieval_retries": 17,
+      "status_counts": {
+        "completed": 16,
+        "model_error": 3,
+        "needs_clarification": 3,
+        "partial": 25,
+        "unsupported_destination": 3
+      },
+      "throughput_requests_per_second": 0.12487207269260713,
+      "tools_seconds": {
+        "calculate_budget": {
+          "count": 16,
+          "max": 0.0003283440019004047,
+          "mean": 0.000191990562598221,
+          "median": 0.00018795100004354026,
+          "p95": 0.0003283440019004047,
+          "total": 0.003071849001571536
+        },
+        "travel_knowledge": {
+          "count": 77,
+          "max": 2.8316732370003592,
+          "mean": 1.0279536566102416,
+          "median": 1.0691829419993155,
+          "p95": 2.595517532998201,
+          "total": 79.15243155898861
+        },
+        "travel_knowledge_cached": {
+          "count": 3,
+          "max": 0.000610916998994071,
+          "mean": 0.0005961039993659748,
+          "median": 0.0006035669975972269,
+          "p95": 0.000610916998994071,
+          "total": 0.0017883119980979245
+        }
+      }
+    },
+    "quality_final": {
+      "calls_with_token_metrics": 208,
+      "completion_rate": 0.28,
+      "elapsed_seconds": 593.6534077819961,
+      "error_rate": 0.0,
+      "input_tokens": 325325,
+      "latency_seconds": {
+        "count": 50,
+        "max": 35.19372683999973,
+        "mean": 11.870754977500473,
+        "median": 12.238334963501984,
+        "p95": 33.92579559200385,
+        "total": 593.5377488750237
+      },
+      "llm_calls": {
+        "count": 50,
+        "max": 7.0,
+        "mean": 4.16,
+        "median": 5.0,
+        "p95": 7.0,
+        "total": 208.0
+      },
+      "main_nodes_seconds": {
+        "analyze_request": {
+          "count": 50,
+          "max": 3.09055508000165,
+          "mean": 1.4207016614390886,
+          "median": 1.1792796814988833,
+          "p95": 3.0164680820016656,
+          "total": 71.03508307195443
+        },
+        "execute_tools": {
+          "count": 68,
+          "max": 4.424272932003078,
+          "mean": 1.2528078097354463,
+          "median": 1.6758970600021712,
+          "p95": 2.2540210649967776,
+          "total": 85.19093106201035
+        },
+        "generate_response": {
+          "count": 50,
+          "max": 24.5817670700053,
+          "mean": 7.471220670939947,
+          "median": 7.168475332502567,
+          "p95": 23.64025262799987,
+          "total": 373.56103354699735
+        },
+        "plan_subtasks": {
+          "count": 48,
+          "max": 4.243549473998428,
+          "mean": 1.3250348193337231,
+          "median": 0.9615944405049959,
+          "p95": 4.061209392006276,
+          "total": 63.60167132801871
+        },
+        "validate_results": {
+          "count": 48,
+          "max": 2.0302002667449415e-05,
+          "mean": 1.1737437489500735e-05,
+          "median": 1.152700133388862e-05,
+          "p95": 1.676700048847124e-05,
+          "total": 0.0005633969994960353
+        }
+      },
+      "main_replans": 4,
+      "output_tokens": 46587,
+      "partial_rate": 0.6,
+      "rag_nodes_seconds": {
+        "grade_evidence": {
+          "count": 47,
+          "max": 2.2417895420003333,
+          "mean": 1.769179782212806,
+          "median": 1.784748195001157,
+          "p95": 2.0956327890016837,
+          "total": 83.15144976400188
+        },
+        "prepare_query": {
+          "count": 44,
+          "max": 0.0011270949980826117,
+          "mean": 0.00023937145388944455,
+          "median": 0.00019854899801430292,
+          "p95": 0.0003719810047186911,
+          "total": 0.01053234397113556
+        },
+        "retrieve_evidence": {
+          "count": 47,
+          "max": 0.01511176599888131,
+          "mean": 0.010474544872270966,
+          "median": 0.010405977998743765,
+          "p95": 0.012910345001728274,
+          "total": 0.4923036089967354
+        },
+        "return_evidence": {
+          "count": 44,
+          "max": 0.0006262419992708601,
+          "mean": 0.00022496402280839075,
+          "median": 0.00022370749866240658,
+          "p95": 0.00047480600187554955,
+          "total": 0.009898417003569193
+        },
+        "rewrite_query": {
+          "count": 3,
+          "max": 0.48432211900217226,
+          "mean": 0.4714787653356325,
+          "median": 0.4767904010004713,
+          "p95": 0.48432211900217226,
+          "total": 1.4144362960068975
+        }
+      },
+      "requests": 50,
+      "retrieval_retries": 3,
+      "status_counts": {
+        "completed": 14,
+        "needs_clarification": 3,
+        "partial": 30,
+        "unsupported_destination": 3
+      },
+      "throughput_requests_per_second": 0.08422422805052138,
+      "tools_seconds": {
+        "calculate_budget": {
+          "count": 18,
+          "max": 0.00024325800040969625,
+          "mean": 0.0001692652775899559,
+          "median": 0.00017117150127887726,
+          "p95": 0.00024325800040969625,
+          "total": 0.003046774996619206
+        },
+        "travel_knowledge": {
+          "count": 44,
+          "max": 4.424261123996985,
+          "mean": 1.9359929054090488,
+          "median": 1.8029724695006735,
+          "p95": 4.231857016995491,
+          "total": 85.18368783799815
+        },
+        "travel_knowledge_cached": {
+          "count": 6,
+          "max": 0.0006679840007564053,
+          "mean": 0.0006122708352146825,
+          "median": 0.000622824503807351,
+          "p95": 0.0006679840007564053,
+          "total": 0.0036736250112880953
+        }
+      }
+    }
+  },
+  "resource_summary": {
+    "app_cgroup_memory_max_mib": 1404.1484375,
+    "app_cgroup_memory_min_mib": 1064.32421875,
+    "model_vram_bytes": [
+      7411114966
+    ],
+    "process_peak_rss_mib": 725.86328125,
+    "sample_scope": "Two-second observations across warmup, 15 functional cases and 50 benchmark requests; app cgroup and evaluating process, not whole-host or Ollama CPU/RAM peaks.",
+    "samples": 196
+  },
+  "summary": {
+    "benchmark": {
+      "calls_with_token_metrics": 147,
+      "completion_rate": 0.22,
+      "elapsed_seconds": 292.3270401089976,
+      "error_rate": 0.0,
+      "input_tokens": 281432,
+      "latency_seconds": {
+        "count": 50,
+        "max": 18.52592955300497,
+        "mean": 5.844546980120213,
+        "median": 5.686233470500156,
+        "p95": 18.358731573993282,
+        "total": 292.2273490060106
+      },
+      "llm_calls": {
+        "count": 50,
+        "max": 5.0,
+        "mean": 2.94,
+        "median": 4.0,
+        "p95": 5.0,
+        "total": 147.0
+      },
+      "main_nodes_seconds": {
+        "analyze_request": {
+          "count": 50,
+          "max": 3.0892530599958263,
+          "mean": 1.3298028645398154,
+          "median": 1.133540777500457,
+          "p95": 2.8148673350005993,
+          "total": 66.49014322699077
+        },
+        "execute_tools": {
+          "count": 59,
+          "max": 1.5450560600002063,
+          "mean": 0.8131880024577525,
+          "median": 1.0517896859964821,
+          "p95": 1.3478181890022825,
+          "total": 47.978092145007395
+        },
+        "generate_response": {
+          "count": 50,
+          "max": 13.62975834900135,
+          "mean": 3.5526295594598922,
+          "median": 3.489366867001081,
+          "p95": 13.517723393000779,
+          "total": 177.63147797299462
+        },
+        "plan_subtasks": {
+          "count": 48,
+          "max": 8.453700138488784e-05,
+          "mean": 4.48338764726941e-05,
+          "median": 4.318850187701173e-05,
+          "p95": 8.369200077140704e-05,
+          "total": 0.002152026070689317
+        },
+        "validate_results": {
+          "count": 48,
+          "max": 0.00010459600161993876,
+          "mean": 1.2516082733782241e-05,
+          "median": 1.0094998287968338e-05,
+          "p95": 1.4933997590560466e-05,
+          "total": 0.0006007719712215476
+        }
+      },
+      "main_replans": 4,
+      "output_tokens": 25187,
+      "partial_rate": 0.66,
+      "rag_nodes_seconds": {
+        "grade_evidence": {
+          "count": 41,
+          "max": 1.5328436810013955,
+          "mean": 1.159046862634302,
+          "median": 1.194142088002991,
+          "p95": 1.3371359259981546,
+          "total": 47.520921368006384
+        },
+        "prepare_query": {
+          "count": 41,
+          "max": 0.0004415520015754737,
+          "mean": 0.0002147858043516441,
+          "median": 0.00020947500161128119,
+          "p95": 0.000316754994855728,
+          "total": 0.008806217978417408
+        },
+        "retrieve_evidence": {
+          "count": 41,
+          "max": 0.011675507994368672,
+          "mean": 0.008685085023277746,
+          "median": 0.008505881996825337,
+          "p95": 0.011175589999766089,
+          "total": 0.3560884859543876
+        },
+        "return_evidence": {
+          "count": 41,
+          "max": 0.0005228450027061626,
+          "mean": 0.00021147807327485303,
+          "median": 0.0001353230036329478,
+          "p95": 0.0004652030038414523,
+          "total": 0.008670601004268974
+        }
+      },
+      "requests": 50,
+      "retrieval_retries": 0,
+      "status_counts": {
+        "completed": 11,
+        "needs_clarification": 3,
+        "partial": 33,
+        "unsupported_destination": 3
+      },
+      "throughput_requests_per_second": 0.171041310380856,
+      "tools_seconds": {
+        "calculate_budget": {
+          "count": 18,
+          "max": 0.00022001699835527688,
+          "mean": 0.00013682605559653085,
+          "median": 0.0001171274961961899,
+          "p95": 0.00022001699835527688,
+          "total": 0.0024628690007375553
+        },
+        "travel_knowledge": {
+          "count": 41,
+          "max": 1.5450526849963353,
+          "mean": 1.1701312192924045,
+          "median": 1.204118779001874,
+          "p95": 1.3478116859987495,
+          "total": 47.975379990988586
+        }
+      }
+    },
+    "functional": {
+      "calls_with_token_metrics": 43,
+      "completion_rate": 0.13333333333333333,
+      "elapsed_seconds": 93.91979224899842,
+      "error_rate": 0.0,
+      "input_tokens": 82154,
+      "latency_seconds": {
+        "count": 15,
+        "max": 19.810278965996986,
+        "mean": 6.259451644934113,
+        "median": 6.292855596002482,
+        "p95": 19.810278965996986,
+        "total": 93.89177467401169
+      },
+      "llm_calls": {
+        "count": 15,
+        "max": 5.0,
+        "mean": 2.8666666666666667,
+        "median": 4.0,
+        "p95": 5.0,
+        "total": 43.0
+      },
+      "main_nodes_seconds": {
+        "analyze_request": {
+          "count": 15,
+          "max": 2.956763119000243,
+          "mean": 1.3092115465988172,
+          "median": 1.1513318329962203,
+          "p95": 2.956763119000243,
+          "total": 19.63817319898226
+        },
+        "execute_tools": {
+          "count": 17,
+          "max": 1.898092611998436,
+          "mean": 1.1285877122945214,
+          "median": 1.511088193001342,
+          "p95": 1.898092611998436,
+          "total": 19.185991109006864
+        },
+        "generate_response": {
+          "count": 15,
+          "max": 14.43060246600362,
+          "mean": 3.6688941099346266,
+          "median": 3.7259751059973496,
+          "p95": 14.43060246600362,
+          "total": 55.0334116490194
+        },
+        "plan_subtasks": {
+          "count": 14,
+          "max": 0.00026008300483226776,
+          "mean": 5.78150710290564e-05,
+          "median": 4.6508499508490786e-05,
+          "p95": 0.00026008300483226776,
+          "total": 0.0008094109944067895
+        },
+        "validate_results": {
+          "count": 14,
+          "max": 1.8817998352460563e-05,
+          "mean": 1.1081570846727118e-05,
+          "median": 1.0468000255059451e-05,
+          "p95": 1.8817998352460563e-05,
+          "total": 0.00015514199185417965
+        }
+      },
+      "main_replans": 1,
+      "output_tokens": 7316,
+      "partial_rate": 0.7333333333333333,
+      "rag_nodes_seconds": {
+        "grade_evidence": {
+          "count": 12,
+          "max": 1.8720949290000135,
+          "mean": 1.5844812073349506,
+          "median": 1.5713778390017978,
+          "p95": 1.8720949290000135,
+          "total": 19.013774488019408
+        },
+        "prepare_query": {
+          "count": 12,
+          "max": 0.00024936700356192887,
+          "mean": 0.00017584733359399252,
+          "median": 0.00016931800200836733,
+          "p95": 0.00024936700356192887,
+          "total": 0.00211016800312791
+        },
+        "retrieve_evidence": {
+          "count": 12,
+          "max": 0.023483060002035927,
+          "mean": 0.012011500416823159,
+          "median": 0.011141446499095764,
+          "p95": 0.023483060002035927,
+          "total": 0.1441380050018779
+        },
+        "return_evidence": {
+          "count": 12,
+          "max": 0.0005002870020689443,
+          "mean": 0.00019384850080920538,
+          "median": 0.00011831300071207806,
+          "p95": 0.0005002870020689443,
+          "total": 0.0023261820097104646
+        }
+      },
+      "requests": 15,
+      "retrieval_retries": 0,
+      "status_counts": {
+        "completed": 2,
+        "needs_clarification": 1,
+        "partial": 11,
+        "unsupported_destination": 1
+      },
+      "throughput_requests_per_second": 0.15971074510293076,
+      "tools_seconds": {
+        "calculate_budget": {
+          "count": 5,
+          "max": 0.0003877339986502193,
+          "mean": 0.0001984325994271785,
+          "median": 0.00011500799882924184,
+          "p95": 0.0003877339986502193,
+          "total": 0.0009921629971358925
+        },
+        "travel_knowledge": {
+          "count": 12,
+          "max": 1.8980889919985202,
+          "mean": 1.5987442052489012,
+          "median": 1.5848938320013986,
+          "p95": 1.8980889919985202,
+          "total": 19.184930462986813
+        }
+      }
+    },
+    "initialization_seconds": 4.929272066001431,
+    "warmup_seconds": 6.79517856700113
+  }
+}

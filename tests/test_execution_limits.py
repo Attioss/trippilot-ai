@@ -5,7 +5,7 @@ from typing import Any
 
 import pytest
 from test_agentic_rag import FakeClient, FakeRetriever, evidence, grade
-from test_travel_agent import RAG, Client, analysis, cost, draft, plan, task, verdict
+from test_travel_agent import RAG, Client, analysis, cost, draft, verdict
 
 from trip_pilot.agent.config import AgentConfig
 from trip_pilot.agent.graph import TravelAgent
@@ -46,11 +46,11 @@ def test_shared_limit_reaches_real_nested_graph_and_preserves_partial_sources() 
     item = evidence("e1")
     nested = FakeClient([grade(ids=["e1"], sufficient=False)])
     rag = RAGSubgraph(FakeRetriever([[item]]), nested, ("Budapest",), AgenticRAGConfig())
-    main = Client([analysis(), plan(), draft()])
-    agent = TravelAgent(main, TravelKnowledgeTool(rag), AgentConfig(max_llm_calls=4))
+    main = Client([analysis(), draft()])
+    agent = TravelAgent(main, TravelKnowledgeTool(rag), AgentConfig(max_llm_calls=3))
     result = agent.invoke({"question": "Which museums have Hungarian paintings?"})
-    assert len(main.calls) == 3 and len(nested.calls) == 1
-    assert result["llm_calls"] == result["execution_limits"]["used"] == 4
+    assert len(main.calls) == 2 and len(nested.calls) == 1
+    assert result["llm_calls"] == result["execution_limits"]["used"] == 3
     assert result["execution_limits"]["blocked_decisions"] == [
         "rewrite_query",
         "generate_response_verify",
@@ -63,7 +63,7 @@ def test_shared_limit_reaches_real_nested_graph_and_preserves_partial_sources() 
 def test_limit_prevents_nested_call_before_it_happens_and_resets_next_request() -> None:
     nested = FakeClient([])
     rag = RAGSubgraph(FakeRetriever(), nested, ("Budapest",), AgenticRAGConfig())
-    main = Client([analysis(), plan(), analysis(), plan()])
+    main = Client([{}, analysis(), {}, analysis()])
     agent = TravelAgent(main, TravelKnowledgeTool(rag), AgentConfig(max_llm_calls=3))
     for _ in range(2):
         result = agent.invoke({"question": "Museums in Budapest?"})
@@ -75,17 +75,7 @@ def test_limit_prevents_nested_call_before_it_happens_and_resets_next_request() 
 def test_limit_keeps_legitimate_multi_tool_work_and_unknown_costs() -> None:
     nested = FakeClient([grade(ids=["e1"])])
     rag = RAGSubgraph(FakeRetriever([[evidence("e1")]]), nested, ("Budapest",), AgenticRAGConfig())
-    main = Client(
-        [
-            analysis(intent="information_budget"),
-            plan(
-                task(),
-                task("more", query="Roman archaeology"),
-                task("sum", "calculate_budget", cost_ids=["hotel"], depends_on=["facts", "more"]),
-            ),
-            draft(),
-        ]
-    )
+    main = Client([analysis(intent="information_budget"), draft()])
     result = TravelAgent(main, TravelKnowledgeTool(rag), AgentConfig(max_llm_calls=4)).invoke(
         {"question": "Museums and costs?", "days": 2, "currency": "EUR", "costs": [cost()]}
     )
@@ -129,45 +119,28 @@ def test_new_context_is_graded_and_can_improve_answer() -> None:
 
 def test_stalled_main_tasks_stop_but_arithmetic_still_executes() -> None:
     source = RAG(status="insufficient_evidence")
-    main = Client(
-        [
-            analysis(intent="information_budget"),
-            plan(
-                task(),
-                task("second", query="Other museum"),
-                task("third", query="Yet another museum"),
-                task(
-                    "sum",
-                    "calculate_budget",
-                    cost_ids=["hotel"],
-                    depends_on=["facts", "second", "third"],
-                ),
-            ),
-        ]
-    )
+    main = Client([analysis(intent="information_budget")])
     result = TravelAgent(
         main, TravelKnowledgeTool(source), AgentConfig(early_termination=True)
     ).invoke({"question": "Museums and budget?", "days": 2, "currency": "EUR", "costs": [cost()]})
-    assert len(source.calls) == 2
+    assert len(source.calls) == 1
     assert [item["task"]["tool"] for item in result["tool_results"]] == [
-        "travel_knowledge",
         "travel_knowledge",
         "calculate_budget",
     ]
     assert result["response"]["budget"]["known_subtotal_min"] == "80"
     assert result["replan_count"] == 0 and result["status"] == "partial"
-    assert result["validation"][-1]["termination_reason"] == "no_evidence_progress"
+    assert result["validation"][-1]["issues"] == [
+        "insufficient_evidence",
+        "prices_or_price_basis_unverified",
+    ]
 
 
 def test_unchanged_required_budget_replan_remains_available() -> None:
     from test_travel_agent import service
 
     agent, client, _ = service(
-        [
-            analysis(intent="budget"),
-            plan(task("sum", "calculate_budget", cost_ids=["hotel", "spa"])),
-            plan(task("sum", "calculate_budget", cost_ids=["hotel"]), omitted=["spa"]),
-        ],
+        [analysis(intent="budget")],
         max_llm_calls=4,
         early_termination=True,
     )
@@ -185,7 +158,7 @@ def test_unchanged_required_budget_replan_remains_available() -> None:
             ],
         }
     )
-    assert result["replan_count"] == 1 and len(client.calls) == 3
+    assert result["replan_count"] == 1 and len(client.calls) == 1
     assert result["response"]["budget"]["status"] == "within_budget"
 
 
@@ -220,13 +193,14 @@ def test_late_tool_failure_preserves_previously_accepted_evidence() -> None:
 
     main = Client(
         [
-            analysis(),
-            plan(task(), task("other", query="Different topic")),
+            analysis(intent="itinerary", days=2, preferences=["museums", "architecture"]),
             draft(),
             verdict((True, True)),
         ]
     )
-    result = TravelAgent(main, TravelKnowledgeTool(LaterFailure())).invoke({"question": "Museums?"})
+    result = TravelAgent(main, TravelKnowledgeTool(LaterFailure())).invoke(
+        {"question": "Museums and architecture for two days?"}
+    )
     assert result["status"] == "partial"
     assert result["response"]["citations"]
 
@@ -274,7 +248,6 @@ def test_nonessential_station_clarification_does_not_suppress_factual_retrieval(
     main = Client(
         [
             analysis(clarification="Which station?", clarification_field="referent"),
-            plan(),
             draft(),
             verdict((True, True)),
         ]
@@ -282,7 +255,9 @@ def test_nonessential_station_clarification_does_not_suppress_factual_retrieval(
     result = TravelAgent(main, TravelKnowledgeTool(RAG())).invoke(
         {"question": "Where should a metro ticket be validated in Budapest?"}
     )
-    assert result["status"] == "completed"
+    assert (
+        result["status"] == "partial"
+    )  # The mocked museum passage does not answer a metro question.
     assert result["analysis"]["ignored_nonessential_clarification"] == "Which station?"
     assert result["tool_results"]
 

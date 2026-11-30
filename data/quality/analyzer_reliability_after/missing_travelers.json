@@ -1,0 +1,166 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": "30",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "EUR",
+            "id": "1",
+            "optional": false,
+            "price": "15",
+            "statement": "Calculate meals 15 EUR per person per day for two days.",
+            "unit": "per_person_day"
+          }
+        ],
+        "currency": "EUR",
+        "dates": null,
+        "days": null,
+        "destination": null,
+        "intent": "budget",
+        "preferences": [],
+        "requires_live_data": false,
+        "travelers": null
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"budget\",\n  \"requires_live_data\": false,\n  \"destination\": null,\n  \"days\": null,\n  \"dates\": null,\n  \"travelers\": null,\n  \"budget\": \"30\",\n  \"currency\": \"EUR\",\n  \"preferences\": [],\n  \"constraints\": [],\n  \"clarification\": null,\n  \"costs\": [\n    {\n      \"id\": \"1\",\n      \"statement\": \"Calculate meals 15 EUR per person per day for two days.\",\n      \"price\": \"15\",\n      \"currency\": \"EUR\",\n      \"unit\": \"per_person_day\",\n      \"optional\": false\n    }\n  ]\n}"
+    },
+    {
+      "parsed": {
+        "budget": "30",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "EUR",
+            "id": "meal_cost",
+            "optional": false,
+            "price": "15",
+            "statement": "Calculate meals 15 EUR per person per day for two days.",
+            "unit": "per_person_day"
+          }
+        ],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "budget",
+        "preferences": [],
+        "requires_live_data": false,
+        "travelers": 1
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": 1,\n  \"budget\": \"30\",\n  \"currency\": \"EUR\",\n  \"preferences\": [],\n  \"constraints\": [],\n  \"clarification\": null,\n  \"costs\": [\n    {\n      \"id\": \"meal_cost\",\n      \"statement\": \"Calculate meals 15 EUR per person per day for two days.\",\n      \"price\": \"15\",\n      \"currency\": \"EUR\",\n      \"unit\": \"per_person_day\",\n      \"optional\": false\n    }\n  ]\n}"
+    }
+  ],
+  "case": {
+    "id": "missing_travelers",
+    "request": {
+      "question": "Calculate meals 15 EUR per person per day for two days."
+    },
+    "review": "Specific traveler-count clarification, no invented party size or numeric total."
+  },
+  "output": {
+    "analysis": {},
+    "assumptions": [],
+    "completed": [],
+    "constraints": [],
+    "deferred_subtasks": [],
+    "destination": null,
+    "details": {},
+    "duration_seconds": 3.275392494000016,
+    "errors": [
+      "ModelOutputError: Structured decision failed validation after one repair"
+    ],
+    "evidence": [],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 2
+    },
+    "final_answer": "The request could not be completed safely. ModelOutputError: Structured decision failed validation after one repair",
+    "llm_calls": 2,
+    "llm_events": [
+      {
+        "duration_seconds": 1.5805759630000011,
+        "error_type": "ModelOutputError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 143,
+          "eval_duration": 1437829000,
+          "load_duration": 724326,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1182,
+          "prompt_eval_duration": 32281000,
+          "total_duration": 1573925598
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "26cc211e80adec2c3adafbb6bb945ad2a94574db683190cb49f9413d613c1194",
+        "prompt_version": "2.2.1",
+        "validation_error": "Unanchored extracted budget",
+        "validation_stage": "semantic"
+      },
+      {
+        "duration_seconds": 1.6931828070000847,
+        "error_type": "ModelOutputError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 149,
+          "eval_duration": 1520029000,
+          "load_duration": 933720,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1205,
+          "prompt_eval_duration": 32990000,
+          "total_duration": 1686916470
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "e48fe92ff52d808adf65ac89f1edbb57d79714a244ee9b7de133454e46f6eb8c",
+        "prompt_version": "2.2.1",
+        "validation_error": "Unanchored extracted travelers",
+        "validation_stage": "semantic"
+      }
+    ],
+    "original_request": "Calculate meals 15 EUR per person per day for two days.",
+    "pending": [],
+    "plan": {},
+    "plans": [],
+    "replan_count": 0,
+    "request": {
+      "question": "Calculate meals 15 EUR per person per day for two days."
+    },
+    "response": {
+      "budget": null,
+      "citations": []
+    },
+    "status": "model_error",
+    "tool_results": [],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 3.2738301849999516,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": []
+        },
+        "duration_seconds": 8.377000085602049e-06,
+        "node": "generate_response",
+        "order": 2,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": []
+  }
+}

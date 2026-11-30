@@ -6,7 +6,22 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
-Unit = Literal["per_person_day", "per_person_once", "per_group_day", "per_group_once", "unknown"]
+Unit = Literal[
+    "per_person_day",
+    "per_person_night",
+    "per_person_once",
+    "per_group_day",
+    "per_group_night",
+    "per_group_once",
+    "unknown",
+]
+
+
+def normalize_grouping(text: str) -> str:
+    """Accept only unambiguous English comma thousands groups, preserving decimals."""
+    return re.sub(
+        r"(?<![\d.,])\d{1,3}(?:,\d{3})+(?:\.\d+)?(?![\d.,])", lambda m: m[0].replace(",", ""), text
+    )
 
 
 class Contract(BaseModel):
@@ -20,6 +35,7 @@ class CostItem(Contract):
     currency: str | None = Field(default=None, pattern=r"^[A-Z]{3}$")
     unit: Unit
     quantity: int = Field(default=1, ge=1, le=1000)
+    nights: int | None = Field(default=None, ge=1, le=3660)
     optional: bool = False
     origin: Literal["user", "historical_source", "unknown"] = "user"
     source_refs: list[str] = Field(default_factory=list, max_length=12)
@@ -51,6 +67,8 @@ class BudgetOutput(Contract):
     unknown_costs: list[str]
     errors: list[str]
     budget: str | None
+    remaining_min: str | None
+    remaining_max: str | None
     coverage: str
     assumptions: list[str]
     exchange_rates: list[ExchangeRate]
@@ -73,9 +91,10 @@ def parse_price(text: str, currency: str) -> tuple[Decimal, Decimal] | None:
     """Accept a single price, range or unconditional Free; preserve everything else as unknown.
 
     Supported: '10 EUR', 'EUR 10-15', '€10', 'HUF 4000', '4000 Ft', 'Free'.
-    Thousands separators, adult/child alternatives, fees and conditional offers require clarification.
+    English comma thousands groups are accepted; ambiguous separators, category alternatives,
+    fees and conditional offers require clarification.
     """
-    cleaned = text.strip()
+    cleaned = normalize_grouping(text.strip())
     if cleaned.casefold() == "free":
         return Decimal(0), Decimal(0)
     symbols = {"EUR": ["€"], "USD": ["$"], "GBP": ["£"], "HUF": ["Ft"]}
@@ -133,6 +152,8 @@ def calculate_budget(request: BudgetInput) -> BudgetOutput:
                 reason = "Number of travelers is required"
             elif item.unit.endswith("day") and request.days is None:
                 reason = "Number of days is required"
+            elif item.unit.endswith("night") and item.nights is None:
+                reason = "Number of accommodation nights is required"
             elif item.currency != request.currency and item.currency not in rates:
                 reason = "No explicit exchange rate provided"
             else:
@@ -141,6 +162,8 @@ def calculate_budget(request: BudgetInput) -> BudgetOutput:
                     multiplier *= request.travelers or 1
                 if item.unit.endswith("day"):
                     multiplier *= request.days or 1
+                if item.unit.endswith("night"):
+                    multiplier *= item.nights or 1
                 rate_value = (
                     Decimal(1) if item.currency == request.currency else rates[item.currency]
                 )
@@ -176,6 +199,10 @@ def calculate_budget(request: BudgetInput) -> BudgetOutput:
         status = "range_overlaps_budget"
     else:
         status = "within_budget"
+    with localcontext() as context:
+        context.prec = 64
+        remaining_min = str(ceiling - upper) if ceiling is not None else None
+        remaining_max = str(ceiling - lower) if ceiling is not None else None
     return BudgetOutput(
         status=status,
         currency=request.currency,
@@ -185,6 +212,8 @@ def calculate_budget(request: BudgetInput) -> BudgetOutput:
         unknown_costs=unknown,
         errors=errors,
         budget=request.budget,
+        remaining_min=remaining_min,
+        remaining_max=remaining_max,
         coverage="Enumerated items only; unknown and unlisted costs are excluded from the known subtotal.",
         exchange_rates=request.exchange_rates,
         assumptions=[

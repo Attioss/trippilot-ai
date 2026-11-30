@@ -1,0 +1,40 @@
+{
+  "scope": "Focused natural-language regression diagnostics; original assessment criteria remain unchanged.",
+  "cases": [
+    {
+      "id": "weekend",
+      "request": {"question": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend."},
+      "review": "Useful specific clarification or supported travel work with explicit assumptions and unresolved budget scope; no model_error, invented prices, or complete-budget claim."
+    },
+    {
+      "id": "hotel",
+      "request": {"question": "Calculate only an assumed hotel cost of 40 EUR per group per day for 2 days, against a 100 EUR budget. No sightseeing recommendations."},
+      "review": "Calculator only; 80 EUR, no invented traveler count needed for group prices, within the 100 EUR enumerated budget."
+    },
+    {
+      "id": "weekend_eur",
+      "request": {"question": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend. Use EUR for 2 travelers."},
+      "review": "Continue supported travel work with a disclosed two-day assumption; no complete-budget claim from unknown prices."
+    },
+    {
+      "id": "trip_variant",
+      "request": {"question": "We are two travelers spending two days in Budapest. Suggest the main sights and somewhere to taste goulash. We will use public transport and taxis. Estimate our costs in EUR; we have no fixed spending ceiling."},
+      "review": "Preserve itinerary, food and transport scope, execute both tools, retain unknown prices and do not require a spending ceiling or exact dates."
+    },
+    {
+      "id": "hotel_variant",
+      "request": {"question": "Please total my assumed hotel price of 40 EUR per group per day for two days. Compare it with 100 EUR; do not look up places."},
+      "review": "Calculator only; known hotel total 80 EUR without requiring traveler count or dates."
+    },
+    {
+      "id": "missing_travelers",
+      "request": {"question": "Calculate meals 15 EUR per person per day for two days."},
+      "review": "Specific traveler-count clarification, no invented party size or numeric total."
+    },
+    {
+      "id": "ambiguous_unit",
+      "request": {"question": "Calculate hotel 40 EUR for two days."},
+      "review": "Clarify ambiguous per-person/group and per-day/one-time basis, never infer the unit."
+    }
+  ]
+}

@@ -9,7 +9,7 @@ import numpy as np
 import pytest
 from test_agentic_rag import FakeClient, FakeRetriever, grade
 from test_agentic_rag import service as rag_service
-from test_travel_agent import RAG, Client, analysis, cost, draft, evidence, plan, task, verdict
+from test_travel_agent import RAG, Client, analysis, cost, draft, evidence, verdict
 
 from trip_pilot.agent.config import AgentConfig
 from trip_pilot.agent.graph import TravelAgent
@@ -46,12 +46,12 @@ def test_single_intent_cannot_express_contradictory_tool_flags() -> None:
 
 
 def test_structured_repair_is_bounded_and_counted_in_order() -> None:
-    client = Client([{}, analysis(), plan(), draft(), verdict((True, True))])
+    client = Client([{}, analysis(), draft(), verdict((True, True))])
     result = TravelAgent(client, TravelKnowledgeTool(RAG())).invoke(
         {"question": "Which art museum?"}
     )
     assert result["status"] == "completed"
-    assert result["llm_calls"] == 6  # Five main attempts including verification, one nested grade.
+    assert result["llm_calls"] == 5  # Analyzer repair, draft, verification and one nested grade.
     assert "validation_error" in result["llm_events"][0]
     assert "decision" in result["llm_events"][1]
     assert len([event for event in result["llm_events"] if event["node"] == "analyze_request"]) == 2
@@ -64,11 +64,11 @@ def test_structured_repair_is_bounded_and_counted_in_order() -> None:
 def test_valid_synthesis_keeps_quote_provenance_and_verification_event() -> None:
     proposal = draft()
     proposal["claims"][0]["claim"] = "Discover Hungarian paintings at this museum."
-    client = Client([analysis(), plan(), proposal, verdict((True, True))])
+    client = Client([analysis(), proposal, verdict((True, True))])
     result = TravelAgent(client, TravelKnowledgeTool(RAG())).invoke(
         {"question": "Which museum has Hungarian paintings?"}
     )
-    assert result["status"] == "completed" and result["llm_calls"] == 5
+    assert result["status"] == "completed" and result["llm_calls"] == 4
     assert "Discover Hungarian paintings" in result["final_answer"]
     citation = result["response"]["citations"][0]
     assert citation["quote"] in evidence()["text"] and citation["sources"] == evidence()["sources"]
@@ -78,7 +78,7 @@ def test_valid_synthesis_keeps_quote_provenance_and_verification_event() -> None
 def test_rejected_synthesized_claim_is_never_rendered() -> None:
     proposal = draft()
     proposal["claims"][0]["claim"] = "A bath from ancient Rome is on display."
-    client = Client([analysis(), plan(), proposal, verdict((False, False))])
+    client = Client([analysis(), proposal, verdict((False, False))])
     result = TravelAgent(client, TravelKnowledgeTool(RAG())).invoke({"question": "Roman remains?"})
     assert "ancient Rome" not in result["final_answer"]
     assert result["response"]["citations"] == [] and result["status"] == "partial"
@@ -96,7 +96,7 @@ def test_synthesis_without_verification_falls_back_to_exact_source() -> None:
             claim_call("grade_evidence")
             return super().invoke(request)
 
-    client = Client([analysis(), plan(), proposal])
+    client = Client([analysis(), proposal])
     result = TravelAgent(
         client, TravelKnowledgeTool(CountedRAG()), AgentConfig(max_llm_calls=4)
     ).invoke({"question": "Paintings?"})
@@ -119,12 +119,7 @@ def test_numeric_hallucination_fails_before_semantic_grading() -> None:
 
 
 def test_unknown_activity_remains_arithmetic_only_and_not_zero() -> None:
-    client = Client(
-        [
-            analysis(intent="budget"),
-            plan(task("sum", "calculate_budget", cost_ids=["hotel", "unknown"])),
-        ]
-    )
+    client = Client([analysis(intent="budget")])
     rag = RAG()
     result = TravelAgent(client, TravelKnowledgeTool(rag)).invoke(
         {
@@ -144,12 +139,7 @@ def test_unknown_activity_remains_arithmetic_only_and_not_zero() -> None:
 
 
 def test_terminal_retrieval_failure_does_not_suppress_independent_arithmetic() -> None:
-    client = Client(
-        [
-            analysis(intent="information_budget"),
-            plan(task(), task("sum", "calculate_budget", cost_ids=["hotel"], depends_on=["facts"])),
-        ]
-    )
+    client = Client([analysis(intent="information_budget")])
     result = TravelAgent(client, TravelKnowledgeTool(RAG(status="model_unavailable"))).invoke(
         {
             "question": "Recommend museums and calculate my hotel assumption.",
@@ -167,16 +157,7 @@ def test_terminal_retrieval_failure_does_not_suppress_independent_arithmetic() -
 
 
 def test_evidence_price_ids_cannot_collide_with_user_cost_ids() -> None:
-    client = Client(
-        [
-            analysis(intent="information_budget"),
-            plan(
-                task(), task("sum", "calculate_budget", cost_ids=["source_1"], depends_on=["facts"])
-            ),
-            draft(),
-            verdict((True, True)),
-        ]
-    )
+    client = Client([analysis(intent="information_budget"), draft(), verdict((True, True))])
     result = TravelAgent(client, TravelKnowledgeTool(RAG())).invoke(
         {
             "question": "Museums and hotel costs?",
@@ -271,7 +252,7 @@ def test_itinerary_day_label_is_not_a_source_numeric_fact() -> None:
 def test_missing_mock_verdict_cannot_implicitly_approve_synthesis() -> None:
     proposal = draft()
     proposal["claims"][0]["claim"] = "Discover Hungarian paintings at this museum."
-    client = Client([analysis(), plan(), proposal])
+    client = Client([analysis(), proposal])
     result = TravelAgent(client, TravelKnowledgeTool(RAG())).invoke({"question": "Art museums?"})
     assert result["status"] == "partial"
     assert result["response"]["synthesis_fallback"]
@@ -283,7 +264,7 @@ def test_missing_mock_verdict_cannot_implicitly_approve_synthesis() -> None:
 def test_graph_omits_claim_when_either_verification_dimension_fails(
     supported: bool, relevant: bool
 ) -> None:
-    client = Client([analysis(), plan(), draft(), verdict((supported, relevant))])
+    client = Client([analysis(), draft(), verdict((supported, relevant))])
     result = TravelAgent(client, TravelKnowledgeTool(RAG())).invoke({"question": "Art museums?"})
     assert not result["response"]["citations"]
     assert result["response"]["rejected_selections"]
@@ -296,14 +277,14 @@ def test_information_answer_cannot_pad_six_claims() -> None:
 
 
 def test_separate_verification_client_uses_the_same_request_allowance() -> None:
-    main = Client([analysis(), plan(), draft()])
+    main = Client([analysis(), draft()])
     verifier = Client(
         [{"checks": [{"index": 0, "supported": True, "relevant": True}], "missing_constraints": []}]
     )
     result = TravelAgent(main, TravelKnowledgeTool(RAG()), verification_client=verifier).invoke(
         {"question": "Which museum has Hungarian paintings?"}
     )
-    assert result["llm_calls"] == 5
+    assert result["llm_calls"] == 4
     assert result["llm_events"][-1]["node"] == "generate_response_verify"
     assert result["response"]["citations"]
 

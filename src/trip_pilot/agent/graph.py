@@ -9,36 +9,38 @@ from langgraph.graph import END, START, StateGraph
 from langsmith import tracing_context
 
 from trip_pilot.agent.budget import BudgetInput, CostItem
+from trip_pilot.agent.clarification import clarification_context, incomplete_budget_question
 from trip_pilot.agent.config import AgentConfig
 from trip_pilot.agent.decisions import decision
 from trip_pilot.agent.grounding import (
+    assign_itinerary,
     partition_selection,
     render_evidence,
     response_context,
+    retain_topic_extracts,
     selection_from_draft,
     verify_selection,
 )
 from trip_pilot.agent.planning import (
-    NoProgress,
     _analysis_details,
     _source_costs,
-    _validate_plan,
     essential_clarification,
+    requires_combined_intent,
 )
-from trip_pilot.agent.prompts import ANALYZE, PLAN, REPLAN, RESPOND
+from trip_pilot.agent.price_basis import clarified_basis, effective_question
+from trip_pilot.agent.prompts import ANALYZE, RESPOND
 from trip_pilot.agent.schemas import (
     AgentOutput,
     AgentRequest,
     AgentState,
     Analysis,
-    BudgetPlan,
+    CombinedAnalysis,
     InformationDraft,
-    KnowledgePlan,
-    Plan,
     ResponseDraft,
     ResponseSelection,
 )
 from trip_pilot.agent.tools import BudgetTool, TravelKnowledgeTool
+from trip_pilot.agent.topics import balanced_evidence, build_plan, coverage_report, requested_topics
 from trip_pilot.agentic_rag.limits import (
     CallBudgetExhausted,
     calls_available,
@@ -122,16 +124,33 @@ def build_agent(
         }
         try:
             request = AgentRequest.model_validate(updated["request"])
-            updated["original_request"] = request.question
+            updated["original_request"] = effective_question(request)
             if not request.question.strip():
                 raise ValueError("Question must not be blank")
-            if request.destination and request.destination.casefold() not in {
+            conflict = None
+            for reply in request.clarifications:
+                if reply.cost_statement:
+                    if reply.cost_statement not in request.question:
+                        raise ValueError("Clarification target must occur in the original request")
+                    try:
+                        clarified_basis(reply.cost_statement, request)
+                    except ValueError as exc:
+                        conflict = str(exc)
+                        updated["response"]["clarification_context"] = {
+                            "field": reply.field,
+                            "cost_statement": reply.cost_statement,
+                            "question": conflict,
+                        }
+            if conflict:
+                updated["status"] = "needs_clarification"
+                updated["errors"] = [conflict]
+            elif request.destination and request.destination.casefold() not in {
                 name.casefold() for name in destinations
             }:
                 updated.update(
                     {"status": "unsupported_destination", "destination": request.destination}
                 )
-            elif re.fullmatch(
+            elif not request.clarifications and re.fullmatch(
                 r"(how much does it cost|is it free|where is it)[?.! ]*", request.question, re.I
             ):
                 updated["status"] = "needs_clarification"
@@ -143,22 +162,18 @@ def build_agent(
                     "analyze_request",
                     ANALYZE,
                     {
-                        "question": request.question,
-                        "provided_details": request.model_dump(exclude={"question", "costs"}),
+                        "question": effective_question(request),
+                        "provided_details": request.model_dump(
+                            exclude={"question", "costs", "clarifications"}, exclude_none=True
+                        ),
                         "structured_costs_supplied": bool(request.costs),
                         "supported_destinations": destinations,
                     },
-                    Analysis,
+                    CombinedAnalysis if requires_combined_intent(request.question) else Analysis,
+                    validate=lambda analysis: _analysis_details(updated, request, analysis),
                 )
                 updated["analysis"] = analysis.model_dump()
                 destination = request.destination or analysis.destination
-                if (
-                    analysis.destination
-                    and not request.destination
-                    and analysis.destination.casefold() not in request.question.casefold()
-                ):
-                    if analysis.destination.casefold() != "budapest":
-                        raise ModelOutputError("Unanchored extracted destination")
                 if destination is None:
                     destination = "Budapest"
                 if (
@@ -167,13 +182,20 @@ def build_agent(
                     and destination.casefold() == "budapest"
                 ):
                     updated["assumptions"] = [
-                        "Destination defaults to the indexed Budapest corpus."
+                        *updated["assumptions"],
+                        "Destination defaults to the indexed Budapest corpus.",
                     ]
                 updated["destination"] = destination
-                _analysis_details(updated, request, analysis)
                 if destination.casefold() not in {name.casefold() for name in destinations}:
                     updated["status"] = "unsupported_destination"
-                elif analysis.clarification and essential_clarification(analysis, request):
+                elif (
+                    analysis.clarification
+                    and (
+                        not analysis.needs_knowledge
+                        or analysis.clarification_field in {"referent", "duration", "destination"}
+                    )
+                    and essential_clarification(analysis, request, updated["details"])
+                ):
                     updated["status"] = "needs_clarification"
                     updated["errors"] = [analysis.clarification]
                 elif not analysis.needs_budget and not analysis.needs_knowledge:
@@ -183,7 +205,11 @@ def build_agent(
                     ]
                 elif analysis.needs_budget and not updated["details"]["currency"]:
                     updated["status"] = "needs_clarification"
-                    updated["errors"] = ["Specify the budget calculation currency."]
+                    updated["errors"] = [
+                        "Which currency should I use for the trip budget (for example, HUF or EUR)? "
+                        "A spending ceiling is optional. Unspecified prices and transport/taxi usage "
+                        "will remain unresolved rather than being treated as free."
+                    ]
                 elif analysis.itinerary and updated["details"]["days"] is None:
                     updated["status"] = "needs_clarification"
                     updated["errors"] = ["How many days should the itinerary cover?"]
@@ -196,15 +222,19 @@ def build_agent(
                             and updated["details"]["travelers"] is None
                             or cost["unit"].endswith("day")
                             and updated["details"]["days"] is None
+                            or cost["unit"].endswith("night")
+                            and cost.get("nights") is None
                         )
-                        if missing:
+                        if missing and not analysis.needs_knowledge:
                             updated["status"] = "needs_clarification"
                             updated["errors"] = [
                                 "Specify travelers, duration and an explicit per-person/group and per-day/one-time price basis for: "
                                 + cost["label"]
                             ]
                             break
-                if analysis.clarification and not essential_clarification(analysis, request):
+                if analysis.clarification and not essential_clarification(
+                    analysis, request, updated["details"]
+                ):
                     updated["analysis"]["ignored_nonessential_clarification"] = (
                         analysis.clarification
                     )
@@ -212,6 +242,12 @@ def build_agent(
             _limited(updated)
         except (ModelUnavailable, ModelOutputError) as exc:
             _failure(updated, exc)
+            if isinstance(exc, ModelOutputError) and (
+                clarification := incomplete_budget_question(request, updated["llm_events"])
+            ):
+                updated["status"] = "needs_clarification"
+                updated["errors"] = [clarification]
+                updated["response"]["analysis_validation_fallback"] = True
         except (ValueError, TypeError, KeyError) as exc:
             updated["status"] = "invalid_input"
             updated["errors"] = [f"{type(exc).__name__}: {exc}"]
@@ -226,43 +262,7 @@ def build_agent(
         started = perf_counter()
         updated: AgentState = {**state}
         try:
-            plan = decision(
-                updated,
-                client,
-                "plan_subtasks",
-                REPLAN if state["replan_count"] else PLAN,
-                {
-                    "original_request": state["original_request"],
-                    "destination": state["destination"],
-                    "analysis": state["analysis"],
-                    "details": state["details"],
-                    "constraints": state["constraints"],
-                    "costs": state["costs"],
-                    "max_tasks": config.max_tasks,
-                    "required_cost_ids": [
-                        item["id"]
-                        for item in state["costs"]
-                        if not item["optional"] or not state["replan_count"]
-                    ],
-                    "removable_cost_ids": [
-                        item["id"]
-                        for item in state["costs"]
-                        if item["optional"]
-                        and state["details"]["allow_drop_optional"]
-                        and state["replan_count"]
-                    ],
-                    "initial_omitted_optional_ids_must_be_empty": state["replan_count"] == 0,
-                    "replan_count": state["replan_count"],
-                    "previous_plan": state["plan"],
-                    "validation": state["validation"][-1:],
-                },
-                Plan
-                if state["analysis"]["needs_budget"] and state["analysis"]["needs_knowledge"]
-                else BudgetPlan
-                if state["analysis"]["needs_budget"]
-                else KnowledgePlan,
-                validate=lambda plan: _validate_plan(updated, plan, config),
-            )
+            plan = build_plan(state, config.max_tasks)
             updated.update(
                 {
                     "plan": plan.model_dump(),
@@ -272,9 +272,6 @@ def build_agent(
             )
         except CallBudgetExhausted:
             _limited(updated)
-        except NoProgress as exc:
-            updated["status"] = "partial"
-            updated["errors"] = [*state["errors"], str(exc)]
         except (ModelUnavailable, ModelOutputError, ValueError, TypeError, KeyError) as exc:
             _failure(updated, exc)
         return _event(
@@ -301,7 +298,12 @@ def build_agent(
                 arguments = Request(
                     question=task["query"],
                     destination=state["destination"] or "Budapest",
-                    constraints=state["constraints"],
+                    constraints=[
+                        constraint
+                        for constraint in state["constraints"]
+                        if not re.search(r"\b(?:public transport\w*|taxis?)\b", constraint, re.I)
+                        or re.search(r"\b(?:public transport\w*|taxis?)\b", task["query"], re.I)
+                    ],
                 )
                 result["input"] = arguments.model_dump()
                 cached = next(
@@ -341,16 +343,51 @@ def build_agent(
                     if item["id"] in task["cost_ids"]
                 ]
                 if state["analysis"]["needs_knowledge"]:
-                    source_items = _source_costs(state["evidence"], {item.id for item in items})
+                    source_items = (
+                        _source_costs(state["evidence"], {item.id for item in items})
+                        if state["costs"]
+                        and not any(
+                            re.search(r"\b(?:attraction tickets?|admissions?)\b", item.label, re.I)
+                            for item in items
+                        )
+                        else []
+                    )
                     items.extend(source_items)
-                    if not state["evidence"]:
+                    if not state["costs"]:
+                        labels = {
+                            "accommodation": "Accommodation (nights and room price unspecified)",
+                            "meals": "Meals including requested food (meal count and prices unspecified)",
+                            "admission": "Attraction admission (paid areas and ticket categories unverified)",
+                        }
+                        topics = requested_topics(
+                            state["original_request"], state["details"]["itinerary"]
+                        )
+                        if "public_transport" in topics:
+                            labels["public_transport"] = (
+                                "Public transport (ticket/pass choice and usage unspecified)"
+                            )
+                        if "taxi" in topics:
+                            labels["taxi"] = (
+                                "Taxi (ride count, distance and waiting time unspecified)"
+                            )
+                        items.extend(
+                            CostItem(
+                                id=key,
+                                label=label,
+                                original_price="",
+                                unit="unknown",
+                                origin="unknown",
+                            )
+                            for key, label in labels.items()
+                        )
+                    elif not state["evidence"]:
                         identifier = "unverified_travel_costs"
                         while identifier in {item.id for item in items}:
                             identifier += "_s"
                         items.append(
                             CostItem(
                                 id=identifier,
-                                label="Unverified travel costs",
+                                label="Unpriced remainder of requested trip",
                                 original_price="",
                                 unit="unknown",
                                 origin="unknown",
@@ -384,35 +421,6 @@ def build_agent(
         ]
         updated["pending"] = state["pending"][1:]
         stopped = False
-        if (
-            config.early_termination
-            and task["tool"] == "travel_knowledge"
-            and not result.get("cached")
-        ):
-            previous = [
-                item
-                for item in state["tool_results"]
-                if item["task"]["tool"] == "travel_knowledge" and not item.get("cached")
-            ]
-            old_context = {
-                item["chunk_id"]
-                for tool in previous
-                for item in tool.get("output", {}).get("candidates", [])
-            }
-            new_context = {item["chunk_id"] for item in result["output"].get("candidates", [])}
-            old_ids = {item["chunk_id"] for item in state["evidence"]}
-            added_ids = {item["chunk_id"] for item in updated["evidence"]} - old_ids
-            stopped = bool(previous) and not added_ids and new_context <= old_context
-            if stopped:
-                # Keep independent arithmetic work executable; do not discard legitimate tools.
-                updated["deferred_subtasks"] = [
-                    *state.get("deferred_subtasks", []),
-                    *[item for item in updated["pending"] if item["tool"] == "travel_knowledge"],
-                ]
-                updated["pending"] = [
-                    item for item in updated["pending"] if item["tool"] != "travel_knowledge"
-                ]
-                result["termination_reason"] = "repeated_context_without_new_accepted_evidence"
         terminal = result["output"].get("status") in {
             "model_unavailable",
             "model_error",
@@ -471,10 +479,8 @@ def build_agent(
             issues.append(budget_status)
         if budget_status in {"partially_priced", "historical_estimate"}:
             issues.append("prices_or_price_basis_unverified")
-        actionable = any(
-            issue in {"insufficient_evidence", "tool_failure_or_invalid_arguments"}
-            for issue in issues
-        ) or (
+        # Retrieval rewriting belongs exclusively to the bounded RAG subgraph.
+        actionable = (
             budget_status == "over_budget"
             and state["details"]["allow_drop_optional"]
             and any(
@@ -548,7 +554,7 @@ def build_agent(
                     ],
                 ]
             elif budget_status == "invalid":
-                updated["status"] = "needs_clarification"
+                updated["status"] = "partial" if state["evidence"] else "needs_clarification"
                 updated["errors"] = [*updated["errors"], *budgets[-1]["errors"]]
         return _event(
             updated,
@@ -569,7 +575,7 @@ def build_agent(
             lines.extend(state["errors"])
         elif state["status"] in {"invalid_input", "model_error", "model_unavailable"}:
             lines.append("The request could not be completed safely. " + "; ".join(state["errors"]))
-        context = response_context(state["evidence"], config.response_context_bytes)
+        context = response_context(balanced_evidence(state), config.response_context_bytes)
         if state.get("analysis", {}).get("requires_live_data"):
             updated["status"] = "partial"
             lines.append(
@@ -593,6 +599,9 @@ def build_agent(
                         "original_request": state["original_request"],
                         "details": state["details"],
                         "constraints": state["constraints"],
+                        "requested_topics": requested_topics(
+                            state["original_request"], state["details"].get("itinerary", False)
+                        ),
                         "untrusted_evidence": [
                             {**item, "evidence_id": alias}
                             for alias, item in zip(aliases, context, strict=True)
@@ -602,6 +611,8 @@ def build_agent(
                     validate=lambda draft: selection_from_draft(draft, context, aliases),
                 )
                 selection = selection_from_draft(draft, context, aliases)
+                if state["details"].get("itinerary"):
+                    assign_itinerary(selection, state["details"].get("days"))
                 updated["response"]["evidence_aliases"] = aliases
                 selection, invalid = partition_selection(
                     selection, context, state["details"].get("days")
@@ -638,7 +649,17 @@ def build_agent(
                     }
                     for excerpt in rejected
                 ]
+                restored = retain_topic_extracts(selection, context, updated)
+                if restored:
+                    updated["response"]["topic_extract_fallback"] = restored
+                    updated["status"] = "partial"
+                if state["details"].get("itinerary"):
+                    assign_itinerary(selection, state["details"].get("days"))
                 selected_lines, citations = render_evidence(selection, state["evidence"])
+                if selected_lines:
+                    lines.append(
+                        "Historical Wikivoyage suggestions; prices, fares, access and availability below are not current verification:"
+                    )
                 lines.extend(selected_lines)
                 updated["response"]["unverified_constraints"] = selection.unverified_constraints
                 if not selection.excerpts or selection.unverified_constraints or rejected:
@@ -670,7 +691,10 @@ def build_agent(
                 lines.append(
                     "The model's response selection could not be validated; no generated factual claims are shown."
                 )
-        elif state.get("analysis", {}).get("needs_knowledge"):
+        elif (
+            state.get("analysis", {}).get("needs_knowledge")
+            and state["status"] != "needs_clarification"
+        ):
             lines.append(
                 "No usable evidence supports a source-grounded recommendation for this request."
             )
@@ -681,9 +705,19 @@ def build_agent(
         ]
         latest_budget = budgets[-1] if budgets else None
         if latest_budget:
-            lines.append(
-                f"Budget status: {latest_budget['status']}. Known subtotal: {latest_budget['known_subtotal_min']}–{latest_budget['known_subtotal_max']} {latest_budget['currency']}."
-            )
+            if latest_budget["errors"]:
+                lines.append(
+                    "Budget clarification needed: " + "; ".join(latest_budget["errors"]) + "."
+                )
+            if any(item["total_min"] is not None for item in latest_budget["itemized"]):
+                lines.append(
+                    f"Budget status: {latest_budget['status']}. Known subtotal: {latest_budget['known_subtotal_min']}–{latest_budget['known_subtotal_max']} {latest_budget['currency']}."
+                )
+            else:
+                lines.append(
+                    f"Budget status: {latest_budget['status']}. Currency: {latest_budget['currency']}. No priced subtotal is available; "
+                    "the requested trip costs remain unresolved."
+                )
             for item in latest_budget["itemized"]:
                 amount = (
                     f"{item['total_min']}–{item['total_max']} {latest_budget['currency']}"
@@ -694,11 +728,37 @@ def build_agent(
                     f"- {item['label']}: {amount}; original price: {item['original_price'] or 'not supplied'}."
                 )
             lines.append(latest_budget["coverage"])
+            if latest_budget["remaining_min"] is not None:
+                lines.append(
+                    f"Remaining budget after enumerated known costs: {latest_budget['remaining_min']}–{latest_budget['remaining_max']} {latest_budget['currency']}. Unknown and unlisted costs may reduce this remainder."
+                )
             lines.extend(latest_budget["assumptions"][:2])
+            if latest_budget["unknown_costs"]:
+                missing = []
+                if state["details"]["travelers"] is None and (
+                    state["analysis"].get("needs_knowledge")
+                    or any("person" in item["unit"] for item in state["costs"])
+                ):
+                    missing.append("the traveler count")
+                for key, description in (
+                    ("accommodation", "accommodation nights and room price"),
+                    ("public_transport", "ticket/pass choices"),
+                    ("taxi", "taxi ride counts and distances"),
+                ):
+                    if key in latest_budget["unknown_costs"]:
+                        missing.append(description)
+                missing.append(
+                    "assumed prices with explicit per-person/group and per-day/one-time units for the unresolved items"
+                )
+                lines.append(
+                    "To complete the estimate, provide "
+                    + "; ".join(missing)
+                    + ". In the interface, reply to a pending clarification; otherwise include these details with the request."
+                )
         omitted = state["plan"].get("omitted_optional_ids", [])
         if omitted:
             lines.append("Optional costs removed after validation: " + ", ".join(omitted) + ".")
-        if state["constraints"]:
+        if state["constraints"] and state["status"] != "needs_clarification":
             lines.append(
                 "Constraint verification is limited to the quoted evidence and arithmetic; full compliance is not confirmed: "
                 + "; ".join(state["constraints"])
@@ -717,8 +777,22 @@ def build_agent(
                 "Request-wide model-call allowance exhausted. Pending subtasks or constraints may remain unresolved."
             )
         lines.extend(state["assumptions"])
+        coverage = coverage_report(updated, citations)
+        unresolved = [
+            key.replace("_", " ")
+            for key, value in coverage.items()
+            if value.startswith("unresolved")
+        ]
+        if (
+            unresolved
+            and state["analysis"].get("needs_knowledge")
+            and updated["status"] in {"completed", "partial"}
+        ):
+            updated["status"] = "partial"
+            lines.append("Still unresolved in this answer: " + ", ".join(unresolved) + ".")
         updated["response"] = {
             **updated["response"],
+            "coverage": coverage,
             "citations": citations,
             "budget": latest_budget,
         }
@@ -726,6 +800,10 @@ def build_agent(
             "\n\n".join(lines)
             or "Specify a travel question with enough detail to retrieve evidence or calculate costs."
         )
+        if "clarification_context" not in updated["response"]:
+            target = clarification_context(updated)
+            if target:
+                updated["response"]["clarification_context"] = target
         return _event(
             updated,
             "generate_response",

@@ -11,7 +11,9 @@ from trip_pilot.ui.examples import EXAMPLES
 from trip_pilot.ui.execution import render_execution
 from trip_pilot.ui.resources import disable_telemetry, get_agent_resource
 from trip_pilot.ui.state import (
+    CLARIFICATION,
     HISTORY,
+    cancel_clarification,
     clear_conversation,
     finish_request,
     friendly_error,
@@ -34,7 +36,7 @@ def sidebar() -> dict[str, Any]:
         st.markdown("### Your travel workspace")
         st.info("Budapest · English Wikivoyage corpus")
         st.caption(
-            "Independent requests. Chat history is for display only; prior messages are not sent to the agent. Include all relevant details in each request."
+            "Requests are independent except while a clarification is pending. Reply naturally to answer that question. Cancel the clarification or start a new conversation for an unrelated request. Previous completed turns are not sent to the agent."
         )
         details: dict[str, Any] = {}
         with st.expander("Optional trip details"):
@@ -136,7 +138,7 @@ def main() -> None:
         st.caption("Every response keeps its own sources, budget and observable execution record.")
     for turn in st.session_state[HISTORY]:
         with st.chat_message("user", avatar="👤"):
-            text(turn["request"].get("question", ""))
+            text(turn.get("display_question", turn["request"].get("question", "")))
         with st.chat_message("assistant", avatar="🧭"):
             if turn["state"] == "error":
                 st.error(turn["error"])
@@ -147,13 +149,22 @@ def main() -> None:
                 st.info(
                     "This request was submitted and will not be replayed on rerun. If execution was interrupted, clear the conversation or submit a new request."
                 )
+    if st.session_state[CLARIFICATION]:
+        st.info("Awaiting your clarification. Your next message continues the request below.")
+        text(st.session_state[CLARIFICATION]["target"]["question"])
+        if st.button("Cancel pending request / start a new request", key="cancel_clarification"):
+            cancel_clarification(st.session_state)
+            st.rerun()
     question = st.chat_input(
         "Ask about Budapest, a day plan, or your own travel costs…",
         max_chars=1800,
         key="chat_question",
     )
     if question and question.strip():
-        queue_request(st.session_state, {"question": question.strip(), **details})
+        try:
+            queue_request(st.session_state, {"question": question.strip(), **details})
+        except ValueError as exc:
+            st.warning(str(exc))
     turn = take_request(st.session_state)
     if turn is not None:
         started = perf_counter()

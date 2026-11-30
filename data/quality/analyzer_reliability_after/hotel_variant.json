@@ -1,0 +1,157 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": "80.00",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "EUR",
+            "id": "hotel_price",
+            "optional": false,
+            "price": "40",
+            "statement": "assumed hotel price of 40 EUR per group per day",
+            "unit": "per_group_day"
+          }
+        ],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "budget",
+        "preferences": [],
+        "requires_live_data": false,
+        "travelers": null
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": null,\n  \"budget\": \"80.00\",\n  \"currency\": \"EUR\",\n  \"preferences\": [],\n  \"constraints\": [],\n  \"clarification\": null,\n  \"costs\": [\n    {\n      \"id\": \"hotel_price\",\n      \"statement\": \"assumed hotel price of 40 EUR per group per day\",\n      \"price\": \"40\",\n      \"currency\": \"EUR\",\n      \"unit\": \"per_group_day\",\n      \"optional\": false\n    }\n  ]\n}"
+    },
+    {
+      "parsed": {
+        "budget": "80.00",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "budget",
+        "preferences": [],
+        "requires_live_data": false,
+        "travelers": null
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": null,\n  \"budget\": \"80.00\",\n  \"currency\": \"EUR\",\n  \"preferences\": [],\n  \"constraints\": [],\n  \"clarification\": null,\n  \"costs\": []\n}"
+    }
+  ],
+  "case": {
+    "id": "hotel_variant",
+    "request": {
+      "question": "Please total my assumed hotel price of 40 EUR per group per day for two days. Compare it with 100 EUR; do not look up places."
+    },
+    "review": "Calculator only; known hotel total 80 EUR without requiring traveler count or dates."
+  },
+  "output": {
+    "analysis": {},
+    "assumptions": [],
+    "completed": [],
+    "constraints": [],
+    "deferred_subtasks": [],
+    "destination": null,
+    "details": {},
+    "duration_seconds": 2.6911552300000494,
+    "errors": [
+      "ModelOutputError: Structured decision failed validation after one repair"
+    ],
+    "evidence": [],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 2
+    },
+    "final_answer": "The request could not be completed safely. ModelOutputError: Structured decision failed validation after one repair",
+    "llm_calls": 2,
+    "llm_events": [
+      {
+        "duration_seconds": 1.6492415540001275,
+        "error_type": "ModelOutputError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 151,
+          "eval_duration": 1500678000,
+          "load_duration": 891113,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1202,
+          "prompt_eval_duration": 34249000,
+          "total_duration": 1642426213
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "26cc211e80adec2c3adafbb6bb945ad2a94574db683190cb49f9413d613c1194",
+        "prompt_version": "2.2.1",
+        "validation_error": "Unanchored extracted budget",
+        "validation_stage": "semantic"
+      },
+      {
+        "duration_seconds": 1.0404768959999728,
+        "error_type": "ModelOutputError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 88,
+          "eval_duration": 874057000,
+          "load_duration": 1226836,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1225,
+          "prompt_eval_duration": 34072000,
+          "total_duration": 1033341231
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "e48fe92ff52d808adf65ac89f1edbb57d79714a244ee9b7de133454e46f6eb8c",
+        "prompt_version": "2.2.1",
+        "validation_error": "Unanchored extracted budget",
+        "validation_stage": "semantic"
+      }
+    ],
+    "original_request": "Please total my assumed hotel price of 40 EUR per group per day for two days. Compare it with 100 EUR; do not look up places.",
+    "pending": [],
+    "plan": {},
+    "plans": [],
+    "replan_count": 0,
+    "request": {
+      "question": "Please total my assumed hotel price of 40 EUR per group per day for two days. Compare it with 100 EUR; do not look up places."
+    },
+    "response": {
+      "budget": null,
+      "citations": []
+    },
+    "status": "model_error",
+    "tool_results": [],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 2.6898028059999888,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": []
+        },
+        "duration_seconds": 6.773999984943657e-06,
+        "node": "generate_response",
+        "order": 2,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": []
+  }
+}

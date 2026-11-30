@@ -1,12 +1,14 @@
 # Production deployment and reproducibility
 
-Current production CPU/GPU/browser validation and benchmark applicability are in
-the [final delivery review](FINAL_DELIVERY.md). Historical clean-build evidence is
-retained in the earlier delivery report. Final test/documentation cleanup does not
-change runtime image inputs; the existing measured image was verified by hashes.
+Current production browser validation and benchmark applicability are in the
+[nightly pricing and continuation report](NIGHTLY_CONTINUATION.md). Runtime changes
+require rebuilding the app image. Historical clean-build/browser checks remain
+separate evidence for their recorded revisions in the [final delivery review](FINAL_DELIVERY.md).
+CPU inference can take several minutes for a complete multi-topic request; NVIDIA
+acceleration is strongly preferable for interactive use on the assessed hardware.
 
 This is a local assessment deployment. It adds no REST service and leaves the
-development Compose/devcontainer files and UI design unchanged. Phase 9 updates
+development Compose/devcontainer files unchanged. Phase 9 updates
 agent prompts, hybrid retrieval and claim verification; historical Phase 7 timings
 belong to that earlier implementation. See the current quality report for new measurements.
 Linux amd64 was validated; other architectures have not been certified against
@@ -179,9 +181,9 @@ Never replace the measured historical evaluation directories with new results.
 `.gitattributes` prevents Windows line-ending conversion of checksummed data/evidence;
 source/configuration use LF consistently. Preserve this policy in the delivery checkout.
 
-The final repository inventory identifies eligible files and hashes. Most earlier
-phase files are currently untracked; nothing is committed or staged by this phase.
-The owner must review and include the listed files when preparing the first commit.
+Repository inventories identify eligible files and hashes, including source,
+attributed snapshots, tests and measured evidence. The analyzer reliability report
+distinguishes its new results from historical packaging validation.
 No large model downloads, host virtual environment, secrets or historical evaluation
 files are copied into the runtime image. Git evidence includes public venue contact
 details and source excerpts intentionally; runtime census includes generic container

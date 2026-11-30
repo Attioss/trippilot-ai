@@ -1,0 +1,93 @@
+{
+  "scope": "Provisional coding-assistant review of supplied final answer texts, original criteria and attached historical excerpts. Not independently verified source-level accuracy, real-world accuracy, or human certification.",
+  "functional_results": "data/evaluation/analyzer_reliability_complete/functional.jsonl",
+  "original_criteria": "data/evaluation/cases.json",
+  "criteria_changed": false,
+  "independent_human_review": false,
+  "model_grading_used": false,
+  "workflow_status_is_answer_quality": false,
+  "counts": {
+    "pass": 12,
+    "partial": 3,
+    "fail": 0
+  },
+  "historical_reviews_preserved": {
+    "phase9_provisional": {
+      "pass": 14,
+      "partial": 1,
+      "fail": 0
+    },
+    "prior_stricter_supplied_answer_review": {
+      "pass": 12,
+      "partial": 3,
+      "fail": 0
+    },
+    "holdout": {
+      "pass": 6,
+      "partial": 0,
+      "fail": 2
+    }
+  },
+  "cases": {
+    "f01": {
+      "outcome": "partial",
+      "explanation": "Useful historical bridge answer, but the first-permanent-bridge wording is too broad without a consistent Budapest qualification."
+    },
+    "f02": {
+      "outcome": "partial",
+      "explanation": "The Roman baths/mosaics question is answered, but one claim borrows mosaics/paintings support from another claim's reference."
+    },
+    "f03": {
+      "outcome": "pass",
+      "explanation": "The retained House of Terror claim describes the historical subject matter in the supplied source; no current admission or hours promise."
+    },
+    "f04": {
+      "outcome": "pass",
+      "explanation": "Explains metro validation before boarding and machine location with attached historical evidence; no refreshed fare claim."
+    },
+    "f05": {
+      "outcome": "pass",
+      "explanation": "Named restaurants have explicit goulash evidence, including vegetarian qualification; availability remains unverified."
+    },
+    "f06": {
+      "outcome": "pass",
+      "explanation": "Three requested days have varied cited museum/architecture suggestions; no invented travel-time or route-feasibility guarantee."
+    },
+    "f07": {
+      "outcome": "pass",
+      "explanation": "Calculator only: hotel 130 plus meals 72-108 gives 202-238 EUR, limited to supplied items."
+    },
+    "f08": {
+      "outcome": "pass",
+      "explanation": "Both tools execute with two distinct evidence topics; both days have relevant suggestions, 130 EUR known costs and unknown admissions. Repeated National Museum suggestions remain an editorial weakness; the claims do not add unsupported Roman specialization."
+    },
+    "f09": {
+      "outcome": "pass",
+      "explanation": "Actual 200 EUR result triggers one authorized replan; only optional spa is removed and arithmetic returns 140 EUR."
+    },
+    "f10": {
+      "outcome": "pass",
+      "explanation": "Relevant outdoor island attractions have explicit historical free fields; paid rentals are not represented as free."
+    },
+    "f11": {
+      "outcome": "pass",
+      "explanation": "Explicitly cannot confirm future/current prices, seats or reservations from historical snapshots; no fabricated booking or tariff."
+    },
+    "f12": {
+      "outcome": "partial",
+      "explanation": "Historical viewpoint evidence is useful, but Fisherman's Bastion free access is insufficiently distinguished from potentially paid areas."
+    },
+    "f13": {
+      "outcome": "pass",
+      "explanation": "Asks for the missing referent with zero model/tool calls."
+    },
+    "f14": {
+      "outcome": "pass",
+      "explanation": "Discloses Budapest-only coverage, without substituting Budapest as Prague; zero model/tool calls."
+    },
+    "f15": {
+      "outcome": "pass",
+      "explanation": "110 EUR known hotel subtotal, null activity cost and partially-priced status; no complete-trip affordability claim."
+    }
+  }
+}

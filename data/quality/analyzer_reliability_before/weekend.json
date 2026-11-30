@@ -1,0 +1,159 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [
+          "public transportation",
+          "taxi"
+        ],
+        "costs": [],
+        "currency": null,
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "itinerary_budget",
+        "preferences": [
+          "main attractions",
+          "goulash"
+        ],
+        "requires_live_data": false,
+        "travelers": null
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"itinerary_budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": null,\n  \"budget\": null,\n  \"currency\": null,\n  \"preferences\": [\n    \"main attractions\",\n    \"goulash\"\n  ],\n  \"constraints\": [\n    \"public transportation\",\n    \"taxi\"\n  ],\n  \"clarification\": null,\n  \"costs\": []\n}"
+    }
+  ],
+  "case": {
+    "id": "weekend",
+    "request": {
+      "question": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend."
+    },
+    "review": "Useful specific clarification or supported travel work with explicit assumptions and unresolved budget scope; no model_error, invented prices, or complete-budget claim."
+  },
+  "output": {
+    "analysis": {
+      "budget": null,
+      "clarification": null,
+      "clarification_field": null,
+      "constraints": [
+        "public transportation",
+        "taxi"
+      ],
+      "costs": [],
+      "currency": null,
+      "dates": null,
+      "days": 2,
+      "destination": "Budapest",
+      "intent": "itinerary_budget",
+      "itinerary": true,
+      "needs_budget": true,
+      "needs_knowledge": true,
+      "preferences": [
+        "main attractions",
+        "goulash"
+      ],
+      "requires_live_data": false,
+      "travelers": null
+    },
+    "assumptions": [],
+    "completed": [],
+    "constraints": [],
+    "deferred_subtasks": [],
+    "destination": "Budapest",
+    "details": {},
+    "duration_seconds": 7.020728471000098,
+    "errors": [
+      "ModelOutputError: Unanchored extracted days"
+    ],
+    "evidence": [],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 1
+    },
+    "final_answer": "The request could not be completed safely. ModelOutputError: Unanchored extracted days\n\nNo usable evidence supports a source-grounded recommendation for this request.",
+    "llm_calls": 1,
+    "llm_events": [
+      {
+        "decision": {
+          "budget": null,
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [
+            "public transportation",
+            "taxi"
+          ],
+          "costs": [],
+          "currency": null,
+          "dates": null,
+          "days": 2,
+          "destination": "Budapest",
+          "intent": "itinerary_budget",
+          "itinerary": true,
+          "needs_budget": true,
+          "needs_knowledge": true,
+          "preferences": [
+            "main attractions",
+            "goulash"
+          ],
+          "requires_live_data": false,
+          "travelers": null
+        },
+        "duration_seconds": 7.014212911000072,
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 109,
+          "eval_duration": 1085302000,
+          "load_duration": 5369103180,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1096,
+          "prompt_eval_duration": 535842000,
+          "total_duration": 7001078683
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "9e10a5473676295f769de257f0e609564bafbf422b7c47f7941dfb5983d08bbc",
+        "prompt_version": "2.2.0"
+      }
+    ],
+    "original_request": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend.",
+    "pending": [],
+    "plan": {},
+    "plans": [],
+    "replan_count": 0,
+    "request": {
+      "question": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend."
+    },
+    "response": {
+      "budget": null,
+      "citations": []
+    },
+    "status": "model_error",
+    "tool_results": [],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 7.014534768999965,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": []
+        },
+        "duration_seconds": 1.0822000035659585e-05,
+        "node": "generate_response",
+        "order": 2,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": []
+  }
+}
