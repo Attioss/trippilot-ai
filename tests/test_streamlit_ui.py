@@ -8,7 +8,7 @@ import pytest
 from streamlit.testing.v1 import AppTest
 
 from trip_pilot.ui import app
-from trip_pilot.ui.state import HISTORY
+from trip_pilot.ui.state import CLARIFICATION, HISTORY
 
 ENTRY = Path(__file__).resolve().parents[1] / "streamlit_app.py"
 
@@ -159,7 +159,9 @@ def test_initial_page_has_examples_disclosure_and_does_not_load_backend(
     tested = AppTest.from_file(ENTRY).run()
     assert not tested.exception and not calls
     assert len(tested.button) == 7
-    assert "Independent requests" in " ".join(item.value for item in tested.caption)
+    captions = " ".join(item.value for item in tested.caption)
+    assert "Requests are independent except while a clarification is pending" in captions
+    assert "Reply naturally" in captions
     assert len(tested.chat_message) == 0
 
 
@@ -201,6 +203,42 @@ def test_followup_is_independent_and_clear_removes_history(monkeypatch: pytest.M
     tested.button(key="clear_conversation").click().run()
     assert len(tested.chat_message) == 0 and tested.session_state[HISTORY] == []
     assert len(fake.calls) == 2 and not tested.exception
+
+
+def test_pending_price_reply_continues_once_and_then_clears(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    response = result("needs_clarification")
+    response["final_answer"] = "Is the hotel price per person or group?"
+    response["response"]["clarification_context"] = {
+        "question": response["final_answer"],
+        "field": "price_basis",
+        "cost_statement": "Hotel 30000 HUF for two nights.",
+    }
+    tested, fake = ui(monkeypatch, FakeAgent(response))
+    original = "Plan Budapest museums. Hotel 30000 HUF for two nights."
+    tested.chat_input[0].set_value(original).run()
+    assert tested.session_state[CLARIFICATION] is not None
+    tested.run()
+    assert len(fake.calls) == 1
+    fake.response = result("partial")
+    tested.chat_input[0].set_value("for 2 person/night").run()
+    assert not tested.exception and len(fake.calls) == 2
+    assert fake.calls[1]["question"] == original
+    assert fake.calls[1]["clarifications"][0]["answer"] == "for 2 person/night"
+    assert tested.session_state[CLARIFICATION] is None
+    tested.run()
+    assert len(fake.calls) == 2
+
+
+def test_cancel_pending_allows_unrelated_request(monkeypatch: pytest.MonkeyPatch) -> None:
+    tested, fake = ui(monkeypatch, FakeAgent(result("needs_clarification")))
+    tested.chat_input[0].set_value("An incomplete hotel price").run()
+    tested.button(key="cancel_clarification").click().run()
+    assert tested.session_state[CLARIFICATION] is None and len(fake.calls) == 1
+    fake.response = result()
+    tested.chat_input[0].set_value("What is the Chain Bridge?").run()
+    assert fake.calls[1] == {"question": "What is the Chain Bridge?"}
 
 
 @pytest.mark.parametrize(

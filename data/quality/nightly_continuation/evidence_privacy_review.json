@@ -1,0 +1,5 @@
+{
+  "files_checked": 33,
+  "findings": [],
+  "scope": "New focused-fix JSON/JSONL/log evidence only: nonempty private-reasoning fields and think tags. Credential/personal-path patterns are separately recorded in integrity.json. Public structured analyzer decisions are intentional. Not exhaustive privacy certification."
+}

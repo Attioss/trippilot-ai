@@ -1,0 +1,179 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": "40",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "EUR",
+            "id": "hotel_cost",
+            "optional": false,
+            "price": "40",
+            "statement": "hotel 40 EUR",
+            "unit": "unknown"
+          }
+        ],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "budget",
+        "preferences": [],
+        "requires_live_data": false,
+        "travelers": null
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": null,\n  \"budget\": \"40\",\n  \"currency\": \"EUR\",\n  \"preferences\": [],\n  \"constraints\": [],\n  \"clarification\": null,\n  \"costs\": [\n    {\n      \"id\": \"hotel_cost\",\n      \"statement\": \"hotel 40 EUR\",\n      \"price\": \"40\",\n      \"currency\": \"EUR\",\n      \"unit\": \"unknown\",\n      \"optional\": false\n    }\n  ]\n}"
+    }
+  ],
+  "case": {
+    "id": "ambiguous_unit",
+    "request": {
+      "question": "Calculate hotel 40 EUR for two days."
+    },
+    "review": "Clarify ambiguous per-person/group and per-day/one-time basis, never infer the unit."
+  },
+  "output": {
+    "analysis": {
+      "budget": "40",
+      "clarification": null,
+      "clarification_field": null,
+      "constraints": [],
+      "costs": [
+        {
+          "currency": "EUR",
+          "id": "hotel_cost",
+          "optional": false,
+          "price": "40",
+          "statement": "hotel 40 EUR",
+          "unit": "unknown"
+        }
+      ],
+      "currency": "EUR",
+      "dates": null,
+      "days": 2,
+      "destination": "Budapest",
+      "intent": "budget",
+      "itinerary": false,
+      "needs_budget": true,
+      "needs_knowledge": false,
+      "preferences": [],
+      "requires_live_data": false,
+      "travelers": null
+    },
+    "assumptions": [
+      "Destination defaults to the indexed Budapest corpus."
+    ],
+    "completed": [],
+    "constraints": [],
+    "deferred_subtasks": [],
+    "destination": "Budapest",
+    "details": {
+      "allow_drop_optional": false,
+      "budget": "40",
+      "currency": "EUR",
+      "dates": null,
+      "days": 2,
+      "itinerary": false,
+      "preferences": [],
+      "travelers": null
+    },
+    "duration_seconds": 1.5039135370000167,
+    "errors": [
+      "Specify travelers, duration and an explicit per-person/group and per-day/one-time price basis for: hotel 40 EUR"
+    ],
+    "evidence": [],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 1
+    },
+    "final_answer": "Specify travelers, duration and an explicit per-person/group and per-day/one-time price basis for: hotel 40 EUR\n\nDestination defaults to the indexed Budapest corpus.",
+    "llm_calls": 1,
+    "llm_events": [
+      {
+        "decision": {
+          "budget": "40",
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [],
+          "costs": [
+            {
+              "currency": "EUR",
+              "id": "hotel_cost",
+              "optional": false,
+              "price": "40",
+              "statement": "hotel 40 EUR",
+              "unit": "unknown"
+            }
+          ],
+          "currency": "EUR",
+          "dates": null,
+          "days": 2,
+          "destination": "Budapest",
+          "intent": "budget",
+          "itinerary": false,
+          "needs_budget": true,
+          "needs_knowledge": false,
+          "preferences": [],
+          "requires_live_data": false,
+          "travelers": null
+        },
+        "duration_seconds": 1.5023139869999795,
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 138,
+          "eval_duration": 1343628000,
+          "load_duration": 1432359,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1281,
+          "prompt_eval_duration": 27533000,
+          "total_duration": 1495814155
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "4511ec2cb523734645515f92a7f3d7a68b65878550ac82f2499ed5fd83d7d784",
+        "prompt_version": "2.2.2"
+      }
+    ],
+    "original_request": "Calculate hotel 40 EUR for two days.",
+    "pending": [],
+    "plan": {},
+    "plans": [],
+    "replan_count": 0,
+    "request": {
+      "question": "Calculate hotel 40 EUR for two days."
+    },
+    "response": {
+      "budget": null,
+      "citations": []
+    },
+    "status": "needs_clarification",
+    "tool_results": [],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 1.5023920179999095,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": []
+        },
+        "duration_seconds": 5.918999931964208e-06,
+        "node": "generate_response",
+        "order": 2,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": []
+  }
+}

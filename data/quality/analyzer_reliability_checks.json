@@ -1,0 +1,27 @@
+{
+  "scope": "Original repository Docker app container, user vscode; offline tests mock retrieval and local model calls.",
+  "checks": [
+    {
+      "command": "uv run pytest -q",
+      "exit_code": 0,
+      "result": "397 passed in 8.63s"
+    },
+    {
+      "command": "uv run ruff check .",
+      "exit_code": 0,
+      "result": "All checks passed!"
+    },
+    {
+      "command": "uv run ruff format --check src tests scripts streamlit_app.py",
+      "exit_code": 0,
+      "result": "85 files already formatted"
+    },
+    {
+      "command": "uv run mypy src streamlit_app.py",
+      "exit_code": 0,
+      "result": "Success: no issues found in 63 source files"
+    }
+  ],
+  "new_regression_cases": 26,
+  "historical_test_results_preserved": true
+}

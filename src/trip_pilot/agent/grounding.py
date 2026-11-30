@@ -57,8 +57,8 @@ def validate_selection(
         if any(int(day) != excerpt.day for day in days_mentioned):
             raise ModelOutputError("Textual day differs from assigned itinerary day")
         factual_claim = re.sub(r"\bday\s+\d+\b", "", excerpt.claim, flags=re.I)
-        if not set(re.findall(r"\b\d[\d.,]*", factual_claim)) <= set(
-            re.findall(r"\b\d[\d.,]*", excerpt.quote)
+        if not set(re.findall(r"\b\d+(?:[.,]\d+)*", factual_claim)) <= set(
+            re.findall(r"\b\d+(?:[.,]\d+)*", excerpt.quote)
         ):
             raise ModelOutputError("Synthesized claim introduces an unsupported numeric fact")
 
@@ -160,13 +160,9 @@ def verify_selection(
                         "index": n,
                         "claim": item.claim,
                         "evidence_id": item.evidence_id,
+                        "source_text": item.quote,
                     }
                     for n, item in enumerate(proposed)
-                ],
-                "untrusted_evidence": [
-                    item
-                    for item in context
-                    if item["evidence_id"] in {excerpt.evidence_id for excerpt in proposed}
                 ],
             },
             GroundingCheck,
@@ -194,3 +190,85 @@ def verify_selection(
             "Verification unavailable; exact source extracts shown."
         )
     return rejected
+
+
+def retain_topic_extracts(
+    selection: ResponseSelection, context: list[dict[str, Any]], state: AgentState
+) -> list[str]:
+    """After synthesis rejection, preserve exact accepted passages for uncovered trip topics.
+
+    This makes no new factual inference and never reinstates a rejected claim. Extracts
+    remain visibly quoted and their source records are preserved in the final citations.
+    """
+    from trip_pilot.agent.topics import PATTERNS, named_source_score, requested_topics
+
+    topics = requested_topics(state["original_request"], state["details"].get("itinerary", False))
+    restored = []
+    focused = [
+        item for item in context if named_source_score(item["text"], state["original_request"]) >= 2
+    ]
+    if (
+        focused
+        and len(selection.excerpts) < 12
+        and not any(item.evidence_id == focused[0]["evidence_id"] for item in selection.excerpts)
+    ):
+        item = focused[0]
+        selection.excerpts.append(
+            Excerpt(evidence_id=item["evidence_id"], quote=item["text"], day=None)
+        )
+        restored.append("requested place source extract")
+    if len(topics) < 2:
+        return restored
+    if state["details"].get("itinerary"):
+        days = state["details"].get("days") or 0
+        sight_ids = {
+            item.evidence_id
+            for item in selection.excerpts
+            if re.search(r"\nSee(?:\n| >)", item.quote)
+        }
+        for item in context:
+            if len(sight_ids) >= min(days, 6) or len(selection.excerpts) >= 12:
+                break
+            if item["evidence_id"] not in sight_ids and re.search(r"\nSee(?:\n| >)", item["text"]):
+                selection.excerpts.append(
+                    Excerpt(evidence_id=item["evidence_id"], quote=item["text"], day=None)
+                )
+                sight_ids.add(item["evidence_id"])
+                restored.append("sightseeing day source extract")
+    for topic in topics:
+        if any(
+            re.search(PATTERNS[topic], item.quote + " " + item.claim, re.I)
+            for item in selection.excerpts
+        ):
+            continue
+        passage = next(
+            (item for item in context if re.search(PATTERNS[topic], item["text"], re.I)), None
+        )
+        if passage and len(selection.excerpts) < 12:
+            selection.excerpts.append(
+                Excerpt(evidence_id=passage["evidence_id"], quote=passage["text"], day=None)
+            )
+            restored.append(topic)
+    return restored
+
+
+def assign_itinerary(selection: ResponseSelection, days: int | None) -> None:
+    """Day grouping is a disclosed planning suggestion, not a sourced factual claim.
+
+    Only sightseeing passages count toward day coverage. Food or transport cannot
+    substitute for a day's attraction. This removes a redundant model responsibility.
+    """
+    if days is None:
+        return
+    unique: dict[tuple[str, str], Excerpt] = {}
+    for item in selection.excerpts:
+        unique.setdefault((item.evidence_id, item.quote), item)
+    selection.excerpts = list(unique.values())
+    sights = [item for item in selection.excerpts if re.search(r"\nSee(?:\n| >)", item.quote)]
+    for item in selection.excerpts:
+        item.day = None
+        item.claim = re.sub(
+            r"^(?:on day \d+,?\s*|for (?:lunch|dinner) on day \d+,?\s*)", "", item.claim, flags=re.I
+        )
+    for index, item in enumerate(sights):
+        item.day = min(index * min(days, len(sights)) // len(sights) + 1, days)

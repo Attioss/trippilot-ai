@@ -1,0 +1,172 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [
+          "public transportation",
+          "taxi"
+        ],
+        "costs": [],
+        "currency": null,
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "itinerary_budget",
+        "preferences": [
+          "goulash"
+        ],
+        "requires_live_data": false,
+        "travelers": null
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"itinerary_budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": null,\n  \"budget\": null,\n  \"currency\": null,\n  \"preferences\": [\"goulash\"],\n  \"constraints\": [\"public transportation\", \"taxi\"],\n  \"clarification\": null,\n  \"costs\": []\n}"
+    }
+  ],
+  "case": {
+    "id": "weekend",
+    "request": {
+      "question": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend."
+    },
+    "review": "Useful specific clarification or supported travel work with explicit assumptions and unresolved budget scope; no model_error, invented prices, or complete-budget claim."
+  },
+  "output": {
+    "analysis": {
+      "budget": null,
+      "clarification": null,
+      "clarification_field": null,
+      "constraints": [
+        "public transportation",
+        "taxi"
+      ],
+      "costs": [],
+      "currency": null,
+      "dates": null,
+      "days": 2,
+      "destination": "Budapest",
+      "intent": "itinerary_budget",
+      "itinerary": true,
+      "needs_budget": true,
+      "needs_knowledge": true,
+      "preferences": [
+        "goulash"
+      ],
+      "requires_live_data": false,
+      "travelers": null
+    },
+    "assumptions": [
+      "Assume two sightseeing days for the weekend; accommodation nights and travel dates remain unspecified."
+    ],
+    "completed": [],
+    "constraints": [
+      "public transportation",
+      "taxi"
+    ],
+    "deferred_subtasks": [],
+    "destination": "Budapest",
+    "details": {
+      "allow_drop_optional": false,
+      "budget": null,
+      "currency": null,
+      "dates": null,
+      "days": 2,
+      "itinerary": true,
+      "preferences": [
+        "goulash"
+      ],
+      "travelers": null
+    },
+    "duration_seconds": 1.5059632089999013,
+    "errors": [
+      "Which currency should I use for the trip budget (for example, HUF or EUR)? A spending ceiling is optional. Unspecified prices and transport/taxi usage will remain unresolved rather than being treated as free."
+    ],
+    "evidence": [],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 1
+    },
+    "final_answer": "Which currency should I use for the trip budget (for example, HUF or EUR)? A spending ceiling is optional. Unspecified prices and transport/taxi usage will remain unresolved rather than being treated as free.\n\nNo usable evidence supports a source-grounded recommendation for this request.\n\nConstraint verification is limited to the quoted evidence and arithmetic; full compliance is not confirmed: public transportation; taxi.\n\nAssume two sightseeing days for the weekend; accommodation nights and travel dates remain unspecified.",
+    "llm_calls": 1,
+    "llm_events": [
+      {
+        "decision": {
+          "budget": null,
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [
+            "public transportation",
+            "taxi"
+          ],
+          "costs": [],
+          "currency": null,
+          "dates": null,
+          "days": 2,
+          "destination": "Budapest",
+          "intent": "itinerary_budget",
+          "itinerary": true,
+          "needs_budget": true,
+          "needs_knowledge": true,
+          "preferences": [
+            "goulash"
+          ],
+          "requires_live_data": false,
+          "travelers": null
+        },
+        "duration_seconds": 1.5034501280001678,
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 95,
+          "eval_duration": 978703000,
+          "load_duration": 659558,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1320,
+          "prompt_eval_duration": 375810000,
+          "total_duration": 1493067838
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "4511ec2cb523734645515f92a7f3d7a68b65878550ac82f2499ed5fd83d7d784",
+        "prompt_version": "2.2.2"
+      }
+    ],
+    "original_request": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend.",
+    "pending": [],
+    "plan": {},
+    "plans": [],
+    "replan_count": 0,
+    "request": {
+      "question": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend."
+    },
+    "response": {
+      "budget": null,
+      "citations": []
+    },
+    "status": "needs_clarification",
+    "tool_results": [],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 1.5035966909999843,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": []
+        },
+        "duration_seconds": 8.137000122587779e-06,
+        "node": "generate_response",
+        "order": 2,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": []
+  }
+}

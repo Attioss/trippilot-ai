@@ -1,0 +1,215 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": "40",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "EUR",
+            "id": "hotel_cost",
+            "optional": false,
+            "price": "40",
+            "statement": "hotel 40 EUR",
+            "unit": "unknown"
+          }
+        ],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "budget",
+        "preferences": [],
+        "requires_live_data": false,
+        "travelers": 1
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": 1,\n  \"budget_ceiling\": \"40\",\n  \"currency\": \"EUR\",\n  \"preferences\": [],\n  \"constraints\": [],\n  \"clarification\": null,\n  \"costs\": [\n    {\n      \"id\": \"hotel_cost\",\n      \"statement\": \"hotel 40 EUR\",\n      \"price\": \"40\",\n      \"currency\": \"EUR\",\n      \"unit\": \"unknown\",\n      \"optional\": false\n    }\n  ]\n}"
+    },
+    {
+      "parsed": {
+        "budget": "40",
+        "clarification": "Unanchored extracted travelers; use null for absent facts",
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "EUR",
+            "id": "hotel_cost",
+            "optional": false,
+            "price": "40",
+            "statement": "hotel 40 EUR",
+            "unit": "unknown"
+          }
+        ],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "budget",
+        "preferences": [],
+        "requires_live_data": false,
+        "travelers": 1
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": 1,\n  \"budget_ceiling\": \"40\",\n  \"currency\": \"EUR\",\n  \"preferences\": [],\n  \"constraints\": [],\n  \"clarification\": \"Unanchored extracted travelers; use null for absent facts\",\n  \"costs\": [\n    {\n      \"id\": \"hotel_cost\",\n      \"statement\": \"hotel 40 EUR\",\n      \"price\": \"40\",\n      \"currency\": \"EUR\",\n      \"unit\": \"unknown\",\n      \"optional\": false\n    }\n  ]\n}"
+    }
+  ],
+  "case": {
+    "id": "ambiguous_unit",
+    "request": {
+      "question": "Calculate hotel 40 EUR for two days."
+    },
+    "review": "Clarify ambiguous per-person/group and per-day/one-time basis, never infer the unit."
+  },
+  "output": {
+    "analysis": {},
+    "assumptions": [],
+    "completed": [],
+    "constraints": [],
+    "deferred_subtasks": [],
+    "destination": null,
+    "details": {},
+    "duration_seconds": 3.2235710159998234,
+    "errors": [
+      "For 'hotel 40 EUR', is the price per person or per group, and per day or one-time? I will keep the cost unresolved until its price basis is clear."
+    ],
+    "evidence": [],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 2
+    },
+    "final_answer": "For 'hotel 40 EUR', is the price per person or per group, and per day or one-time? I will keep the cost unresolved until its price basis is clear.",
+    "llm_calls": 2,
+    "llm_events": [
+      {
+        "duration_seconds": 1.5565058040001531,
+        "error_type": "ModelOutputError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 141,
+          "eval_duration": 1390601000,
+          "load_duration": 809586,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1300,
+          "prompt_eval_duration": 25750000,
+          "total_duration": 1549461888
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "4511ec2cb523734645515f92a7f3d7a68b65878550ac82f2499ed5fd83d7d784",
+        "prompt_version": "2.2.2",
+        "rejected_decision": {
+          "budget": "40",
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [],
+          "costs": [
+            {
+              "currency": "EUR",
+              "id": "hotel_cost",
+              "optional": false,
+              "price": "40",
+              "statement": "hotel 40 EUR",
+              "unit": "unknown"
+            }
+          ],
+          "currency": "EUR",
+          "dates": null,
+          "days": 2,
+          "destination": "Budapest",
+          "intent": "budget",
+          "preferences": [],
+          "requires_live_data": false,
+          "travelers": 1
+        },
+        "validation_error": "Unanchored extracted travelers; use null for absent facts",
+        "validation_stage": "semantic"
+      },
+      {
+        "duration_seconds": 1.6657494640001005,
+        "error_type": "ModelOutputError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 152,
+          "eval_duration": 1507805000,
+          "load_duration": 642750,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1452,
+          "prompt_eval_duration": 44198000,
+          "total_duration": 1660147846
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "881a45d7fc98b4778b15192c17afcf41f43a5aa84f9cf165136e57c7a87150b8",
+        "prompt_version": "2.2.2",
+        "rejected_decision": {
+          "budget": "40",
+          "clarification": "Unanchored extracted travelers; use null for absent facts",
+          "clarification_field": null,
+          "constraints": [],
+          "costs": [
+            {
+              "currency": "EUR",
+              "id": "hotel_cost",
+              "optional": false,
+              "price": "40",
+              "statement": "hotel 40 EUR",
+              "unit": "unknown"
+            }
+          ],
+          "currency": "EUR",
+          "dates": null,
+          "days": 2,
+          "destination": "Budapest",
+          "intent": "budget",
+          "preferences": [],
+          "requires_live_data": false,
+          "travelers": 1
+        },
+        "validation_error": "Unanchored extracted travelers; use null for absent facts",
+        "validation_stage": "semantic"
+      }
+    ],
+    "original_request": "Calculate hotel 40 EUR for two days.",
+    "pending": [],
+    "plan": {},
+    "plans": [],
+    "replan_count": 0,
+    "request": {
+      "question": "Calculate hotel 40 EUR for two days."
+    },
+    "response": {
+      "analysis_validation_fallback": true,
+      "budget": null,
+      "citations": []
+    },
+    "status": "needs_clarification",
+    "tool_results": [],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 3.2223775509999086,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": []
+        },
+        "duration_seconds": 5.568999995375634e-06,
+        "node": "generate_response",
+        "order": 2,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": []
+  }
+}

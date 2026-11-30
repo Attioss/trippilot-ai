@@ -1,0 +1,5 @@
+services:
+  app:
+    image: trippilot:nightly-continuation-20261130
+  initialize:
+    image: trippilot:nightly-continuation-20261130

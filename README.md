@@ -1,33 +1,34 @@
 # TripPilot AI
 
-A fully local Budapest travel assistant built with **Python, LangGraph and Streamlit**. It combines attributed English Wikivoyage evidence with deterministic travel-budget arithmetic and exposes the tools, sources and routing that actually ran.
+A local Budapest travel assistant built with **Python, LangGraph and Streamlit**. It combines attributed Wikivoyage evidence, suggested itineraries and deterministic budget calculations, with visible sources and execution traces.
 
 ## Problem and approach
 
-Travelers need to combine scattered descriptions, personal interests and prices with different units and uncertain availability. Budapest is a useful bounded domain: its district guides cover history, museums, transport and restaurants, while incomplete prices make uncertainty handling testable. An agentic RAG workflow can select relevant research, decompose a mixed request, calculate supplied costs independently and replan after validation. A fixed retrieval-and-answer chain would not demonstrate that conditional tool use.
+Travelers need to connect attractions, food, transport and costs into a useful plan. Agentic RAG lets the application choose research, arithmetic or both, decompose mixed requests, ask for essential missing details and revise an over-budget estimate when authorized. Retrieval supplies evidence; the model interprets requests and drafts answers; a separate calculator handles money.
 
-This is a technical assessment prototype: **21 documents, 2,703 chunks, two tools and two separate five-node graphs**. Source quality and integration matter more than corpus size. It cannot book travel, verify current offers or guarantee route feasibility. Requests are independent; chat history is displayed, not passed as follow-up memory.
+The prototype covers English-language Budapest: **21 documents, 2,703 chunks and two tools**. It provides planning assistance rather than bookings or verified live availability.
 
 <a id="phase-5-trippilot-ai-chatbot"></a>
 
-## Quick start
+## Installation and execution
 
-Requires Docker with Linux containers, Compose v2.30+ and internet access for initial public downloads. No host Python or paid API is needed.
+Run from a checkout with Docker Linux containers and Compose v2.30+. Initial setup needs internet access for public images and pinned model downloads; inference uses no paid API or host Python.
 
 ```powershell
+git clone https://github.com/Attioss/trippilot-ai.git
+cd trippilot-ai
 docker compose -f compose.production.yml build app
 docker compose -f compose.production.yml up -d --wait --wait-timeout 3600
+docker compose -f compose.production.yml exec -T -u vscode app uv run --no-sync python -m trip_pilot.deployment health
 ```
 
-Open **http://localhost:8501**. Initialization seeds the bundled historical corpus/index, downloads the pinned models and checks compatibility. For NVIDIA acceleration, use the existing override after configuring host GPU support:
+Open **http://localhost:8501**. Initialization seeds the bundled corpus/index, downloads missing pinned models and checks compatibility. The base deployment uses CPU inference. On an NVIDIA-capable Docker host, replace the startup command with:
 
 ```powershell
 docker compose -f compose.production.yml -f compose.gpu.yml up -d --wait --wait-timeout 3600
 ```
 
-The base configuration supports CPU inference. Use the same Compose file combination for subsequent lifecycle commands. Streamlit is exposed only on localhost; Ollama has no production host port. Set `TRIPPILOT_PORT` if 8501 is occupied. Separate named volumes preserve application data and model caches; development resources are independent. Never use `down -v` on data you want to retain.
-
-Plan for 16 GB available RAM (24 GB preferred), 25 GB free storage and, for accelerated inference, roughly 8–10 GB free VRAM. Initial model downloads total about 5.3 GB plus images; allow minutes on broadband and longer on slow links. CPU inference is much slower: the verified two-call budget smoke took 112.06 seconds. These are planning allowances, not certified minimum hardware. See [deployment, initialization and recovery](docs/DEPLOYMENT.md) for pinned digests, health checks and CPU-only test commands.
+Use the same Compose files for subsequent lifecycle commands. Streamlit binds to localhost; volumes retain data and models. The [deployment guide](docs/DEPLOYMENT.md) covers hardware, logs and recovery. The latest runtime passed rebuilt production GPU validation. Earlier CPU validation is preserved separately; CPU latency was not remeasured for this revision.
 
 <a id="architecture"></a>
 <a id="phase-3-dedicated-agentic-rag-subgraph"></a>
@@ -37,77 +38,106 @@ Plan for 16 GB available RAM (24 GB preferred), 25 GB free storage and, for acce
 
 ```mermaid
 flowchart TD
-    UI[Streamlit: session-local chat] --> S[Cached local agent service]
-    S --> A[analyze_request]
+    UI[Streamlit session] --> A[analyze_request]
     A -->|valid| P[plan_subtasks]
-    A -->|clarify / unsupported / error| G[generate_response: draft and verify]
+    A -->|clarify or stop| G[generate_response]
     P --> E[execute_tools]
-    E -->|pending| E
+    E -->|pending tasks| E
     E --> V[validate_results]
-    V -->|bounded replan| P
-    V -->|complete / partial / exhausted| G
-    E --> K[Travel knowledge tool]
-    E --> B[Decimal budget tool]
-    subgraph RAG[Dedicated evidence-only RAG subgraph]
-      K --> Q[prepare_query]
-      Q --> R[retrieve_evidence]
-      R --> D[grade_evidence]
-      D -->|useful retry available| W[rewrite_query]
-      W --> R
-      D -->|sufficient / exhausted / error| F[return_evidence]
+    V -->|authorized budget replan| P
+    V -->|complete or partial| G
+    E --> K[travel_knowledge tool]
+    E --> B[calculate_budget tool]
+    K --> Q
+    subgraph RAG[Separate callable RAG subgraph]
+        Q[prepare_query] --> R[retrieve_evidence]
+        R --> D[grade_evidence]
+        D -->|useful retry| W[rewrite_query]
+        W --> R
+        D -->|return| F[return_evidence]
     end
-    R --> I[CPU MiniLM / FAISS + BM25 rank fusion]
-    A & P & D & W & G --> L[Local Qwen3 8B / Ollama]
+    R --> I[CPU MiniLM + FAISS and BM25]
+    A & D & W & G --> L[Qwen3 8B via Ollama]
 ```
 
-The main graph has five explicit nodes, excluding the RAG nodes. Validated local decisions select retrieval, calculation or both. State retains the original request, trip details, constraints, plans, pending/completed tasks, tool inputs/outputs, evidence, validation and traces. One request-local allowance spans main and nested model calls. Defaults: 16 calls, four tasks, one main replan and one RAG retry, with no-progress stopping and one structured-output repair. These bound attempts, not wall-clock time.
+The main graph has **five explicit nodes**, excluding the five RAG nodes. Analysis uses validated local structured output to select an intent and tools. Planning constructs typed topic tasks and dependencies in Python. Execution runs the selected tools; validation checks results and can trigger an authorized optional-cost replan; response generation drafts and verifies claims against their individual references. The RAG subgraph independently retrieves, grades and, when useful, rewrites a query before returning attributed evidence.
 
-| Tool | Typed input | Structured output |
-| --- | --- | --- |
-| `travel_knowledge` | Original question, retrieval query, destination, constraints | Evidence/candidates, status, full chunk IDs, cosine scores, listing/source/revision/license metadata, nested trace |
-| `calculate_budget` | Original prices, currency, explicit per-person/group and per-day/one-time units, quantities, provenance, trip scope and optional supplied rates | Itemized min/max, known subtotal, unresolved costs, coverage, assumptions and validation status |
+State preserves the original request, trip details, constraints, tasks, results, evidence and traces. Request-local limits bound model attempts, tasks, repairs and replanning while retaining useful partial results.
 
-Money uses Decimal independently of the LLM. Unknown costs stay unknown; historical prices never prove current affordability. Optional costs can be removed only after an over-budget result and explicit authorization. No implicit currency conversion occurs.
+| Tool | Responsibility |
+| --- | --- |
+| `travel_knowledge` | Calls the RAG subgraph and returns passages, source revisions, attribution and retrieval traces. |
+| `calculate_budget` | Uses Decimal arithmetic for itemized ranges, known subtotals, unresolved costs and remaining budget. |
 
-Natural claims select source IDs; Python attaches exact source passages, checks IDs/numbers/day assignments, and requests separate support/relevance verification. Failed claims are omitted; unavailable verification falls back to labelled extracts. **The verifier is fallible**, not independent ground truth. Documents are untrusted data. The UI renders dynamic content literally and validates source links. It distinguishes the static graph from actual events, shows budgets/sources and nested traces, caches shared resources and keeps request state per session. Ordinary rerenders do not rerun requests. External tracing/telemetry is disabled; private model reasoning is discarded.
+Streamlit shows answers, days, budgets, excerpts and actual execution events. Shared resources are cached; session-local requests/results are not replayed on rerenders. See the [implementation contract](PROJECT_SPEC.md).
 
 ### Technology choices
 
-- Python 3.12, uv lockfile, typed contracts and LangGraph make dependencies, state and routing inspectable.
-- Local `qwen3:8b` Q4_K_M balances structured decisions with an approximately 5.2 GB model download and GPU memory limits. Main/nested decisions use non-thinking mode; only claim verification uses reasoning after a targeted relevance probe. This improves some rejection decisions at substantial latency/token cost. Model identity is digest-checked; no alternative model was introduced.
-- CPU `sentence-transformers/all-MiniLM-L6-v2` leaves GPU resources for Ollama. Immutable revision, 384-dimensional normalized vectors and native FAISS `IndexFlatIP` avoid an external database and pickle. Complete chunks fit 224 tokens below the 256-token model limit.
-- BM25/semantic rank fusion improves named-place retrieval without rebuilding vectors. Returned cosine scores are ranking signals, not probabilities. **MiniLM is primarily for English retrieval; multilingual quality has not been established.**
+- **Python 3.12 and LangGraph:** typed tool contracts and explicit state/routing make autonomous decisions inspectable and testable.
+- **Qwen3 8B, Q4_K_M, through Ollama:** local structured decisions and generation within the assessed RTX 3080 10 GB hardware. The roughly four-bit quantization reduces weight memory, with a quality trade-off; recorded model residency is about 7.41 GB VRAM at the configured context. Ollama supports the same pinned model on CPU and GPU.
+- **MiniLM:** pinned `all-MiniLM-L6-v2` produces 384-dimensional embeddings on CPU, leaving GPU capacity for generation. The supported retrieval language is English.
+- **FAISS and BM25:** exact vector search suits this small corpus without an external database; BM25 adds lexical matching for names and terms through reciprocal-rank fusion.
 
-Detailed current contracts: [project specification](PROJECT_SPEC.md). Deployment and data licensing trade-offs: [deployment guide](docs/DEPLOYMENT.md), [third-party notices](THIRD_PARTY_NOTICES.md).
+The [deployment pins](docs/DEPLOYMENT.md#what-is-pinned-and-persisted) identify exact model and dependency versions.
+
+## Data and budget handling
+
+Text comes from the official English Wikivoyage MediaWiki API. Ingestion verifies pages and pins revisions, retaining immutable raw snapshots. Processing preserves headings, listings and original price strings; structure-aware chunks carry exact excerpts, source/revision/history URLs and license metadata. Manifests select the active corpus and index. See the [ingestion](data/INGESTION_REPORT.md) and [retrieval](data/RETRIEVAL_REPORT.md) reports.
+
+Missing or dated prices cannot support a complete current budget. The calculator uses explicit prices and units, preserves unknown costs, propagates ranges and avoids implicit exchange rates. A known subtotal covers only enumerated items. Historical prices and user assumptions are labelled; neither is presented as a verified current offer.
+
+**Nightly accommodation pricing is implemented:** accommodation nights are explicit and separate from sightseeing days. The production regression request calculates **153,000 HUF** across hotel, food, transport, taxi and tickets, leaving **27,000 HUF** from the supplied 180,000 HUF ceiling.
+
+**Bounded clarification continuation is implemented:** a pending question retains its original request/context in the session. Replies such as “for 2 person/night” continue it, with up to three replies of 600 characters. Completion or cancellation clears pending state. Cancel before an unrelated request; completed turns are not conversational memory.
 
 <a id="measured-evaluation-and-performance"></a>
 
 ## Evaluation and limitations
 
-The original 15 questions and criteria were frozen before execution. The original Phase 9 evaluation remains **14 provisional pass / 1 partial / 0 fail**, versus the preceding implementation's 8/6/1. A separate, stricter answer-level review gives **12 pass / 3 partial / 0 fail**: f01 uses overly broad first-permanent-bridge wording; f02 has an individual claim-to-citation alignment weakness; f12 insufficiently distinguishes free access from potentially paid areas at Fisherman's Bastion. This additional review assesses the supplied answer texts against the supplied criteria; it is **not independently verified source-level accuracy or human certification**. Historical evaluations are unchanged. All predefined deterministic checks passed. A workflow status such as `partial` is not a functional verdict.
+Results below belong to the frozen **[nightly_continuation_final runtime](data/evaluation/nightly_continuation_final/)**.
 
-The separate eight-question holdout found **6 pass / 2 fail**. A two-day bath/architecture request lost day two and retained unsupported historical framing; a table-availability question received an unnecessary clarification. These provisional inspections are not independent human ground truth, and holdout queries had already appeared in retrieval-only diagnostics; the result does not establish 75% real-world accuracy. The local verifier missed grounding failures. The browser request “Calculate only an assumed hotel cost of 40 EUR per group per day for 2 days, against a 100 EUR budget. No sightseeing recommendations.” failed model validation after one call. The successful budget example below and CPU arithmetic smoke passed. No post-holdout tuning or criteria changes were made. [Exact responses and original criteria](docs/QUALITY_FUNCTIONAL_REVIEW.md), [holdout evidence](data/quality/holdout_final/), [review notes](data/quality/holdout_review.json) and [quality report](data/QUALITY_IMPROVEMENT_REPORT.md) retain the failures.
+| Validation | Recorded result |
+| --- | --- |
+| Offline regression and quality checks | **421 tests pass**; Ruff, formatting and mypy pass |
+| Original 15 functional cases | **10 pass, 5 partial, 0 fail** |
+| Eight existing holdout cases | **5 pass, 1 partial, 2 fail** |
 
-Each performance run used the same **50 sequential requests**, one reused service, the same model/corpus/runtime and an RTX 3080 10 GB. This is not concurrent-user testing. Initialization (7.468 s) and warmup (19.302 s) are excluded from the current 593.653 s workload.
+The [questions, criteria and answers](docs/NIGHTLY_FINAL_ANSWERS.md) separate answer review from workflow status. Reviews are not independently verified accuracy or human certification; holdout questions had already appeared in diagnostics.
 
-| Metric | Original baseline | Earlier bounded implementation | Current quality-first |
-| --- | ---: | ---: | ---: |
-| Mean / median latency | 6.415 / 3.881 s | 8.006 / 6.950 s | 11.871 / 12.238 s |
-| p95 / maximum | 32.326 / 41.919 s | 18.004 / 18.789 s | 33.926 / 35.194 s |
-| Throughput | 0.15585 req/s | 0.12487 req/s | 0.08422 req/s |
-| LLM calls | 168 | 224 | 208 |
-| Input / output tokens | 200,538 / 29,443 | 280,926 / 33,920 | 325,325 / 46,587 |
-| Model-error rate | 12% | 6% | 0% |
+Remaining weaknesses include bridge-history wording, citation alignment, free/paid access at Fisherman's Bastion and peripheral itinerary choices. The holdout confuses tram/metro evidence and gives an unhelpful availability response. Grounding checks miss some errors; opening suitability and route feasibility remain unverified.
 
-Earlier bounded changes improved tail latency and reduced errors, but worsened mean latency, throughput and tokens. Current quality-first changes further reduce errors and calls, while mean worsens 48.27%, p95 88.44%, throughput 32.55%, and input/output tokens rise 15.80%/37.34% against that revision. **No overall speedup is claimed.** Response drafting/verification consumes about 63% of current request time; retrieval is about 10.5 ms per node execution. Future proposals are to isolate verification context to each claim's actual reference and to evaluate an adaptive reasoning budget for verification. Both require paired quality/latency validation before adoption; neither is an implemented speedup.
+The [production validation report](docs/NIGHTLY_CONTINUATION.md) records correct nightly arithmetic and clarification recovery with sourced travel suggestions. Initial exact-request latency was **38.552 s** including first-use resources; warm continuation took **22.276 s**, with six model calls each.
 
-See [measured comparisons and bottleneck analysis](data/QUALITY_IMPROVEMENT_REPORT.md), [raw results](data/evaluation/quality_final/), and [historical performance evidence](data/PERFORMANCE_REPORT.md). The benchmark remains applicable after final test/documentation cleanup; applicability and production smoke results are recorded in the [final delivery report](docs/FINAL_DELIVERY.md).
+### Performance and optimization
 
-Other limits: Budapest/English only, historical source errors/conflicts, sparse itineraries, noisy candidate-price presentation, no booking/live availability, no route solver or conversation memory. The UI serializes one shared backend and has no authentication. This local deployment is not hardened public hosting. No mandatory response-time, accuracy or memory threshold is imposed by the verified assessment requirements.
+The benchmark uses **50 fixed sequential requests**, one reused service and the same model/corpus on an RTX 3080 10 GB. Initialization, warmup and the preceding 15 functional cases are excluded. It measures warm sequential execution, not concurrent users.
 
-## Reproduce and test
+| Metric | Latest recorded result |
+| --- | ---: |
+| Mean / median latency | **6.027 / 5.920 s** |
+| P95 (nearest rank) / maximum latency | **18.969 / 19.791 s** |
+| Benchmark elapsed / throughput | **301.455 s / 0.165862 requests/s** |
+| Model calls / terminal workflow errors | **147 / 0** |
 
-Run from the repository root. Build and start the development containers before using `exec`; run checks in the app container as `vscode`. Install nothing on the host. The development Compose configuration requires NVIDIA GPU support; CPU-only alternatives are in the [deployment guide](docs/DEPLOYMENT.md#regenerate-data-deliberately).
+All 50 automatic checks pass, separately from answer quality. Response drafting and verification account for about **61.6%** of request time. Reported generation totals **259.135 s**, versus **11.883 s** prompt processing; these phases sit within the node timings and must not be added to them.
+
+Implemented optimizations include typed Python task construction instead of a separate model planner, shared retrieval resources, request-local evidence reuse, bounded retries/no-progress handling and non-thinking decisions/verification. The [measurement analysis](data/quality/nightly_continuation/measurement_analysis.json) records resource observations and comparisons, including the small latency increase from the preceding revision.
+
+Two concrete next optimization experiments are **compacting repeated prompt/source metadata while retaining requested topics and evidence**, and **deduplicating place identities before day assignment to reduce repeated response and verification work**. Both should be measured against the existing quality criteria.
+
+## Future improvements
+
+- Add authoritative, versioned pricing datasets and explicit freshness checks.
+- Integrate OpenStreetMap for walking distances, route-aware itineraries and restaurant recommendations near selected attractions.
+- Improve factual grounding through source freshness, entity consistency and stronger claim-to-citation checks.
+- Add completed-turn conversational memory with explicit scope and session controls.
+- Further optimize local inference using the two experiments above, preserving answer coverage.
+
+These are proposals, not implemented capabilities.
+
+## Development checks
+
+Start the existing development containers before using `exec`; all Python and checks run as `vscode`, with no host installation:
 
 ```powershell
 docker compose build app
@@ -117,48 +147,12 @@ docker compose exec -T -u vscode app uv run pytest -q
 docker compose exec -T -u vscode app uv run ruff check .
 docker compose exec -T -u vscode app uv run ruff format --check src tests scripts streamlit_app.py
 docker compose exec -T -u vscode app uv run mypy src streamlit_app.py
-# Optional deliberate refresh: changes source revisions and requires index rebuild.
-docker compose exec -T -u vscode app uv run python -m trip_pilot discover
-docker compose exec -T -u vscode app uv run python -m trip_pilot ingest
-docker compose exec -T -u vscode app uv run python -m trip_pilot build-index
-# Existing development UI: use VS Code forwarding for port 8501.
-docker compose exec -T -u vscode app uv run streamlit run streamlit_app.py --server.address 0.0.0.0 --server.port 8501 --server.headless true --browser.gatherUsageStats false
 ```
 
-Offline tests use mocked model/retrieval dependencies, with explicit verifier decisions rather than implicit approval. Live runs require the real local model and **new output directories**:
-
-```powershell
-# Original 15 cases plus fixed 50-request workload.
-docker compose exec -T -u vscode app uv run python -m trip_pilot.assessment.runner --profile optimized --output data/evaluation/reviewer_run
-# Separate eight-case holdout.
-docker compose exec -T -u vscode app uv run python -m trip_pilot.assessment.functional --holdout data/quality/holdout.json --output data/quality/reviewer_holdout
-# Integrity/arithmetic audit without inference.
-docker compose exec -T -u vscode app uv run python -m trip_pilot.assessment.audit data/evaluation/quality_final data/quality/reviewer_audit.json
-```
-
-Do not overwrite delivered evidence. `--profile baseline` on current code disables execution controls; it does not recreate historical prompts or the original baseline revision.
-
-Try the UI examples for knowledge retrieval, assumed costs, both tools, free activities, optional-cost replanning and clarification. Additional questions: “Where should I validate a Budapest metro ticket?” or “What can I learn at the House of Terror museum?”
-
-The successful browser budget example was: “Calculate only these assumed costs for 2 travelers for 3 days: hotel 40 EUR per group per day; meals 10-15 EUR per person per day. Budget 300 EUR. No research is needed.” It returned **180–210 EUR**: hotel 120 EUR plus meals 60–90 EUR, within budget for the enumerated items only. Explicit monetary units avoid guessing. See the [browser record](data/quality/final_delivery/browser_smoke.json) for the successful example and the failed natural-language hotel request.
+Development Compose requires NVIDIA support; see [CPU-only checks](docs/DEPLOYMENT.md#regenerate-data-deliberately) for alternatives. Offline tests mock inference/retrieval and forbid network access. Evaluation commands are in the linked reports; use new output directories.
 
 ## Repository and attribution
 
-```text
-Dockerfile, compose*.yml             Production packaging and GPU override
-docker-compose.yml, .devcontainer/   Existing development workflow
-streamlit_app.py, src/trip_pilot/ui/  Chat, sources and observable execution
-src/trip_pilot/agent/                Main graph, tools and Decimal calculator
-src/trip_pilot/agentic_rag/           Dedicated evidence-only subgraph
-src/trip_pilot/rag/                  Chunking, embeddings and hybrid retrieval
-src/trip_pilot/assessment/           Frozen-suite runners, metrics and integrity
-src/trip_pilot/deployment.py         Resource initialization and health
-tests/, scripts/                    Offline tests and explicit smoke/review tools
-data/{raw,processed,index}/         Attributed corpus and active index
-data/{evaluation,quality}/          Preserved measured evidence and reviews
-docs/, data/*REPORT.md              Delivery, contracts and supporting history
-```
+[Requirements traceability](docs/REQUIREMENTS_TRACEABILITY.md) maps each assessment requirement to implementation and evidence. The [final validation report](docs/NIGHTLY_CONTINUATION.md), [editorial checks](docs/SUBMISSION_REVIEW.json) and [submission inventory](docs/PUBLICATION_INVENTORY.json) provide detailed results and publication hashes.
 
-[Requirements traceability](docs/REQUIREMENTS_TRACEABILITY.md) maps the assessment requirements to implementation and evidence. [Cleanup](docs/CLEANUP_REPORT.md), [code review](docs/CODE_REVIEW.md) and [artifact policy](docs/DEPLOYMENT.md#repository-artifact-policy) explain retained safeguards, publication inputs and excluded caches. Historical reports remain evidence rather than current architecture documentation.
-
-Text is attributed to [English Wikivoyage contributors](https://en.wikivoyage.org/wiki/Budapest) under **CC BY-SA 4.0**. Original/revision/history URLs, license and modification notices travel with the evidence; see [data license](data/LICENSE.md) and [third-party notices](THIRD_PARTY_NOTICES.md). Historical prices/hours are not current verification; no Wikimedia endorsement is implied. Application code is provided for this assessment submission without a separate permissive open-source license. The data license does not implicitly license application code; dependency licenses and third-party notices remain unchanged.
+Wikivoyage text is attributed to its contributors under **CC BY-SA 4.0**, with source history, revision links and modification notices retained. See the [data license](data/LICENSE.md) and [third-party notices](THIRD_PARTY_NOTICES.md). Application code is supplied for this assessment without a separate permissive open-source license; third-party licenses remain unchanged.

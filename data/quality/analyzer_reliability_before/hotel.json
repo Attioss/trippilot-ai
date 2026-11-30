@@ -1,0 +1,170 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": "100",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "EUR",
+            "id": "hotel_cost",
+            "optional": false,
+            "price": "40",
+            "statement": "Assumed hotel cost of 40 EUR per group per day for 2 days",
+            "unit": "per_group_day"
+          }
+        ],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "budget",
+        "preferences": [],
+        "requires_live_data": false,
+        "travelers": null
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": null,\n  \"budget\": \"100\",\n  \"currency\": \"EUR\",\n  \"preferences\": [],\n  \"constraints\": [],\n  \"clarification\": null,\n  \"costs\": [\n    {\n      \"id\": \"hotel_cost\",\n      \"statement\": \"Assumed hotel cost of 40 EUR per group per day for 2 days\",\n      \"price\": \"40\",\n      \"currency\": \"EUR\",\n      \"unit\": \"per_group_day\",\n      \"optional\": false\n    }\n  ]\n}"
+    }
+  ],
+  "case": {
+    "id": "hotel",
+    "request": {
+      "question": "Calculate only an assumed hotel cost of 40 EUR per group per day for 2 days, against a 100 EUR budget. No sightseeing recommendations."
+    },
+    "review": "Calculator only; 80 EUR, no invented traveler count needed for group prices, within the 100 EUR enumerated budget."
+  },
+  "output": {
+    "analysis": {
+      "budget": "100",
+      "clarification": null,
+      "clarification_field": null,
+      "constraints": [],
+      "costs": [
+        {
+          "currency": "EUR",
+          "id": "hotel_cost",
+          "optional": false,
+          "price": "40",
+          "statement": "Assumed hotel cost of 40 EUR per group per day for 2 days",
+          "unit": "per_group_day"
+        }
+      ],
+      "currency": "EUR",
+      "dates": null,
+      "days": 2,
+      "destination": "Budapest",
+      "intent": "budget",
+      "itinerary": false,
+      "needs_budget": true,
+      "needs_knowledge": false,
+      "preferences": [],
+      "requires_live_data": false,
+      "travelers": null
+    },
+    "assumptions": [
+      "Destination defaults to the indexed Budapest corpus."
+    ],
+    "completed": [],
+    "constraints": [],
+    "deferred_subtasks": [],
+    "destination": "Budapest",
+    "details": {},
+    "duration_seconds": 1.5374556450000227,
+    "errors": [
+      "ModelOutputError: Extracted price is not a verbatim user statement"
+    ],
+    "evidence": [],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 1
+    },
+    "final_answer": "The request could not be completed safely. ModelOutputError: Extracted price is not a verbatim user statement\n\nDestination defaults to the indexed Budapest corpus.",
+    "llm_calls": 1,
+    "llm_events": [
+      {
+        "decision": {
+          "budget": "100",
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [],
+          "costs": [
+            {
+              "currency": "EUR",
+              "id": "hotel_cost",
+              "optional": false,
+              "price": "40",
+              "statement": "Assumed hotel cost of 40 EUR per group per day for 2 days",
+              "unit": "per_group_day"
+            }
+          ],
+          "currency": "EUR",
+          "dates": null,
+          "days": 2,
+          "destination": "Budapest",
+          "intent": "budget",
+          "itinerary": false,
+          "needs_budget": true,
+          "needs_knowledge": false,
+          "preferences": [],
+          "requires_live_data": false,
+          "travelers": null
+        },
+        "duration_seconds": 1.534205347000011,
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 153,
+          "eval_duration": 1484436000,
+          "load_duration": 1145823,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1081,
+          "prompt_eval_duration": 33990000,
+          "total_duration": 1526550750
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "9e10a5473676295f769de257f0e609564bafbf422b7c47f7941dfb5983d08bbc",
+        "prompt_version": "2.2.0"
+      }
+    ],
+    "original_request": "Calculate only an assumed hotel cost of 40 EUR per group per day for 2 days, against a 100 EUR budget. No sightseeing recommendations.",
+    "pending": [],
+    "plan": {},
+    "plans": [],
+    "replan_count": 0,
+    "request": {
+      "question": "Calculate only an assumed hotel cost of 40 EUR per group per day for 2 days, against a 100 EUR budget. No sightseeing recommendations."
+    },
+    "response": {
+      "budget": null,
+      "citations": []
+    },
+    "status": "model_error",
+    "tool_results": [],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 1.5361720780000496,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": []
+        },
+        "duration_seconds": 7.70400004057592e-06,
+        "node": "generate_response",
+        "order": 2,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": []
+  }
+}

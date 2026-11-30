@@ -1,0 +1,731 @@
+{
+  "sample_interval_seconds": 2,
+  "samples": [
+    {
+      "at": "2026-11-29T21:39:13.176577+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 186172597\nuser_usec 169564399\nsystem_usec 16608197\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1565564928",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:48:34.003326322Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 10.531438000000001,
+      "process_peak_rss_kib": 686824
+    },
+    {
+      "at": "2026-11-29T21:39:15.187352+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 186240139\nuser_usec 169624324\nsystem_usec 16615815\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1566552064",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:14.488633611Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 10.600828,
+      "process_peak_rss_kib": 686824
+    },
+    {
+      "at": "2026-11-29T21:39:17.199426+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 186413754\nuser_usec 169736627\nsystem_usec 16677126\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1608888320",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:16.595541016Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 10.774654,
+      "process_peak_rss_kib": 740780
+    },
+    {
+      "at": "2026-11-29T21:39:19.210795+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 186469662\nuser_usec 169789999\nsystem_usec 16679662\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1609633792",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:18.989530369Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 10.828941,
+      "process_peak_rss_kib": 740972
+    },
+    {
+      "at": "2026-11-29T21:39:21.224140+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 186515622\nuser_usec 169831060\nsystem_usec 16684561\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1609883648",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:18.989530369Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 10.874585999999999,
+      "process_peak_rss_kib": 741548
+    },
+    {
+      "at": "2026-11-29T21:39:23.237335+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 186582066\nuser_usec 169897504\nsystem_usec 16684561\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1610395648",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:18.989530369Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 10.941742999999999,
+      "process_peak_rss_kib": 741740
+    },
+    {
+      "at": "2026-11-29T21:39:25.250281+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 186640765\nuser_usec 169954339\nsystem_usec 16686426\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1610903552",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:18.989530369Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 10.998053,
+      "process_peak_rss_kib": 742316
+    },
+    {
+      "at": "2026-11-29T21:39:27.265127+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 186694856\nuser_usec 170007928\nsystem_usec 16686928\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1611137024",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:18.989530369Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 11.054167999999999,
+      "process_peak_rss_kib": 742892
+    },
+    {
+      "at": "2026-11-29T21:39:29.277939+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 186751132\nuser_usec 170060550\nsystem_usec 16690582\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1612173312",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:18.989530369Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 11.111146,
+      "process_peak_rss_kib": 743660
+    },
+    {
+      "at": "2026-11-29T21:39:31.290435+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 186816366\nuser_usec 170123134\nsystem_usec 16693231\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1612378112",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:30.913843363Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 11.174887,
+      "process_peak_rss_kib": 744428
+    },
+    {
+      "at": "2026-11-29T21:39:33.303833+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 186937717\nuser_usec 170237473\nsystem_usec 16700243\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1612066816",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:32.814613227Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 11.296822,
+      "process_peak_rss_kib": 744620
+    },
+    {
+      "at": "2026-11-29T21:39:35.316091+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 186999954\nuser_usec 170288168\nsystem_usec 16711785\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1612300288",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:33.991618287Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 11.359363,
+      "process_peak_rss_kib": 744620
+    },
+    {
+      "at": "2026-11-29T21:39:37.327752+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 187062028\nuser_usec 170330638\nsystem_usec 16731390\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1612484608",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:36.256973685Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 11.421339,
+      "process_peak_rss_kib": 744620
+    },
+    {
+      "at": "2026-11-29T21:39:39.339694+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 187125787\nuser_usec 170386035\nsystem_usec 16739751\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1612984320",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:36.256973685Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 11.483889,
+      "process_peak_rss_kib": 744620
+    },
+    {
+      "at": "2026-11-29T21:39:41.352654+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 187192725\nuser_usec 170451321\nsystem_usec 16741403\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1613193216",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:36.256973685Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 11.55027,
+      "process_peak_rss_kib": 744620
+    },
+    {
+      "at": "2026-11-29T21:39:43.364953+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 187257439\nuser_usec 170515666\nsystem_usec 16741773\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1612652544",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:36.256973685Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 11.615547999999999,
+      "process_peak_rss_kib": 744620
+    },
+    {
+      "at": "2026-11-29T21:39:45.377866+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 187315070\nuser_usec 170568800\nsystem_usec 16746270\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1612902400",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:36.256973685Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 11.674413000000001,
+      "process_peak_rss_kib": 744620
+    },
+    {
+      "at": "2026-11-29T21:39:47.389808+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 187368145\nuser_usec 170616701\nsystem_usec 16751443\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1613414400",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:36.256973685Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 11.727269,
+      "process_peak_rss_kib": 744812
+    },
+    {
+      "at": "2026-11-29T21:39:49.402475+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 187420377\nuser_usec 170658286\nsystem_usec 16762091\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1613926400",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:36.256973685Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 11.778517,
+      "process_peak_rss_kib": 745388
+    },
+    {
+      "at": "2026-11-29T21:39:51.415736+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 187474499\nuser_usec 170705991\nsystem_usec 16768507\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1614700544",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:36.256973685Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 11.833638,
+      "process_peak_rss_kib": 746156
+    },
+    {
+      "at": "2026-11-29T21:39:53.427711+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 187534653\nuser_usec 170758467\nsystem_usec 16776185\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1615474688",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:36.256973685Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 11.892941,
+      "process_peak_rss_kib": 746732
+    },
+    {
+      "at": "2026-11-29T21:39:55.440638+00:00",
+      "cgroup_cpu.max": "max 100000",
+      "cgroup_cpu.stat": "usage_usec 187670431\nuser_usec 170865028\nsystem_usec 16805403\nnice_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0",
+      "cgroup_memory.current": "1616453632",
+      "cgroup_memory.max": "max",
+      "ollama_ps": {
+        "models": [
+          {
+            "context_length": 16384,
+            "details": {
+              "families": [
+                "qwen3"
+              ],
+              "family": "qwen3",
+              "format": "gguf",
+              "parameter_size": "8.2B",
+              "parent_model": "",
+              "quantization_level": "Q4_K_M"
+            },
+            "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+            "expires_at": "2026-11-29T21:49:36.256973685Z",
+            "model": "qwen3:8b",
+            "name": "qwen3:8b",
+            "runner": "llamacpp",
+            "size": 7411114966,
+            "size_vram": 7411114966
+          }
+        ]
+      },
+      "process_cpu_seconds": 11.971216,
+      "process_peak_rss_kib": 747500
+    }
+  ]
+}

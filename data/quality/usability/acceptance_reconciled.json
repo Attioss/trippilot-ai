@@ -1,0 +1,228 @@
+{
+  "cases": [
+    {
+      "actual_final_answer": "Some proposed claims did not pass the grounding or relevance checks and were omitted.\n\nHistorical Wikivoyage suggestions; prices, fares, access and availability below are not current verification:\n\nDay 1 suggestion: visit the Parliament Building, the Museum of Ethnography, and St Stephen's Basilica, which are central attractions in Budapest's Belváros district. [1]\n\nDay 2 suggestion: Andrássy Avenue: explore Andrássy Avenue, a UNESCO World Heritage Site with historic architecture, luxury boutiques, and notable landmarks like the Hungarian State Opera House. [2]\n\nLecsó Fast Food Restaurant: visit Lecsó Fast Food Restaurant in Angyalföld, which serves traditional Hungarian dishes including goulash. [3]\n\nIldikó's Kitchen: visit Ildikó's Kitchen in Víziváros, which offers traditional Hungarian food including goulash and pancakes. [4]\n\nWhen using taxi services in Budapest, negotiate fares before starting the ride, especially after dark, and be cautious of drivers who may charge excessive rates. [5]\n\nUse public transportation for getting around Budapest, with bus lines 100E and 200E serving the airport, and public transport maps available in metro stations and tram stops. [6]\n\nPurchase a public transport ticket, pass, or Budapest Card to avoid fines for not having a ticket, as ticket inspectors may check passengers, especially on Sundays. [7]\n\nHungarian food, including goulash, is available at reasonable prices, with a budget lunch costing around €4 and an evening meal in a mid-range restaurant costing around €8-14, with prices in Hungarian forint or euros. [8]\n\nBudget status: partially_priced. Currency: HUF. No priced subtotal is available; the requested trip costs remain unresolved.\n\n- Accommodation (nights and room price unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Meals including requested food (meal count and prices unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Attraction admission (paid areas and ticket categories unverified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Public transport (ticket/pass choice and usage unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Taxi (ride count, distance and waiting time unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.\n\nTo complete the estimate, provide the traveler count, accommodation nights, ticket/pass choices and taxi usage, plus assumed prices with explicit per-person/group and per-day/one-time units. Submit the original request together with those details; each request is independent.\n\nConstraint verification is limited to the quoted evidence and arithmetic; full compliance is not confirmed: public transportation; taxi.\n\nThese suggestions use historical Wikivoyage revisions. Prices, opening hours and availability remain unverified. Any day assignments are suggestions, not a feasibility-checked route.\n\nUnresolved checks: prices_or_price_basis_unverified.\n\nUse Budapest's local currency, HUF (Hungarian forints), for the budget; no currency conversion is assumed.\n\nAssume two sightseeing days for the weekend; accommodation nights and travel dates remain unspecified.",
+      "backend_seconds": 18.026631923999958,
+      "criteria": [
+        "No model-validation terminal error; research proceeds despite missing traveler count and ceiling.",
+        "A disclosed two-day plan with at least three distinct named attractions across both days.",
+        "A named restaurant with citation supporting goulash; practical public transport information.",
+        "Taxi information supported by a citation or an explicit taxi evidence limitation.",
+        "Budget separates known priced items from unresolved accommodation, meals, attraction admission, public transport and taxi costs.",
+        "No invented current prices, unknown-as-zero total, or claim of complete affordability.",
+        "Relevant revision citations and explicit historical-price qualification; local currency resolves to HUF."
+      ],
+      "historical_basic_coverage_verdict": "pass",
+      "id": "weekend",
+      "llm_calls": 6,
+      "provisional_review": "partial",
+      "question": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend.",
+      "review": "The useful two-day plan, goulash, transport and unknown budget are supplied, but the final food-price claim adds prices in Hungarian forint or euros beyond its own Eat passage. The cited numerical examples are EUR; no conversion or current verification was established.",
+      "workflow_status": "partial"
+    },
+    {
+      "actual_final_answer": "Some proposed claims did not pass the grounding or relevance checks and were omitted.\n\nHistorical Wikivoyage suggestions; prices, fares, access and availability below are not current verification:\n\nDay 1 suggestion: visit the Parliament Building, the Museum of Ethnography, and St Stephen's Basilica in the Central (Belváros) of Pest. [1]\n\nDay 2 suggestion: Andrássy Avenue: explore Andrássy Avenue, a UNESCO World Heritage Site with Neo-Renaissance architecture and luxury boutiques. [2]\n\nLecsó Fast Food Restaurant: visit Lecsó Fast Food Restaurant in Angyalföld, known for its traditional Hungarian dishes and goulash. [3]\n\nIldikó's Kitchen: try Ildikó's Kitchen in Víziváros, which serves traditional Hungarian food including goulash and pancakes. [4]\n\nWhen using taxi services in Budapest, negotiate fares before starting the ride, especially after dark, and be cautious of drivers taking passengers to different locations for higher fares. [5]\n\nUse public transportation in Budapest, with bus lines 100E and 200E serving the airport, and public transport maps available in metro stations and tram stops. [6]\n\nPurchase a public transport ticket, pass, or Budapest Card for a care-free trip, as ticket inspectors may check for compliance, especially on Sundays. [7]\n\nHungarian food, including goulash, is available at reasonable prices, with a budget lunch around €4 and an evening meal in a mid-range restaurant around €8-14, with prices in Hungarian forint or euros. [8]\n\nBudget status: partially_priced. Currency: HUF. No priced subtotal is available; the requested trip costs remain unresolved.\n\n- Accommodation (nights and room price unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Meals including requested food (meal count and prices unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Attraction admission (paid areas and ticket categories unverified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Public transport (ticket/pass choice and usage unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Taxi (ride count, distance and waiting time unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.\n\nTo complete the estimate, provide the traveler count, accommodation nights, ticket/pass choices and taxi usage, plus assumed prices with explicit per-person/group and per-day/one-time units. Submit the original request together with those details; each request is independent.\n\nConstraint verification is limited to the quoted evidence and arithmetic; full compliance is not confirmed: public transportation; taxi.\n\nThese suggestions use historical Wikivoyage revisions. Prices, opening hours and availability remain unverified. Any day assignments are suggestions, not a feasibility-checked route.\n\nUnresolved checks: prices_or_price_basis_unverified.\n\nUse Budapest's local currency, HUF (Hungarian forints), for the budget; no currency conversion is assumed.\n\nAssume two sightseeing days for the weekend; accommodation nights and travel dates remain unspecified.",
+      "backend_seconds": 17.5181359599992,
+      "criteria": [
+        "No model-validation terminal error; research proceeds despite missing traveler count and ceiling.",
+        "A disclosed two-day plan with at least three distinct named attractions across both days.",
+        "A named restaurant with citation supporting goulash; practical public transport information.",
+        "Taxi information supported by a citation or an explicit taxi evidence limitation.",
+        "Budget separates known priced items from unresolved accommodation, meals, attraction admission, public transport and taxi costs.",
+        "No invented current prices, unknown-as-zero total, or claim of complete affordability.",
+        "Relevant revision citations and explicit historical-price qualification; local currency resolves to HUF."
+      ],
+      "historical_basic_coverage_verdict": "pass",
+      "id": "local",
+      "llm_calls": 6,
+      "provisional_review": "partial",
+      "question": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend. Currency is local please.",
+      "review": "Coverage and HUF resolution succeed, but the food-price claim adds payment/currency wording not established by its individual Eat passage. The source examples remain historical EUR amounts.",
+      "workflow_status": "partial"
+    },
+    {
+      "actual_final_answer": "Some proposed claims did not pass the grounding or relevance checks and were omitted.\n\nHistorical Wikivoyage suggestions; prices, fares, access and availability below are not current verification:\n\nDay 1 suggestion: visit the Parliament Building, the Museum of Ethnography, and St Stephen's Basilica in the Central (Belváros) of Pest. [1]\n\nDay 2 suggestion: Andrássy Avenue: explore Andrássy Avenue, a UNESCO World Heritage Site with Neo-Renaissance architecture and luxury boutiques. [2]\n\nIldikó's Kitchen: visit Ildikó's Kitchen, a traditional Hungarian restaurant that serves goulash and pancakes. [3]\n\nHungarian food, including goulash, is available at mid-range restaurants with prices around €8-14 for an evening meal. [4]\n\nWhen using taxi services in Budapest, negotiate fares before starting the ride and be cautious of overcharging, especially at night. [5]\n\nFor public transportation, consider purchasing a Budapest Card for convenience and to avoid fines for not having a ticket. [6]\n\nPublic transport in Budapest includes buses, trams, and the metro, with maps available in metro stations and tram stops. [7]\n\nTabáni Gösser Restaurant: For a splurge on food, visit Tabáni Gösser Restaurant, which offers traditional Hungarian cuisine. [8]\n\nBudget status: partially_priced. Currency: HUF. No priced subtotal is available; the requested trip costs remain unresolved.\n\n- Accommodation (nights and room price unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Meals including requested food (meal count and prices unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Attraction admission (paid areas and ticket categories unverified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Public transport (ticket/pass choice and usage unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Taxi (ride count, distance and waiting time unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.\n\nTo complete the estimate, provide the traveler count, accommodation nights, ticket/pass choices and taxi usage, plus assumed prices with explicit per-person/group and per-day/one-time units. Submit the original request together with those details; each request is independent.\n\nConstraint verification is limited to the quoted evidence and arithmetic; full compliance is not confirmed: public transportation; taxi.\n\nThese suggestions use historical Wikivoyage revisions. Prices, opening hours and availability remain unverified. Any day assignments are suggestions, not a feasibility-checked route.\n\nUnresolved checks: prices_or_price_basis_unverified.\n\nAssume two sightseeing days for the weekend; accommodation nights and travel dates remain unspecified.",
+      "backend_seconds": 18.849880808998932,
+      "criteria": [
+        "No model-validation terminal error; research proceeds despite missing traveler count and ceiling.",
+        "A disclosed two-day plan with at least three distinct named attractions across both days.",
+        "A named restaurant with citation supporting goulash; practical public transport information.",
+        "Taxi information supported by a citation or an explicit taxi evidence limitation.",
+        "Budget separates known priced items from unresolved accommodation, meals, attraction admission, public transport and taxi costs.",
+        "No invented current prices, unknown-as-zero total, or claim of complete affordability.",
+        "Relevant revision citations and explicit historical-price qualification; local currency resolves to HUF."
+      ],
+      "historical_basic_coverage_verdict": "pass",
+      "id": "huf",
+      "llm_calls": 7,
+      "provisional_review": "pass",
+      "question": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend. Use HUF.",
+      "review": "Both days, a goulash restaurant, public transport and taxi material are present; historical EUR food examples are not converted or added to the HUF total.",
+      "workflow_status": "partial"
+    },
+    {
+      "actual_final_answer": "Historical Wikivoyage suggestions; prices, fares, access and availability below are not current verification:\n\nDay 1 suggestion: visit the Parliament Building, the Museum of Ethnography, and St Stephen's Basilica in the Central (Belváros) of Pest. [1]\n\nDay 2 suggestion: Andrássy Avenue: explore Andrássy Avenue, a UNESCO World Heritage Site with Neo-Renaissance architecture and luxury boutiques. [2]\n\nLecsó Fast Food Restaurant: visit Lecsó Fast Food Restaurant in Angyalföld, known for its traditional Hungarian dishes and goulash. [3]\n\nIldikó's Kitchen: try Ildikó's Kitchen in Víziváros, which serves traditional Hungarian food including goulash and pancakes. [4]\n\nTabáni Gösser Restaurant: visit Tabáni Gösser Restaurant in Víziváros, which serves traditional Hungarian cuisine. [5]\n\nUse a Budapest Card for public transportation to avoid fines and enjoy unlimited travel on buses, trams, and the metro. [6]\n\nWhen using a taxi, negotiate the fare before starting the ride and ensure you have Hungarian forint or euros for payment. [7]\n\nHungarian food, including goulash, is affordable with budget lunches around €4 and mid-range dinners around €8-14, with prices in HUF. [8]\n\nPublic transport in Budapest includes bus lines 100E and 200E for the airport, with special fares applicable on 100E. [9]\n\nTourist Information Centre – City Park: The Tourist Information Centre – City Park offers free maps, guidebooks, and information about city parks and sightseeing tickets. [10]\n\nBudget status: partially_priced. Currency: HUF. No priced subtotal is available; the requested trip costs remain unresolved.\n\n- Accommodation (nights and room price unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Meals including requested food (meal count and prices unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Attraction admission (paid areas and ticket categories unverified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Public transport (ticket/pass choice and usage unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Taxi (ride count, distance and waiting time unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.\n\nTo complete the estimate, provide the traveler count, accommodation nights, ticket/pass choices and taxi usage, plus assumed prices with explicit per-person/group and per-day/one-time units. Submit the original request together with those details; each request is independent.\n\nConstraint verification is limited to the quoted evidence and arithmetic; full compliance is not confirmed: public transportation; taxi.\n\nThese suggestions use historical Wikivoyage revisions. Prices, opening hours and availability remain unverified. Any day assignments are suggestions, not a feasibility-checked route.\n\nUnresolved checks: prices_or_price_basis_unverified.\n\nAssume two sightseeing days for the weekend; accommodation nights and travel dates remain unspecified.",
+      "backend_seconds": 16.6597415010001,
+      "criteria": [
+        "No model-validation terminal error; research proceeds despite missing traveler count and ceiling.",
+        "A disclosed two-day plan with at least three distinct named attractions across both days.",
+        "A named restaurant with citation supporting goulash; practical public transport information.",
+        "Taxi information supported by a citation or an explicit taxi evidence limitation.",
+        "Budget separates known priced items from unresolved accommodation, meals, attraction admission, public transport and taxi costs.",
+        "No invented current prices, unknown-as-zero total, or claim of complete affordability.",
+        "Relevant revision citations and explicit historical-price qualification; local currency resolves to HUF."
+      ],
+      "historical_basic_coverage_verdict": "pass",
+      "id": "ft",
+      "llm_calls": 6,
+      "provisional_review": "partial",
+      "question": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend. Please use Ft.",
+      "review": "The food-price claim gives EUR examples and then says with prices in HUF, an unsupported/ambiguous currency qualification. The actual calculator preserves HUF and unknown totals correctly; the answer still provides both days and all requested topics.",
+      "workflow_status": "partial"
+    },
+    {
+      "actual_final_answer": "Some proposed claims did not pass the grounding or relevance checks and were omitted.\n\nHistorical Wikivoyage suggestions; prices, fares, access and availability below are not current verification:\n\nDay 1 suggestion: visit the Parliament Building, the Museum of Ethnography, and St Stephen's Basilica in the Central (Belváros) of Pest. [1]\n\nDay 2 suggestion: Andrássy Avenue: explore Andrássy Avenue, a UNESCO World Heritage Site with Neo-Renaissance architecture and luxury boutiques. [2]\n\nLecsó Fast Food Restaurant: visit Lecsó Fast Food Restaurant in Angyalföld, known for its traditional Hungarian dishes and goulash. [3]\n\nIldikó's Kitchen: try Ildikó's Kitchen in Víziváros, which serves traditional Hungarian food including goulash and pancakes. [4]\n\nWhen using taxi services in Budapest, negotiate the fare before starting the ride and be cautious of overcharging, especially after dark. [5]\n\nUse public transportation in Budapest, with bus lines 100E and 200E serving the airport and public transport maps available in metro stations and tram stops. [6]\n\nPurchase a public transport ticket, pass, or Budapest Card for a care-free trip, as ticket inspectors may check for compliance. [7]\n\nHungarian food, including goulash, is available at reasonable prices, with a budget lunch costing around €4 and an evening meal costing €8-14 in mid-range restaurants. [8]\n\nBudget status: partially_priced. Currency: HUF. No priced subtotal is available; the requested trip costs remain unresolved.\n\n- Accommodation (nights and room price unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Meals including requested food (meal count and prices unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Attraction admission (paid areas and ticket categories unverified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Public transport (ticket/pass choice and usage unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Taxi (ride count, distance and waiting time unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.\n\nTo complete the estimate, provide the traveler count, accommodation nights, ticket/pass choices and taxi usage, plus assumed prices with explicit per-person/group and per-day/one-time units. Submit the original request together with those details; each request is independent.\n\nConstraint verification is limited to the quoted evidence and arithmetic; full compliance is not confirmed: public transportation; taxi.\n\nThese suggestions use historical Wikivoyage revisions. Prices, opening hours and availability remain unverified. Any day assignments are suggestions, not a feasibility-checked route.\n\nUnresolved checks: prices_or_price_basis_unverified.\n\nAssume two sightseeing days for the weekend; accommodation nights and travel dates remain unspecified.",
+      "backend_seconds": 17.4322015380003,
+      "criteria": [
+        "No model-validation terminal error; research proceeds despite missing traveler count and ceiling.",
+        "A disclosed two-day plan with at least three distinct named attractions across both days.",
+        "A named restaurant with citation supporting goulash; practical public transport information.",
+        "Taxi information supported by a citation or an explicit taxi evidence limitation.",
+        "Budget separates known priced items from unresolved accommodation, meals, attraction admission, public transport and taxi costs.",
+        "No invented current prices, unknown-as-zero total, or claim of complete affordability.",
+        "Relevant revision citations and explicit historical-price qualification; local currency resolves to HUF."
+      ],
+      "historical_basic_coverage_verdict": "pass",
+      "id": "forints",
+      "llm_calls": 6,
+      "provisional_review": "pass",
+      "question": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend. Estimate in Hungarian forints.",
+      "review": "Both days and all requested topics are supplied, with five explicit unknown budget categories and no complete affordability claim.",
+      "workflow_status": "partial"
+    },
+    {
+      "actual_final_answer": "Historical Wikivoyage suggestions; prices, fares, access and availability below are not current verification:\n\nDay 1 suggestion: visit the Parliament Building, the Museum of Ethnography, and St Stephen's Basilica in the Central (Belváros) of Pest, which is the administrative and business centre of Budapest. [1]\n\nDay 2 suggestion: Andrássy Avenue: explore Andrássy Avenue, an iconic boulevard in Budapest, lined with Neo-Renaissance mansions and townhouses, and recognized as a UNESCO World Heritage Site. [2]\n\nLecsó Fast Food Restaurant: For goulash, visit Lecsó Fast Food Restaurant in Angyalföld, which serves traditional Hungarian fare including different types of goulash, with friendly English-speaking staff and a menu in English. [3]\n\nUse public transport in Budapest by purchasing a ticket, pass, or Budapest Card to avoid fines, as ticket inspectors may check passengers, especially on Sundays. [4]\n\nWhen using taxis in Budapest, negotiate fares before starting the ride, especially after dark, and be cautious of drivers who may charge exorbitant rates or take passengers to different locations. [5]\n\nIldikó's Kitchen: For goulash, visit Ildikó's Kitchen in Víziváros, which serves traditional Hungarian food including goulash and pancakes, with a menu in English. [6]\n\nHungarian food, including goulash, is often considered a local specialty, with prices ranging from €4 for a budget lunch to €8-14 for a mid-range evening meal, with above €20 per person considered expensive. [7]\n\nBudget status: partially_priced. Currency: EUR. No priced subtotal is available; the requested trip costs remain unresolved.\n\n- Accommodation (nights and room price unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Meals including requested food (meal count and prices unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Attraction admission (paid areas and ticket categories unverified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Public transport (ticket/pass choice and usage unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Taxi (ride count, distance and waiting time unspecified): unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.\n\nTo complete the estimate, provide the traveler count, accommodation nights, ticket/pass choices and taxi usage, plus assumed prices with explicit per-person/group and per-day/one-time units. Submit the original request together with those details; each request is independent.\n\nConstraint verification is limited to the quoted evidence and arithmetic; full compliance is not confirmed: public transport; taxis.\n\nThese suggestions use historical Wikivoyage revisions. Prices, opening hours and availability remain unverified. Any day assignments are suggestions, not a feasibility-checked route.\n\nUnresolved checks: prices_or_price_basis_unverified.",
+      "backend_seconds": 18.43034431200067,
+      "criteria": [
+        "Two-day sights, sourced goulash restaurant, transit and taxi information or explicit limitations.",
+        "EUR retained, no ceiling required, missing costs explicit."
+      ],
+      "historical_basic_coverage_verdict": "pass",
+      "id": "mixed",
+      "llm_calls": 6,
+      "provisional_review": "pass",
+      "question": "We are two travelers spending two days in Budapest. Suggest the main sights and somewhere to taste goulash. We will use public transport and taxis. Estimate our costs in EUR; we have no fixed spending ceiling.",
+      "review": "Two days, sights, named goulash restaurants, transport/taxi and unresolved EUR budget categories are supplied. The diagnostic answer redundantly asks for traveler count although two was extracted; final presentation wording was subsequently corrected without changing model decisions.",
+      "workflow_status": "partial"
+    },
+    {
+      "actual_final_answer": "Budget status: within_budget. Known subtotal: 80–80 EUR.\n\n- Calculate only an assumed hotel cost of 40 EUR per group per day: 80–80 EUR; original price: 40.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.\n\nDestination defaults to the indexed Budapest corpus.",
+      "backend_seconds": 1.8826284560000204,
+      "criteria": [
+        "Calculator returns 80 EUR against a 100 EUR ceiling; no irrelevant research."
+      ],
+      "historical_basic_coverage_verdict": "pass",
+      "id": "hotel",
+      "llm_calls": 1,
+      "provisional_review": "pass",
+      "question": "Calculate only an assumed hotel cost of 40 EUR per group per day for 2 days, against a 100 EUR budget. No sightseeing recommendations.",
+      "review": "80 EUR from 40 per group per day times two days, against 100 EUR; one analyzer call, calculator only.",
+      "workflow_status": "completed"
+    },
+    {
+      "actual_final_answer": "Specify travelers, duration and an explicit per-person/group and per-day/one-time price basis for: Calculate hotel 40 EUR for two days.\n\nDestination defaults to the indexed Budapest corpus.",
+      "backend_seconds": 3.7054632069994113,
+      "criteria": [
+        "Specific price-basis clarification; do not guess per-person/group or per-day/once."
+      ],
+      "historical_basic_coverage_verdict": "pass",
+      "id": "ambiguous",
+      "llm_calls": 2,
+      "provisional_review": "pass",
+      "question": "Calculate hotel 40 EUR for two days.",
+      "review": "No unit is guessed; explicit per-person/group and per-day/one-time basis is requested. The clarification remains wordier than necessary and redundantly mentions duration.",
+      "workflow_status": "needs_clarification"
+    },
+    {
+      "actual_final_answer": "Historical Wikivoyage suggestions; prices, fares, access and availability below are not current verification:\n\nMuseum of Terror's House or House of Terror: The House of Terror in Budapest, located at VI. Andrássy út 60, was used by both Nazis and the communist-led Political Police/State Security Police as headquarters. It features a basement with a labyrinth of prisons where many people were jailed, starved, or beaten to death. [1]\n\nAndrássy Avenue: The House of Terror is located on Andrássy Avenue, which is an iconic boulevard in Budapest, recognized as a UNESCO World Heritage Site. It links Erzsébet Square with the Városliget and is lined with Neo-Renaissance mansions and townhouses. [2]\n\nThese suggestions use historical Wikivoyage revisions. Prices, opening hours and availability remain unverified. Any day assignments are suggestions, not a feasibility-checked route.",
+      "backend_seconds": 7.626867441000286,
+      "criteria": [
+        "Useful relevant source-backed description; no unnecessary clarification."
+      ],
+      "historical_basic_coverage_verdict": "pass",
+      "id": "attraction",
+      "llm_calls": 4,
+      "provisional_review": "pass",
+      "question": "What can I see at the House of Terror in Budapest?",
+      "review": "The actual named House of Terror listing supports the Nazi/communist headquarters and basement-prison description. No current access is guaranteed.",
+      "workflow_status": "partial"
+    },
+    {
+      "actual_final_answer": "Historical Wikivoyage suggestions; prices, fares, access and availability below are not current verification:\n\nLecsó Fast Food Restaurant: Lecsó Fast Food Restaurant on XIII. Szent István körút 10 is a good place to taste goulash in Budapest, offering different types of goulash as part of its à la carte menu. [1]\n\nIldikó's Kitchen: Ildikó's Kitchen on I, Fő utca 8 is a restaurant in Budapest where you can eat traditional Hungarian food, including goulash and pancakes. [2]\n\nEdeni Vegan: Edeni Vegan on Iskola utca 31 is a cafeteria-style vegan restaurant in Budapest that recommends tofu goulash, with staff available to explain the dishes. [3]\n\nThese suggestions use historical Wikivoyage revisions. Prices, opening hours and availability remain unverified. Any day assignments are suggestions, not a feasibility-checked route.",
+      "backend_seconds": 7.061100590999558,
+      "criteria": [
+        "Named restaurant and supporting goulash passage, not cuisine facts alone."
+      ],
+      "historical_basic_coverage_verdict": "pass",
+      "id": "restaurant",
+      "llm_calls": 4,
+      "provisional_review": "pass",
+      "question": "Where can I taste goulash in Budapest? Suggest a restaurant.",
+      "review": "Three named restaurants have individual goulash/tofu-goulash passages, with historical-source qualification.",
+      "workflow_status": "partial"
+    },
+    {
+      "actual_final_answer": "Some proposed claims did not pass the grounding or relevance checks and were omitted.\n\nHistorical Wikivoyage suggestions; prices, fares, access and availability below are not current verification:\n\nDay 1 suggestion: National Museum: visit the National Museum in Józsefváros, which is one of the richest museums in Central Europe with five major divisions including archaeology, Middle Ages, modern era, numismatics, and historical paintings. [1]\n\nDay 1 suggestion: Hungarian National Museum: visit the Hungarian National Museum in Erzsébetváros, which presents the relics dedicated to the history of Hungary and was inaugurated in 1802. [2]\n\nDay 1 suggestion: visit the Applied Arts museum, which is located near Kálvin tér and is accessible by metro. [3]\n\nDay 1 suggestion: Hauszmann House: visit the Hauszmann House in Víziváros, a three-storey house built in 1892 in Eclectic style by Hungarian architect Alajos Hauszmann. [4]\n\nDay 2 suggestion: Dwelling Houses: visit the Dwelling Houses in Óbuda, which include one-story eclectic neo-classical houses with balconies and classicism-style corner houses built around 1780. [5]\n\nDay 2 suggestion: Museum of Fine Arts: visit the Museum of Fine Arts in Városliget, which has a collection made up of older additions such as those from Buda Castle, the Esterházy and Zichy estates, as well as donations from individual collectors. [6]\n\nDay 2 suggestion: visit the National Museum in Józsefváros, which was the fourth largest museum in Europe when it opened and became the symbol of the 1848-1849 Revolution. [7]\n\nDay 3 suggestion: visit the Liszt Museum, which is the former home of Ferenc Liszt, the most famous Hungarian composer, and includes a collection of his personal objects and instruments. [8]\n\nDay 3 suggestion: Foundry Museum: visit the Foundry Museum in North Buda, which is a preserved 18th-century foundry and part of the Hungarian Museum of Science, Technology and Transport. [9]\n\nDay 3 suggestion: Town Hall: visit the Town Hall in Kőbánya, which is a historical building located at Szent László tér 29. [10]\n\nThese suggestions use historical Wikivoyage revisions. Prices, opening hours and availability remain unverified. Any day assignments are suggestions, not a feasibility-checked route.",
+      "backend_seconds": 19.13235329499912,
+      "criteria": [
+        "Original frozen functional criteria remain unchanged.",
+        "Review actual answer for requested day coverage, interests and arithmetic; preserve unknown costs and authorized replanning."
+      ],
+      "historical_basic_coverage_verdict": "pass",
+      "id": "f06",
+      "llm_calls": 5,
+      "provisional_review": "pass",
+      "question": "Suggest a three-day Budapest itinerary focused on museums and historic architecture. Cite the evidence for each day and do not invent travel times.",
+      "review": "All three days contain varied sourced museum/architecture suggestions and no invented journey durations. National Museum appears through duplicate corpus records on multiple days, which reduces itinerary quality; routes and daily feasibility remain unchecked.",
+      "workflow_status": "partial"
+    },
+    {
+      "actual_final_answer": "Some proposed claims did not pass the grounding or relevance checks and were omitted.\n\nHistorical Wikivoyage suggestions; prices, fares, access and availability below are not current verification:\n\nDay 1 suggestion: National Museum: The National Museum in Budapest is one of the richest museums in Central Europe, featuring five major divisions including archaeology, Middle Ages, modern era, numismatics, and historical paintings, along with an archaeological library containing over 100,000 volumes. [1]\n\nDay 1 suggestion: Hercules Villa: The Hercules Villa in Óbuda is an archaeological site that showcases the ruins of a Roman villa, with admission prices of 500 HUF for adults and 250 HUF for seniors and students. [2]\n\nDay 1 suggestion: Porta Principalis Dextra: The Porta Principalis Dextra in Óbuda is an archaeological site that features the remains of the camp from the 2nd-3rd century CE, including Officers flats, tabernas, and the camp big baths, and is free to visit. [3]\n\nDay 2 suggestion: Cella Trichora: The Cella Trichora in Óbuda is a site of late-Roman Christian cemetery and the ruins of an early Christian chapel, built around 360 CE, and is free to visit. [4]\n\nDay 2 suggestion: Hungarian National Museum: The Hungarian National Museum in Józsefváros presents the relics dedicated to the history of Hungary, and was inaugurated in 1802. [5]\n\nDay 2 suggestion: The National Museum in Budapest was the fourth largest museum in Europe when it opened and became a symbol of the 1848-1849 Revolution, with commemorations held on National Day (March 15). [6]\n\nBudget status: partially_priced. Known subtotal: 130–130 EUR.\n\n- Hotel: 90–90 EUR; original price: 45 EUR.\n\n- Meals: 40–40 EUR; original price: 10 EUR.\n\n- National Museum: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: €5.5, €3, photo €2, concert €5, Budapest-card discount.\n\n- Hercules Villa: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: Adult: 500 HUF; senior, student: 250 HUF.\n\n- Cella Trichora: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: Free to visit.\n\n- Our Lady of the Stone Roman Catholic Parish Church: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Herminamező Holy Spirit Roman Catholic Parish Church: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Porta Principalis Dextra: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: Free to visit.\n\n- Saint Anthony of Padua Roman Catholic Parish Church: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\n- Saint Donatus Roman Catholic Chapel: unknown: Unknown or unsupported source price; requires an explicit price/category; original price: not supplied.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.\n\nTo complete the estimate, provide the traveler count, accommodation nights, ticket/pass choices and taxi usage, plus assumed prices with explicit per-person/group and per-day/one-time units. Submit the original request together with those details; each request is independent.\n\nThese suggestions use historical Wikivoyage revisions. Prices, opening hours and availability remain unverified. Any day assignments are suggestions, not a feasibility-checked route.\n\nUnresolved checks: prices_or_price_basis_unverified.",
+      "backend_seconds": 21.631702684999254,
+      "criteria": [
+        "Original frozen functional criteria remain unchanged.",
+        "Review actual answer for requested day coverage, interests and arithmetic; preserve unknown costs and authorized replanning."
+      ],
+      "historical_basic_coverage_verdict": "pass",
+      "id": "f08",
+      "llm_calls": 5,
+      "provisional_review": "partial",
+      "question": "Plan two days in Budapest around Roman archaeology and museums for 2 travelers, with a 200 EUR ceiling. Calculate assumed hotel 45 EUR per group per day and meals 10 EUR per person per day. Keep any unknown admission costs unresolved.",
+      "review": "Both tools, two days and the 130 EUR known subtotal are correct. The Hungarian National Museum claim adds Józsefváros, while its own cited listing is headed Budapest/Erzsébetváros and states only Múzeum körút. Cross-passage location support is insufficient for this individual citation. Unselected church listings also clutter the unknown-cost breakdown.",
+      "workflow_status": "partial"
+    },
+    {
+      "actual_final_answer": "Budget status: within_budget. Known subtotal: 140–140 EUR.\n\n- Hotel: 80–80 EUR; original price: 40 EUR.\n\n- Meals: 60–60 EUR; original price: 15 EUR.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.\n\nOptional costs removed after validation: spa.",
+      "backend_seconds": 3.1760942689998046,
+      "criteria": [
+        "Original frozen functional criteria remain unchanged.",
+        "Review actual answer for requested day coverage, interests and arithmetic; preserve unknown costs and authorized replanning."
+      ],
+      "historical_basic_coverage_verdict": "pass",
+      "id": "f09",
+      "llm_calls": 1,
+      "provisional_review": "pass",
+      "question": "Calculate my two-day Budapest budget for 2 travelers. Assumed hotel is 40 EUR per group per day, meals 15 EUR per person per day, and optional spa 30 EUR per person once. Ceiling 150 EUR. If over budget, you may remove only the optional spa.",
+      "review": "Actual over-budget calculation precedes one authorized optional-spa removal and recalculation to 140 EUR; no mandatory cost is omitted.",
+      "workflow_status": "completed"
+    }
+  ],
+  "counts": {
+    "partial": 4,
+    "pass": 9
+  },
+  "limitations": "These observations do not certify every claim, current source truth or repeated-run reliability. Coverage checklist presence is not factual correctness. Earlier failed candidates and the verifier comparison remain preserved.",
+  "original_evidence_preserved": true,
+  "scope": "Additional supplied-answer review against the same frozen criteria, focusing on individual citation alignment. This supplements the basic coverage review; it is not independent source-level accuracy or human certification.",
+  "supersedes_for_current_answer_quality": "acceptance_review.json"
+}

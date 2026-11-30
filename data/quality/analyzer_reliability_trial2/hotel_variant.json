@@ -1,0 +1,179 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": "100",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "EUR",
+            "id": "hotel_price",
+            "optional": false,
+            "price": "40",
+            "statement": "assumed hotel price of 40 EUR per group per day",
+            "unit": "per_group_day"
+          }
+        ],
+        "currency": null,
+        "dates": null,
+        "days": null,
+        "destination": null,
+        "intent": "budget",
+        "preferences": [],
+        "requires_live_data": false,
+        "travelers": null
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"budget\",\n  \"requires_live_data\": false,\n  \"destination\": null,\n  \"days\": null,\n  \"dates\": null,\n  \"travelers\": null,\n  \"budget\": \"100\",\n  \"currency\": null,\n  \"preferences\": [],\n  \"constraints\": [],\n  \"clarification\": null,\n  \"costs\": [\n    {\n      \"id\": \"hotel_price\",\n      \"statement\": \"assumed hotel price of 40 EUR per group per day\",\n      \"price\": \"40\",\n      \"currency\": \"EUR\",\n      \"unit\": \"per_group_day\",\n      \"optional\": false\n    }\n  ]\n}"
+    }
+  ],
+  "case": {
+    "id": "hotel_variant",
+    "request": {
+      "question": "Please total my assumed hotel price of 40 EUR per group per day for two days. Compare it with 100 EUR; do not look up places."
+    },
+    "review": "Calculator only; known hotel total 80 EUR without requiring traveler count or dates."
+  },
+  "output": {
+    "analysis": {
+      "budget": "100",
+      "clarification": null,
+      "clarification_field": null,
+      "constraints": [],
+      "costs": [
+        {
+          "currency": "EUR",
+          "id": "hotel_price",
+          "optional": false,
+          "price": "40",
+          "statement": "assumed hotel price of 40 EUR per group per day",
+          "unit": "per_group_day"
+        }
+      ],
+      "currency": null,
+      "dates": null,
+      "days": null,
+      "destination": null,
+      "intent": "budget",
+      "itinerary": false,
+      "needs_budget": true,
+      "needs_knowledge": false,
+      "preferences": [],
+      "requires_live_data": false,
+      "travelers": null
+    },
+    "assumptions": [
+      "Destination defaults to the indexed Budapest corpus."
+    ],
+    "completed": [],
+    "constraints": [],
+    "deferred_subtasks": [],
+    "destination": "Budapest",
+    "details": {
+      "allow_drop_optional": false,
+      "budget": "100",
+      "currency": null,
+      "dates": null,
+      "days": null,
+      "itinerary": false,
+      "preferences": [],
+      "travelers": null
+    },
+    "duration_seconds": 1.5902895179999632,
+    "errors": [
+      "Which currency should I use for the trip budget (for example, HUF or EUR)? A spending ceiling is optional. Unspecified prices and transport/taxi usage will remain unresolved rather than being treated as free."
+    ],
+    "evidence": [],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 1
+    },
+    "final_answer": "Which currency should I use for the trip budget (for example, HUF or EUR)? A spending ceiling is optional. Unspecified prices and transport/taxi usage will remain unresolved rather than being treated as free.\n\nDestination defaults to the indexed Budapest corpus.",
+    "llm_calls": 1,
+    "llm_events": [
+      {
+        "decision": {
+          "budget": "100",
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [],
+          "costs": [
+            {
+              "currency": "EUR",
+              "id": "hotel_price",
+              "optional": false,
+              "price": "40",
+              "statement": "assumed hotel price of 40 EUR per group per day",
+              "unit": "per_group_day"
+            }
+          ],
+          "currency": null,
+          "dates": null,
+          "days": null,
+          "destination": null,
+          "intent": "budget",
+          "itinerary": false,
+          "needs_budget": true,
+          "needs_knowledge": false,
+          "preferences": [],
+          "requires_live_data": false,
+          "travelers": null
+        },
+        "duration_seconds": 1.5889226470001176,
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 144,
+          "eval_duration": 1409076000,
+          "load_duration": 683548,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1305,
+          "prompt_eval_duration": 38969000,
+          "total_duration": 1581948664
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "4511ec2cb523734645515f92a7f3d7a68b65878550ac82f2499ed5fd83d7d784",
+        "prompt_version": "2.2.2"
+      }
+    ],
+    "original_request": "Please total my assumed hotel price of 40 EUR per group per day for two days. Compare it with 100 EUR; do not look up places.",
+    "pending": [],
+    "plan": {},
+    "plans": [],
+    "replan_count": 0,
+    "request": {
+      "question": "Please total my assumed hotel price of 40 EUR per group per day for two days. Compare it with 100 EUR; do not look up places."
+    },
+    "response": {
+      "budget": null,
+      "citations": []
+    },
+    "status": "needs_clarification",
+    "tool_results": [],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 1.5889744370001608,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": []
+        },
+        "duration_seconds": 6.246999873837922e-06,
+        "node": "generate_response",
+        "order": 2,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": []
+  }
+}

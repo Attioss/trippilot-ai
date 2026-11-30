@@ -1,0 +1,239 @@
+﻿ollama-1  | load_tensors:          CPU model buffer size =  1818.62 MiB
+ollama-1  | load_tensors:   CPU_REPACK model buffer size =  3159.00 MiB
+ollama-1  | slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   1024, progress = 0.74, t =  15.64 s / 65.48 tokens per second
+ollama-1  | slot print_timing: id  0 | task 0 | n_gen =    100, tg =   3.67 t/s, tg_3s =   3.71 t/s
+ollama-1  | slot print_timing: id  0 | task 0 | prompt eval time =   22309.58 ms /  1386 tokens (   16.10 ms per token,    62.13 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 0 |        eval time =   28095.23 ms /   104 tokens (  272.77 ms per token,     3.67 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 0 |       total time =   50404.82 ms /  1490 tokens
+ollama-1  | slot print_timing: id  0 | task 0 |    graphs reused =        103
+ollama-1  | slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+ollama-1  | [GIN] 2026/11/29 - 23:34:59 | 200 |   57.98s |      172.21.0.3 | POST     "/api/chat"
+ollama-1  | slot print_timing: id  0 | task 106 | prompt processing, n_tokens =   1024, progress = 0.40, t =  17.32 s / 59.11 tokens per second
+ollama-1  | slot print_timing: id  0 | task 106 | prompt processing, n_tokens =   2048, progress = 0.80, t =  36.05 s / 56.80 tokens per second
+ollama-1  | slot print_timing: id  0 | task 106 | prompt eval time =   46365.82 ms /  2562 tokens (   18.10 ms per token,    55.26 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 106 |        eval time =   24767.71 ms /    87 tokens (  288.00 ms per token,     3.47 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 106 |       total time =   71133.53 ms /  2649 tokens
+ollama-1  | slot print_timing: id  0 | task 106 |    graphs reused =        188
+ollama-1  | slot print_timing: id  0 | task 106 |   graph reallocs =          0    /     0        (same size) / (changed size)
+ollama-1  | [GIN] 2026/11/29 - 23:36:10 | 200 |    1m10s |      172.21.0.3 | POST     "/api/chat"
+ollama-1  | slot print_timing: id  0 | task 196 | prompt processing, n_tokens =   1024, progress = 0.60, t =  17.89 s / 57.24 tokens per second
+ollama-1  | slot print_timing: id  0 | task 196 | prompt processing, n_tokens =   2048, progress = 0.98, t =  37.52 s / 54.58 tokens per second
+ollama-1  | slot print_timing: id  0 | task 196 | prompt eval time =   39823.33 ms /  2104 tokens (   18.93 ms per token,    52.83 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 196 |        eval time =   23198.22 ms /    75 tokens (  313.49 ms per token,     3.19 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 196 |       total time =   63021.55 ms /  2179 tokens
+ollama-1  | slot print_timing: id  0 | task 196 |    graphs reused =        261
+ollama-1  | slot print_timing: id  0 | task 196 |   graph reallocs =          0    /     0        (same size) / (changed size)
+ollama-1  | [GIN] 2026/11/29 - 23:37:13 | 200 |     1m0s |      172.21.0.3 | POST     "/api/chat"
+ollama-1  | slot print_timing: id  0 | task 274 | prompt processing, n_tokens =   1024, progress = 0.70, t =  18.31 s / 55.92 tokens per second
+ollama-1  | slot print_timing: id  0 | task 274 | prompt eval time =   32130.17 ms /  1739 tokens (   18.48 ms per token,    54.12 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 274 |        eval time =   26109.88 ms /    95 tokens (  277.76 ms per token,     3.60 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 274 |       total time =   58240.05 ms /  1834 tokens
+ollama-1  | slot print_timing: id  0 | task 274 |    graphs reused =        354
+ollama-1  | slot print_timing: id  0 | task 274 |   graph reallocs =          0    /     0        (same size) / (changed size)
+ollama-1  | [GIN] 2026/11/29 - 23:38:12 | 200 |   58.51s |      172.21.0.3 | POST     "/api/chat"
+ollama-1  | slot print_timing: id  0 | task 371 | prompt processing, n_tokens =   1024, progress = 0.35, t =  17.15 s / 59.69 tokens per second
+ollama-1  | slot print_timing: id  0 | task 371 | prompt processing, n_tokens =   2048, progress = 0.69, t =  35.67 s / 57.41 tokens per second
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    100, tg =   3.44 t/s, tg_3s =   3.47 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    110, tg =   3.42 t/s, tg_3s =   3.23 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    120, tg =   3.41 t/s, tg_3s =   3.31 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    130, tg =   3.39 t/s, tg_3s =   3.15 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    141, tg =   3.39 t/s, tg_3s =   3.37 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    151, tg =   3.38 t/s, tg_3s =   3.31 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    162, tg =   3.38 t/s, tg_3s =   3.40 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    172, tg =   3.38 t/s, tg_3s =   3.31 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    182, tg =   3.37 t/s, tg_3s =   3.26 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    193, tg =   3.37 t/s, tg_3s =   3.43 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    204, tg =   3.38 t/s, tg_3s =   3.40 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    215, tg =   3.38 t/s, tg_3s =   3.42 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    226, tg =   3.38 t/s, tg_3s =   3.41 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    237, tg =   3.38 t/s, tg_3s =   3.42 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    247, tg =   3.38 t/s, tg_3s =   3.31 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    257, tg =   3.37 t/s, tg_3s =   3.24 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    268, tg =   3.37 t/s, tg_3s =   3.41 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    279, tg =   3.38 t/s, tg_3s =   3.40 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    289, tg =   3.37 t/s, tg_3s =   3.22 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    300, tg =   3.37 t/s, tg_3s =   3.42 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    311, tg =   3.37 t/s, tg_3s =   3.37 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    322, tg =   3.37 t/s, tg_3s =   3.41 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    333, tg =   3.37 t/s, tg_3s =   3.36 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    344, tg =   3.37 t/s, tg_3s =   3.41 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    355, tg =   3.37 t/s, tg_3s =   3.40 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    365, tg =   3.37 t/s, tg_3s =   3.12 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    376, tg =   3.37 t/s, tg_3s =   3.36 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    387, tg =   3.37 t/s, tg_3s =   3.36 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    397, tg =   3.36 t/s, tg_3s =   3.26 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    408, tg =   3.36 t/s, tg_3s =   3.38 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    419, tg =   3.36 t/s, tg_3s =   3.38 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    430, tg =   3.36 t/s, tg_3s =   3.35 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    441, tg =   3.36 t/s, tg_3s =   3.35 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    451, tg =   3.36 t/s, tg_3s =   3.06 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    461, tg =   3.35 t/s, tg_3s =   3.12 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    471, tg =   3.34 t/s, tg_3s =   3.07 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    481, tg =   3.34 t/s, tg_3s =   3.10 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    491, tg =   3.34 t/s, tg_3s =   3.33 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    501, tg =   3.34 t/s, tg_3s =   3.25 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    512, tg =   3.34 t/s, tg_3s =   3.35 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    522, tg =   3.34 t/s, tg_3s =   3.22 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    533, tg =   3.34 t/s, tg_3s =   3.34 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    544, tg =   3.34 t/s, tg_3s =   3.34 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    555, tg =   3.34 t/s, tg_3s =   3.39 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    565, tg =   3.34 t/s, tg_3s =   3.33 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    575, tg =   3.33 t/s, tg_3s =   3.25 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    585, tg =   3.33 t/s, tg_3s =   3.22 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    595, tg =   3.33 t/s, tg_3s =   3.13 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    606, tg =   3.33 t/s, tg_3s =   3.41 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    616, tg =   3.33 t/s, tg_3s =   3.24 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    627, tg =   3.33 t/s, tg_3s =   3.35 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    637, tg =   3.33 t/s, tg_3s =   3.25 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    647, tg =   3.33 t/s, tg_3s =   3.31 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    658, tg =   3.33 t/s, tg_3s =   3.35 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    668, tg =   3.33 t/s, tg_3s =   3.31 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    678, tg =   3.33 t/s, tg_3s =   3.24 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | n_gen =    688, tg =   3.32 t/s, tg_3s =   3.15 t/s
+ollama-1  | slot print_timing: id  0 | task 371 | prompt eval time =   53555.17 ms /  2959 tokens (   18.10 ms per token,    55.25 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 371 |        eval time =  208955.60 ms /   695 tokens (  301.09 ms per token,     3.32 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 371 |       total time =  262510.77 ms /  3654 tokens
+ollama-1  | slot print_timing: id  0 | task 371 |    graphs reused =       1044
+ollama-1  | slot print_timing: id  0 | task 371 |   graph reallocs =          0    /     0        (same size) / (changed size)
+ollama-1  | [GIN] 2026/11/29 - 23:42:35 | 200 |    4m20s |      172.21.0.3 | POST     "/api/chat"
+ollama-1  | slot print_timing: id  0 | task 1069 | prompt processing, n_tokens =   1024, progress = 0.32, t =  17.22 s / 59.48 tokens per second
+ollama-1  | slot print_timing: id  0 | task 1069 | prompt processing, n_tokens =   2048, progress = 0.64, t =  35.95 s / 56.97 tokens per second
+ollama-1  | slot print_timing: id  0 | task 1069 | prompt processing, n_tokens =   3072, progress = 0.96, t =  56.06 s / 54.80 tokens per second
+ollama-1  | slot print_timing: id  0 | task 1069 | n_gen =    100, tg =   3.32 t/s, tg_3s =   3.35 t/s
+ollama-1  | slot print_timing: id  0 | task 1069 | n_gen =    111, tg =   3.32 t/s, tg_3s =   3.33 t/s
+ollama-1  | slot print_timing: id  0 | task 1069 | n_gen =    122, tg =   3.32 t/s, tg_3s =   3.38 t/s
+ollama-1  | slot print_timing: id  0 | task 1069 | n_gen =    133, tg =   3.33 t/s, tg_3s =   3.38 t/s
+ollama-1  | slot print_timing: id  0 | task 1069 | n_gen =    143, tg =   3.33 t/s, tg_3s =   3.32 t/s
+ollama-1  | slot print_timing: id  0 | task 1069 | prompt eval time =   59623.19 ms /  3215 tokens (   18.55 ms per token,    53.92 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 1069 |        eval time =   43846.52 ms /   147 tokens (  300.32 ms per token,     3.33 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 1069 |       total time =  103469.71 ms /  3362 tokens
+ollama-1  | slot print_timing: id  0 | task 1069 |    graphs reused =       1188
+ollama-1  | slot print_timing: id  0 | task 1069 |   graph reallocs =          0    /     0        (same size) / (changed size)
+ollama-1  | [GIN] 2026/11/29 - 23:44:18 | 200 |    1m40s |      172.21.0.3 | POST     "/api/chat"
+ollama-1  | load_tensors:          CPU model buffer size =  1818.62 MiB
+ollama-1  | load_tensors:   CPU_REPACK model buffer size =  3159.00 MiB
+ollama-1  | slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   1024, progress = 0.74, t =  15.74 s / 65.04 tokens per second
+ollama-1  | slot print_timing: id  0 | task 0 | n_gen =    100, tg =   3.80 t/s, tg_3s =   3.84 t/s
+ollama-1  | slot print_timing: id  0 | task 0 | prompt eval time =   22416.72 ms /  1391 tokens (   16.12 ms per token,    62.05 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 0 |        eval time =   26845.09 ms /   103 tokens (  263.19 ms per token,     3.80 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 0 |       total time =   49261.81 ms /  1494 tokens
+ollama-1  | slot print_timing: id  0 | task 0 |    graphs reused =        102
+ollama-1  | slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+ollama-1  | [GIN] 2026/11/30 - 08:36:15 | 200 |     1m0s |      172.21.0.3 | POST     "/api/chat"
+ollama-1  | slot print_timing: id  0 | task 105 | prompt processing, n_tokens =   1024, progress = 0.40, t =  17.28 s / 59.25 tokens per second
+ollama-1  | slot print_timing: id  0 | task 105 | prompt processing, n_tokens =   2048, progress = 0.80, t =  35.71 s / 57.35 tokens per second
+ollama-1  | slot print_timing: id  0 | task 105 | prompt eval time =   45830.23 ms /  2562 tokens (   17.89 ms per token,    55.90 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 105 |        eval time =   23637.85 ms /    87 tokens (  274.86 ms per token,     3.64 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 105 |       total time =   69468.08 ms /  2649 tokens
+ollama-1  | slot print_timing: id  0 | task 105 |    graphs reused =        187
+ollama-1  | slot print_timing: id  0 | task 105 |   graph reallocs =          0    /     0        (same size) / (changed size)
+ollama-1  | [GIN] 2026/11/30 - 08:37:25 | 200 |     1m0s |      172.21.0.3 | POST     "/api/chat"
+ollama-1  | slot print_timing: id  0 | task 195 | prompt processing, n_tokens =   1024, progress = 0.60, t =  17.89 s / 57.22 tokens per second
+ollama-1  | slot print_timing: id  0 | task 195 | prompt processing, n_tokens =   2048, progress = 0.98, t =  37.22 s / 55.03 tokens per second
+ollama-1  | slot print_timing: id  0 | task 195 | prompt eval time =   39582.01 ms /  2104 tokens (   18.81 ms per token,    53.16 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 195 |        eval time =   20495.12 ms /    75 tokens (  276.96 ms per token,     3.61 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 195 |       total time =   60077.13 ms /  2179 tokens
+ollama-1  | slot print_timing: id  0 | task 195 |    graphs reused =        260
+ollama-1  | slot print_timing: id  0 | task 195 |   graph reallocs =          0    /     0        (same size) / (changed size)
+ollama-1  | [GIN] 2026/11/30 - 08:38:25 | 200 |     1m0s |      172.21.0.3 | POST     "/api/chat"
+ollama-1  | slot print_timing: id  0 | task 273 | prompt processing, n_tokens =   1024, progress = 0.70, t =  17.71 s / 57.83 tokens per second
+ollama-1  | slot print_timing: id  0 | task 273 | prompt eval time =   31101.68 ms /  1739 tokens (   17.88 ms per token,    55.91 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 273 |        eval time =   26399.89 ms /    95 tokens (  280.85 ms per token,     3.56 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 273 |       total time =   57501.57 ms /  1834 tokens
+ollama-1  | slot print_timing: id  0 | task 273 |    graphs reused =        353
+ollama-1  | slot print_timing: id  0 | task 273 |   graph reallocs =          0    /     0        (same size) / (changed size)
+ollama-1  | [GIN] 2026/11/30 - 08:39:23 | 200 |   57.74s |      172.21.0.3 | POST     "/api/chat"
+ollama-1  | slot print_timing: id  0 | task 370 | prompt processing, n_tokens =   1024, progress = 0.35, t =  17.14 s / 59.74 tokens per second
+ollama-1  | slot print_timing: id  0 | task 370 | prompt processing, n_tokens =   2048, progress = 0.69, t =  35.42 s / 57.83 tokens per second
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    100, tg =   3.61 t/s, tg_3s =   3.64 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    112, tg =   3.62 t/s, tg_3s =   3.71 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    124, tg =   3.62 t/s, tg_3s =   3.65 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    136, tg =   3.63 t/s, tg_3s =   3.67 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    148, tg =   3.63 t/s, tg_3s =   3.71 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    160, tg =   3.64 t/s, tg_3s =   3.68 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    171, tg =   3.64 t/s, tg_3s =   3.64 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    182, tg =   3.63 t/s, tg_3s =   3.48 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    193, tg =   3.62 t/s, tg_3s =   3.51 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    204, tg =   3.61 t/s, tg_3s =   3.43 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    215, tg =   3.60 t/s, tg_3s =   3.40 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    227, tg =   3.60 t/s, tg_3s =   3.70 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    239, tg =   3.61 t/s, tg_3s =   3.68 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    251, tg =   3.61 t/s, tg_3s =   3.69 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    263, tg =   3.61 t/s, tg_3s =   3.70 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    274, tg =   3.62 t/s, tg_3s =   3.66 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    285, tg =   3.61 t/s, tg_3s =   3.41 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    296, tg =   3.61 t/s, tg_3s =   3.56 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    307, tg =   3.60 t/s, tg_3s =   3.53 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    318, tg =   3.60 t/s, tg_3s =   3.51 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    329, tg =   3.60 t/s, tg_3s =   3.56 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    340, tg =   3.60 t/s, tg_3s =   3.57 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    352, tg =   3.60 t/s, tg_3s =   3.70 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    363, tg =   3.60 t/s, tg_3s =   3.65 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    374, tg =   3.60 t/s, tg_3s =   3.62 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    385, tg =   3.60 t/s, tg_3s =   3.51 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    396, tg =   3.60 t/s, tg_3s =   3.41 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    406, tg =   3.59 t/s, tg_3s =   3.28 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    417, tg =   3.58 t/s, tg_3s =   3.43 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    428, tg =   3.58 t/s, tg_3s =   3.57 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    439, tg =   3.58 t/s, tg_3s =   3.62 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    450, tg =   3.58 t/s, tg_3s =   3.56 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    461, tg =   3.58 t/s, tg_3s =   3.50 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    472, tg =   3.58 t/s, tg_3s =   3.39 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    483, tg =   3.58 t/s, tg_3s =   3.66 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    494, tg =   3.58 t/s, tg_3s =   3.64 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    505, tg =   3.58 t/s, tg_3s =   3.63 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    516, tg =   3.58 t/s, tg_3s =   3.59 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    527, tg =   3.58 t/s, tg_3s =   3.60 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    538, tg =   3.58 t/s, tg_3s =   3.57 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    549, tg =   3.58 t/s, tg_3s =   3.59 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    560, tg =   3.58 t/s, tg_3s =   3.35 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    571, tg =   3.57 t/s, tg_3s =   3.39 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    582, tg =   3.57 t/s, tg_3s =   3.45 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    593, tg =   3.57 t/s, tg_3s =   3.47 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    604, tg =   3.57 t/s, tg_3s =   3.45 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    615, tg =   3.56 t/s, tg_3s =   3.53 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    626, tg =   3.57 t/s, tg_3s =   3.60 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    637, tg =   3.56 t/s, tg_3s =   3.49 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    648, tg =   3.56 t/s, tg_3s =   3.52 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    659, tg =   3.56 t/s, tg_3s =   3.46 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    670, tg =   3.56 t/s, tg_3s =   3.46 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    680, tg =   3.55 t/s, tg_3s =   3.23 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    691, tg =   3.55 t/s, tg_3s =   3.49 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    702, tg =   3.55 t/s, tg_3s =   3.50 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    713, tg =   3.55 t/s, tg_3s =   3.49 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    724, tg =   3.55 t/s, tg_3s =   3.47 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    735, tg =   3.55 t/s, tg_3s =   3.48 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    746, tg =   3.55 t/s, tg_3s =   3.46 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    757, tg =   3.55 t/s, tg_3s =   3.39 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    767, tg =   3.54 t/s, tg_3s =   3.27 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    778, tg =   3.54 t/s, tg_3s =   3.55 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    789, tg =   3.54 t/s, tg_3s =   3.59 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    800, tg =   3.54 t/s, tg_3s =   3.55 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    811, tg =   3.54 t/s, tg_3s =   3.57 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    822, tg =   3.54 t/s, tg_3s =   3.45 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    833, tg =   3.54 t/s, tg_3s =   3.43 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    844, tg =   3.54 t/s, tg_3s =   3.38 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | n_gen =    855, tg =   3.54 t/s, tg_3s =   3.47 t/s
+ollama-1  | slot print_timing: id  0 | task 370 | prompt eval time =   53543.04 ms /  2964 tokens (   18.06 ms per token,    55.36 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 370 |        eval time =  242666.16 ms /   859 tokens (  282.83 ms per token,     3.54 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 370 |       total time =  296209.20 ms /  3823 tokens
+ollama-1  | slot print_timing: id  0 | task 370 |    graphs reused =       1207
+ollama-1  | slot print_timing: id  0 | task 370 |   graph reallocs =          0    /     0        (same size) / (changed size)
+ollama-1  | [GIN] 2026/11/30 - 08:44:19 | 200 |    4m50s |      172.21.0.3 | POST     "/api/chat"
+ollama-1  | slot print_timing: id  0 | task 1232 | prompt processing, n_tokens =   1024, progress = 0.32, t =  16.55 s / 61.88 tokens per second
+ollama-1  | slot print_timing: id  0 | task 1232 | prompt processing, n_tokens =   2048, progress = 0.65, t =  34.71 s / 59.00 tokens per second
+ollama-1  | slot print_timing: id  0 | task 1232 | prompt processing, n_tokens =   3072, progress = 0.97, t =  54.68 s / 56.18 tokens per second
+ollama-1  | slot print_timing: id  0 | task 1232 | n_gen =    100, tg =   3.63 t/s, tg_3s =   3.67 t/s
+ollama-1  | slot print_timing: id  0 | task 1232 | n_gen =    111, tg =   3.63 t/s, tg_3s =   3.60 t/s
+ollama-1  | slot print_timing: id  0 | task 1232 | n_gen =    122, tg =   3.60 t/s, tg_3s =   3.37 t/s
+ollama-1  | slot print_timing: id  0 | task 1232 | n_gen =    133, tg =   3.60 t/s, tg_3s =   3.53 t/s
+ollama-1  | slot print_timing: id  0 | task 1232 | n_gen =    144, tg =   3.59 t/s, tg_3s =   3.58 t/s
+ollama-1  | slot print_timing: id  0 | task 1232 | n_gen =    155, tg =   3.60 t/s, tg_3s =   3.66 t/s
+ollama-1  | slot print_timing: id  0 | task 1232 | n_gen =    166, tg =   3.60 t/s, tg_3s =   3.56 t/s
+ollama-1  | slot print_timing: id  0 | task 1232 | n_gen =    177, tg =   3.60 t/s, tg_3s =   3.64 t/s
+ollama-1  | slot print_timing: id  0 | task 1232 | prompt eval time =   57210.19 ms /  3171 tokens (   18.04 ms per token,    55.43 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 1232 |        eval time =   51528.13 ms /   186 tokens (  278.53 ms per token,     3.59 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 1232 |       total time =  108738.32 ms /  3357 tokens
+ollama-1  | slot print_timing: id  0 | task 1232 |    graphs reused =       1390
+ollama-1  | slot print_timing: id  0 | task 1232 |   graph reallocs =          0    /     0        (same size) / (changed size)
+ollama-1  | [GIN] 2026/11/30 - 08:46:08 | 200 |    1m40s |      172.21.0.3 | POST     "/api/chat"

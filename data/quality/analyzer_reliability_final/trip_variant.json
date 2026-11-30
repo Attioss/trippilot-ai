@@ -1,0 +1,198 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [
+          "public transport",
+          "taxis"
+        ],
+        "costs": [],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "information",
+        "preferences": [
+          "goulash"
+        ],
+        "requires_live_data": false,
+        "travelers": 2
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"information\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": 2,\n  \"budget_ceiling\": null,\n  \"currency\": \"EUR\",\n  \"preferences\": [\"goulash\"],\n  \"constraints\": [\"public transport\", \"taxis\"],\n  \"clarification\": null,\n  \"costs\": []\n}"
+    },
+    {
+      "parsed": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [
+          "public transport",
+          "taxis"
+        ],
+        "costs": [],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "budget",
+        "preferences": [
+          "goulash"
+        ],
+        "requires_live_data": false,
+        "travelers": 2
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": 2,\n  \"budget_ceiling\": null,\n  \"currency\": \"EUR\",\n  \"preferences\": [\"goulash\"],\n  \"constraints\": [\"public transport\", \"taxis\"],\n  \"clarification\": null,\n  \"costs\": []\n}"
+    }
+  ],
+  "case": {
+    "id": "trip_variant",
+    "request": {
+      "question": "We are two travelers spending two days in Budapest. Suggest the main sights and somewhere to taste goulash. We will use public transport and taxis. Estimate our costs in EUR; we have no fixed spending ceiling."
+    },
+    "review": "Preserve itinerary, food and transport scope, execute both tools, retain unknown prices and do not require a spending ceiling or exact dates."
+  },
+  "output": {
+    "analysis": {},
+    "assumptions": [],
+    "completed": [],
+    "constraints": [],
+    "deferred_subtasks": [],
+    "destination": null,
+    "details": {},
+    "duration_seconds": 2.506683190000331,
+    "errors": [
+      "ModelOutputError: Structured decision failed validation after one repair"
+    ],
+    "evidence": [],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 2
+    },
+    "final_answer": "The request could not be completed safely. ModelOutputError: Structured decision failed validation after one repair",
+    "llm_calls": 2,
+    "llm_events": [
+      {
+        "duration_seconds": 1.3555808840001191,
+        "error_type": "ModelOutputError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 97,
+          "eval_duration": 966608000,
+          "load_duration": 743471,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1363,
+          "prompt_eval_duration": 31656000,
+          "total_duration": 1347360401
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "4511ec2cb523734645515f92a7f3d7a68b65878550ac82f2499ed5fd83d7d784",
+        "prompt_version": "2.2.2",
+        "rejected_decision": {
+          "budget": null,
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [
+            "public transport",
+            "taxis"
+          ],
+          "costs": [],
+          "currency": "EUR",
+          "dates": null,
+          "days": 2,
+          "destination": "Budapest",
+          "intent": "information",
+          "preferences": [
+            "goulash"
+          ],
+          "requires_live_data": false,
+          "travelers": 2
+        },
+        "validation_error": "Explicit cost calculation/estimation request requires a combined budget intent",
+        "validation_stage": "semantic"
+      },
+      {
+        "duration_seconds": 1.14931565400002,
+        "error_type": "ModelOutputError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 97,
+          "eval_duration": 963994000,
+          "load_duration": 945331,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1494,
+          "prompt_eval_duration": 48826000,
+          "total_duration": 1141241194
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "881a45d7fc98b4778b15192c17afcf41f43a5aa84f9cf165136e57c7a87150b8",
+        "prompt_version": "2.2.2",
+        "rejected_decision": {
+          "budget": null,
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [
+            "public transport",
+            "taxis"
+          ],
+          "costs": [],
+          "currency": "EUR",
+          "dates": null,
+          "days": 2,
+          "destination": "Budapest",
+          "intent": "budget",
+          "preferences": [
+            "goulash"
+          ],
+          "requires_live_data": false,
+          "travelers": 2
+        },
+        "validation_error": "Explicit recommendations plus cost estimation require itinerary_budget or information_budget, not budget alone",
+        "validation_stage": "semantic"
+      }
+    ],
+    "original_request": "We are two travelers spending two days in Budapest. Suggest the main sights and somewhere to taste goulash. We will use public transport and taxis. Estimate our costs in EUR; we have no fixed spending ceiling.",
+    "pending": [],
+    "plan": {},
+    "plans": [],
+    "replan_count": 0,
+    "request": {
+      "question": "We are two travelers spending two days in Budapest. Suggest the main sights and somewhere to taste goulash. We will use public transport and taxis. Estimate our costs in EUR; we have no fixed spending ceiling."
+    },
+    "response": {
+      "budget": null,
+      "citations": []
+    },
+    "status": "model_error",
+    "tool_results": [],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 2.5049836540001706,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": []
+        },
+        "duration_seconds": 9.068000053957803e-06,
+        "node": "generate_response",
+        "order": 2,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": []
+  }
+}

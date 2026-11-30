@@ -1,0 +1,4 @@
+{
+  "scope": "One spot sample during local-currency request; not a measured peak",
+  "docker_stats": "{\"BlockIO\":\"378MB / 145MB\",\"CPUPerc\":\"1.61%\",\"Container\":\"e9b460c442fc5c92e5e75ee6427af3b6f475262d6beb91c636d77f455e893f4d\",\"ID\":\"e9b460c442fc\",\"MemPerc\":\"3.53%\",\"MemUsage\":\"560.9MiB / 15.5GiB\",\"Name\":\"trippilot-usability-20261130-app-1\",\"NetIO\":\"97MB / 12.7MB\",\"PIDs\":\"93\"}\n{\"BlockIO\":\"6.17GB / 5.29GB\",\"CPUPerc\":\"1259.11%\",\"Container\":\"59236e72f8c85f65fc767fb5259fc781970e6dd071b2600f2802eaa8a9935338\",\"ID\":\"59236e72f8c8\",\"MemPerc\":\"59.00%\",\"MemUsage\":\"9.145GiB / 15.5GiB\",\"Name\":\"trippilot-usability-20261130-ollama-1\",\"NetIO\":\"5.82GB / 152MB\",\"PIDs\":\"70\"}\n"
+}

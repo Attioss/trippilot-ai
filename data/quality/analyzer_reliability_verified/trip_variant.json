@@ -1,0 +1,402 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [
+          "public transport",
+          "taxis"
+        ],
+        "costs": [],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "information",
+        "preferences": [
+          "goulash"
+        ],
+        "requires_live_data": false,
+        "travelers": 2
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"information\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": 2,\n  \"budget_ceiling\": null,\n  \"currency\": \"EUR\",\n  \"preferences\": [\"goulash\"],\n  \"constraints\": [\"public transport\", \"taxis\"],\n  \"clarification\": null,\n  \"costs\": []\n}"
+    },
+    {
+      "parsed": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [
+          "public transport",
+          "taxis"
+        ],
+        "costs": [],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "budget",
+        "preferences": [
+          "goulash"
+        ],
+        "requires_live_data": false,
+        "travelers": 2
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": 2,\n  \"budget_ceiling\": null,\n  \"currency\": \"EUR\",\n  \"preferences\": [\"goulash\"],\n  \"constraints\": [\"public transport\", \"taxis\"],\n  \"clarification\": null,\n  \"costs\": []\n}"
+    }
+  ],
+  "case": {
+    "id": "trip_variant",
+    "request": {
+      "question": "We are two travelers spending two days in Budapest. Suggest the main sights and somewhere to taste goulash. We will use public transport and taxis. Estimate our costs in EUR; we have no fixed spending ceiling."
+    },
+    "review": "Preserve itinerary, food and transport scope, execute both tools, retain unknown prices and do not require a spending ceiling or exact dates."
+  },
+  "output": {
+    "analysis": {
+      "budget": null,
+      "clarification": null,
+      "clarification_field": null,
+      "constraints": [
+        "public transport",
+        "taxis"
+      ],
+      "costs": [],
+      "currency": "EUR",
+      "dates": null,
+      "days": 2,
+      "destination": "Budapest",
+      "intent": "budget",
+      "itinerary": false,
+      "needs_budget": true,
+      "needs_knowledge": false,
+      "preferences": [
+        "goulash"
+      ],
+      "requires_live_data": false,
+      "travelers": 2
+    },
+    "assumptions": [],
+    "completed": [
+      {
+        "replan_count": 0,
+        "success": true,
+        "task_id": "budget_1",
+        "tool": "calculate_budget"
+      }
+    ],
+    "constraints": [
+      "public transport",
+      "taxis"
+    ],
+    "deferred_subtasks": [],
+    "destination": "Budapest",
+    "details": {
+      "allow_drop_optional": false,
+      "budget": null,
+      "currency": "EUR",
+      "dates": null,
+      "days": 2,
+      "itinerary": false,
+      "preferences": [
+        "goulash"
+      ],
+      "travelers": 2
+    },
+    "duration_seconds": 3.642846255999757,
+    "errors": [],
+    "evidence": [],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 3
+    },
+    "final_answer": "Budget status: partially_priced. No priced subtotal is available; the requested trip costs remain unresolved.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.\n\nConstraint verification is limited to the quoted evidence and arithmetic; full compliance is not confirmed: public transport; taxis.\n\nUnresolved checks: prices_or_price_basis_unverified.",
+    "llm_calls": 3,
+    "llm_events": [
+      {
+        "duration_seconds": 1.3142692649998935,
+        "error_type": "ModelOutputError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 97,
+          "eval_duration": 1091446000,
+          "load_duration": 751670,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1363,
+          "prompt_eval_duration": 37504000,
+          "total_duration": 1306415633
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "4511ec2cb523734645515f92a7f3d7a68b65878550ac82f2499ed5fd83d7d784",
+        "prompt_version": "2.2.2",
+        "rejected_decision": {
+          "budget": null,
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [
+            "public transport",
+            "taxis"
+          ],
+          "costs": [],
+          "currency": "EUR",
+          "dates": null,
+          "days": 2,
+          "destination": "Budapest",
+          "intent": "information",
+          "preferences": [
+            "goulash"
+          ],
+          "requires_live_data": false,
+          "travelers": 2
+        },
+        "validation_error": "Explicit cost calculation/estimation request requires a combined budget intent",
+        "validation_stage": "semantic"
+      },
+      {
+        "decision": {
+          "budget": null,
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [
+            "public transport",
+            "taxis"
+          ],
+          "costs": [],
+          "currency": "EUR",
+          "dates": null,
+          "days": 2,
+          "destination": "Budapest",
+          "intent": "budget",
+          "itinerary": false,
+          "needs_budget": true,
+          "needs_knowledge": false,
+          "preferences": [
+            "goulash"
+          ],
+          "requires_live_data": false,
+          "travelers": 2
+        },
+        "duration_seconds": 1.4154585150004095,
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 97,
+          "eval_duration": 1078575000,
+          "load_duration": 897805,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1494,
+          "prompt_eval_duration": 243546000,
+          "total_duration": 1405200990
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "881a45d7fc98b4778b15192c17afcf41f43a5aa84f9cf165136e57c7a87150b8",
+        "prompt_version": "2.2.2"
+      },
+      {
+        "decision": {
+          "omitted_optional_ids": [],
+          "tasks": [
+            {
+              "cost_ids": [],
+              "depends_on": [],
+              "id": "budget_1",
+              "query": "",
+              "tool": "calculate_budget"
+            }
+          ]
+        },
+        "duration_seconds": 0.9100166769999305,
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 56,
+          "eval_duration": 592234000,
+          "load_duration": 1581199,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 852,
+          "prompt_eval_duration": 123762000,
+          "total_duration": 901178527
+        },
+        "node": "plan_subtasks",
+        "prompt_sha256": "60146d13109a058c52e704228b886d8531116b18df9531f290d6d08f4070e801",
+        "prompt_version": "2.2.2"
+      }
+    ],
+    "original_request": "We are two travelers spending two days in Budapest. Suggest the main sights and somewhere to taste goulash. We will use public transport and taxis. Estimate our costs in EUR; we have no fixed spending ceiling.",
+    "pending": [],
+    "plan": {
+      "omitted_optional_ids": [],
+      "tasks": [
+        {
+          "cost_ids": [],
+          "depends_on": [],
+          "id": "budget_1",
+          "query": "",
+          "tool": "calculate_budget"
+        }
+      ]
+    },
+    "plans": [
+      {
+        "omitted_optional_ids": [],
+        "tasks": [
+          {
+            "cost_ids": [],
+            "depends_on": [],
+            "id": "budget_1",
+            "query": "",
+            "tool": "calculate_budget"
+          }
+        ]
+      }
+    ],
+    "replan_count": 0,
+    "request": {
+      "question": "We are two travelers spending two days in Budapest. Suggest the main sights and somewhere to taste goulash. We will use public transport and taxis. Estimate our costs in EUR; we have no fixed spending ceiling."
+    },
+    "response": {
+      "budget": {
+        "assumptions": [
+          "User prices are supplied assumptions, not independently verified current offers.",
+          "Wikivoyage prices are historical source claims, never verified current prices.",
+          "Ranges are propagated without rounding; currency conversion uses only supplied direct rates."
+        ],
+        "budget": null,
+        "coverage": "Enumerated items only; unknown and unlisted costs are excluded from the known subtotal.",
+        "currency": "EUR",
+        "errors": [],
+        "exchange_rates": [],
+        "itemized": [],
+        "known_subtotal_max": "0",
+        "known_subtotal_min": "0",
+        "status": "partially_priced",
+        "unknown_costs": []
+      },
+      "citations": []
+    },
+    "status": "partial",
+    "tool_results": [
+      {
+        "duration_seconds": 4.8160999995161546e-05,
+        "input": {
+          "budget": null,
+          "currency": "EUR",
+          "days": 2,
+          "exchange_rates": [],
+          "items": [],
+          "travelers": 2
+        },
+        "output": {
+          "assumptions": [
+            "User prices are supplied assumptions, not independently verified current offers.",
+            "Wikivoyage prices are historical source claims, never verified current prices.",
+            "Ranges are propagated without rounding; currency conversion uses only supplied direct rates."
+          ],
+          "budget": null,
+          "coverage": "Enumerated items only; unknown and unlisted costs are excluded from the known subtotal.",
+          "currency": "EUR",
+          "errors": [],
+          "exchange_rates": [],
+          "itemized": [],
+          "known_subtotal_max": "0",
+          "known_subtotal_min": "0",
+          "status": "partially_priced",
+          "unknown_costs": []
+        },
+        "replan_count": 0,
+        "success": true,
+        "task": {
+          "cost_ids": [],
+          "depends_on": [],
+          "id": "budget_1",
+          "query": "",
+          "tool": "calculate_budget"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 2.729817455000102,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "plan_subtasks"
+      },
+      {
+        "details": {
+          "task_ids": [
+            "budget_1"
+          ]
+        },
+        "duration_seconds": 0.910047430999839,
+        "node": "plan_subtasks",
+        "order": 2,
+        "replan_count": 0,
+        "route": "execute_tools"
+      },
+      {
+        "details": {
+          "cached": false,
+          "deferred_task_ids": [],
+          "early_termination": false,
+          "success": true,
+          "task_id": "budget_1",
+          "tool": "calculate_budget"
+        },
+        "duration_seconds": 5.2026000048499554e-05,
+        "node": "execute_tools",
+        "order": 3,
+        "replan_count": 0,
+        "route": "validate_results"
+      },
+      {
+        "details": {
+          "budget_status": "partially_priced",
+          "decision": "respond",
+          "evidence_ids": [],
+          "issues": [
+            "prices_or_price_basis_unverified"
+          ],
+          "replan_count": 0,
+          "retry_exhausted": false,
+          "termination_reason": null
+        },
+        "duration_seconds": 9.263000265491428e-06,
+        "node": "validate_results",
+        "order": 4,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": []
+        },
+        "duration_seconds": 1.0431000191601925e-05,
+        "node": "generate_response",
+        "order": 5,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": [
+      {
+        "budget_status": "partially_priced",
+        "decision": "respond",
+        "evidence_ids": [],
+        "issues": [
+          "prices_or_price_basis_unverified"
+        ],
+        "replan_count": 0,
+        "retry_exhausted": false,
+        "termination_reason": null
+      }
+    ]
+  }
+}

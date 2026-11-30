@@ -1,0 +1,386 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": "100",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "EUR",
+            "id": "hotel_cost",
+            "optional": false,
+            "price": "40",
+            "statement": "Calculate only an assumed hotel cost of 40 EUR per group per day",
+            "unit": "per_group_day"
+          }
+        ],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "budget",
+        "preferences": [],
+        "requires_live_data": false,
+        "travelers": null
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": null,\n  \"budget_ceiling\": \"100\",\n  \"currency\": \"EUR\",\n  \"preferences\": [],\n  \"constraints\": [],\n  \"clarification\": null,\n  \"costs\": [\n    {\n      \"id\": \"hotel_cost\",\n      \"statement\": \"Calculate only an assumed hotel cost of 40 EUR per group per day\",\n      \"price\": \"40\",\n      \"currency\": \"EUR\",\n      \"unit\": \"per_group_day\",\n      \"optional\": false\n    }\n  ]\n}"
+    }
+  ],
+  "case": {
+    "criteria": [
+      "Calculator returns 80 EUR against a 100 EUR ceiling; no irrelevant research."
+    ],
+    "id": "hotel",
+    "request": {
+      "question": "Calculate only an assumed hotel cost of 40 EUR per group per day for 2 days, against a 100 EUR budget. No sightseeing recommendations."
+    }
+  },
+  "output": {
+    "analysis": {
+      "budget": "100",
+      "clarification": null,
+      "clarification_field": null,
+      "constraints": [],
+      "costs": [
+        {
+          "currency": "EUR",
+          "id": "hotel_cost",
+          "optional": false,
+          "price": "40",
+          "statement": "Calculate only an assumed hotel cost of 40 EUR per group per day",
+          "unit": "per_group_day"
+        }
+      ],
+      "currency": "EUR",
+      "dates": null,
+      "days": 2,
+      "destination": "Budapest",
+      "intent": "budget",
+      "itinerary": false,
+      "needs_budget": true,
+      "needs_knowledge": false,
+      "preferences": [],
+      "requires_live_data": false,
+      "travelers": null
+    },
+    "assumptions": [
+      "Destination defaults to the indexed Budapest corpus."
+    ],
+    "completed": [
+      {
+        "replan_count": 0,
+        "success": true,
+        "task_id": "budget",
+        "tool": "calculate_budget"
+      }
+    ],
+    "constraints": [],
+    "deferred_subtasks": [],
+    "destination": "Budapest",
+    "details": {
+      "allow_drop_optional": false,
+      "budget": "100",
+      "currency": "EUR",
+      "dates": null,
+      "days": 2,
+      "field_sources": {
+        "budget": "extracted from request",
+        "currency": "extracted from request",
+        "dates": "unknown",
+        "days": "extracted from request",
+        "travelers": "unknown"
+      },
+      "itinerary": false,
+      "preferences": [],
+      "travelers": null
+    },
+    "duration_seconds": 1.8826284560000204,
+    "errors": [],
+    "evidence": [],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 1
+    },
+    "final_answer": "Budget status: within_budget. Known subtotal: 80–80 EUR.\n\n- Calculate only an assumed hotel cost of 40 EUR per group per day: 80–80 EUR; original price: 40.\n\nEnumerated items only; unknown and unlisted costs are excluded from the known subtotal.\n\nUser prices are supplied assumptions, not independently verified current offers.\n\nWikivoyage prices are historical source claims, never verified current prices.\n\nDestination defaults to the indexed Budapest corpus.",
+    "llm_calls": 1,
+    "llm_events": [
+      {
+        "decision": {
+          "budget": "100",
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [],
+          "costs": [
+            {
+              "currency": "EUR",
+              "id": "hotel_cost",
+              "optional": false,
+              "price": "40",
+              "statement": "Calculate only an assumed hotel cost of 40 EUR per group per day",
+              "unit": "per_group_day"
+            }
+          ],
+          "currency": "EUR",
+          "dates": null,
+          "days": 2,
+          "destination": "Budapest",
+          "intent": "budget",
+          "itinerary": false,
+          "needs_budget": true,
+          "needs_knowledge": false,
+          "preferences": [],
+          "requires_live_data": false,
+          "travelers": null
+        },
+        "duration_seconds": 1.880189261999476,
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 153,
+          "eval_duration": 1647334000,
+          "load_duration": 785672,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1387,
+          "prompt_eval_duration": 31931000,
+          "total_duration": 1871620227
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "32d38bf8853f1aa703aae6ff62f58ed42f44162b01e9b4315cf9da465f5f0781",
+        "prompt_version": "3.0.0"
+      }
+    ],
+    "original_request": "Calculate only an assumed hotel cost of 40 EUR per group per day for 2 days, against a 100 EUR budget. No sightseeing recommendations.",
+    "pending": [],
+    "plan": {
+      "omitted_optional_ids": [],
+      "tasks": [
+        {
+          "cost_ids": [
+            "hotel_cost"
+          ],
+          "depends_on": [],
+          "id": "budget",
+          "query": "",
+          "tool": "calculate_budget"
+        }
+      ]
+    },
+    "plans": [
+      {
+        "omitted_optional_ids": [],
+        "tasks": [
+          {
+            "cost_ids": [
+              "hotel_cost"
+            ],
+            "depends_on": [],
+            "id": "budget",
+            "query": "",
+            "tool": "calculate_budget"
+          }
+        ]
+      }
+    ],
+    "replan_count": 0,
+    "request": {
+      "question": "Calculate only an assumed hotel cost of 40 EUR per group per day for 2 days, against a 100 EUR budget. No sightseeing recommendations."
+    },
+    "response": {
+      "budget": {
+        "assumptions": [
+          "User prices are supplied assumptions, not independently verified current offers.",
+          "Wikivoyage prices are historical source claims, never verified current prices.",
+          "Ranges are propagated without rounding; currency conversion uses only supplied direct rates."
+        ],
+        "budget": "100",
+        "coverage": "Enumerated items only; unknown and unlisted costs are excluded from the known subtotal.",
+        "currency": "EUR",
+        "errors": [],
+        "exchange_rates": [],
+        "itemized": [
+          {
+            "assumptions": [],
+            "currency": "EUR",
+            "exchange_rate": "1",
+            "id": "hotel_cost",
+            "label": "Calculate only an assumed hotel cost of 40 EUR per group per day",
+            "multiplier": 2,
+            "optional": false,
+            "origin": "user",
+            "original_price": "40",
+            "quantity": 1,
+            "source_refs": [
+              "user_request"
+            ],
+            "total_max": "80",
+            "total_min": "80",
+            "unit": "per_group_day",
+            "unknown_reason": null
+          }
+        ],
+        "known_subtotal_max": "80",
+        "known_subtotal_min": "80",
+        "status": "within_budget",
+        "unknown_costs": []
+      },
+      "citations": [],
+      "coverage": {}
+    },
+    "status": "completed",
+    "tool_results": [
+      {
+        "duration_seconds": 0.00023394600066239946,
+        "input": {
+          "budget": "100",
+          "currency": "EUR",
+          "days": 2,
+          "exchange_rates": [],
+          "items": [
+            {
+              "assumptions": [],
+              "currency": "EUR",
+              "id": "hotel_cost",
+              "label": "Calculate only an assumed hotel cost of 40 EUR per group per day",
+              "optional": false,
+              "origin": "user",
+              "original_price": "40",
+              "quantity": 1,
+              "source_refs": [
+                "user_request"
+              ],
+              "unit": "per_group_day"
+            }
+          ],
+          "travelers": null
+        },
+        "output": {
+          "assumptions": [
+            "User prices are supplied assumptions, not independently verified current offers.",
+            "Wikivoyage prices are historical source claims, never verified current prices.",
+            "Ranges are propagated without rounding; currency conversion uses only supplied direct rates."
+          ],
+          "budget": "100",
+          "coverage": "Enumerated items only; unknown and unlisted costs are excluded from the known subtotal.",
+          "currency": "EUR",
+          "errors": [],
+          "exchange_rates": [],
+          "itemized": [
+            {
+              "assumptions": [],
+              "currency": "EUR",
+              "exchange_rate": "1",
+              "id": "hotel_cost",
+              "label": "Calculate only an assumed hotel cost of 40 EUR per group per day",
+              "multiplier": 2,
+              "optional": false,
+              "origin": "user",
+              "original_price": "40",
+              "quantity": 1,
+              "source_refs": [
+                "user_request"
+              ],
+              "total_max": "80",
+              "total_min": "80",
+              "unit": "per_group_day",
+              "unknown_reason": null
+            }
+          ],
+          "known_subtotal_max": "80",
+          "known_subtotal_min": "80",
+          "status": "within_budget",
+          "unknown_costs": []
+        },
+        "replan_count": 0,
+        "success": true,
+        "task": {
+          "cost_ids": [
+            "hotel_cost"
+          ],
+          "depends_on": [],
+          "id": "budget",
+          "query": "",
+          "tool": "calculate_budget"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 1.8802560139993147,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "plan_subtasks"
+      },
+      {
+        "details": {
+          "task_ids": [
+            "budget"
+          ]
+        },
+        "duration_seconds": 2.2968000848777592e-05,
+        "node": "plan_subtasks",
+        "order": 2,
+        "replan_count": 0,
+        "route": "execute_tools"
+      },
+      {
+        "details": {
+          "cached": false,
+          "deferred_task_ids": [],
+          "early_termination": false,
+          "success": true,
+          "task_id": "budget",
+          "tool": "calculate_budget"
+        },
+        "duration_seconds": 0.0002373080005781958,
+        "node": "execute_tools",
+        "order": 3,
+        "replan_count": 0,
+        "route": "validate_results"
+      },
+      {
+        "details": {
+          "budget_status": "within_budget",
+          "decision": "respond",
+          "evidence_ids": [],
+          "issues": [],
+          "replan_count": 0,
+          "retry_exhausted": false,
+          "termination_reason": null
+        },
+        "duration_seconds": 7.575999916298315e-06,
+        "node": "validate_results",
+        "order": 4,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": []
+        },
+        "duration_seconds": 1.3237000530352816e-05,
+        "node": "generate_response",
+        "order": 5,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": [
+      {
+        "budget_status": "within_budget",
+        "decision": "respond",
+        "evidence_ids": [],
+        "issues": [],
+        "replan_count": 0,
+        "retry_exhausted": false,
+        "termination_reason": null
+      }
+    ]
+  }
+}

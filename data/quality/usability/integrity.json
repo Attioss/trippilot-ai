@@ -1,0 +1,45 @@
+{
+  "evaluation_audit": {
+    "checks": [
+      {
+        "integrity": "passed",
+        "records": 1,
+        "split": "warmup"
+      },
+      {
+        "integrity": "passed",
+        "records": 15,
+        "split": "functional"
+      },
+      {
+        "integrity": "passed",
+        "records": 50,
+        "split": "benchmark"
+      }
+    ],
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "note": "Integrity and arithmetic audit only; no semantic correctness claim.",
+    "raw_sha256": {
+      "benchmark.jsonl": "17cf2a013d1296d8a3d35b33a26888f611012a6cc4a17ec0d0f9db40eaf4e410",
+      "functional.jsonl": "0885e7d8d426900800329b3f0f4b0e501d08304701364e196d6b775133dc5a95",
+      "resources.json": "5b679e216adf91f725c9c79f57c9731b784e1d24b9bb40dd6de458f864716e3e",
+      "run.json": "8da309859be738f03d5818613cff18322c7d562ad319aa4bb45d6ca7b9d6e292",
+      "summary.json": "a8b2d3d2423131b7689703c768fb9fda69a87a2e3fd1d64e3b300b78ba22d8ae",
+      "warmup.jsonl": "97ad3a024bc4df0173ada83265064ce1aa7081dc1d52949038fb27db2f2afd45"
+    },
+    "run": "data/evaluation/usability_final",
+    "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb"
+  },
+  "final_evaluations_match_production_image": true,
+  "historical_data_changed": [],
+  "holdout_integrity": "8 original inputs, excerpts, citations, arithmetic, traces and metrics reproduce; h06 tool-selection failure preserved",
+  "local_link_errors": [],
+  "local_markdown_links_checked": 512,
+  "personal_path_references": [],
+  "privacy_scope": "Eligible delivery files only; narrow token/private-key patterns, not a comprehensive secret or privacy audit. Public source venue contacts are intentional.",
+  "protected_historical_data_files": 334,
+  "runtime_matches_production_image": true,
+  "runtime_mismatches": [],
+  "secret_pattern_findings": [],
+  "utf8_errors": []
+}

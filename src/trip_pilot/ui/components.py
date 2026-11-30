@@ -44,6 +44,10 @@ def render_budget(budget: dict[str, Any] | None) -> None:
     left.metric("Known minimum", view["minimum"])
     middle.metric("Known maximum", view["maximum"])
     right.metric("Budget ceiling", view["ceiling"])
+    if budget.get("remaining_min") is not None:
+        text(
+            f"Remaining after known costs: {budget['remaining_min']}–{budget['remaining_max']} {budget.get('currency', '')}. Unknown or unlisted costs may reduce this remainder."
+        )
     if view["rows"]:
         st.dataframe(view["rows"], hide_index=True, width="stretch")
     if view["unknown"]:
@@ -120,7 +124,7 @@ def render_result(result: dict[str, Any]) -> None:
     with answer_tab:
         if severity == "error":
             text(
-                "The request could not be completed by the local backend. Check the model/index setup or simplify the question and submit it again."
+                "The local backend could not complete the request. Your question is preserved above; check the local service status and retry the full request."
             )
         else:
             text(result.get("final_answer") or "The agent returned no final response.")

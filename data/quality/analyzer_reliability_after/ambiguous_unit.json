@@ -1,0 +1,157 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": "80",
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [
+          {
+            "currency": "EUR",
+            "id": "hotel_cost",
+            "optional": false,
+            "price": "40",
+            "statement": "Calculate hotel 40 EUR for two days.",
+            "unit": "per_person_day"
+          }
+        ],
+        "currency": "EUR",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "budget",
+        "preferences": [],
+        "requires_live_data": false,
+        "travelers": 1
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": 1,\n  \"budget\": \"80\",\n  \"currency\": \"EUR\",\n  \"preferences\": [],\n  \"constraints\": [],\n  \"clarification\": null,\n  \"costs\": [\n    {\n      \"id\": \"hotel_cost\",\n      \"statement\": \"Calculate hotel 40 EUR for two days.\",\n      \"price\": \"40\",\n      \"currency\": \"EUR\",\n      \"unit\": \"per_person_day\",\n      \"optional\": false\n    }\n  ]\n}"
+    },
+    {
+      "parsed": {
+        "budget": "80",
+        "clarification": "Unanchored extracted travelers",
+        "clarification_field": null,
+        "constraints": [],
+        "costs": [],
+        "currency": "EUR",
+        "dates": null,
+        "days": null,
+        "destination": "Budapest",
+        "intent": "budget",
+        "preferences": [],
+        "requires_live_data": false,
+        "travelers": null
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": null,\n  \"dates\": null,\n  \"travelers\": null,\n  \"budget\": \"80\",\n  \"currency\": \"EUR\",\n  \"preferences\": [],\n  \"constraints\": [],\n  \"clarification\": \"Unanchored extracted travelers\",\n  \"costs\": []\n}"
+    }
+  ],
+  "case": {
+    "id": "ambiguous_unit",
+    "request": {
+      "question": "Calculate hotel 40 EUR for two days."
+    },
+    "review": "Clarify ambiguous per-person/group and per-day/one-time basis, never infer the unit."
+  },
+  "output": {
+    "analysis": {},
+    "assumptions": [],
+    "completed": [],
+    "constraints": [],
+    "deferred_subtasks": [],
+    "destination": null,
+    "details": {},
+    "duration_seconds": 2.6185744889999114,
+    "errors": [
+      "ModelOutputError: Structured decision failed validation after one repair"
+    ],
+    "evidence": [],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 2
+    },
+    "final_answer": "The request could not be completed safely. ModelOutputError: Structured decision failed validation after one repair",
+    "llm_calls": 2,
+    "llm_events": [
+      {
+        "duration_seconds": 1.5751764330000242,
+        "error_type": "ModelOutputError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 145,
+          "eval_duration": 1425208000,
+          "load_duration": 812588,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1178,
+          "prompt_eval_duration": 27072000,
+          "total_duration": 1565191953
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "26cc211e80adec2c3adafbb6bb945ad2a94574db683190cb49f9413d613c1194",
+        "prompt_version": "2.2.1",
+        "validation_error": "Unanchored extracted travelers",
+        "validation_stage": "semantic"
+      },
+      {
+        "duration_seconds": 1.0411043940000582,
+        "error_type": "ModelOutputError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 89,
+          "eval_duration": 869728000,
+          "load_duration": 1277092,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1201,
+          "prompt_eval_duration": 29791000,
+          "total_duration": 1032665734
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "e48fe92ff52d808adf65ac89f1edbb57d79714a244ee9b7de133454e46f6eb8c",
+        "prompt_version": "2.2.1",
+        "validation_error": "Unanchored extracted budget",
+        "validation_stage": "semantic"
+      }
+    ],
+    "original_request": "Calculate hotel 40 EUR for two days.",
+    "pending": [],
+    "plan": {},
+    "plans": [],
+    "replan_count": 0,
+    "request": {
+      "question": "Calculate hotel 40 EUR for two days."
+    },
+    "response": {
+      "budget": null,
+      "citations": []
+    },
+    "status": "model_error",
+    "tool_results": [],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 2.6163838259999466,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": []
+        },
+        "duration_seconds": 1.0663000011845725e-05,
+        "node": "generate_response",
+        "order": 2,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": []
+  }
+}

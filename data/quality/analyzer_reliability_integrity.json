@@ -1,0 +1,350 @@
+{
+  "all_other_previously_inventoried_files_match": true,
+  "audits": {
+    "analyzer_reliability_complete": {
+      "checks": [
+        {
+          "integrity": "passed",
+          "records": 1,
+          "split": "warmup"
+        },
+        {
+          "integrity": "passed",
+          "records": 15,
+          "split": "functional"
+        },
+        {
+          "integrity": "passed",
+          "records": 50,
+          "split": "benchmark"
+        }
+      ],
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "note": "Integrity and arithmetic audit only; no semantic correctness claim.",
+      "raw_sha256": {
+        "benchmark.jsonl": "72ee6fc5d97608dd1678e298c717d6eb728444856e23aa92709ecc4f370c3e8e",
+        "functional.jsonl": "c36e6e6a21b93dcf68a543e2196de23ce0cdd2f467888237e3174e09f9b0e2ff",
+        "resources.json": "17ec78af4654f1b5aae4cfba424f63e5eb5cf136008e533eee6f8c3346ea9f27",
+        "run.json": "f8d0c55ffa46c3409f279343a857d26b8fed025623f90e8fc0afe49a1d83fc71",
+        "summary.json": "29b7354d1b412c4db272956ecf21197d54de2e831213c96f1708dbbfd03d8619",
+        "warmup.jsonl": "d03fd221cef904dfa64f6de4cb15619227ea5d7befda79a8c95e13d14bf78e0e"
+      },
+      "run": "data/evaluation/analyzer_reliability_complete",
+      "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb"
+    },
+    "baseline": {
+      "checks": [
+        {
+          "integrity": "passed",
+          "records": 1,
+          "split": "warmup"
+        },
+        {
+          "integrity": "passed",
+          "records": 15,
+          "split": "functional"
+        },
+        {
+          "integrity": "passed",
+          "records": 50,
+          "split": "benchmark"
+        }
+      ],
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "note": "Integrity and arithmetic audit only; no semantic correctness claim.",
+      "raw_sha256": {
+        "benchmark.jsonl": "ca0b649071b7fab7b5fe2673386ecef41871c131b87e323568e3075bb69ac51c",
+        "functional.jsonl": "1aeee12b320cb3204488b7563a2de831e3a1b0770e51804addf8289ef326f24c",
+        "resources.json": "a5a8cdad8ee0e13feb2f3d7a6a525aaa2aff151c09d552a46c2ac9dc8bd86ff4",
+        "run.json": "01777f8fa4338076482590c69147b067fafe09e8003838e5ffc7075adb6ac8bb",
+        "summary.json": "b3971e8086f31ff755939d1e89344e5d050b4e6c70c2707adfcef988130456ac",
+        "warmup.jsonl": "fabab9eec744ebd38eb351e3fc3657b7867490aff29db4a04016c5f1399399a3"
+      },
+      "run": "data/evaluation/baseline",
+      "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb"
+    },
+    "optimized": {
+      "checks": [
+        {
+          "integrity": "passed",
+          "records": 1,
+          "split": "warmup"
+        },
+        {
+          "integrity": "passed",
+          "records": 15,
+          "split": "functional"
+        },
+        {
+          "integrity": "passed",
+          "records": 50,
+          "split": "benchmark"
+        }
+      ],
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "note": "Integrity and arithmetic audit only; no semantic correctness claim.",
+      "raw_sha256": {
+        "benchmark.jsonl": "fd914271d50aca9e7791a52e14971ca469fce9f9a22fe6a64b6de1c7ee34a311",
+        "functional.jsonl": "649111c2314be924f36fe41a9cbce9ec3d3cc89e1c055ff3a21cd674410425b7",
+        "resources.json": "3f20f3f12290b4cc2f45accf146f2b41f6ba8cc996deef1eee7b7a2cd16686eb",
+        "run.json": "7117c8e6c6c9ccc6b51dca13db8a130318c23dbd3e0964e1dc8246379459a2d7",
+        "summary.json": "9dd69f5a640ab705287651182c02629cad7be1adb879fe17cbce902f06f29bd5",
+        "warmup.jsonl": "5375fa86349e7326cf1ef034dfda50d0a8482e1a8a68f3c3025e9ebe0b2da97b"
+      },
+      "run": "data/evaluation/optimized",
+      "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb"
+    },
+    "optimized_final": {
+      "checks": [
+        {
+          "integrity": "passed",
+          "records": 1,
+          "split": "warmup"
+        },
+        {
+          "integrity": "passed",
+          "records": 15,
+          "split": "functional"
+        },
+        {
+          "integrity": "passed",
+          "records": 50,
+          "split": "benchmark"
+        }
+      ],
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "note": "Integrity and arithmetic audit only; no semantic correctness claim.",
+      "raw_sha256": {
+        "benchmark.jsonl": "20bfdba49e400d550e057051a41cfebc3cd689c80456152651e2c7680b467868",
+        "functional.jsonl": "66b11eb8083e2339710f8dc87e7fdc53957963fa4a1a382bbd30472dbcfba089",
+        "resources.json": "2585ad6e87c89f4876cb671eb1ee25b43a88b9ed68b5559a4d2311470c230b44",
+        "run.json": "a51915a0354de328e968bde661a7cbd26048d572b08db896d6cb6e8bfba71aeb",
+        "summary.json": "a216166ff781d6eac3d95669feaa510120354ba74eed48d19bce2ee19ceab33c",
+        "warmup.jsonl": "d997b22dbd676cbe5ec9c9c6948b8b411740751a686ff26c3397682d4db153db"
+      },
+      "run": "data/evaluation/optimized_final",
+      "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb"
+    },
+    "quality_final": {
+      "checks": [
+        {
+          "integrity": "passed",
+          "records": 1,
+          "split": "warmup"
+        },
+        {
+          "integrity": "passed",
+          "records": 15,
+          "split": "functional"
+        },
+        {
+          "integrity": "passed",
+          "records": 50,
+          "split": "benchmark"
+        }
+      ],
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "note": "Integrity and arithmetic audit only; no semantic correctness claim.",
+      "raw_sha256": {
+        "benchmark.jsonl": "cbfa533fa4e86489615fdcb52755721b377a21d1d97b0162ab5ebfb47c008372",
+        "functional.jsonl": "1ea466f8ce675ca3ef7ae15a2d8110d5473f3651ef3bbc99ef3635f080bf5c25",
+        "resources.json": "cdd3814ed05cc0f35953ad7294fbe2601f4b116ee9e4513c15101479133ea7bb",
+        "run.json": "b5d0f2cf971c82607043d4be99260721de8c86ff1a174fb0d29c9f0ed08b70ac",
+        "summary.json": "7ba947e61214626042d8cc6f8fedc625c735a7ad0c2ab6c75b4c4393be60501f",
+        "warmup.jsonl": "79b48c4ae31030af56f30feeea42d6bedb0bd7541574e64b3f9213223ec84ace"
+      },
+      "run": "data/evaluation/quality_final",
+      "suite_sha256": "78e9812144a6d822152bded5b39b158cb7261cadfea3aa05cb9da6faa212feeb"
+    }
+  },
+  "benchmark_analysis_validation_fallbacks": 0,
+  "benchmark_comparison_with_quality_final": {
+    "input_tokens": {
+      "absolute_change": 12053,
+      "current": 337378,
+      "percent_change": 3.704910474141254,
+      "previous": 325325
+    },
+    "llm_calls": {
+      "absolute_change": 0.0,
+      "current": 208.0,
+      "percent_change": 0.0,
+      "previous": 208.0
+    },
+    "maximum_seconds": {
+      "absolute_change": -6.5088216109988934,
+      "current": 28.684905229000833,
+      "percent_change": -18.494266437282334,
+      "previous": 35.19372683999973
+    },
+    "mean_seconds": {
+      "absolute_change": -1.108497801740505,
+      "current": 10.762257175759968,
+      "percent_change": -9.338056457584399,
+      "previous": 11.870754977500473
+    },
+    "median_seconds": {
+      "absolute_change": -1.2734808235018136,
+      "current": 10.96485414000017,
+      "percent_change": -10.405670602248406,
+      "previous": 12.238334963501984
+    },
+    "output_tokens": {
+      "absolute_change": -3275,
+      "current": 43312,
+      "percent_change": -7.029858114924769,
+      "previous": 46587
+    },
+    "p95_seconds": {
+      "absolute_change": -7.207210011004463,
+      "current": 26.718585580999388,
+      "percent_change": -21.24404125309052,
+      "previous": 33.92579559200385
+    },
+    "terminal_error_rate": {
+      "absolute_change": 0.0,
+      "current": 0.0,
+      "percent_change": null,
+      "previous": 0.0
+    },
+    "throughput_requests_per_second": {
+      "absolute_change": 0.008675139426277692,
+      "current": 0.09289936747679907,
+      "percent_change": 10.300052166787399,
+      "previous": 0.08422422805052138
+    }
+  },
+  "benchmark_main_validation_error_events": 4,
+  "benchmark_nested_statuses": {
+    "insufficient_evidence": 6,
+    "sufficient": 38
+  },
+  "changed_previously_inventoried_files": [
+    "docs/DEPLOYMENT.md",
+    "docs/FINAL_DELIVERY.md",
+    "docs/REQUIREMENTS_TRACEABILITY.md",
+    "README.md",
+    "src/trip_pilot/agent/decisions.py",
+    "src/trip_pilot/agent/graph.py",
+    "src/trip_pilot/agent/planning.py",
+    "src/trip_pilot/agent/prompts.py",
+    "src/trip_pilot/agent/schemas.py"
+  ],
+  "configuration_files_unchanged": [
+    "agentic_rag.toml",
+    "retrieval.toml",
+    "travel_agent.toml",
+    "uv.lock"
+  ],
+  "created_at": "2026-11-29T22:23:07.275178+00:00",
+  "current_recorded_runtime_hashes_match": true,
+  "diagnostics": {
+    "analyzer_reliability_complete": {
+      "ambiguous_unit": {
+        "analysis_validation_fallback": true,
+        "backend_seconds": 3.1660006079991945,
+        "llm_calls": 2,
+        "status": "needs_clarification",
+        "tools": []
+      },
+      "hotel": {
+        "analysis_validation_fallback": false,
+        "backend_seconds": 2.5732660310004576,
+        "llm_calls": 2,
+        "status": "completed",
+        "tools": [
+          "calculate_budget"
+        ]
+      },
+      "hotel_variant": {
+        "analysis_validation_fallback": false,
+        "backend_seconds": 2.783679523000501,
+        "llm_calls": 2,
+        "status": "completed",
+        "tools": [
+          "calculate_budget"
+        ]
+      },
+      "missing_travelers": {
+        "analysis_validation_fallback": true,
+        "backend_seconds": 3.6512001099999907,
+        "llm_calls": 2,
+        "status": "needs_clarification",
+        "tools": []
+      },
+      "trip_variant": {
+        "analysis_validation_fallback": false,
+        "backend_seconds": 55.36986507199981,
+        "llm_calls": 9,
+        "status": "partial",
+        "tools": [
+          "travel_knowledge",
+          "travel_knowledge",
+          "calculate_budget"
+        ]
+      },
+      "weekend": {
+        "analysis_validation_fallback": false,
+        "backend_seconds": 4.661421407000489,
+        "llm_calls": 1,
+        "status": "needs_clarification",
+        "tools": []
+      },
+      "weekend_eur": {
+        "analysis_validation_fallback": false,
+        "backend_seconds": 23.645186089999697,
+        "llm_calls": 8,
+        "status": "partial",
+        "tools": [
+          "travel_knowledge",
+          "travel_knowledge",
+          "calculate_budget"
+        ]
+      }
+    },
+    "analyzer_reliability_cpu_final": {
+      "hotel": {
+        "analysis_validation_fallback": false,
+        "backend_seconds": 77.1533503720002,
+        "llm_calls": 2,
+        "status": "completed",
+        "tools": [
+          "calculate_budget"
+        ]
+      },
+      "weekend": {
+        "analysis_validation_fallback": false,
+        "backend_seconds": 53.190280466999866,
+        "llm_calls": 1,
+        "status": "needs_clarification",
+        "tools": []
+      }
+    }
+  },
+  "functional_answer_counts": {
+    "fail": 0,
+    "partial": 3,
+    "pass": 12
+  },
+  "functional_answer_review_sha256": "a771804c556aca77f89cd009842f91e53d2cda63da6f5c1bf88f3a8c3ad812b3",
+  "functional_automatic_cases_passed": 15,
+  "preexisting_historical_inventory_line_ending_drift": [
+    {
+      "current_matches_HEAD": true,
+      "current_uses_LF": true,
+      "historical_inventory_used_CRLF": true,
+      "modified_by_this_task": false,
+      "path": ".devcontainer/devcontainer.json"
+    },
+    {
+      "current_matches_HEAD": true,
+      "current_uses_LF": true,
+      "historical_inventory_used_CRLF": true,
+      "modified_by_this_task": false,
+      "path": "docker-compose.yml"
+    }
+  ],
+  "protected_previously_inventoried_file_count": 318,
+  "recorded_runtime_source_file_count": 62,
+  "scope": "Recorded-run integrity, arithmetic, call accounting, byte preservation and descriptive metrics; not independent source-level accuracy or human certification."
+}

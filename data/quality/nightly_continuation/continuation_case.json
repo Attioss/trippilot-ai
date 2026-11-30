@@ -1,0 +1,19 @@
+{
+    "criteria_frozen_before_changes":  true,
+    "cases":  [
+                  {
+                      "id":  "clarification_initial",
+                      "request":  {
+                                      "question":  "Plan a weekend in Budapest for two adults, including the main historical attractions, a restaurant serving goulash, and public transportation.\n\nUse the following assumed prices for the budget calculation:\n\n- Hotel: 30,000 HUF for two nights.\n- Food: 12,000 HUF per person per day, for two days.\n- Public transportation: 5,000 HUF per person, one-time cost.\n- Taxi: 15,000 HUF per group, one-time cost.\n- Attraction tickets: 10,000 HUF per person, one-time cost.\nOur total budget is 180,000 HUF.\n\nCreate a two-day itinerary and calculate the total estimated expenses and remaining budget."
+                                  },
+                      "criteria":  [
+                                       "Both knowledge and independent budget tools execute.",
+                                       "Two sourced sightseeing days with historical attractions, named goulash restaurant and public transport information.",
+                                       "Two adults; two sightseeing days; hotel two nights independently recorded.",
+                                       "Item totals HUF: hotel 60000; food 48000; public transport 10000; taxi 15000; attraction tickets 20000.",
+                                       "Assumed enumerated total 153000 HUF; remaining 27000 HUF against 180000 HUF.",
+                                       "No invented current prices, source provenance preserved, no duplicate inference on UI rerender."
+                                   ]
+                  }
+              ]
+}

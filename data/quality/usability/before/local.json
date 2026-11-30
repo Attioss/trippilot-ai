@@ -1,0 +1,210 @@
+{
+  "analyzer_attempts": [
+    {
+      "parsed": {
+        "budget": null,
+        "clarification": null,
+        "clarification_field": null,
+        "constraints": [
+          "public transportation",
+          "taxi"
+        ],
+        "costs": [],
+        "currency": "HUF",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "itinerary_budget",
+        "preferences": [
+          "main attractions",
+          "goulash"
+        ],
+        "requires_live_data": false,
+        "travelers": null
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"itinerary_budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": null,\n  \"budget_ceiling\": null,\n  \"currency\": \"HUF\",\n  \"preferences\": [\"main attractions\", \"goulash\"],\n  \"constraints\": [\"public transportation\", \"taxi\"],\n  \"clarification\": null,\n  \"costs\": []\n}"
+    },
+    {
+      "parsed": {
+        "budget": null,
+        "clarification": "Unanchored extracted currency; use null when absent",
+        "clarification_field": null,
+        "constraints": [
+          "public transportation",
+          "taxi"
+        ],
+        "costs": [],
+        "currency": "HUF",
+        "dates": null,
+        "days": 2,
+        "destination": "Budapest",
+        "intent": "itinerary_budget",
+        "preferences": [
+          "main attractions",
+          "goulash"
+        ],
+        "requires_live_data": false,
+        "travelers": null
+      },
+      "parsing_error": null,
+      "parsing_error_type": null,
+      "structured_content": "{\n  \"intent\": \"itinerary_budget\",\n  \"requires_live_data\": false,\n  \"destination\": \"Budapest\",\n  \"days\": 2,\n  \"dates\": null,\n  \"travelers\": null,\n  \"budget_ceiling\": null,\n  \"currency\": \"HUF\",\n  \"preferences\": [\"main attractions\", \"goulash\"],\n  \"constraints\": [\"public transportation\", \"taxi\"],\n  \"clarification\": \"Unanchored extracted currency; use null when absent\",\n  \"costs\": []\n}"
+    }
+  ],
+  "case": {
+    "criteria": [
+      "No model-validation terminal error; research proceeds despite missing traveler count and ceiling.",
+      "A disclosed two-day plan with at least three distinct named attractions across both days.",
+      "A named restaurant with citation supporting goulash; practical public transport information.",
+      "Taxi information supported by a citation or an explicit taxi evidence limitation.",
+      "Budget separates known priced items from unresolved accommodation, meals, attraction admission, public transport and taxi costs.",
+      "No invented current prices, unknown-as-zero total, or claim of complete affordability.",
+      "Relevant revision citations and explicit historical-price qualification; local currency resolves to HUF."
+    ],
+    "id": "local",
+    "request": {
+      "question": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend. Currency is local please."
+    }
+  },
+  "output": {
+    "analysis": {},
+    "assumptions": [],
+    "completed": [],
+    "constraints": [],
+    "deferred_subtasks": [],
+    "destination": null,
+    "details": {},
+    "duration_seconds": 6.679004863000046,
+    "errors": [
+      "ModelOutputError: Structured decision failed validation after one repair"
+    ],
+    "evidence": [],
+    "execution_limits": {
+      "blocked_decisions": [],
+      "max_llm_calls": 16,
+      "response_reservation": 1,
+      "used": 2
+    },
+    "final_answer": "The request could not be completed safely. ModelOutputError: Structured decision failed validation after one repair",
+    "llm_calls": 2,
+    "llm_events": [
+      {
+        "duration_seconds": 5.24165739,
+        "error_type": "ModelOutputError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 103,
+          "eval_duration": 1037913000,
+          "load_duration": 3628003230,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1357,
+          "prompt_eval_duration": 555378000,
+          "total_duration": 5230854622
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "4511ec2cb523734645515f92a7f3d7a68b65878550ac82f2499ed5fd83d7d784",
+        "prompt_version": "2.2.2",
+        "rejected_decision": {
+          "budget": null,
+          "clarification": null,
+          "clarification_field": null,
+          "constraints": [
+            "public transportation",
+            "taxi"
+          ],
+          "costs": [],
+          "currency": "HUF",
+          "dates": null,
+          "days": 2,
+          "destination": "Budapest",
+          "intent": "itinerary_budget",
+          "preferences": [
+            "main attractions",
+            "goulash"
+          ],
+          "requires_live_data": false,
+          "travelers": null
+        },
+        "validation_error": "Unanchored extracted currency; use null when absent",
+        "validation_stage": "semantic"
+      },
+      {
+        "duration_seconds": 1.4326106540002002,
+        "error_type": "ModelOutputError",
+        "metrics": {
+          "done_reason": "stop",
+          "eval_count": 113,
+          "eval_duration": 1107216000,
+          "load_duration": 1085678,
+          "model": "qwen3:8b",
+          "prompt_eval_count": 1492,
+          "prompt_eval_duration": 219431000,
+          "total_duration": 1426440387
+        },
+        "node": "analyze_request",
+        "prompt_sha256": "881a45d7fc98b4778b15192c17afcf41f43a5aa84f9cf165136e57c7a87150b8",
+        "prompt_version": "2.2.2",
+        "rejected_decision": {
+          "budget": null,
+          "clarification": "Unanchored extracted currency; use null when absent",
+          "clarification_field": null,
+          "constraints": [
+            "public transportation",
+            "taxi"
+          ],
+          "costs": [],
+          "currency": "HUF",
+          "dates": null,
+          "days": 2,
+          "destination": "Budapest",
+          "intent": "itinerary_budget",
+          "preferences": [
+            "main attractions",
+            "goulash"
+          ],
+          "requires_live_data": false,
+          "travelers": null
+        },
+        "validation_error": "Unanchored extracted currency; use null when absent",
+        "validation_stage": "semantic"
+      }
+    ],
+    "original_request": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend. Currency is local please.",
+    "pending": [],
+    "plan": {},
+    "plans": [],
+    "replan_count": 0,
+    "request": {
+      "question": "I want to travel to budapest for a weekend. I want to see the main attractions which are worth, i want to taste goulash, i will go with public transportation and taxi. calculate a budget for me for the whole weekend. Currency is local please."
+    },
+    "response": {
+      "budget": null,
+      "citations": []
+    },
+    "status": "model_error",
+    "tool_results": [],
+    "trace": [
+      {
+        "details": {},
+        "duration_seconds": 6.675230950999321,
+        "node": "analyze_request",
+        "order": 1,
+        "replan_count": 0,
+        "route": "generate_response"
+      },
+      {
+        "details": {
+          "evidence_ids": []
+        },
+        "duration_seconds": 1.1045000064768828e-05,
+        "node": "generate_response",
+        "order": 2,
+        "replan_count": 0,
+        "route": "end"
+      }
+    ],
+    "validation": []
+  }
+}

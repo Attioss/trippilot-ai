@@ -2,9 +2,16 @@
 
 from typing import Any, Literal, NotRequired, TypedDict
 
-from pydantic import Field, computed_field
+from pydantic import AliasChoices, Field, computed_field
 
-from trip_pilot.agent.budget import Contract, CostItem, ExchangeRate
+from trip_pilot.agent.budget import Contract, CostItem, ExchangeRate, Unit
+
+
+class ClarificationReply(Contract):
+    question: str = Field(min_length=1, max_length=1000)
+    answer: str = Field(min_length=1, max_length=600)
+    field: str | None = Field(default=None, max_length=40)
+    cost_statement: str | None = Field(default=None, max_length=300)
 
 
 class AgentRequest(Contract):
@@ -19,6 +26,7 @@ class AgentRequest(Contract):
     costs: list[CostItem] = Field(default_factory=list, max_length=24)
     exchange_rates: list[ExchangeRate] = Field(default_factory=list, max_length=16)
     allow_drop_optional: bool = False
+    clarifications: list[ClarificationReply] = Field(default_factory=list, max_length=3)
 
 
 class ExtractedCost(Contract):
@@ -26,7 +34,8 @@ class ExtractedCost(Contract):
     statement: str = Field(min_length=1, max_length=300)
     price: str = Field(max_length=80)
     currency: str = Field(pattern=r"^[A-Z]{3}$")
-    unit: Literal["per_person_day", "per_person_once", "per_group_day", "per_group_once", "unknown"]
+    unit: Unit
+    nights: int | None = Field(default=None, ge=1, le=3660)
     optional: bool
 
 
@@ -38,24 +47,42 @@ class Analysis(Contract):
         "itinerary_budget",
         "information_budget",
         "clarification",
-    ]
+    ] = Field(
+        description="Include budget intent whenever costs are to be calculated or estimated, even without supplied prices."
+    )
     requires_live_data: bool
     destination: str | None
-    days: int | None = Field(ge=1, le=3660)
+    days: int | None = Field(
+        ge=1,
+        le=3660,
+        description="Trip duration in days explicitly stated in the question, including number words. Null if absent.",
+    )
     dates: str | None = Field(max_length=100)
-    travelers: int | None = Field(ge=1, le=1000)
+    travelers: int | None = Field(
+        ge=1,
+        le=1000,
+        description="Explicitly stated party size only. Null when absent; 'I' does not specify a count.",
+    )
     budget: str | None = Field(
-        pattern=r"^\d+(?:\.\d{1,6})?$", description="Amount only, without a currency suffix"
+        pattern=r"^\d+(?:\.\d{1,6})?$",
+        validation_alias=AliasChoices("budget_ceiling", "budget"),
+        description="User-supplied spending ceiling or comparison amount ONLY, without currency. Never a computed cost total. Null when absent; never substitute zero.",
     )
     currency: str | None
-    preferences: list[str] = Field(max_length=5)
+    preferences: list[str] = Field(
+        max_length=5,
+        description="Retain explicit requested interests as exact substrings (sights, food, activities, architecture). Empty only when no interests were supplied.",
+    )
     constraints: list[str] = Field(max_length=5)
     clarification: str | None = Field(max_length=250)
     clarification_field: (
         Literal["referent", "duration", "travelers", "currency", "price_basis", "destination"]
         | None
     ) = None
-    costs: list[ExtractedCost] = Field(max_length=16)
+    costs: list[ExtractedCost] = Field(
+        max_length=16,
+        description="Only costs explicitly supplied in the question. Empty for a general estimate with no supplied prices; never invent priced items.",
+    )
 
     @computed_field  # type: ignore[prop-decorator]
     @property
@@ -73,6 +100,12 @@ class Analysis(Contract):
         return self.intent in {"budget", "itinerary_budget", "information_budget"}
 
 
+class CombinedAnalysis(Analysis):
+    """A clearly combined request cannot drop either requested capability."""
+
+    intent: Literal["itinerary_budget", "information_budget"]
+
+
 class Task(Contract):
     id: str = Field(pattern=r"^[a-z][a-z0-9_]{0,30}$")
     tool: Literal["travel_knowledge", "calculate_budget"]
@@ -86,29 +119,6 @@ class Plan(Contract):
     omitted_optional_ids: list[str] = Field(max_length=24)
 
 
-class BudgetTask(Task):
-    tool: Literal["calculate_budget"]
-    query: Literal[""]
-    depends_on: list[str] = Field(max_length=0)
-
-
-class BudgetPlan(Contract):
-    """A budget-only request needs one aggregate calculation, not one call per item."""
-
-    tasks: list[BudgetTask] = Field(min_length=1, max_length=1)
-    omitted_optional_ids: list[str] = Field(max_length=24)
-
-
-class KnowledgeTask(Task):
-    tool: Literal["travel_knowledge"]
-    cost_ids: list[str] = Field(max_length=0)
-
-
-class KnowledgePlan(Contract):
-    tasks: list[KnowledgeTask] = Field(min_length=1, max_length=6)
-    omitted_optional_ids: list[str] = Field(max_length=24)
-
-
 class Excerpt(Contract):
     evidence_id: str = Field(max_length=100)
     quote: str = Field(min_length=12)
@@ -117,18 +127,18 @@ class Excerpt(Contract):
 
 
 class ResponseSelection(Contract):
-    excerpts: list[Excerpt] = Field(max_length=6)
+    excerpts: list[Excerpt] = Field(max_length=12)
     unverified_constraints: list[str] = Field(max_length=5)
 
 
 class ClaimCheck(Contract):
-    index: int = Field(ge=0, le=5)
+    index: int = Field(ge=0, le=11)
     supported: bool
     relevant: bool
 
 
 class GroundingCheck(Contract):
-    checks: list[ClaimCheck] = Field(max_length=6)
+    checks: list[ClaimCheck] = Field(max_length=12)
     missing_constraints: list[str] = Field(max_length=6)
 
     @property
@@ -143,7 +153,7 @@ class DraftClaim(Contract):
 
 
 class ResponseDraft(Contract):
-    claims: list[DraftClaim] = Field(max_length=6)
+    claims: list[DraftClaim] = Field(max_length=12)
     unverified_constraints: list[str] = Field(max_length=5)
 
 

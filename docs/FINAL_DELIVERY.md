@@ -1,9 +1,68 @@
 # Final delivery report
 
+The current [nightly pricing and clarification validation](NIGHTLY_CONTINUATION.md)
+adds explicit accommodation nights and session-local continuation without a new model
+stage or dependency. Both exact production flows return **153,000 HUF** expenses and
+**27,000 HUF** remaining, execute research and arithmetic, and preserve sourced travel
+coverage. Itinerary quality remains partial. **421 tests**, Ruff, formatting and mypy
+pass. The [new exact answer packet](NIGHTLY_FINAL_ANSWERS.md) records 10 pass / 5 partial
+for the original 15 and 5 pass / 1 partial / 2 fail for the eight holdout cases. Current
+measurements, hash checks and publication scope are linked from that report.
+
+The final runtime's fixed sequential 50-request run measures **6.027 s mean**,
+**18.969 s p95**, **0.165862 requests/s**, **147 model calls** and **zero terminal
+errors**, with all automatic checks passing. Mean/p95 are 3.12%/3.32% higher than
+the preceding usability runtime. No historical benchmark is relabelled as a
+measurement of this modified code.
+
+The following usability/reliability and Phase 9 sections retain evidence for their
+recorded earlier runtimes. Their timings, test counts and browser results are
+historical and do not measure the subsequent nightly/continuation implementation.
+
+
 ## Scope and validation
 
-Runtime inference code/configuration, models, corpus and evaluation criteria are
-unchanged from the measured quality-final run. Previously completed test cleanup
+The preceding [usability and architecture review](USABILITY_REVIEW.md) replaces model
+planner bookkeeping with typed Python tasks, accepts reasonable currency/weekend
+interpretations and preserves requested topics through research and response selection.
+The full suite passes **407 tests**, Ruff, formatting and mypy. The
+[realistic acceptance packet](USABILITY_ACCEPTANCE.md) contains actual questions and
+answers, with a separate stricter citation review and explicit remaining limitations.
+Runtime source and one inference setting changed; model, dependencies, corpus and
+original evaluation criteria remain preserved. Current measurements and production
+browser evidence are linked in the usability review. The sections below retain
+historical results for their recorded revisions.
+
+The final original-suite answer inspection is **10 pass / 5 partial / 0 fail**,
+although all 15 automatic checks pass. The repeated holdout is **5 pass / 1 partial /
+2 fail**, with a wrong tram/metro attribution and an unhelpful availability
+clarification. The thirteen realistic acceptance answers retain **9 pass / 4 partial /
+0 fail**. Production CPU and GPU browser requests recover useful travel coverage;
+CPU latency remains 10–11 minutes, warm GPU local-currency latency is 16.420 seconds.
+These are supplied-answer inspections, not independent accuracy certification.
+The [current validation report](USABILITY_REVIEW.md) links exact answers, timings,
+test-coverage audit, runtime freeze and publication integrity.
+
+The final fixed 50-request sequential benchmark measured **5.845 s mean**, **18.359 s
+p95**, **0.171041 requests/s**, **147 model calls** and **zero terminal errors**.
+The [raw run](../data/evaluation/usability_final/) and
+[measurement analysis](../data/quality/usability/measurement_analysis.json) separate
+warm performance from cold production startup and retain the answer-quality failures.
+
+The preceding revision included a targeted [analyzer reliability fix](ANALYZER_RELIABILITY.md)
+with **397 passing offline tests**, focused real inference and a separate repetition
+of the original functional/sequential evaluation. Runtime code changed; inference
+configuration, models, corpus and original criteria remain unchanged. The remaining
+sections preserve the preceding delivery's evidence and explicitly historical results.
+That preceding repeat passed all 15 fixed automatic functional checks; the separate
+supplied-answer review remains 12 provisional pass / 3 partial / 0 fail. See the
+[reliability report](ANALYZER_RELIABILITY.md) for its measurements and limitations.
+Its complete 50-request sequential run measured 10.762 s mean, 26.719 s p95,
+0.092899 req/s, 208 model calls and zero terminal workflow errors. Source/configuration
+hashes, arithmetic and actual call accounting passed the new integrity audit.
+
+The previous documentation-only delivery kept runtime inference code/configuration,
+models, corpus and criteria unchanged from its quality-final run. Earlier test cleanup
 made verifier verdicts explicit, covered missing-verdict extract fallback and
 separate unsupported versus irrelevant claim rejection, and consolidated offline
 network guards. The resulting full suite passed **371 tests in 8.67 s**.
@@ -13,7 +72,7 @@ preserved. The [cleanup report](CLEANUP_REPORT.md) and
 [removal record](../data/quality/cleanup_removals.json) document discarded temporary
 artifacts; earlier contracts and packaging reviews remain in the history archive.
 
-## Regression and benchmark applicability
+## Historical regression and benchmark applicability
 
 [Exact final checks](../data/quality/final_delivery/checks.json): pytest **371 passed**,
 Ruff clean, 82 files formatting-clean, mypy clean across 62 files, `uv sync --locked`
@@ -21,20 +80,21 @@ clean. The preceding 368-test suite also passed before that cleanup.
 All execution occurred in the project app container as `vscode`. These are preserved
 validation results; the documentation polish did not rerun tests or inference.
 
-[Applicability](../data/quality/final_delivery/benchmark_applicability.json) confirms
-zero differences in all recorded runtime source and four configuration hashes.
-Production image source/config hashes also match. Therefore the existing
-[quality-final run](../data/evaluation/quality_final/) is reused, not rerun. Baseline,
+[Historical applicability](../data/quality/final_delivery/benchmark_applicability.json)
+confirmed unchanged runtime hashes during that documentation-only delivery. It does
+not cover the subsequent analyzer fix, which has its own new evaluation.
+The preserved [quality-final run](../data/evaluation/quality_final/), baseline,
 failed optimized trial, optimized-final and quality-final artifact integrity is
 recomputed; original criteria and native index remain unchanged.
 
-Current 50-request sequential benchmark: mean **11.871 s**, median **12.238 s**, p95
+Historical quality-final 50-request sequential benchmark: mean **11.871 s**, median **12.238 s**, p95
 **33.926 s**, throughput **0.08422 req/s**, **208** model calls and **0% model errors**.
 Quality-first mean/tail latency and tokens worsened despite fewer calls/errors;
 [full comparisons](../data/QUALITY_IMPROVEMENT_REPORT.md) retain absolute/% changes.
-Response drafting/verification is the measured bottleneck. Two future proposals
-are reference-isolated verification context and an adaptive verification reasoning
-budget; both need paired quality tests and are not claimed implemented speedups.
+Response drafting/verification was the measured bottleneck. Reference-isolated
+verification and adaptive verification reasoning were proposals at that revision;
+the current usability review records which changes were subsequently implemented
+and their measured trade-offs.
 
 ## Functional answer review
 
@@ -66,6 +126,10 @@ not an untouched generalization test and does not establish 75% real-world accur
 No post-holdout tuning or criteria changes were made.
 
 ## Production and browser validation
+
+These production/browser checks predate the analyzer fix. The current code was
+validated in the original development container; rebuild the production app image
+to include it. No new fresh-clone CPU/browser acceptance result is claimed.
 
 The production image was successfully built. Recovery checks and final inspection
 confirmed app/Ollama health and initialization exit 0.
@@ -136,12 +200,14 @@ Legacy package/development-environment identifiers are related technical project
 labels, not employer documents or corporate-resource links. Historical evidence
 is preserved rather than rewritten to hide development history.
 
-The eligible delivery payload is about **59.6 MB**, excluding model weights, local
+The preceding delivery's eligible payload was about **59.6 MB**, excluding model weights, local
 environments/caches and Git internals. The largest file is active chunk metadata
 (about 9.79 MB); no eligible file reaches GitHub's 100 MiB per-file limit. Exact
 counts/hashes and narrow scan results are in the publication inventory. Required
 source, configuration, attributed snapshots, active index and evaluation evidence
 are eligible. The inventory includes tracked and untracked files.
+The [preceding inventory](../data/quality/analyzer_reliability_publication.json) includes
+the subsequent reliability fix and its new measured evidence.
 
 ## Licensing and limitations
 
@@ -158,8 +224,17 @@ and is not hardened for public hosting.
 
 ## Documentation integrity
 
-This documentation-only polish preserves runtime source/configuration, tests,
-dependencies, corpus/index, original criteria and historical raw results. The
-refreshed [publication inventory](../data/quality/final_delivery/publication.json)
-records UTF-8 and local-link checks and SHA-256 comparisons with the measured
-runtime and previous inventory. No inference or performance benchmark was repeated.
+The current [integrity record](../data/quality/usability/integrity.json) and
+[publication inventory](../data/quality/usability/publication.json) cover the frozen
+usability runtime and final measurements. Production and evaluation hashes match;
+334 protected historical data files remain unchanged. Strict UTF-8/local-link checks
+and the scoped secret/privacy review pass. The eligible payload is about 104.2 MB,
+excluding model weights, environments, caches, private files and the inventory itself.
+Exact scope, per-file hashes and remaining quality limitations are recorded in the
+[usability validation report](USABILITY_REVIEW.md).
+
+The [previous publication inventory](../data/quality/final_delivery/publication.json)
+records the documentation-only delivery's UTF-8/link checks and unchanged runtime
+hashes. The subsequent analyzer fix changes runtime/test files and adds new measured
+evidence; its [review](ANALYZER_RELIABILITY.md) records the new validation separately.
+Original criteria, corpus/index and historical raw results remain preserved.
